@@ -1,0 +1,83 @@
+# y3d | Because, when, if
+
+## y3d-a | weather
+@ Jään kotiin, koska sataa. = I'm staying at home because it's raining. || I'm going out because it's raining. || I'm staying at home even though it's raining.
+- Jään | jäädä | I stay | Jää|n:p1
+- kotiin | home (to)
+! Because :: koska gives the reason: koska sataa, because it's raining.
+@ Jään tänään kotiin, vaikka aurinko paistaa, koska minulla on paljon töitä. = I'm staying at home today, even though the sun is shining, because I have a lot of work. || I'm staying at home today because the sun is shining. || I'm going out today, even though it's raining, because I have a lot of work.
+- aurinko | the sun
+- paistaa | shines
+ph 7-8 poss I have
+! Although :: vaikka means although, even though.
+@ Kun tulin kotiin, huomasin, että olin unohtanut avaimet töihin. = When I got home, I noticed that I'd left my keys at work. || Before I got home, I noticed that I'd left my keys at work. || When I got home, I noticed that I'd lost my keys.
+- Kun | when
+- huomasin | huomata | I noticed | huoma|si:past:-si|n:p1
+- unohtanut | unohtaa | forgotten | unohta|nut:part
+- avaimet | avain | the keys | avai|me:st:n → me|t:pl
+ph 5-6 plup I had forgotten
+! Leaving something somewhere :: Finnish forgets things into a place: unohdin avaimet töihin.
+@ Jos huomenna sataa, emme mene rannalle, vaan menemme museoon. = If it rains tomorrow, we won't go to the beach; we'll go to a museum instead. || If it's sunny tomorrow, we won't go to the beach; we'll go to a museum instead. || If it rains tomorrow, we'll still go to the beach.
+- mene | mennä | go
+- rannalle | ranta | to the beach | ra|nn:gr:nt → nn|a|lle:all
+- museoon | museo | to a museum | museo|on:ill
+ph 3-4 neg we won't go
+! Real if :: For something that may really happen, jos takes the plain present: jos huomenna sataa.
+
+## y3d-b | travel
+@ Lähdemme aikaisin, jotta ehdimme junaan. = We're leaving early so that we catch the train. || We're leaving late because we missed the train. || We're leaving early, but we'll miss the train.
+- Lähdemme | lähteä | we leave | Läh|d:gr:t → d|e|mme:p4
+- aikaisin | early
+- jotta | so that
+- ehdimme | ehtiä | we make it | eh|d:gr:t → d|i|mme:p4
+- junaan | juna | onto the train | juna|an:ill
+! So that :: jotta means so that, in order to.
+? Milloin te lähdette? = When are you leaving?
+@ Heti kun olemme syöneet aamupalan. = As soon as we've had breakfast. || Before we've had breakfast. || After we had lunch.
+- Heti | right away
+- olemme | olla | we have | ole|mme:p4
+- syöneet | syödä | eaten | syö|neet:part:-neet
+- aamupalan | aamupala | breakfast (whole) | aamupala|n:acc
+ph 2-3 perf we have eaten
+! As soon as :: heti kun means as soon as.
+! A finished meal :: Once breakfast is completely eaten, it's a whole object: syöneet aamupalan.
+@ Ennen kuin muutin Suomeen, en osannut sanaakaan suomea. = Before I moved to Finland, I didn't know a single word of Finnish. || After I moved to Finland, I didn't know a single word of Finnish. || Before I moved to Finland, I knew a lot of Finnish.
+- Ennen | before
+- muutin | muuttaa | I moved | muu|t:gr:tt → t|i:past|n:p1
+- Suomeen | Suomi | to Finland | Suom|e:st:i → e|en:ill
+- osannut | osata | known how | osa|nnut:part:-nnut
+- sanaakaan | sana | a single word | sana|a:par::(after not)|kaan:kaan
+ph 4-5 neg I didn't know
+! Not a single :: -kaan on a partitive in a negative sentence means not even one: sanaakaan, not a single word.
+@ Sanoin hänelle, että hänen kannattaa opiskella suomea, koska se avaa monia ovia. = I told him that he should study Finnish, because it opens many doors. || I told her that she shouldn't study Finnish, because it opens many doors. || I told him that he should study Finnish, because it closes many doors.
+- Sanoin | sanoa | I said | Sano|i:past|n:p1
+- hänelle | hän | to him / her | hän|e:st:n → ne|lle:all
+- hänen | hän | his / her | hän|en:gen::(for)
+- kannattaa | it's worth
+- opiskella | to study
+- avaa | avata | opens | ava|a:p3:-V:it
+- monia | moni | many | mon|i:pl|a:par::(matching)
+- ovia | ovi | doors | ov|i:pl|a:par::some
+ph 3-4 nec2 he should
+ph 10-11 agr many doors
+! It's worth it :: kannattaa works like täytyy: the person takes -n. Hänen kannattaa, he should, it's worth his while.
+
+## y3d-c | people
+@ Vaikka olin väsynyt, menin juoksemaan. = Even though I was tired, I went for a run. || Because I was tired, I went for a run. || Even though I was tired, I went to bed.
+- Vaikka | although
+- menin | mennä | I went | men|i:past|n:p1
+- juoksemaan | juosta | to run | juokse|ma:inf|an:ill::to (do)
+@ Kun olin lopettanut työt, kävin kaupassa ennen kuin hain lapset koulusta. = When I'd finished work, I went to the shop before picking up the children from school. || When I'd finished work, I went to the shop after picking up the children from school. || When I'd finished work, I picked up the children from school and went home.
+- lopettanut | lopettaa | finished | lopetta|nut:part
+- työt | työ | work | työ|t:pl
+- kävin | käydä | I went | kä|v:st:y → v|i:past|n:p1
+- hain | hakea | I fetched | ha:gr:hake → ha:softened|i:past|n:p1
+- koulusta | koulu | from school | koulu|sta:ela
+ph 1-2 plup I had finished
+@ Jos et ymmärrä jotain, kysy rohkeasti. = If you don't understand something, don't hesitate to ask. || If you understand everything, don't ask. || If you don't understand something, look it up.
+- et | ei | you don't | e|t:p2
+- jotain | something
+- kysy | kysyä | ask!
+- rohkeasti | boldly
+ph 1-2 neg you don't understand
+! Ask away :: kysy rohkeasti, literally ask boldly: don't hesitate to ask.

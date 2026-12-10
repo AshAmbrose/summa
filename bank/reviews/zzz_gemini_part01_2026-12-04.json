@@ -1,0 +1,383 @@
+[
+  {
+    "id": "g1b-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "g1e-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "g2c-2",
+    "verdict": "fix",
+    "naturalness": 5,
+    "issues": [
+      "The word 'josta' is marked as a plain word but should be broken down into its stem and case ending."
+    ],
+    "corrected_pieces": "For 'josta': [{\"text\": \"jo\", \"type\": \"stem\"}, {\"text\": \"sta\", \"type\": \"role\", \"label\": \"-sta\", \"means\": \"from (which)\"}]"
+  },
+  {
+    "id": "g2c-3",
+    "verdict": "fix",
+    "naturalness": 5,
+    "issues": [
+      "The word 'josta' is marked as a plain word but should be broken down into its stem and case ending."
+    ],
+    "corrected_pieces": "For 'josta': [{\"text\": \"jo\", \"type\": \"stem\"}, {\"text\": \"sta\", \"type\": \"role\", \"label\": \"-sta\", \"means\": \"from (which)\"}]"
+  },
+  {
+    "id": "g3c-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "g7f-3",
+    "verdict": "fix",
+    "naturalness": 5,
+    "issues": [
+      "The word 'lähtee' is incorrectly split into two stems ('läh' and 'te'). The stem is 'lähte'."
+    ],
+    "corrected_pieces": "For 'lähtee': [{\"text\": \"lähte\", \"type\": \"stem\", \"label\": null, \"means\": null}, {\"text\": \"e\", \"type\": \"gram\", \"label\": \"-V\", \"means\": \"it\"}]"
+  },
+  {
+    "id": "g8f-2",
+    "verdict": "fix",
+    "naturalness": 5,
+    "issues": [
+      "The word 'lähtee' is incorrectly split into two stems ('läh' and 'te'). The stem is 'lähte'."
+    ],
+    "corrected_pieces": "For 'lähtee': [{\"text\": \"lähte\", \"type\": \"stem\", \"label\": null, \"means\": null}, {\"text\": \"e\", \"type\": \"gram\", \"label\": \"-V\", \"means\": \"he/she\"}]"
+  },
+  {
+    "id": "g8f-3",
+    "verdict": "fix",
+    "naturalness": 5,
+    "issues": [
+      "The word 'lähtee' is incorrectly split into two stems ('läh' and 'te'). The stem is 'lähte'."
+    ],
+    "corrected_pieces": "For 'lähtee': [{\"text\": \"lähte\", \"type\": \"stem\", \"label\": null, \"means\": null}, {\"text\": \"e\", \"type\": \"gram\", \"label\": \"-V\", \"means\": \"he/she\"}]"
+  },
+  {
+    "id": "y2a-a-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2a-a-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2a-a-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2a-a-4",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2a-a-5",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2a-b-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2a-b-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2a-b-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2a-b-4",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2a-c-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2a-c-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2a-c-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2a-c-4",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2a-d-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2a-d-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2a-d-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2a-d-4",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2a-e-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2a-e-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2a-e-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2b-a-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2b-a-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2b-a-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2b-a-4",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2b-b-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2b-b-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2b-b-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2b-c-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2b-c-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2b-c-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2b-c-4",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2b-c-5",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2b-d-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2b-d-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2b-d-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2b-e-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2b-e-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2b-e-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2c-a-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2c-a-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2c-a-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2c-a-4",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2c-b-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2c-b-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2c-b-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2c-c-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2c-c-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2c-c-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2c-d-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2c-d-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2c-d-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2c-e-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2c-e-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  }
+]

@@ -1,0 +1,90 @@
+# g5 | Some and counting
+
+## g5a | food
+@ Ostan kolme omenaa. = I'm buying three apples. || I'm buying an apple. || I'm eating three apples.
+- Ostan | ostaa | I buy | Osta|n:p1
+- kolme | three
+- omenaa | omena | apples | omena|a:par::of
+ph 1-2 num three apples
+! Singular after numbers :: omenaa is singular. Every number above one takes the partitive singular.
+@ Ostan kolme omenaa ja kilon perunoita. = I'm buying three apples and a kilo of potatoes. || I'm buying three apples and two kilos of potatoes. || I'm buying three potatoes and a kilo of apples.
+- kilon | kilo | a kilo | kilo|n:acc
+ph 1-2 num three apples
+! A kilo of :: Amounts take the partitive after them: kilo perunoita, a kilo of potatoes.
+@ Ostan torilta kolme omenaa, kilon perunoita ja tuoretta kalaa. = At the market I'm buying three apples, a kilo of potatoes and some fresh fish. || At the shop I'm buying three apples, a kilo of potatoes and some fresh fish. || At the market I'm selling three apples, a kilo of potatoes and some fresh fish.
+- torilta | tori | from the market | tori|lta:abl::from (open place)
+- kalaa | kala | fish | kala|a:par::some
+ph 2-3 num three apples
+! Buying from a market :: Open places like a market square take -lta (torilta), where a shop takes -sta (kaupasta).
+
+## g5b | food
+@ Haluatko kahvia? = Would you like some coffee? || I'd like some coffee. || Do you drink coffee?
+- Haluatko | haluta | do you want | Halua|t:p2|ko:ko
+@ Haluatko kahvia vai teetä? = Would you like coffee or tea? || Would you like coffee and tea? || I'd like coffee or tea.
+@ Haluatko kahvia maidon kanssa vai ilman maitoa? = Would you like your coffee with milk or without? || Would you like milk with or without coffee? || I'd like coffee with milk, not without.
+- maidon | maito | milk's | mai|d:gr:t → d|o|n:gen::(with kanssa)
+- ilman | without
+- maitoa | maito | milk | maito|a:par::(with ilman)
+! With and without :: kanssa (with) takes the genitive: maidon kanssa. ilman (without) takes the partitive: ilman maitoa.
+
+## g5c | people
+@ Meillä on kaksi lasta. = We have two children. || You have two children. || We have a child.
+- Meillä | me | at us | Mei|llä:ade::(owner)
+- lasta | lapsi | children | las:st:lapsi → las-|ta:par::of
+ph 0-1 poss we have
+ph 2-3 num two children
+@ Meillä on kaksi lasta, poika ja tyttö. = We have two children, a boy and a girl. || We have two children, both boys. || They have two children, a boy and a girl.
+- poika | boy
+- tyttö | girl
+ph 0-1 poss we have
+ph 2-3 num two children
+@ Meillä on kaksi lasta, ja vanhempi on jo koulussa. = We have two children, and the older one is already at school. || We have two children, and the younger one is already at school. || We have two children, and the older one is starting school soon.
+- vanhempi | older
+ph 0-1 poss we have
+ph 2-3 num two children
+
+## g5d | travel
+@ Lippu maksaa viisi euroa. = The ticket costs five euros. || The tickets cost five euros. || The ticket cost five euros.
+- Lippu | ticket
+- maksaa | maksaa | costs | maksa|a:p3:-V:it
+- euroa | euro | euros | euro|a:par::of
+ph 2-3 num five euros
+@ Lippu maksaa viisi euroa, mutta lapset pääsevät ilmaiseksi. = The ticket costs five euros, but children get in free. || The ticket costs five euros, and children pay half. || The ticket is free, but children pay five euros.
+- lapset | lapsi | children | laps|e:st:i → e|t:pl
+- pääsevät | päästä | they get in | pääs|e:st:tä → e|vät:p6
+- ilmaiseksi | ilmainen | for free | ilmai|se:st:nen → se|ksi:tra::(as) free
+ph 2-3 num five euros
+@ Junalippu Tampereelle maksaa noin kaksikymmentä euroa. = A train ticket to Tampere costs about twenty euros. || A train ticket from Tampere costs about twenty euros. || A bus ticket to Tampere costs about twenty euros.
+- Junalippu | train ticket
+- Tampereelle | Tampere | to Tampere | Tampere|e:st:e → ee:long stem|lle:all::to
+- noin | about
+- kaksikymmentä | twenty
+ph 4-5 num twenty euros
+! Tickets "to" a town :: Tickets and trains to a town often use -lle: lippu Tampereelle.
+
+## g5e | people
+@ Minulla ei ole aikaa. = I don't have time. || I have time. || You don't have time.
+- aikaa | aika | time | aika|a:par::(negative)
+ph 0-2 poss I don't have
+@ Minulla ei ole aikaa tänään, mutta huomenna on. = I don't have time today, but I do tomorrow. || I have time today, but not tomorrow. || You don't have time today, but tomorrow you do.
+ph 0-2 poss I don't have
+! Short answers :: huomenna on ("tomorrow is") is enough. Finnish repeats the verb where English says "I do".
+@ Anteeksi, minulla ei ole tänään aikaa, mutta voimme tavata huomenna. = Sorry, I don't have time today, but we can meet tomorrow. || Sorry, I don't have time today, so we can't meet tomorrow. || Sorry, you don't have time today, but we can meet tomorrow.
+- Anteeksi | sorry
+- voimme | voida | we can | voi|mme:p4
+- tavata | to meet
+ph 1-3 poss I don't have
+
+## g5f | weather
+@ Ulkona sataa lunta. = It's snowing outside. || It's raining outside. || It snowed outside.
+- Ulkona | outside
+@ Ulkona sataa lunta, joten otan pipon mukaan. = It's snowing outside, so I'll take a hat with me. || It's snowing outside, so I'll leave my hat at home. || It's snowing outside, so you'll take a hat with you.
+- otan | ottaa | I take | o|t:gr:tt → t|a|n:p1
+- pipon | pipo | a hat | pipo|n:acc
+- mukaan | along / with me
+@ Ulkona sataa lunta, ja on kymmenen astetta pakkasta. = It's snowing outside, and it's minus ten degrees. || It's snowing outside, and it's ten degrees above zero. || It's snowing outside, and it's minus two degrees.
+- kymmenen | ten
+- astetta | aste | degrees | aste|tta:par::of
+- pakkasta | pakkanen | frost | pakka|s:st:nen → s|ta:par::of
+ph 5-6 num ten degrees
+! Degrees of frost :: Finns say "ten degrees of frost" (kymmenen astetta pakkasta) for minus ten.

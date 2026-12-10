@@ -1,0 +1,90 @@
+# g2 | In and from
+
+## g2a | food
+@ Olen kahvilassa. = I'm at the café. || I'm going to the café. || I'm coming from the café.
+- kahvilassa | kahvila | in a café | kahvila|ssa:ine::in / at
+! In or at :: Finnish uses -ssa (inside) for cafés, shops and schools, where English often says "at".
+@ Istun kahvilassa ystäväni kanssa. = I'm sitting in a café with my friend. || I'm sitting in a café with your friend. || I'm sitting in a café with my friends.
+- Istun | istua | I sit | Istu|n:p1
+- ystäväni | ystävä | my friend | ystävä|ni:px1
+! Kanssa comes after :: "with my friend" is ystäväni kanssa: kanssa follows the word, like a postposition.
+@ Istun kahvilassa ystäväni kanssa ja juon kuumaa kaakaota. = I'm sitting in a café with my friend, drinking hot chocolate. || I'm sitting in a café with my friend, drinking cold chocolate milk. || My friend is sitting in a café, drinking hot chocolate.
+- juon | juoda | I drink | juo|n:p1
+- kuumaa | kuuma | hot | kuuma|a:par::some
+- kaakaota | kaakao | hot chocolate | kaakao|ta:par::some
+! Adjectives match :: The adjective takes the same ending as its noun: kuumaa kaakaota, both partitive.
+
+## g2b | travel
+@ Olen kotoisin Englannista. = I'm from England. || I'm going to England. || I live in England.
+- kotoisin | originally (from)
+- Englannista | Englanti | from England | Englan|n:gr:nt → nn|i|sta:ela
+! Where you're from :: olen kotoisin + -sta is the usual way to say where you come from.
+@ Olen kotoisin Englannista, mutta asun nyt Kanadassa. = I'm from England, but I live in Canada now. || I'm from Canada, but I live in England now. || I'm from England, and I lived in Canada before.
+- asun | asua | I live | asu|n:p1
+- nyt | now
+@ Olen kotoisin Englannista, mutta olen asunut Kanadassa jo viisi vuotta. = I'm from England, but I've lived in Canada for five years now. || I'm from England, but I lived in Canada for five years. || I'm from Canada, but I've lived in England for five years now.
+- olen | olla | I have / am | ol|e:st:la → e|n:p1
+- viisi | five
+- vuotta | vuosi | years | vuo|t:st:si → t|ta:par::of
+ph 8-9 num five years
+! Has lived :: olen asunut (I have lived) + jo (already) is how Finnish says "for five years now".
+
+## g2c | food
+@ Tulen kaupasta. = I'm coming from the shop. || I'm going to the shop. || I'm in the shop.
+- Tulen | tulla | I come | Tul|e:st:la → e|n:p1
+- kaupasta | kauppa | from the shop | kau|p:gr:pp → p|a|sta:ela
+@ Tulen juuri kaupasta, josta ostin leipää. = I've just come from the shop, where I bought bread. || I'm just going to the shop, where I'll buy bread. || I've just come from the shop, where you bought bread.
+- juuri | just
+- josta | joka | from which | jo|sta:ela::from (which)
+- ostin | ostaa | I bought | ost|i:past|n:p1
+- leipää | leipä | bread | leipä|ä:par::some
+! Present for "have just" :: Tulen juuri kaupasta uses the present tense where English says "I've just come".
+! From which :: You buy from a shop (ostaa kaupasta), so "where" becomes josta, from which, not jossa.
+@ Tulen juuri kaupasta, josta ostin tuoretta leipää ja juustoa aamupalaksi. = I've just come from the shop, where I bought fresh bread and cheese for breakfast. || I've just come from the shop, where I bought fresh bread and cheese for dinner. || I'm just going to the shop to buy fresh bread and cheese for breakfast.
+- tuoretta | tuore | fresh | tuore|tta:par::some
+- juustoa | juusto | cheese | juusto|a:par::some
+- aamupalaksi | aamupala | for breakfast | aamupala|ksi:tra
+
+## g2d | travel
+@ Kirjasto on keskustassa. = The library is in the city centre. || The library is near the city centre. || The library is going to the city centre.
+- Kirjasto | library
+@ Kirjasto on keskustassa, lähellä asemaa. = The library is in the city centre, near the station. || The library is in the city centre, at the station. || The library is in the city centre, far from the station.
+- lähellä | near
+- asemaa | asema | the station | asema|a:par::(after lähellä)
+! Near + partitive :: lähellä takes the partitive when it comes first: lähellä asemaa.
+@ Uusi kirjasto on keskustassa, aivan rautatieaseman vieressä. = The new library is in the city centre, right next to the railway station. || The old library is in the city centre, right next to the railway station. || The new library is in the city centre, right behind the railway station.
+- Uusi | new
+- aivan | right / quite
+- rautatieaseman | rautatieasema | the railway station's | rautatieasema|n:gen
+- vieressä | next to
+! Next to :: vieressä follows a genitive: aseman vieressä, literally "the station's next-to".
+
+## g2e | people
+@ Lapset ovat koulussa. = The children are at school. || The child is at school. || The children are going to school.
+- ovat | olla | they are
+- koulussa | koulu | at school | koulu|ssa:ine::in / at
+@ Lapset ovat koulussa kello kolmeen asti. = The children are at school until three o'clock. || The children are at school from three o'clock. || The children are at school at three o'clock.
+- kello | o'clock
+- kolmeen | kolme | until three | kolme|en:ill::(up) to
+- asti | until
+! Until :: Finnish marks "until" with the into-ending plus asti: kolmeen asti, literally "into three until".
+@ Lapset ovat koulussa kello kolmeen asti, ja sen jälkeen he menevät uimahalliin. = The children are at school until three o'clock, and after that they're going to the swimming pool. || The children are at school until three o'clock, and after that they're at the swimming pool. || The children are at school until three o'clock, and after that we're going to the swimming pool.
+- sen | se | that
+- jälkeen | after
+- he | they
+- menevät | mennä | they go | men|e:st:nä → e|vät:p6
+- uimahalliin | uimahalli | to the swimming pool | uimahalli|in:ill
+
+## g2f | home
+@ Pidän tästä kirjasta. = I like this book. || I like these books. || You like this book.
+- Pidän | pitää | I like | Pi|d:gr:t → d|ä|n:p1
+- tästä | tämä | this (from)
+- kirjasta | kirja | the book | kirja|sta:ela::(after pitää)
+! Liking takes -sta :: pitää (to like) is always followed by -sta: pidän kahvista, I like coffee.
+@ Pidän tästä kirjasta todella paljon. = I really like this book a lot. || I don't like this book much. || You really like this book a lot.
+- todella | really
+@ Pidän tästä kirjasta, koska se kertoo Suomen historiasta. = I like this book because it's about the history of Finland. || I like this book because it's about the future of Finland. || I like this book because it's set in Finland.
+- se | it
+- kertoo | kertoa | it tells | kerto|o:p3:-V:it
+- Suomen | Suomi | Finland's | Suom|e:st:i → e|n:gen
+- historiasta | historia | about history | historia|sta:ela::about

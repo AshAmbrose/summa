@@ -1,0 +1,83 @@
+# y3h | Becoming and being
+
+## y3h-a | people
+@ Hän työskentelee opettajana. = She works as a teacher. || She's studying to be a teacher. || She used to work as a teacher.
+- työskentelee | työskennellä | works | työske|nt:gr:nn → nt:strengthened|el|e:st:lä → e|e:p3:-V:he/she
+- opettajana | opettaja | as a teacher | opettaja|na:ess::as
+! Working as :: -na means as: opettajana, as a teacher.
+@ Hän työskenteli nuorena opettajana, mutta hänestä tuli myöhemmin kirjailija. = When she was young she worked as a teacher, but later she became a writer. || When she was young she worked as a writer, but later she became a teacher. || She works as a teacher now, but later she wants to become a writer.
+- työskenteli | työskennellä | worked | työske|nt:gr:nn → nt:strengthened|el|i:past
+- hänestä | hän | from her | hän|e:st:n → ne|stä:ela::(becomer)
+- tuli | tulla | became | tul|i:past
+- myöhemmin | later
+- kirjailija | writer
+! Became :: X-sta tuli Y, literally from her came a writer: hänestä tuli kirjailija.
+? Mitä sinusta tulee isona? = What do you want to be when you grow up?
+@ Minusta tulee eläinlääkäri, koska rakastan eläimiä. = I'm going to be a vet, because I love animals. || I'm going to be a doctor, because I love people. || I used to be a vet, because I loved animals.
+- Minusta | minä | from me | Min|u:st:ä → u|sta:ela::(becomer)
+- eläinlääkäri | vet
+- eläimiä | eläin | animals | eläim|i:pl|ä:par::(object)
+! When you're big :: isona, as big: mitä sinusta tulee isona? What will you be when you grow up?
+
+## y3h-b | weather
+@ Sää muuttui yöllä kylmäksi, ja järvi jäätyi. = The weather turned cold in the night, and the lake froze. || The weather turned warm in the night, and the ice melted. || The weather turned cold in the morning, and the lake froze.
+- Sää | weather
+- muuttui | muuttua | changed | muuttu|i:past
+- yöllä | yö | in the night | yö|llä:ade::in (the night)
+- kylmäksi | kylmä | cold | kylmä|ksi:tra::into (state)
+- järvi | lake
+- jäätyi | jäätyä | froze | jääty|i:past
+! Turning into :: muuttua + -ksi: muuttui kylmäksi, turned cold.
+@ Juon aina sokeritonta kahvia ja rasvatonta maitoa. = I always drink sugar-free coffee and skimmed milk. || I always drink coffee with sugar and full-fat milk. || I never drink sugar-free coffee or skimmed milk.
+- Juon | juoda | I drink | Juo|n:p1
+- aina | always
+- sokeritonta | sokeriton | sugar-free | sokeri|ton:car|ta:par::(matching)
+- rasvatonta | rasvaton | fat-free | rasva|ton:car|ta:par::(matching)
+ph 2-3 agr sugar-free coffee
+ph 5-6 agr fat-free milk
+! -less, -free :: -ton/-tön means without: sokeriton, sugar-free; rasvaton, fat-free.
+@ Jäin viime vuonna työttömäksi, mutta nyt olen taas töissä. = I lost my job last year, but now I'm working again. || I got a new job last year, and now I'm working again. || I lost my job this year, and now I'm still looking.
+- Jäin | jäädä | I was left | Jä|i:past:-i (ää → ä)|n:p1
+- työttömäksi | työtön | unemployed | työ|ttömä:car:-tön|ksi:tra::into (state)
+- taas | again
+! Ending up :: jäädä + -ksi, to be left as: jäin työttömäksi, I became unemployed.
+
+## y3h-c | people
+@ Lapsena asuin Ruotsissa. = As a child I lived in Sweden. || As a child I lived in Norway. || As an adult I lived in Sweden.
+- Lapsena | lapsi | as a child | Lap|se:st:si → se|na:ess::as
+- Ruotsissa | Ruotsi | in Sweden | Ruotsi|ssa:ine
+@ Olin silloin vasta seitsemänvuotias, ja ruotsista tuli minulle toinen kotikieli. = I was only seven then, and Swedish became my second home language. || I was seventeen then, and Swedish became my second home language. || I was only seven then, and Finnish became my second home language.
+- silloin | then
+- seitsemänvuotias | seven years old
+- ruotsista | ruotsi | from Swedish | ruotsi|sta:ela::(becomer)
+- toinen | second
+- kotikieli | home language
+! A language became :: ruotsista tuli toinen kotikieli, literally from Swedish came a second home language.
+@ Nykyään toimin tulkkina, joten kielitaidosta on ollut minulle paljon hyötyä. = These days I work as an interpreter, so speaking languages has been very useful to me. || These days I work as a teacher, so speaking languages hasn't been much use. || These days I work as an interpreter, but speaking languages hasn't been useful.
+- toimin | toimia | I work | toimi|n:p1
+- tulkkina | tulkki | as an interpreter | tulkki|na:ess::as
+- kielitaidosta | kielitaito | language skills | kielitai|d:gr:t → d|o|sta:ela::(source)
+- hyötyä | hyöty | benefit | hyöty|ä:par::(amount)
+ph 5-6 perf has been
+! Being useful :: X-sta on hyötyä, literally from X there is benefit: X is useful.
+
+## y3h-d | weather
+@ Taivas oli pilvetön koko päivän. = The sky was cloudless all day. || The sky was cloudy all day. || The sky was cloudless all morning.
+- Taivas | sky
+- pilvetön | pilvi | cloudless | pil|ve:st:vi → ve|tön:car
+! -less :: pilvi (cloud) + -tön: pilvetön, cloudless.
+@ Kodittomille jaetaan talvella lämmintä ruokaa. = In winter, warm food is handed out to homeless people. || In summer, warm food is handed out to homeless people. || In winter, cold food is handed out to homeless people.
+- Kodittomille | koditon | to the homeless | Ko|d:gr:t → d|i|ttom:car:-ton (-ttom-):without|i:pl|lle:all
+- jaetaan | jakaa | is handed out | ja|e:st:k drops, a→e|taan:pass
+- lämmintä | lämmin | warm | lämmin|tä:par::(matching)
+ph 3-4 agr warm food
+! The -less as people :: -ton words can be used as nouns: kodittomat, the homeless.
+@ Kun lumi suli, piha muuttui mutaiseksi, ja lapset tulivat sisälle likaisina. = When the snow melted, the yard turned muddy, and the children came in dirty. || When the snow fell, the yard turned white, and the children came in clean. || When the snow melted, the yard turned muddy, but the children came in clean.
+- lumi | snow
+- suli | sulaa | melted | sul|i:past
+- piha | yard
+- mutaiseksi | mutainen | muddy | mutai|se:st:nen → se|ksi:tra::into (state)
+- tulivat | tulla | came | tul|i:past|vat:p6
+- sisälle | inside (to)
+- likaisina | likainen | dirty | likai|s:st:nen → s|i:pl|na:ess::(state)
+! Changing and being :: -ksi for the change (muuttui mutaiseksi), -na for the state (tulivat likaisina).

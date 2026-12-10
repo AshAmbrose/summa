@@ -1,0 +1,105 @@
+# y2e | Do this!
+
+## y2e-a | food
+@ Laita vesi kiehumaan. = Put the water on to boil. || The water is boiling. || Put the water in the fridge.
+- Laita | laittaa | put! | Lai|t:gr:tt → t|a
+- vesi | water
+- kiehumaan | kiehua | to boil | kiehu|ma:inf|an:ill::to (do)
+! Commands to one person :: Take the I-form and drop the -n: laitan → laita!
+@ Laita vesi kiehumaan ja lisää suolaa. = Put the water on to boil and add salt. || Put the water on to boil and add sugar. || Put the water on to boil and add pasta.
+- lisää | lisätä | add!
+- suolaa | suola | salt | suola|a:par::some
+! lisää :: lisätä → lisään → lisää! The same word also means more: lisää kahvia, more coffee.
+@ Laita vesi kiehumaan, lisää suolaa ja keitä pastaa kymmenen minuuttia. = Put the water on to boil, add salt and cook the pasta for ten minutes. || Put the water on to boil, add salt and cook the pasta for twenty minutes. || Put the water on to boil, add salt and cook the rice for ten minutes.
+- keitä | keittää | boil! | kei|t:gr:tt → t|ä
+- pastaa | pasta | pasta | pasta|a:par::some
+- kymmenen | ten
+- minuuttia | minuutti | minutes | minuutti|a:par::(after number)
+ph 8-9 num ten minutes
+@ Leikkaa sipuli pieniksi paloiksi ja paista sitä voissa viisi minuuttia. = Cut the onion into small pieces and fry it in butter for five minutes. || Cut the onion into big pieces and fry it in butter for five minutes. || Cut the onion into small pieces and boil it in water for five minutes.
+- Leikkaa | leikata | cut! | Lei|kk:gr:k → kk:strengthened|aa
+- sipuli | onion
+- pieniksi | pieni | small | pien|i:pl|ksi:tra::into (matching)
+- paloiksi | pala | into pieces | pal|o:st:a → o|i:pl|ksi:tra::into
+- paista | paistaa | fry!
+- sitä | se | it | si|tä:par::(object)
+- voissa | voi | in butter | voi|ssa:ine
+- viisi | five
+ph 2-3 agr into small pieces
+ph 8-9 num five minutes
+! Cutting into :: The result takes -ksi: pieniksi paloiksi, into small pieces.
+
+## y2e-b | travel
+@ Menkää suoraan. = Go straight on. || Turn right. || Go back.
+- Menkää | mennä | go! (you all) | Men|kää:imp
+- suoraan | straight on
+! Polite, or to several people :: Add -kaa/-kää to the dictionary stem: mennä → menkää, tulla → tulkaa. It's also the polite way to address a stranger.
+@ Menkää suoraan ja kääntykää toisesta risteyksestä oikealle. = Go straight on and turn right at the second junction. || Go straight on and turn left at the second junction. || Go straight on and turn right at the first junction.
+- kääntykää | kääntyä | turn! (you all) | käänty|kää:imp
+- toisesta | toinen | second | toi|se:st:nen → se|sta:ela::(matching)
+- risteyksestä | risteys | from the junction | ristey|kse:st:s → kse|stä:ela::at (from)
+- oikealle | oikea | to the right | oikea|lle:all
+ph 4-5 agr at the second junction
+! Turning from :: Finnish turns out of a junction: kääntykää risteyksestä, turn at the junction.
+@ Menkää suoraan, kääntykää toisesta risteyksestä oikealle, niin asema on vasemmalla puolella. = Go straight on, turn right at the second junction, and the station is on the left-hand side. || Go straight on, turn right at the second junction, and the station is on the right-hand side. || Go straight on, turn left at the second junction, and the station is straight ahead.
+- niin | and then
+- asema | station
+- vasemmalla | vasen | on the left | vase|mma:st:n → mma|lla:ade
+- puolella | puoli | on the side | puol|e:st:i → e|lla:ade
+ph 3-4 agr at the second junction
+ph 9-10 agr on the left side
+
+## y2e-c | people
+@ Älä huoli! = Don't worry! || Worry! || Don't hurry!
+- Älä | don't
+- huoli | huolia | worry
+! Don't :: Älä + the command form: älä huoli, don't worry. To several people it's älkää huoliko.
+@ Älä unohda avaimia! = Don't forget the keys! || Don't lose the keys! || Remember the keys!
+- unohda | unohtaa | forget | unoh|d:gr:t → d|a
+- avaimia | avain | the keys | avaim|i:pl|a:par::(after don't)
+ph 0-1 neg don't forget
+! Negative commands take the partitive :: Like other negatives, the object is partitive: älä unohda avaimia.
+@ Älkää unohtako ottaa avaimia mukaan, kun lähdette! = Don't forget to take the keys with you when you leave! || Remember to leave the keys behind when you go! || Don't forget to take the keys with you when you come back!
+- Älkää | don't (you all)
+- unohtako | unohtaa | forget | unohta|ko:imp:-ko:(after älkää)
+- ottaa | to take
+- mukaan | along
+- kun | when
+- lähdette | lähteä | you all leave | läh|d:gr:t → d|e|tte:p5
+ph 0-1 neg don't forget
+! After älkää :: The verb takes -ko/-kö after älkää: älkää unohtako.
+? Saanko istua tähän? = May I sit here?
+@ Totta kai, istu vain! = Of course, go ahead and sit down! || No, please don't sit there! || Of course, but sit down later!
+- Totta | true
+- kai | surely
+- istu | istua | sit!
+- vain | just
+! Go ahead :: vain after a command makes it friendly: istu vain, do sit down.
+
+## y2e-d | food
+@ Sekoita munat ja maito. = Mix the eggs and the milk. || Mix the eggs and the flour. || Beat the eggs.
+- Sekoita | sekoittaa | mix! | Sekoi|t:gr:tt → t|a
+- munat | muna | the eggs | muna|t:pl
+- maito | milk
+! Whole objects in the plural :: The eggs are a known, whole set, so they take plural -t: munat.
+@ Sekoita munat ja maito, lisää jauhot ja anna taikinan levätä puoli tuntia. = Mix the eggs and the milk, add the flour and let the batter rest for half an hour. || Mix the eggs and the milk, add the flour and let the batter rest for an hour. || Mix the eggs and the milk, add the sugar and let the batter rest overnight.
+- jauhot | jauho | the flour | jauho|t:pl
+- anna | antaa | let! | an|n:gr:nt → nn|a
+- taikinan | taikina | the batter | taikina|n:gen::(doer)
+- levätä | to rest
+- puoli | half
+- tuntia | tunti | hour | tunti|a:par::(after puoli)
+! Let it rest :: anna + a word with -n + the dictionary form: anna taikinan levätä, let the batter rest.
+@ Kun taikina on levännyt, paista ohuet letut kuumalla pannulla. = When the batter has rested, fry thin pancakes in a hot pan. || When the batter has rested, bake one thick pancake in the oven. || When the batter is ready, fry thin pancakes in a cold pan.
+- taikina | batter
+- on | has
+- levännyt | levätä | rested | levä|nnyt:part:-nnyt
+- ohuet | ohut | thin | ohu|e:st:t → e|t:pl
+- letut | lettu | thin pancakes | le|t:gr:tt → t|u|t:pl
+- kuumalla | kuuma | hot | kuuma|lla:ade::on (matching)
+- pannulla | pannu | in a pan | pannu|lla:ade::on
+ph 2-3 perf has rested
+ph 5-6 agr thin pancakes
+ph 7-8 agr in a hot pan
+! On the pan :: Finnish fries things on the pan: pannulla.
+! Letut, not pannukakku :: Thin pancakes fried in a pan are letut. A pannukakku is one thick pancake baked in the oven.

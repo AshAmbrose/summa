@@ -1,0 +1,294 @@
+// Chapter 3 · Weather and seasons. Our own sentences following the book's chapter 3 topics and grammar.
+
+# c3a | Weather and seasons
+
+## c3a1 | weather | flat
+@ Tänään aurinko paistaa. = The sun is shining today. || It's raining today. || The sun is shining tomorrow.
+- aurinko | sun
+- paistaa | paistaa | shines | paista|a:p3
+@ Tänään sataa. = It's raining today. || It's snowing today. || It's raining tomorrow.
+- sataa | sataa | it rains | sata|a:p3
+! Weather without "it" :: Finnish weather verbs have no subject: sataa (it's raining), tuulee (it's windy).
+@ Ulkona sataa lunta ja tuulee. = It's snowing and windy outside. || It's raining and windy outside. || It's snowing but not windy outside.
+- Ulkona | ulkona | outside
+- lunta | lumi | snow | lun:st:lumi → lun|ta:par::(partitive)
+ph 1-2 agr it's snowing
+! Sataa lunta :: Literally "it rains snow". That's how Finnish says it's snowing.
+- tuulee | tuulla | it's windy | tuul|e:st:la → e|e:p3
+@ Tänään tuulee kovasti. = It's very windy today. || It's very sunny today. || It's a little windy today.
+- tuulee | tuulla | it's windy | tuul|e:st:la → e|e:p3
+- kovasti | hard, a lot
+
+## c3a2 | weather | flat
+@ Taivas on pilvinen. = The sky is cloudy. || The sky is blue. || The day is cloudy.
+- Taivas | taivas | sky
+- pilvinen | cloudy
+@ Ulkona on kymmenen astetta pakkasta. = It's minus ten outside. || It's plus ten outside. || It's minus twenty outside.
+- kymmenen | ten
+- astetta | aste | degrees | aste|tta:par::(after a number)
+- pakkasta | pakkanen | (of) frost | pakka|s:st:nen → s|ta:par::(of)
+ph 2-3 num ten degrees
+! Pakkanen :: Finns give temperatures below zero as degrees of frost: kymmenen astetta pakkasta is minus ten.
+@ Ulkona on kaksikymmentä astetta lämmintä. = It's twenty degrees outside. || It's twelve degrees outside. || It's minus twenty outside.
+- Ulkona | ulkona | outside
+- lämmintä | lämmin | (of) warmth | lämmin|tä:par::(of)
+ph 2-3 num twenty degrees
+
+## c3a3 | weather | flat
+@ Talvi on kylmä ja pimeä. = Winter is cold and dark. || Summer is cold and dark. || Winter is warm and light.
+- Talvi | talvi | winter
+- pimeä | dark
+@ Kesä on lämmin ja valoisa. = Summer is warm and light. || Winter is warm and light. || Summer is cold and dark.
+- Kesä | kesä | summer
+- valoisa | light, bright
+@ Syksyllä sataa paljon. = It rains a lot in autumn. || It rains a lot in spring. || It snows a lot in autumn.
+- Syksyllä | syksy | in autumn | Syksy|llä:ade::in (season)
+@ Kevät on kaunis. = Spring is beautiful. || Autumn is beautiful. || Spring is cold.
+- Kevät | kevät | spring
+
+# c3b | Months and times of day
+
+## c3b1 | time | flat
+@ Tammikuu on kylmä kuukausi. = January is a cold month. || July is a cold month. || January is a warm month.
+- Tammikuu | tammikuu | January
+- kuukausi | month
+! Months :: All Finnish months end in -kuu (moon): tammikuu, helmikuu, maaliskuu… They start with a small letter.
+@ Heinäkuussa on lämmin. = It's warm in July. || It's cold in July. || It's warm in January.
+- Heinäkuussa | heinäkuu | in July | Heinäkuu|ssa:ine::in (month)
+@ Joulukuussa on pimeää. = It's dark in December. || It's light in December. || It's dark in June.
+- Joulukuussa | joulukuu | in December | Joulukuu|ssa:ine::in (month)
+- pimeää | pimeä | dark | pimeä|ä:par::(it's)
+@ Syntymäpäiväni on toukokuussa. = My birthday is in May. || My birthday is in March. || Your birthday is in May.
+- Syntymäpäiväni | syntymäpäivä | my birthday | Syntymäpäivä|ni:px1
+- toukokuussa | toukokuu | in May | toukokuu|ssa:ine::in (month)
+@ Kesäkuussa ja heinäkuussa olemme mökillä. = In June and July we're at the cottage. || In June and July we're at home. || In January and February we're at the cottage.
+- Kesäkuussa | kesäkuu | in June | Kesäkuu|ssa:ine::in (month)
+- heinäkuussa | heinäkuu | in July | heinäkuu|ssa:ine::in (month)
+
+## c3b2 | time | flat
+@ Aamulla olen väsynyt. = In the morning I'm tired. || In the evening I'm tired. || In the morning you're tired.
+- Aamulla | aamu | in the morning | Aamu|lla:ade::in (time of day)
+- väsynyt | tired
+@ Illalla olen kotona. = In the evening I'm at home. || In the morning I'm at home. || In the evening I'm at work.
+- Illalla | ilta | in the evening | Il|l:gr:lt → ll|a|lla:ade::in (time of day)
+@ Yöllä on hiljaista. = It's quiet at night. || It's noisy at night. || It's quiet in the morning.
+- Yöllä | yö | at night | Yö|llä:ade::at (time of day)
+- hiljaista | hiljainen | quiet | hiljai|s:st:nen → s|ta:par::(it's)
+@ Iltapäivällä olen töissä. = In the afternoon I'm at work. || In the morning I'm at work. || In the afternoon I'm at home.
+- Iltapäivällä | iltapäivä | in the afternoon | Iltapäivä|llä:ade::in (time of day)
+
+# c3c | When: -na, -ssa, -lla
+
+## c3c1 | days
+@ Maanantaina olen kurssilla. = On Monday I'm on the course. || On Tuesday I'm on the course. || On Monday you're on the course.
+- Maanantaina | maanantai | on Monday | Maanantai|na:ess::on (day)
+@ Maanantaina olen kurssilla, mutta tiistaina olen kotona. = On Monday I'm on the course, but on Tuesday I'm at home. || On Tuesday I'm on the course, but on Monday I'm at home. || On Monday I'm at home, but on Tuesday I'm on the course.
+@ Maanantaina ja keskiviikkona olen kurssilla ja perjantaina olen töissä. = On Monday and Wednesday I'm on the course, and on Friday I'm at work. || On Tuesday and Thursday I'm on the course, and on Friday I'm at work. || On Monday and Wednesday I'm at work, and on Friday I'm on the course.
+- perjantaina | perjantai | on Friday | perjantai|na:ess::on (day)
+
+## c3c2 | weather
+@ Tammikuussa on kylmä. = It's cold in January. || It's warm in January. || It's cold in July.
+- Tammikuussa | tammikuu | in January | Tammikuu|ssa:ine::in (month)
+@ Tammikuussa on kylmä, mutta heinäkuussa on lämmin. = It's cold in January, but warm in July. || It's warm in January, but cold in July. || It's cold in June, but warm in December.
+@ Tammikuussa Lapissa on pakkasta, mutta heinäkuussa siellä on lämmin. = In January it's freezing in Lapland, but in July it's warm there. || In July it's freezing in Lapland, but in January it's warm there. || In January it's warm in Lapland, but in July it's freezing there.
+- pakkasta | pakkanen | frost | pakka|s:st:nen → s|ta:par::(it's)
+
+## c3c3 | weather
+@ Talvella on pimeää. = It's dark in winter. || It's light in winter. || It's dark in summer.
+- Talvella | talvi | in winter | Talv|e:st:i → e|lla:ade::in (season)
+! When :: Days take -na (maanantaina), months -ssa (tammikuussa), seasons and times of day -lla (talvella, aamulla).
+@ Talvella on pimeää, mutta kesällä on valoisaa. = It's dark in winter, but light in summer. || It's light in winter, but dark in summer. || It's cold in winter, but warm in summer.
+- valoisaa | valoisa | light | valoisa|a:par::(it's)
+@ Suomessa on talvella pimeää, mutta kesällä on valoisaa myös yöllä. = In Finland it's dark in winter, but in summer it's light even at night. || In Finland it's light in winter, but in summer it's dark even at night. || In Finland it's dark in summer, but in winter it's light even at night.
+- myös | also, even
+- yöllä | yö | at night | yö|llä:ade::at (time of day)
+
+## c3c4 | people
+@ Aamulla olen aina väsynyt. = In the morning I'm always tired. || In the evening I'm always tired. || In the morning I'm never tired.
+- aina | always
+@ Aamulla olen väsynyt, mutta illalla olen pirteä. = In the morning I'm tired, but in the evening I'm lively. || In the morning I'm lively, but in the evening I'm tired. || In the evening I'm tired, but in the morning I'm lively.
+- illalla | ilta | in the evening | il|l:gr:lt → ll|a|lla:ade::in (time of day)
+- pirteä | lively, full of energy
+@ Aamulla olen aina väsynyt, mutta illalla olen pirteä ja iloinen. = In the morning I'm always tired, but in the evening I'm lively and happy. || In the morning I'm always happy, but in the evening I'm tired. || In the evening I'm always tired, but in the morning I'm lively and happy.
+- iloinen | happy, cheerful
+
+## c3c5 | weather | flat
+@ Lauantaina aamulla sataa. = On Saturday morning it's raining. || On Saturday evening it's raining. || On Sunday morning it's raining.
+- aamulla | aamu | in the morning | aamu|lla:ade::in (time of day)
+@ Keväällä aurinko paistaa. = In spring the sun shines. || In autumn the sun shines. || In spring it rains.
+- Keväällä | kevät | in spring | Kevä|ä:st:t → ä|llä:ade::in (season)
+@ Syyskuussa sataa paljon. = It rains a lot in September. || It rains a lot in May. || It snows a lot in September.
+- Syyskuussa | syyskuu | in September | Syyskuu|ssa:ine::in (month)
+
+# c3d | Whose: the genitive -n
+
+## c3d1 | people
+@ Hannan kissa on pieni. = Hanna's cat is small. || Hanna's dog is small. || Hanna's cat is big.
+- Hannan | Hanna | Hanna's | Hanna|n:gen::'s
+- kissa | cat
+- pieni | small
+! 's is -n :: The genitive -n shows who owns something: Hannan kissa, Hanna's cat. It goes before the thing owned.
+@ Hannan kissa on pieni ja musta. = Hanna's cat is small and black. || Hanna's cat is big and white. || Pedro's cat is small and black.
+- musta | black
+@ Hannan kissa on pieni, mutta Pedron koira on iso. = Hanna's cat is small, but Pedro's dog is big. || Pedro's cat is small, but Hanna's dog is big. || Hanna's dog is small, but Pedro's cat is big.
+- Pedron | Pedro | Pedro's | Pedro|n:gen::'s
+- koira | dog
+
+## c3d2 | people
+@ Minun nimeni on Liisa. = My name is Liisa. || Your name is Liisa. || Her name is Liisa.
+- Minun | minä | my | Min|u:st:ä → u|n:gen::my
+- nimeni | nimi | my name | nim|e:st:i → e|ni:px1
+! Minun nimeni :: With minun (my) and sinun (your), the noun also gets an ending: minun nimeni, sinun nimesi. In writing you can also drop minun: nimeni on Liisa. In speech people say mun nimi on Liisa.
+@ Minun nimeni on Liisa, ja sinun nimesi on Anna. = My name is Liisa, and your name is Anna. || Your name is Liisa, and my name is Anna. || My name is Anna, and your name is Liisa.
+- nimesi | nimi | your name | nim|e:st:i → e|si:px2
+@ Minun nimeni on Liisa, ja äitini nimi on Maija. = My name is Liisa, and my mother's name is Maija. || My mother's name is Liisa, and my name is Maija. || My name is Maija, and my mother's name is Liisa.
+- äitini | äiti | my mother's | äiti|ni:px1
+! äitini :: -ni (my) swallows the genitive -n, and the t stays strong: äidin nimi (mother's name) but äitini nimi (my mother's name).
+- nimi | name
+
+## c3d3 | travel
+@ Suomen pääkaupunki on Helsinki. = The capital of Finland is Helsinki. || The capital of Sweden is Helsinki. || The capital of Finland is Tampere.
+- Suomen | Suomi | Finland's | Suom|e:st:i → e|n:gen::of
+- pääkaupunki | capital city
+@ Suomen pääkaupunki on Helsinki ja Ruotsin pääkaupunki on Tukholma. = The capital of Finland is Helsinki and the capital of Sweden is Stockholm. || The capital of Sweden is Helsinki and the capital of Finland is Stockholm. || The capital of Finland is Stockholm and the capital of Sweden is Helsinki.
+- Ruotsin | Ruotsi | Sweden's | Ruotsi|n:gen::of
+@ Kanadan pääkaupunki ei ole Toronto vaan Ottawa. = The capital of Canada isn't Toronto but Ottawa. || The capital of Canada is Toronto, not Ottawa. || The capital of Canada isn't Ottawa but Toronto.
+- Kanadan | Kanada | Canada's | Kanada|n:gen::of
+- Toronto | Toronto | Toronto
+- ei | ei | not
+- vaan | but (instead)
+- Ottawa | Ottawa | Ottawa
+ph 2-3 neg isn't
+
+## c3d4 | people
+@ Opettajan nimi on Pekka. = The teacher's name is Pekka. || The student's name is Pekka. || The teacher's name is Matti.
+- Opettajan | opettaja | the teacher's | Opettaja|n:gen::'s
+@ Opettajan nimi on Pekka, ja hän on kotoisin Oulusta. = The teacher's name is Pekka, and he's from Oulu. || The teacher's name is Pekka, and he lives in Oulu. || The student's name is Pekka, and he's from Oulu.
+- Oulusta | Oulu | from Oulu | Oulu|sta:ela::from
+@ Uuden opettajan nimi on Pekka, ja hän on kotoisin Oulusta. = The new teacher's name is Pekka, and he's from Oulu. || The old teacher's name is Pekka, and he's from Oulu. || The new student's name is Pekka, and he's from Oulu.
+- Uuden | uusi | new | Uu|de:st:si → de|n:gen::'s
+ph 0-1 agr the new teacher's
+
+## c3d5 | home
+@ Tämä on Annan puhelin. = This is Anna's phone. || This is Anna's book. || That is Anna's phone.
+- Tämä | tämä | this
+- Annan | Anna | Anna's | Anna|n:gen::'s
+- puhelin | phone
+@ Tämä on Annan puhelin, ei Pekan. = This is Anna's phone, not Pekka's. || This is Pekka's phone, not Anna's. || This isn't Anna's phone, it's Pekka's.
+- ei | ei | not
+- Pekan | Pekka | Pekka's | Pe|k:gr:kk → k|a|n:gen::'s
+@ Tämä on Annan puhelin, mutta tuo on Pekan. = This is Anna's phone, but that one is Pekka's. || That is Anna's phone, but this one is Pekka's. || This is Pekka's phone, but that one is Anna's.
+- tuo | that
+
+# c3e | Plurals and k, p, t in verbs
+
+## c3e1 | home
+@ Kissat ovat ulkona. = The cats are outside. || The dogs are outside. || The cats are inside.
+- Kissat | kissa | the cats | Kissa|t:pl
+! Plural -t :: The basic plural adds -t: kissa → kissat, talo → talot. The verb goes plural too: kissat ovat.
+- ulkona | ulkona | outside
+@ Kissat ovat ulkona, mutta koirat ovat sisällä. = The cats are outside, but the dogs are inside. || The dogs are outside, but the cats are inside. || The cats are inside, but the dogs are outside.
+- koirat | koira | the dogs | koira|t:pl
+- sisällä | inside
+@ Kissat ovat aina ulkona, kun aurinko paistaa. = The cats are always outside when the sun shines. || The cats are always inside when the sun shines. || The cats are always outside when it rains.
+- kun | when
+
+## c3e2 | travel
+@ Kaupat ovat kiinni. = The shops are closed. || The shops are open. || The cafés are closed.
+- Kaupat | kauppa | the shops | Kau|p:gr:pp → p|a|t:pl
+- kiinni | closed
+! -t weakens k, p, t :: The plural -t closes the syllable, so k, p and t weaken: kauppa → kaupat, katu → kadut.
+@ Kaupat ovat sunnuntaina kiinni. = The shops are closed on Sunday. || The shops are open on Sunday. || The shops are closed on Saturday.
+@ Kaupat ovat sunnuntaina kiinni, mutta kahvilat ovat auki. = The shops are closed on Sunday, but the cafés are open. || The cafés are closed on Sunday, but the shops are open. || The shops are open on Sunday, but the cafés are closed.
+- kahvilat | kahvila | the cafés | kahvila|t:pl
+- auki | open
+
+## c3e3 | food
+@ Otan kahvia. = I'll have coffee. || You'll have coffee. || I'll have tea.
+- Otan | ottaa | I take | O|t:gr:tt → t|a|n:p1
+! k, p, t in verbs :: In type 1 verbs the I, you, we and you-all forms weaken: ottaa → otan, otat, otamme, otatte. He/she and they keep the strong form: ottaa, ottavat.
+@ Otan kahvia, ja sinä otat teetä. = I'll have coffee, and you'll have tea. || I'll have tea, and you'll have coffee. || You'll have coffee, and I'll have tea.
+- otat | ottaa | you take | o|t:gr:tt → t|a|t:p2
+@ Minä otan kahvia, mutta lapset ottavat mehua. = I'll have coffee, but the children will have juice. || The children will have coffee, but I'll have juice. || I'll have juice, but the children will have coffee.
+- otan | ottaa | I take | o|t:gr:tt → t|a|n:p1
+- ottavat | ottaa | they take | otta|vat:p6
+- mehua | mehu | (some) juice | mehu|a:par::some
+
+## c3e4 | people
+@ Tiedän, missä hän asuu. = I know where she lives. || I don't know where she lives. || You know where she lives.
+- Tiedän | tietää | I know | Tie|d:gr:t → d|ä|n:p1
+@ En tiedä, missä hän asuu. = I don't know where she lives. || I know where she lives. || She doesn't know where I live.
+- tiedä | tietää | know (stem) | tie|d:gr:t → d|ä
+ph 0-1 neg I don't know
+@ Tiedätkö, missä hän asuu? = Do you know where she lives? || Does she know where you live? || I know where she lives.
+- Tiedätkö | tietää | do you know | Tie|d:gr:t → d|ä|t:p2|kö:ko
+
+## c3e5 | home
+@ Lähden kotiin. = I'm going home. || I'm at home. || You're going home.
+- Lähden | lähteä | I leave | Läh|d:gr:t → d|e|n:p1
+- kotiin | koti | home(wards) | koti|in:ill::to
+@ Lähden nyt kotiin. = I'm going home now. || I'm going home tomorrow. || I'm at home now.
+@ Lähden nyt kotiin, mutta huomenna olen taas täällä. = I'm going home now, but tomorrow I'll be here again. || I'm staying here now, but tomorrow I'll go home. || You're going home now, but tomorrow you'll be here again.
+
+# c3f | Opposites
+
+## c3f1 | home | flat
+@ Talo on iso, mutta asunto on pieni. = The house is big, but the flat is small. || The house is small, but the flat is big. || The flat is big, but the house is small.
+- Talo | talo | house
+- asunto | flat, apartment
+@ Auto on uusi, mutta pyörä on vanha. = The car is new, but the bike is old. || The car is old, but the bike is new. || The bike is new, but the car is old.
+- Auto | auto | car
+- pyörä | bike
+@ Kahvi on kuumaa, mutta jäätelö on kylmää. = Coffee is hot, but ice cream is cold. || Coffee is cold, but ice cream is hot. || Tea is hot, but ice cream is cold.
+- jäätelö | ice cream
+- kuumaa | kuuma | hot | kuuma|a:par::(partitive)
+- kylmää | kylmä | cold | kylmä|ä:par::(partitive)
+! Kuumaa, kylmää :: With stuff you can't count, like coffee or ice cream, the adjective takes the partitive: kahvi on kuumaa.
+@ Lippu on kallis, mutta kahvi on halpaa. = The ticket is expensive, but coffee is cheap. || The ticket is cheap, but coffee is expensive. || The book is expensive, but coffee is cheap.
+- kallis | expensive
+- kahvi | coffee
+- halpaa | halpa | cheap | halpa|a:par::(partitive)
+
+## c3f2 | weather | flat
+@ Päivä on pitkä, mutta yö on lyhyt. = The day is long, but the night is short. || The day is short, but the night is long. || The evening is long, but the night is short.
+- Päivä | päivä | day
+- pitkä | long
+- yö | night
+- lyhyt | short
+@ Sää on tänään hyvä, mutta huomenna se on huono. = The weather is good today, but tomorrow it'll be bad. || The weather is bad today, but tomorrow it'll be good. || The weather is good tomorrow, but today it's bad.
+- Sää | sää | weather
+- se | se | it
+- huono | bad
+@ Suomi on helppo kieli! Ei, suomi on vaikeaa. = Finnish is an easy language! No, Finnish is hard. || Finnish is a hard language! No, Finnish is easy. || Swedish is an easy language! No, Swedish is hard.
+- Suomi | suomi | Finnish (language)
+- helppo | easy
+- kieli | language
+- Ei | ei | no
+- suomi | suomi | Finnish (language)
+- vaikeaa | vaikea | difficult | vaikea|a:par::(partitive)
+@ Tämä kirja on hyvä, mutta tuo kirja on huono. = This book is good, but that book is bad. || This book is bad, but that book is good. || That book is good, but this book is bad.
+- kirja | book
+
+# c3g | Signing up for a course
+
+## c3g1 | people | flat
+? Mikä sinun nimesi on? = What's your name?
+@ Nimeni on Anna Virtanen. = My name is Anna Virtanen. || Your name is Anna Virtanen. || Her name is Anna Virtanen.
+- Nimeni | nimi | my name | Nim|e:st:i → e|ni:px1
+- Virtanen | Virtanen | Virtanen
+? Mistä olet kotoisin? = Where are you from?
+@ Olen kotoisin Englannista, mutta asun Kanadassa. = I'm from England, but I live in Canada. || I'm from Canada, but I live in England. || I live in England, but I'm from Canada.
+? Mikä sinun osoitteesi on? = What's your address?
+@ Osoitteeni on Rantakatu kaksitoista. = My address is Rantakatu twelve. || My address is Rantakatu twenty. || Your address is Rantakatu twelve.
+- Osoitteeni | osoite | my address | Osoi|tt:gr:t → tt:strengthened|ee:st:e → ee|ni:px1
+- Rantakatu | Rantakatu | Rantakatu (street)
+
+## c3g2 | people | flat
+? Mikä on sinun äidinkielesi? = What's your mother tongue?
+@ Äidinkieleni on englanti, mutta puhun myös vähän ruotsia. = My mother tongue is English, but I also speak a little Swedish. || My mother tongue is Swedish, but I also speak a little English. || My mother tongue is English, and I don't speak Swedish.
+- Äidinkieleni | äidinkieli | my mother tongue | Äidinkiel|e:st:i → e|ni:px1
+- englanti | englanti | English
+? Kurssi on maanantaina ja keskiviikkona. Sopiiko se? = The course is on Monday and Wednesday. Does that suit you?
+@ Sopii hyvin, kiitos. = That suits me well, thanks. || That doesn't suit me, sorry. || Thanks, goodbye.
+- Sopii | sopia | suits | Sopi|i:p3
+! Sopii :: sopia means to suit or fit. Sopii hyvin is a handy "that works for me".

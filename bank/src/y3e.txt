@@ -1,0 +1,99 @@
+# y3e | Who and which
+
+## y3e-a | home
+@ Tämä on talo, jossa asun. = This is the house I live in. || This is the house I'm moving into. || This is the house I moved out of.
+- talo | house
+- jossa | joka | in which | jo|ssa:ine::in (which)
+- asun | asua | I live | asu|n:p1
+ph 2-4 rel the house I live in
+! Which, with an ending :: joka takes the ending its own clause needs: asun talossa → talo, jossa asun.
+@ Tämä on se talo, jossa asuin lapsena. = This is the house I lived in as a child. || This is the house I live in now. || This is the house my parents lived in as children.
+- se | that
+- asuin | asua | I lived | asu|i:past|n:p1
+- lapsena | lapsi | as a child | lap|se:st:si → se|na:ess::as
+ph 3-5 rel the house I lived in
+
+## y3e-b | people
+@ Ystävä, jonka tapasin Italiassa, tulee käymään ensi viikolla. = The friend I met in Italy is coming to visit next week. || The friend who met me in Italy is coming to visit next week. || The friend I'm meeting in Italy is coming to visit next week.
+- Ystävä | friend
+- jonka | joka | whom | jo|n:acc::(object)|ka
+- tapasin | tavata | I met | ta|p:gr:v → p:strengthened|a|si:past:-si|n:p1
+- Italiassa | Italia | in Italy | Italia|ssa:ine
+- tulee | tulla | comes | tul|e:st:la → e|e:p3:-V:he/she
+- käymään | käydä | to visit | käy|mä:inf|än:ill::to (do)
+ph 0-2 rel the friend I met
+! Coming to visit :: tulla käymään means come for a visit.
+@ Kirja, josta puhuimme eilen, on pöydällä. = The book we talked about yesterday is on the table. || The book we read yesterday is on the table. || The book we talked about yesterday is in the library.
+- Kirja | book
+- josta | joka | about which | jo|sta:ela::about (which)
+- puhuimme | puhua | we talked | puhu|i:past|mme:p4
+- pöydällä | pöytä | on the table | pöy|d:gr:t → d|ä|llä:ade
+ph 0-2 rel the book we talked about
+! About which :: puhua takes -sta (talk about), so the relative word is josta.
+@ Ihmiset, jotka asuvat maalla, tuntevat usein naapurinsa paremmin kuin kaupunkilaiset. = People who live in the countryside often know their neighbours better than city people do. || People who live in the countryside often know their neighbours worse than city people do. || People who live in the city often know their neighbours better than country people do.
+- Ihmiset | ihminen | people | Ihmi|se:st:nen → se|t:pl
+- jotka | joka | who (plural) | jo|t:pl|ka
+- asuvat | asua | they live | asu|vat:p6
+- maalla | maa | in the countryside | maa|lla:ade::(in the country)
+- tuntevat | tuntea | they know | tunte|vat:p6
+- naapurinsa | naapuri | their neighbours | naapuri|nsa:px3
+- paremmin | better
+- kaupunkilaiset | kaupunkilainen | city people | kaupunkilai|se:st:nen → se|t:pl
+ph 0-3 rel people who live in the country
+ph 7-9 comp better than city people
+! Plural which :: jotka is the plural of joka: ihmiset, jotka, people who.
+! On the land :: maalla, literally on the land, means in the countryside.
+? Kuka tuo nainen on? = Who's that woman?
+@ Hän on se naapuri, jolla on kolme koiraa. = She's the neighbour who has three dogs. || She's the neighbour who has three cats. || She's the neighbour whose dog is three.
+- jolla | joka | who (has) | jo|lla:ade::(owner)
+- naapuri | neighbour
+ph 3-5 rel the neighbour who has
+ph 6-7 num three dogs
+! Who has :: Having uses -lla, so the relative is jolla: naapuri, jolla on koira.
+
+## y3e-c | town
+@ Tämä on kahvila, josta ostan aina pullaa. = This is the café where I always buy pulla. || This is the café where I never buy pulla. || This is the bakery where I always buy bread.
+- kahvila | café
+- josta | joka | from which | jo|sta:ela::from (which)
+- ostan | ostaa | I buy | osta|n:p1
+ph 2-4 rel the café I buy from
+! From which :: You buy from a place: ostan kahvilasta → kahvila, josta ostan.
+@ Kaupunki, johon muutimme viime vuonna, on paljon pienempi kuin Helsinki. = The town we moved to last year is much smaller than Helsinki. || The town we moved to last year is much bigger than Helsinki. || The town we moved away from last year is much smaller than Helsinki.
+- Kaupunki | town
+- johon | joka | into which | jo|hon:ill::into (which)
+- muutimme | muuttaa | we moved | muu|t:gr:tt → t|i:past|mme:p4
+- pienempi | pieni | smaller | pien|e:st:i → e|mpi:cmp
+ph 0-2 rel the town we moved to
+ph 7-9 comp smaller than Helsinki
+! Into which :: muuttaa takes the into-ending, so the relative is johon.
+@ Ystäväni, joiden kanssa kävin koulua, asuvat nykyään ympäri maailmaa. = The friends I went to school with now live all over the world. || The friends I went to school with all still live in the same town. || The friends I work with now live all over the world.
+- Ystäväni | ystävä | my friends | Ystävä|ni:px1
+- joiden | joka | whom (plural) | jo|i:pl|den:gen
+- koulua | koulu | school | koulu|a:par::(attending)
+- ympäri | around
+- maailmaa | maailma | the world | maailma|a:par::(after ympäri)
+ph 0-3 rel the friends I went to school with
+! With whom :: kanssa takes the genitive, so the plural relative is joiden kanssa.
+
+## y3e-d | people
+? Kuka on Mikko? = Who's Mikko?
+@ Mikko on se mies, jonka vaimo on lääkäri. = Mikko is the man whose wife is a doctor. || Mikko is the man whose wife is a teacher. || Mikko is the man who is a doctor.
+- mies | man
+- jonka | joka | whose | jo|n:gen::whose|ka
+- vaimo | wife
+- lääkäri | doctor
+ph 3-5 rel the man whose wife
+! Whose :: jonka also means whose: mies, jonka vaimo, the man whose wife.
+@ Kaikki, mitä hän sanoi, oli totta. = Everything he said was true. || Nothing he said was true. || Everything she wrote was true.
+- Kaikki | everything
+- totta | true
+ph 0-3 rel everything he said
+! mikä after kaikki :: After kaikki and other whole ideas, use mikä instead of joka: kaikki, mitä sanoit.
+@ Hän kertoi minulle asian, jota en ollut koskaan kuullut. = She told me something I had never heard before. || She told me something I had heard many times. || I told her something she had never heard before.
+- minulle | minä | to me | min|u:st:ä → u|lle:all
+- asian | asia | a thing | asia|n:acc
+- jota | joka | which | jo|ta:par::(after not)
+- kuullut | kuulla | heard | kuul|lut:part:-lut
+ph 3-4 rel something which
+ph 5-8 neg I had never heard
+! Partitive relative :: The inner clause is negative, so the relative is partitive: jota.

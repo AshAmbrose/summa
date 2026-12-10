@@ -1,0 +1,80 @@
+# g7 | Asking questions
+
+## g7a | people
+@ Puhutko englantia? = Do you speak English? || I speak English. || Do you speak Finnish?
+- Puhutko | puhua | do you speak | Puhu|t:p2|ko:ko
+@ Puhutko englantia vai saksaa? = Do you speak English or German? || Do you speak English and German? || I speak English or German.
+- saksaa | saksa | German | saksa|a:par::(language)
+@ Anteeksi, puhutko englantia? En ymmärrä suomea kovin hyvin. = Excuse me, do you speak English? I don't understand Finnish very well. || Excuse me, do you speak Finnish? I don't understand English very well. || Excuse me, I speak English. I understand Finnish very well.
+- puhutko | puhua | do you speak | puhu|t:p2|ko:ko
+- En | ei | I don't | E|n:p1
+- ymmärrä | ymmärtää | understand
+- kovin | very
+- hyvin | well
+
+## g7b | travel
+@ Onko tämä bussi keskustaan? = Is this the bus to the city centre? || This is the bus to the city centre. || Is this the bus from the city centre?
+- Onko | olla | is it | On|ko:ko
+- tämä | this
+- bussi | bus
+- keskustaan | keskusta | to the city centre | keskusta|an:ill
+! Questions start with the verb :: With -ko, the verb moves to the front: tämä on → onko tämä.
+@ Onko tämä oikea bussi keskustaan? = Is this the right bus to the city centre? || Is this the wrong bus to the city centre? || This is the right bus to the city centre.
+- oikea | right / correct
+@ Anteeksi, onko tämä oikea bussi keskustaan, vai pitääkö minun vaihtaa? = Excuse me, is this the right bus to the city centre, or do I have to change? || Excuse me, is this the right bus to the city centre, or do you have to change? || Excuse me, this is the right bus to the city centre, so I don't have to change.
+- onko | olla | is it | on|ko:ko
+- pitääkö | pitää | must (?) | pitää|kö:ko
+- minun | minä | my / me (must)
+- vaihtaa | to change
+ph 7-8 must do I have to
+! "Have to" :: pitää (must) puts the person in the genitive: minun pitää, literally "of me must".
+
+## g7c | people
+@ Tuletko mukaan? = Are you coming along? || I'm coming along. || Are you staying at home?
+- Tuletko | tulla | are you coming | Tul|e:st:la → e|t:p2|ko:ko
+@ Tuletko mukaan elokuviin illalla? = Are you coming to the cinema with us this evening? || Are you coming to the cinema with us tomorrow? || I'm coming to the cinema with you this evening.
+@ Tuletko mukaan elokuviin illalla, vai oletko liian väsynyt? = Are you coming to the cinema with us this evening, or are you too tired? || Are you coming to the cinema with us this evening, or are you too busy? || I'm coming to the cinema with you this evening, even though I'm too tired.
+- oletko | olla | are you | ol|e:st:la → e|t:p2|ko:ko
+- väsynyt | tired
+
+## g7d | people
+@ Onko sinulla lapsia? = Do you have children? || I have children. || Do you have a child?
+- sinulla | sinä | at you | sin|u:st:ä → u|lla:ade::(owner)
+- lapsia | lapsi | children | laps|i:pl|a:par::any
+ph 0-1 poss do you have
+! Any :: In questions about having, the partitive plural (lapsia) means "any children".
+@ Onko sinulla lapsia tai lemmikkejä? = Do you have any children or pets? || Do you have any children and pets? || I have children and pets.
+- tai | or
+- lemmikkejä | lemmikki | pets | lemmikk|e:st:i → e|j:pl|ä:par::any
+ph 0-1 poss do you have
+@ Onko sinulla lapsia, vai asutko yksin? = Do you have children, or do you live alone? || Do you have children, or do you live with your parents? || I have children, but I live alone.
+- asutko | asua | do you live | asu|t:p2|ko:ko
+ph 0-1 poss do you have
+
+## g7e | food
+@ Saanko laskun? = Could I have the bill? || Here's the bill. || Could I have the menu?
+- Saanko | saada | may I have | Saa|n:p1|ko:ko
+- laskun | lasku | the bill | lasku|n:acc
+! Polite requests :: Saanko...? (may I get...?) is the everyday polite way to ask for something.
+@ Anteeksi, saanko laskun, kiitos? = Excuse me, could I have the bill, please? || Excuse me, could we have the bill, please? || Excuse me, could I have the menu, please?
+- saanko | saada | may I have | saa|n:p1|ko:ko
+- kiitos | please / thanks
+@ Saanko laskun? Haluaisin maksaa kortilla. = Could I have the bill? I'd like to pay by card. || Could I have the bill? I'd like to pay in cash. || Could I have the bill? You'd like to pay by card.
+- Haluaisin | haluta | I would like | Halua|isi:cond|n:p1
+- maksaa | to pay
+- kortilla | kortti | by card | kor|t:gr:tt → t|i|lla:ade::by
+
+## g7f | travel
+@ Tiedätkö, missä asema on? = Do you know where the station is? || I know where the station is. || Do you know when the train leaves?
+- Tiedätkö | tietää | do you know | Tie|d:gr:t → d|ä|t:p2|kö:ko
+- missä | where
+- asema | station
+@ Tiedätkö, missä lähin apteekki on? = Do you know where the nearest pharmacy is? || Do you know where the nearest shop is? || I know where the nearest pharmacy is.
+- lähin | nearest
+- apteekki | pharmacy
+@ Anteeksi, tiedätkö, mistä bussi lentokentälle lähtee? = Excuse me, do you know where the bus to the airport leaves from? || Excuse me, do you know where the bus from the airport arrives? || Excuse me, do you know when the bus to the airport leaves?
+- tiedätkö | tietää | do you know | tie|d:gr:t → d|ä|t:p2|kö:ko
+- mistä | from where
+- lähtee | lähteä | leaves | lähte|e:p3:-V:it
+- lentokentälle | lentokenttä | to the airport | lentoken|t:gr:tt → t|ä|lle:all::to
+! Where from :: mistä (from where) matches lähtee (leaves). In questions like this inside a sentence, the verb usually comes last.

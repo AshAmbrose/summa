@@ -1,0 +1,120 @@
+# y2b | Saying no
+
+## y2b-a | time
+@ En juo kahvia. = I don't drink coffee. || I drink coffee. || I don't drink tea.
+- En | ei | I don't | E|n:p1
+- juo | juoda | drink
+ph 0-1 neg I don't drink
+! The no-verb :: en carries the person (-n, I). The main verb drops its ending: juon → en juo.
+@ En juo aamulla kahvia, vaan teetä. = I don't drink coffee in the morning, I drink tea. || I drink coffee in the morning, not tea. || I don't drink tea in the morning, I drink coffee.
+- vaan | but (instead)
+ph 0-1 neg I don't drink
+! vaan, not mutta :: After a negative, but instead is vaan: en juo kahvia, vaan teetä.
+@ Herään aikaisin, mutta en syö aamupalaa ennen kahdeksaa. = I wake up early, but I don't eat breakfast before eight. || I wake up late, but I eat breakfast before eight. || I wake up early, but I don't eat breakfast after eight.
+- Herään | herätä | I wake up | herä|ä:st:tä → ä|n:p1
+- en | ei | I don't | e|n:p1
+- syö | syödä | eat
+- aamupalaa | aamupala | breakfast | aamupala|a:par::(object)
+- ennen | before
+- kahdeksaa | kahdeksan | eight | kahdeks|a:st:an → a|a:par::(after ennen)
+ph 3-4 neg I don't eat
+! Negatives take the partitive :: In a negative sentence the object is always partitive: syön aamupalan, en syö aamupalaa.
+@ Arkisin herään aikaisin, mutta en ehdi syödä aamupalaa ennen kahdeksaa. = On weekdays I wake up early, but I don't have time to eat breakfast before eight. || At weekends I wake up early, but I don't have time to eat breakfast before eight. || On weekdays I wake up early and always have time to eat breakfast before eight.
+- Arkisin | arki | on weekdays | arki|sin:evr::every (weekday)
+- ehdi | ehtiä | have time | eh|d:gr:t → d|i
+- syödä | syödä | to eat
+ph 4-5 neg I don't have time
+! Have time to :: ehtiä + the dictionary form: en ehdi syödä, I don't have time to eat.
+
+## y2b-b | home
+@ Minulla ei ole autoa. = I don't have a car. || I have a car. || I don't have a bike.
+- ei | ei | doesn't | ei
+- ole | olla | be
+- autoa | auto | car | auto|a:par::(none)
+ph 0-2 poss I don't have
+! No car, partitive :: Minulla on auto, but minulla ei ole autoa. What you don't have takes the partitive.
+@ Meillä ei ole autoa, joten käymme kaupassa pyörällä. = We don't have a car, so we go to the shop by bike. || We have a car, so we drive to the shop. || We don't have a bike, so we walk to the shop.
+- joten | so
+- käymme | käydä | we go | käy|mme:p4
+- kaupassa | kauppa | in the shop | kau|p:gr:pp → p|a|ssa:ine
+ph 0-2 poss we don't have
+! A trip to the shop :: käydä kaupassa, literally visit in the shop, is a quick trip there and back.
+@ Meillä ei ole autoa, joten käymme kaupassa pyörällä myös talvella. = We don't have a car, so we cycle to the shop in winter too. || We don't have a car, so we take the bus to the shop in winter. || We have a car, so we only cycle to the shop in summer.
+- myös | also / even
+- talvella | talvi | in winter | talv|e:st:i → e|lla:ade::in (season)
+ph 0-2 poss we don't have
+! Seasons take -lla :: talvella, kesällä, keväällä, syksyllä: in winter, summer, spring, autumn.
+
+## y2b-c | people
+@ En ymmärrä. = I don't understand. || I understand. || You don't understand.
+- ymmärrä | ymmärtää | understand | ymmär|r:gr:t → r|ä
+ph 0-1 neg I don't understand
+@ Anteeksi, en ymmärrä, mitä sanoit. = Sorry, I don't understand what you said. || Sorry, I understand what you said. || Sorry, I don't know what you said.
+- Anteeksi | sorry
+- mitä | mikä | what | mi|tä:par::(object)
+- sanoit | sanoa | you said | sano|i:past|t:p2
+ph 1-2 neg I don't understand
+? Puhutko englantia? = Do you speak English?
+@ Puhun vähän, mutta en kovin hyvin. = I speak a little, but not very well. || I speak a lot, and very well. || I don't speak it at all.
+- Puhun | puhua | I speak | puhu|n:p1
+- vähän | a little
+- kovin | very
+- hyvin | well
+? Tiedätkö, missä asema on? = Do you know where the station is?
+@ En tiedä, en ole täältä kotoisin. = I don't know, I'm not from here. || I know, I'm from here. || I don't know, I've never been here.
+- tiedä | tietää | know | tie|d:gr:t → d|ä
+- täältä | täällä | from here
+- kotoisin | originally from
+ph 0-1 neg I don't know
+ph 2-3 neg I'm not
+! Being from :: olla kotoisin, to be from: olen kotoisin Englannista, I'm from England.
+? Tuletko mukaan elokuviin? = Are you coming to the cinema?
+@ En tänään, olen liian väsynyt. = Not today, I'm too tired. || Yes, today I'm not tired. || Not today, I'm too busy.
+- tänään | today
+- olen | olla | I am | ole|n:p1
+- liian | too
+- väsynyt | tired
+! A short no :: The negative verb can stand alone: en tänään, not today.
+
+## y2b-d | people
+@ Lapset eivät halua mennä nukkumaan. = The children don't want to go to bed. || The children want to go to bed. || The children don't want to go to school.
+- Lapset | lapsi | children | Lap|se:st:si → se|t:pl
+- eivät | ei | they don't | ei|vät:p6
+- halua | haluta | want | halu|a:st:ta → a
+- mennä | mennä | to go
+- nukkumaan | nukkua | to sleep | nukku|ma:inf|an:ill::to (do)
+ph 1-2 neg they don't want
+! Going to bed :: mennä nukkumaan, literally go to sleeping.
+@ Illalla lapset eivät halua mennä nukkumaan ennen yhdeksää. = In the evening the children don't want to go to bed before nine. || In the morning the children don't want to get up before nine. || In the evening the children want to go to bed before nine.
+- Illalla | ilta | in the evening | il|l:gr:t → l|a|lla:ade::in (the evening)
+- yhdeksää | yhdeksän | nine | yhdeks|ä:st:än → ä|ä:par::(after ennen)
+ph 2-3 neg they don't want
+@ Kesällä lapset eivät halua mennä nukkumaan, koska ulkona on valoisaa koko yön. = In summer the children don't want to go to bed, because it's light outside all night. || In winter the children don't want to go to bed, because it's dark outside all night. || In summer the children want to go to bed early, because it's light outside all night.
+- Kesällä | kesä | in summer | kesä|llä:ade::in (season)
+- koska | because
+- ulkona | outside
+- valoisaa | valoisa | light | valoisa|a:par::(state)
+- koko | whole
+- yön | yö | night | yö|n:dur::all
+ph 2-3 neg they don't want
+! All night :: koko yön, with -n, means for the whole night.
+
+## y2b-e | time
+@ En koskaan katso televisiota aamulla. = I never watch TV in the morning. || I always watch TV in the morning. || I never watch TV in the evening.
+- koskaan | ever
+- katso | katsoa | watch
+- televisiota | televisio | TV | televisio|ta:par::(object)
+ph 0-2 neg I never watch
+! Never :: Finnish says not ever: en koskaan.
+@ Isäni ei koskaan katso televisiota, mutta hän kuuntelee radiota joka ilta. = My dad never watches TV, but he listens to the radio every evening. || My dad always watches TV, but he never listens to the radio. || My mum never watches TV, but she listens to the radio every morning.
+- Isäni | isä | my dad | isä|ni:px1
+- hän | he / she
+- kuuntelee | kuunnella | he/she listens | kuu|nt:gr:nn → nt:strengthened|el|e:st:la → e|e:p3:-V:he/she
+- radiota | radio | the radio | radio|ta:par::(object)
+- joka | every
+- ilta | evening
+ph 1-3 neg never watches
+! joka means every :: joka ilta, every evening; joka päivä, every day. The word after it stays in its basic form.
+@ Isäni ei koskaan katso televisiota, mutta hän kuuntelee radiota joka ilta ennen nukkumaanmenoa. = My dad never watches TV, but he listens to the radio every evening before bed. || My dad never listens to the radio, but he watches TV every evening before bed. || My dad never watches TV, but he listens to the radio every morning after breakfast.
+- nukkumaanmenoa | nukkumaanmeno | bedtime | nukkumaanmeno|a:par::(after ennen)
+ph 1-3 neg never watches

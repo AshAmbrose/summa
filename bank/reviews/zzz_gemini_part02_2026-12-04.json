@@ -1,0 +1,417 @@
+[
+  {
+    "id": "y2d-a-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2d-a-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2d-a-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2d-a-4",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2d-b-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2d-b-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2d-b-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2d-b-4",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2d-c-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2d-c-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2d-c-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2d-c-4",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2d-d-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2d-d-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2d-d-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2e-a-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2e-a-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2e-a-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2e-a-4",
+    "verdict": "fix",
+    "naturalness": 5,
+    "issues": [
+      "The word breakdown for 'Leikkaa' incorrectly labels the consonant gradation from 'k' to 'kk' as 'softened'. It is actually strengthened (reverse consonant gradation)."
+    ],
+    "corrected_pieces": "For 'Leikkaa': [{\"text\": \"lei\", \"type\": \"stem\"}, {\"text\": \"kk\", \"type\": \"change\", \"label\": \"k → kk\", \"means\": \"strengthened\"}, {\"text\": \"aa\", \"type\": \"stem\"}]"
+  },
+  {
+    "id": "y2e-b-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2e-b-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2e-b-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2e-c-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2e-c-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2e-c-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2e-c-4",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2e-d-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2e-d-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2e-d-3",
+    "verdict": "fix",
+    "naturalness": 3,
+    "issues": [
+      "In Finland, 'pannukakku' refers to a thick pancake baked in the oven. Thin pancakes fried in a pan are 'lettuja' (or 'ohukaisia')."
+    ],
+    "corrected_finnish": "Kun taikina on levännyt, paista ohuet letut kuumalla pannulla."
+  },
+  {
+    "id": "y2f-a-1",
+    "verdict": "fix",
+    "naturalness": 5,
+    "issues": [
+      "The word breakdown for 'Luen' isolates 'Lu' as a change block and 'e' as the stem, which misrepresents the weak stem 'lue'."
+    ],
+    "corrected_pieces": "For 'Luen': [{\"text\": \"lue\", \"type\": \"stem\", \"label\": \"luke → lue\", \"means\": \"softened\"}, {\"text\": \"n\", \"type\": \"gram\", \"label\": \"-n\", \"means\": \"I\"}]"
+  },
+  {
+    "id": "y2f-a-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2f-a-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2f-a-4",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2f-b-1",
+    "verdict": "fix",
+    "naturalness": 5,
+    "issues": [
+      "The word breakdown for 'Haen' ignores the consonant gradation (k drops) and arbitrarily splits the weak stem 'hae' into 'Ha' and 'e'."
+    ],
+    "corrected_pieces": "For 'Haen': [{\"text\": \"Hae\", \"type\": \"stem\", \"label\": \"hake → hae\", \"means\": \"softened\"}, {\"text\": \"n\", \"type\": \"gram\", \"label\": \"-n\", \"means\": \"I\"}]"
+  },
+  {
+    "id": "y2f-b-2",
+    "verdict": "fix",
+    "naturalness": 5,
+    "issues": [
+      "The word breakdown for 'Haen' ignores the consonant gradation (k drops) and arbitrarily splits the weak stem 'hae' into 'Ha' and 'e'."
+    ],
+    "corrected_pieces": "For 'Haen': [{\"text\": \"Hae\", \"type\": \"stem\", \"label\": \"hake → hae\", \"means\": \"softened\"}, {\"text\": \"n\", \"type\": \"gram\", \"label\": \"-n\", \"means\": \"I\"}]"
+  },
+  {
+    "id": "y2f-b-3",
+    "verdict": "fix",
+    "naturalness": 5,
+    "issues": [
+      "The word breakdown for 'haen' ignores the consonant gradation (k drops) and arbitrarily splits the weak stem 'hae' into 'ha' and 'e'."
+    ],
+    "corrected_pieces": "For 'haen': [{\"text\": \"hae\", \"type\": \"stem\", \"label\": \"hake → hae\", \"means\": \"softened\"}, {\"text\": \"n\", \"type\": \"gram\", \"label\": \"-n\", \"means\": \"I\"}]"
+  },
+  {
+    "id": "y2f-c-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2f-c-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2f-c-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2f-c-4",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2f-d-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2f-d-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2g-a-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2g-a-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2g-a-3",
+    "verdict": "fix",
+    "naturalness": 3,
+    "issues": [
+      "The phrasing 'mökeillä järvien rannoilla' is overly pluralized and sounds like a literal translation from English. 'mökillä järven rannalla' is much more natural Finnish for this general phenomenon."
+    ],
+    "corrected_finnish": "Kesäisin suomalaiset viettävät aikaa mökillä järven rannalla.",
+    "corrected_english": "In summer Finns spend time at the cottage on the lakeshore."
+  },
+  {
+    "id": "y2g-b-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2g-b-2",
+    "verdict": "fix",
+    "naturalness": 4,
+    "issues": [
+      "Factual error: Blueberries (mustikat) are picked in mid-summer in Finland, not in autumn. Lingonberries (puolukat) fit the autumn timeframe perfectly."
+    ],
+    "corrected_finnish": "Syksyllä metsissä on paljon puolukoita ja sieniä.",
+    "corrected_english": "In autumn there are lots of lingonberries and mushrooms in the forests."
+  },
+  {
+    "id": "y2g-b-3",
+    "verdict": "fix",
+    "naturalness": 3,
+    "issues": [
+      "Factual error: Blueberries (mustikat) are picked in mid-summer, not autumn.",
+      "The plural 'metsistä' is less natural than the singular 'metsästä' for general forest foraging."
+    ],
+    "corrected_finnish": "Syksyllä keräämme koko perheen kanssa metsästä puolukoita ja sieniä.",
+    "corrected_english": "In autumn we pick lingonberries and mushrooms in the forest with the whole family."
+  },
+  {
+    "id": "y2g-b-4",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2g-c-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2g-c-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2g-c-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2g-c-4",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2h-a-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2h-a-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2h-a-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2h-b-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2h-b-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2h-b-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2h-b-4",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2h-c-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2h-c-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2h-c-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2h-c-4",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  }
+]

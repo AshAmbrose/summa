@@ -1,0 +1,75 @@
+# y3j | Telling a story
+
+## y3j-a | time
+@ Olin juuri lähtenyt kotoa, kun alkoi sataa. = I had just left home when it started to rain. || I was just about to leave home when it started to rain. || I had just got home when it started to rain.
+- lähtenyt | lähteä | left | lähte|nyt:part:-nyt
+- kotoa | from home
+- alkoi | alkaa | began | alk|o:st:a → o|i:past
+- sataa | to rain
+ph 0-2 plup I had just left
+! One before the other :: oli + -nut sets the earlier event: olin lähtenyt, kun alkoi sataa.
+@ Kun saavuimme mökille, huomasimme, että joku oli käynyt siellä talven aikana. = When we arrived at the cottage, we noticed that someone had been there during the winter. || When we arrived at the cottage, we noticed that nobody had been there during the winter. || When we arrived at the cottage, we noticed that someone was there.
+- saavuimme | saapua | we arrived | saa|v:gr:p → v|u|i:past|mme:p4
+- huomasimme | huomata | we noticed | huoma|si:past:-si|mme:p4
+- joku | someone
+- talven | talvi | the winter's | talv|e:st:i → e|n:gen
+- aikana | aika | during | aika|na:ess::during
+ph 6-7 plup someone had been
+! During :: aikana after a word with -n: talven aikana, during the winter.
+@ Ovi oli auki, ja keittiön pöydällä oli vanha sanomalehti vuodelta 2019. = The door was open, and on the kitchen table there was an old newspaper from 2019. || The door was locked, and on the kitchen table there was an old newspaper from 2019. || The door was open, and on the kitchen table there was a new newspaper from 2019.
+- Ovi | door
+- auki | open
+- keittiön | keittiö | the kitchen's | keittiö|n:gen
+- vanha | old
+- sanomalehti | newspaper
+- vuodelta | vuosi | from the year | vuo|de:st:si → de|lta:abl::from (year)
+- 2019 | 2019
+ph 5-6 exist there was
+! Dated from :: Where something dates from takes -lta: vuodelta 2019, from 2019.
+@ Myöhemmin selvisi, että naapuri oli lainannut veneemme eikä ollut muistanut palauttaa avainta. = Later it turned out that the neighbour had borrowed our boat and hadn't remembered to return the key. || Later it turned out that the neighbour had stolen our boat and hadn't returned the key. || Later it turned out that the neighbour had borrowed our boat and had returned the key.
+- Myöhemmin | later
+- selvisi | selvitä | turned out | selvi|si:past:-si
+- lainannut | lainata | borrowed | laina|nnut:part:-nnut
+- veneemme | vene | our boat | vene|e:st:e → ee|mme:px4
+- muistanut | muistaa | remembered | muista|nut:part
+- palauttaa | to return
+- avainta | avain | the key | avain|ta:par::(after not)
+ph 4-5 plup had borrowed
+ph 7-9 neg hadn't remembered
+? Mitä sitten tapahtui? = What happened then?
+@ Soitimme hänelle, ja hän pyysi monta kertaa anteeksi. = We called him, and he apologised many times. || He called us, and we apologised many times. || We called him, but he didn't apologise.
+- Soitimme | soittaa | we called | Soi|t:gr:tt → t|i:past|mme:p4
+- pyysi | pyytää | asked | pyy|s:st:t → s|i:past
+- monta | many
+- anteeksi | forgiveness
+ph 5-6 num many times
+! Apologising :: pyytää anteeksi, literally ask for forgiveness.
+
+## y3j-b | nature
+@ Viime talvena eksyimme hiihtoretkellä. = Last winter we got lost on a skiing trip. || Next winter we'll go on a skiing trip. || Last summer we got lost on a hiking trip.
+- talvena | talvi | that winter | talv|e:st:i → e|na:ess::in (that)
+- eksyimme | eksyä | we got lost | eksy|i:past|mme:p4
+- hiihtoretkellä | hiihtoretki | on a ski trip | hiihtoretk|e:st:i → e|llä:ade
+@ Puhelimen akku oli loppunut, eikä kukaan tiennyt, missä olimme. = The phone battery had run out, and nobody knew where we were. || The phone battery was full, and everyone knew where we were. || The phone battery had run out, but everyone knew where we were.
+- Puhelimen | puhelin | the phone's | Puheli|me:st:n → me|n:gen
+- akku | battery
+- loppunut | loppua | run out | loppu|nut:part
+- kukaan | anyone
+- tiennyt | tietää | known | tie|nnyt:part:-nnyt
+- missä | where
+ph 2-3 plup had run out
+ph 4-6 neg nobody knew
+! Nobody :: eikä kukaan, and not anyone: and nobody.
+@ Lopulta löysimme vanhan laavun, jossa sytytimme tulen ja odotimme aamua. = In the end we found an old shelter, where we lit a fire and waited for morning. || In the end we found an old cottage, where we lit a fire and waited for help. || In the end we found the way home, where we lit a fire and waited for morning.
+- Lopulta | in the end
+- löysimme | löytää | we found | löy|s:st:t → s|i:past|mme:p4
+- vanhan | vanha | old | vanha|n:acc::(matching)
+- laavun | laavu | shelter | laavu|n:acc
+- jossa | joka | in which | jo|ssa:ine::in (which)
+- sytytimme | sytyttää | we lit | syty|t:gr:tt → t|i:past|mme:p4
+- tulen | tuli | a fire | tul|e:st:i → e|n:acc
+- odotimme | odottaa | we waited | odo|t:gr:tt → t|i:past|mme:p4
+- aamua | aamu | morning | aamu|a:par::(object)
+ph 2-3 agr an old shelter
+ph 3-4 rel a shelter where
+! Laavu :: A laavu is an open wooden shelter with a fireplace, found on hiking trails all over Finland.

@@ -1,0 +1,89 @@
+# y2l | Spoken Finnish
+
+## y2l-a | people
+? Moi! Mitä kuuluu? = Hi! How's it going?
+@ Moi! Ihan hyvää, entä sulle? = Hi! Pretty good, and you? || Hi! Not good, and you? || Bye! See you later.
+~ Hei! Ihan hyvää, entä sinulle?
+- Moi | hi
+- Ihan | pretty
+- hyvää | hyvä | good | hyvä|ä:par::(answer)
+- entä | and what about
+- sulle | sinä | to you | su:sp:sinu → su|lle:all
+! Short forms :: In speech sinulle becomes sulle and minulle becomes mulle.
+? Missä sä oot? = Where are you?
+@ Mä oon kaupassa, tuun kotiin kohta. = I'm at the shop, I'll be home soon. || I'm at home, I'll come to the shop soon. || I'm at work, I'll be home late.
+~ Olen kaupassa, tulen kotiin kohta.
+- Mä | minä | I | Mä:sp:minä → mä
+- oon | olla | I am | oo:sp:ole → oo|n:p1
+- tuun | tulla | I come | tuu:sp:tule → tuu|n:p1
+- kohta | soon
+! mä oon :: In speech minä olen becomes mä oon, and tulen becomes tuun.
+? Tuutsä illalla saunaan? = Are you coming to the sauna this evening?
+@ Joo, mä tuun kahdeksalta. = Yeah, I'll come at eight. || No, I'm not coming. || Yeah, I'll come at nine.
+~ Kyllä, tulen kahdeksalta.
+- Joo | yeah
+- kahdeksalta | kahdeksan | at eight | kahdeks|a:st:an → a|lta:abl::at (time)
+! Joo :: joo is the everyday yes. kyllä is more formal or firm.
+? Onks sulla auto tänään? = Have you got the car today?
+@ Ei oo, Mikko otti sen töihin. = No, Mikko took it to work. || Yes, I've got the car today. || No, Mikko took it to the shop.
+~ Ei ole, Mikko otti sen töihin.
+- Ei | ei | no (it isn't)
+- oo | olla | is | oo:sp:ole → oo
+- Mikko | Mikko
+- otti | ottaa | took | ott|i:past
+- töihin | työ | to work | t|ö:st:yö → ö|i:pl|hin:ill::to (work)
+! No, the short way :: Answer with the verb: Onks sulla? Ei oo, no I haven't.
+
+## y2l-b | people
+@ Mennäänkö leffaan? = Shall we go to the movies? || Are we going to a café? || We went to the movies.
+~ Menemmekö elokuviin?
+- Mennäänkö | mennä | shall we go | Men|nään:pass:-nään:we (spoken)|kö:ko
+- leffaan | leffa | to the movies | leffa|an:ill
+! Shall we :: Spoken Finnish uses the passive for we: mennään, let's go; mennäänkö, shall we go?
+! Leffa :: leffa is the spoken word for elokuva, a film.
+@ Mennään leffaan huomenna, mulla on vapaapäivä. = Let's go to the movies tomorrow, I've got a day off. || Let's go to the movies tomorrow, I've got work. || Let's go to a café tomorrow, I've got a day off.
+~ Mennään elokuviin huomenna, minulla on vapaapäivä.
+- Mennään | mennä | let's go | Men|nään:pass:-nään:we (spoken)
+- mulla | minä | at me | mu:sp:minu → mu|lla:ade::(owner)
+- vapaapäivä | day off
+ph 3-4 poss I've got
+@ Mä en tiiä vielä, mitä mä teen viikonloppuna. = I don't know yet what I'm doing at the weekend. || I already know what I'm doing at the weekend. || I don't know yet what you're doing at the weekend.
+~ En tiedä vielä, mitä teen viikonloppuna.
+- tiiä | tietää | know | tiiä:sp:tiedä → tiiä
+- teen | tehdä | I do | te|e:st:hdä → e|n:p1
+ph 1-2 neg I don't know
+! mä stays :: Written Finnish drops minä after a verb with -n. Spoken Finnish usually keeps it: mä en tiiä.
+? Mitä te teette viikonloppuna? = What are you doing at the weekend?
+@ Me ollaan mökillä koko viikonlopun. = We're at the cottage all weekend. || We're at home all weekend. || We were at the cottage all weekend.
+~ Olemme mökillä koko viikonlopun.
+- Me | we
+- ollaan | olla | we are | ol|laan:pass:-laan:we (spoken)
+! Me ollaan :: In speech, me + the passive replaces the we-form: me ollaan, me mennään.
+
+## y2l-c | people
+@ Mul on kaks koiraa. = I've got two dogs. || I've got one dog. || You've got two dogs.
+~ Minulla on kaksi koiraa.
+- Mul | minä | at me | Mu:sp:minu → mu|l:ade:-l(la):(owner)
+- kaks | kaksi | two | kaks:sp:kaksi → kaks
+- koiraa | koira | dogs | koira|a:par::(after number)
+ph 0-1 poss I've got
+ph 2-3 num two dogs
+! Even shorter :: mulla can shrink to mul, and kaksi to kaks.
+@ Sä oot tosi hyvä kokki! = You're a really good cook! || You're a really bad cook! || I'm a really good cook!
+~ Sinä olet todella hyvä kokki!
+- Sä | sinä | you | Sä:sp:sinä → sä
+- oot | olla | you are | oo:sp:ole → oo|t:p2
+- kokki | cook
+? Ootsä nähny sen uuden leffan? = Have you seen that new film?
+@ En oo vielä, mut mä haluun kovasti nähä sen. = Not yet, but I really want to see it. || Yes, I saw it last week. || Not yet, and I don't want to see it.
+~ En ole vielä, mutta haluan kovasti nähdä sen.
+- mut | mutta | but | mut:sp:mutta → mut
+- haluun | haluta | I want | haluu:sp:halua → haluu|n:p1
+- nähä | nähdä | to see | nähä:sp:nähdä → nähä
+- kovasti | really (a lot)
+ph 0-1 neg not yet
+! Spoken verbs :: haluan → haluun, nähdä → nähä. A d between vowels often disappears in speech.
+@ Nähään huomenna! = See you tomorrow! || See you next week! || We saw each other yesterday!
+~ Nähdään huomenna!
+- Nähään | nähdä | see you | Nähää:sp:nähdää → nähää|n:pass:-n:we (spoken)
+! See you :: nähdään (spoken nähään), literally we'll see each other, is the usual see you.

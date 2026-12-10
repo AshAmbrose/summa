@@ -1,0 +1,441 @@
+[
+ {
+  "id": "y3b-a-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3b-a-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3b-a-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3b-b-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3b-b-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3b-b-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3b-c-1",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "The breakdown for 'suljettiin' incorrectly claims the stem vowel 'e' is derived from 'ea -> e'. For verbs ending in -ea/-e\u00e4, the stem simply ends in 'e' while the 'a' drops in the passive."
+  ],
+  "corrected_pieces": "suljettiin: sul (stem) + j (k \u2192 j) + e (stem) + ttiin (was done)"
+ },
+ {
+  "id": "y3b-c-2",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "The breakdown for 'suljettiin' incorrectly claims the stem vowel 'e' is derived from 'ea -> e'. For verbs ending in -ea/-e\u00e4, the stem simply ends in 'e' while the 'a' drops in the passive."
+  ],
+  "corrected_pieces": "suljettiin: sul (stem) + j (k \u2192 j) + e (stem) + ttiin (was done)"
+ },
+ {
+  "id": "y3b-c-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3b-d-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3b-d-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3b-d-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3c-a-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3c-a-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3c-a-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3c-b-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3c-b-2",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "The dictionary form of the plural demonstrative pronoun 'n\u00e4m\u00e4' should be its nominative singular 't\u00e4m\u00e4', not 'n\u00e4m\u00e4'."
+  ],
+  "corrected_pieces": "n\u00e4m\u00e4: dictionary form is t\u00e4m\u00e4"
+ },
+ {
+  "id": "y3c-b-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3c-c-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3c-c-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3c-c-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3c-c-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3d-a-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3d-a-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3d-a-3",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "The breakdown for 'avaimet' is contradictory: if the stem piece is 'avaim', the second piece 'e' cannot be labeled 'n \u2192 me'. The split should properly reflect the change from 'avain' to 'avaime-'."
+  ],
+  "corrected_pieces": "avaimet: avai (stem) + me (n \u2192 me) + t (plural)"
+ },
+ {
+  "id": "y3d-a-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3d-b-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3d-b-2",
+  "verdict": "fix",
+  "naturalness": 3,
+  "issues": [
+   "In a 'heti kun' clause where a completed action is the condition for something else (As soon as we have eaten...), the object must be a total object (aamupalan), not partitive."
+  ],
+  "corrected_finnish": "Heti kun olemme sy\u00f6neet aamupalan.",
+  "corrected_pieces": "aamupalan: aamupala (stem) + n (object)"
+ },
+ {
+  "id": "y3d-b-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3d-b-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3d-c-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3d-c-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3d-c-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3e-a-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3e-a-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3e-b-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3e-b-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3e-b-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3e-b-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3e-c-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3e-c-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3e-c-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3e-d-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3e-d-2",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "The dictionary form of 'mit\u00e4' should be 'mik\u00e4' (the nominative singular base form), and it should be properly broken down rather than treated as a plain word."
+  ],
+  "corrected_pieces": "mit\u00e4: dictionary form is mik\u00e4; split as mi (stem) + t\u00e4 (partitive)"
+ },
+ {
+  "id": "y3e-d-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3f-a-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3f-a-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3f-a-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3f-b-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3f-b-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3f-b-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3f-c-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3f-c-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3f-c-3",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "The breakdown for 'v\u00e4syneen\u00e4' incorrectly splits the 'nee' element into 'ne' + 'e', which makes the 'yt -> ee' label nonsensical."
+  ],
+  "corrected_pieces": "v\u00e4syneen\u00e4: v\u00e4sy (stem) + nee (yt \u2192 ee) + n\u00e4 (state)"
+ },
+ {
+  "id": "y3f-d-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3f-d-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3f-d-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3g-a-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3g-a-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3g-a-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3g-b-1",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "The breakdown for 'suljettu' incorrectly labels the stem vowel 'e' as 'ea -> e'. In verbs ending in -ea/-e\u00e4, the 'a' drops in the passive participle; the 'e' is just part of the stem."
+  ],
+  "corrected_pieces": "suljettu: sul (stem) + j (k \u2192 j) + e (stem) + ttu (-ed / done)"
+ },
+ {
+  "id": "y3g-b-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3g-b-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3g-c-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3g-c-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3g-c-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3g-d-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3g-d-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3g-d-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ }
+]

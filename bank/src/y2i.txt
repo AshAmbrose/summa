@@ -1,0 +1,60 @@
+# y2i | Likes and feelings
+
+## y2i-a | food
+@ Pidän kahvista. = I like coffee. || I like tea. || I don't like coffee.
+- Pidän | pitää | I like | Pi|d:gr:t → d|ä|n:p1
+- kahvista | kahvi | coffee | kahvi|sta:ela::(after pitää)
+! Liking takes -sta :: pitää (to like) takes -sta: pidän kahvista.
+@ Pidän kahvista, mutta en pidä teestä. = I like coffee, but I don't like tea. || I like tea, but I don't like coffee. || I like both coffee and tea.
+- pidä | pitää | like | pi|d:gr:t → d|ä
+- teestä | tee | tea | tee|stä:ela::(after pitää)
+ph 3-4 neg I don't like
+@ Tykkään talvesta, koska rakastan hiihtämistä. = I like winter because I love skiing. || I don't like winter because I hate skiing. || I like summer because I love swimming.
+- Tykkään | tykätä | I like | Ty|kk:gr:k → kk:strengthened|ää:st:ätä → ää|n:p1
+- talvesta | talvi | winter | talv|e:st:i → e|sta:ela::(after tykätä)
+- rakastan | rakastaa | I love | rakasta|n:p1
+- hiihtämistä | hiihtää | skiing | hiihtä|mis:nom:-minen|tä:par::(object)
+! Everyday like :: tykätä is the everyday word for pitää. Both take -sta: tykkään talvesta.
+
+## y2i-b | people
+@ Minua väsyttää. = I'm sleepy. || I'm hungry. || You're sleepy.
+- Minua | minä | me | Min|u:st:ä → u|a:par::(feeler)
+- väsyttää | makes tired
+! Feelings that happen to you :: Some feelings are verbs that act on you, and you take the partitive: minua väsyttää, literally it makes me tired.
+@ Minua väsyttää, koska nukuin huonosti. = I'm sleepy because I slept badly. || I'm sleepy because I slept too long. || I'm hungry because I didn't eat.
+- nukuin | nukkua | I slept | nu|k:gr:kk → k|u|i:past|n:p1
+- huonosti | badly
+@ Minua jännittää huominen esitelmä, koska en ole koskaan puhunut suomeksi yleisölle. = I'm nervous about tomorrow's presentation, because I've never spoken Finnish in front of an audience. || I'm excited about tomorrow's presentation, because I've often spoken Finnish in front of an audience. || I'm nervous about tomorrow's exam, because I've never written in Finnish.
+- jännittää | makes nervous
+- huominen | tomorrow's
+- esitelmä | presentation
+- puhunut | puhua | spoken | puhu|nut:part
+- suomeksi | suomi | in Finnish | suom|e:st:i → e|ksi:tra::in (language)
+- yleisölle | yleisö | to an audience | yleisö|lle:all
+ph 5-8 neg I've never spoken
+! In a language :: -ksi gives the language you use: suomeksi, in Finnish; englanniksi, in English.
+
+## y2i-c | people
+@ Minulla on ikävä sinua. = I miss you. || I love you. || You miss me.
+- Minulla | minä | at me | Min|u:st:ä → u|lla:ade::(owner)
+- ikävä | longing
+ph 0-1 poss I have
+! Missing someone :: Minulla on ikävä + partitive, literally at me is longing for you.
+@ Minulla on ikävä perhettäni Englannissa. = I miss my family in England. || I miss my friends in England. || My family in England misses me.
+- perhettäni | perhe | my family | perhe|ttä:par::(object)|ni:px1
+- Englannissa | Englanti | in England | Engla|nn:gr:nt → nn|i|ssa:ine
+ph 0-1 poss I have
+@ Minua kiinnostaa Suomen historia. = I'm interested in Finnish history. || Finnish history bores me. || I'm interested in Finnish music.
+- kiinnostaa | interests
+- historia | history
+! Interest :: Literally Finland's history interests me: minua kiinnostaa.
+? Mitä sinulle kuuluu? = How are you?
+@ Kiitos hyvää, mutta minua harmittaa, että sataa taas. = Fine, thanks, but I'm annoyed that it's raining again. || Not good, I'm sad that it's raining. || Fine, thanks, and I'm glad that it's sunny again.
+- Kiitos | thanks
+- hyvää | hyvä | good | hyvä|ä:par::(answer)
+- minua | minä | me | min|u:st:ä → u|a:par::(feeler)
+- harmittaa | annoys
+- että | that
+- sataa | it rains
+- taas | again
+! How are you :: Mitä kuuluu? is answered in the partitive: hyvää, kiitos.

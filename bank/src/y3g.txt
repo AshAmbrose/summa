@@ -1,0 +1,103 @@
+# y3g | Doing and done
+
+## y3g-a | travel
+@ Seuraava juna lähtee kymmenen minuutin päästä. = The next train leaves in ten minutes. || The last train leaves in ten minutes. || The next train left ten minutes ago.
+- Seuraava | seurata | next | Seuraa|va:pva:-va
+- juna | train
+- lähtee | lähteä | leaves | lähte|e:p3:-V:he/she/it
+- minuutin | minuutti | minute's | minuu|t:gr:tt → t|i|n:gen
+- päästä | from now
+! Following :: -va makes an adjective out of a verb: seurata (follow) → seuraava (next).
+! In ten minutes :: kymmenen minuutin päästä, literally from ten minutes' distance.
+@ Rovaniemelle lähtevä yöjuna on täynnä matkustajia. = The night train to Rovaniemi is full of passengers. || The night train from Rovaniemi is full of passengers. || The night train to Rovaniemi is almost empty.
+- Rovaniemelle | Rovaniemi | to Rovaniemi | Rovaniem|e:st:i → e|lle:all
+- lähtevä | lähteä | leaving | lähte|vä:pva:-vä
+- yöjuna | night train
+- täynnä | full
+- matkustajia | matkustaja | passengers | matkustaj|i:pl|a:par::(after täynnä)
+! A clause as an adjective :: Rovaniemelle lähtevä yöjuna, literally the to-Rovaniemi-leaving night train.
+! Full of :: täynnä + partitive: täynnä matkustajia.
+@ Väsynyt matkailija nukahti junassa heti. = The tired traveller fell asleep on the train straight away. || The tired traveller woke up on the train straight away. || The happy traveller fell asleep on the train straight away.
+- Väsynyt | väsyä | tired | Väsy|nyt:part:-nyt
+- matkailija | traveller
+- nukahti | nukahtaa | fell asleep | nukaht|i:past
+- junassa | juna | on the train | juna|ssa:ine
+- heti | straight away
+! Adjectives from -nut :: Many -nut forms are everyday adjectives: väsynyt (tired), kiinnostunut (interested).
+
+## y3g-b | food
+@ Kauppa on suljettu sunnuntaisin. = The shop is closed on Sundays. || The shop is open on Sundays. || The shop was closed on Sunday.
+- Kauppa | shop
+- suljettu | sulkea | closed | sul|j:gr:k → j|e|ttu:ptu:-ttu
+! Done to it :: -ttu/-tty describes something that has had something done to it: suljettu, closed.
+@ Äidin leipomat korvapuustit ovat maailman parhaita. = Mum's homemade cinnamon buns are the best in the world. || My homemade cinnamon buns are the best in the world. || Mum's homemade cinnamon buns are the worst in the world.
+- Äidin | äiti | mum's | Äi|d:gr:t → d|i|n:gen::(doer)
+- leipomat | leipoa | baked by | leipo|ma:agt:-ma|t:pl
+- korvapuustit | korvapuusti | cinnamon buns | korvapuusti|t:pl
+- ovat | olla | are | ova|t:p6
+- maailman | maailma | the world's | maailma|n:gen
+- parhaita | paras | the best | par|ha:st:as → ha|i:pl|ta:par::(among)
+! Made by :: The agent participle -ma: äidin leipomat, baked by mum. The doer takes -n.
+! Among the best :: Plural partitive after ovat means among: maailman parhaita, among the best in the world.
+? Onko tämä sieni syötävä? = Is this mushroom edible?
+@ Ei ole, se on myrkyllinen, joten älä missään nimessä syö sitä. = No, it's poisonous, so whatever you do, don't eat it. || Yes, it's edible, so go ahead and eat it. || No, it's poisonous, but you can eat it if you cook it.
+- myrkyllinen | poisonous
+- missään | any
+- nimessä | nimi | in name | nim|e:st:i → e|ssä:ine
+- syö | syödä | eat
+- sitä | se | it | si|tä:par::(after don't)
+ph 6-9 neg don't eat
+! Absolutely not :: ei missään nimessä, literally not in any name, means absolutely not.
+! Edible :: -tava/-tävä means can or should be done: syötävä, edible.
+
+## y3g-c | nature
+@ Sohvalla nukkuva kissa on meidän. = The cat sleeping on the sofa is ours. || The cat sleeping on the bed is ours. || The cat playing on the sofa is ours.
+- Sohvalla | sohva | on the sofa | Sohva|lla:ade
+- nukkuva | nukkua | sleeping | nukku|va:pva:-va
+- kissa | cat
+- meidän | me | ours
+! Ours :: meidän on its own means ours.
+@ Jäätynyt järvi kantaa jo hiihtäjiä. = The frozen lake can already take the weight of skiers. || The melted lake can no longer take the weight of skiers. || The frozen lake can't take the weight of skiers yet.
+- Jäätynyt | jäätyä | frozen | Jääty|nyt:part:-nyt
+- järvi | lake
+- kantaa | kantaa | carries | kanta|a:p3:-V:it
+- hiihtäjiä | hiihtäjä | skiers | hiihtäj|i:pl|ä:par::(object)
+! Bearing weight :: Ice that kantaa (carries) is thick enough to walk or ski on.
+@ Metsään eksynyt koira löydettiin vasta kolmen päivän kuluttua. = The dog that got lost in the forest was only found three days later. || The dog that got lost in the forest was found three hours later. || The dog that ran into the forest came back three days later.
+- Metsään | metsä | into the forest | Metsä|än:ill
+- eksynyt | eksyä | lost | eksy|nyt:part:-nyt
+- koira | dog
+- löydettiin | löytää | was found | lö|yd:gr:yt → yd|e:st:ä → e|ttiin:ppas
+- kolmen | kolme | three | kolme|n:gen
+- päivän | päivä | days' | päivä|n:gen
+- kuluttua | after
+! Lost in :: eksyä takes the into-ending: eksyä metsään, get lost in the forest.
+! After :: kolmen päivän kuluttua, after three days had passed.
+
+## y3g-d | home
+? Onko tämä vuokra-asunto? = Is this a rented flat?
+@ Ei ole, tämä on omistusasunto, mutta yläkerrassa asuva perhe asuu vuokralla. = No, we own this one, but the family living upstairs rents. || Yes, it's rented, like the flat upstairs. || No, we own it, and so does the family upstairs.
+- omistusasunto | owned home
+- yläkerrassa | yläkerta | upstairs | yläker|r:gr:t → r|a|ssa:ine
+- asuva | asua | living | asu|va:pva:-va
+- perhe | family
+- asuu | asua | lives | asu|u:p3:-V:he/she/it
+- vuokralla | vuokra | in rented housing | vuokra|lla:ade::on (rent)
+! A clause in front :: yläkerrassa asuva perhe, literally the upstairs-living family.
+! Renting :: asua vuokralla, live on rent, means to be a tenant. vuokrata asunto means to rent a flat, from either side.
+@ Remontoitu keittiö näyttää aivan uudelta. = The renovated kitchen looks brand new. || The renovated kitchen looks very old. || The kitchen we haven't renovated looks brand new.
+- Remontoitu | remontoida | renovated | Remontoi|tu:ptu:-tu
+- keittiö | kitchen
+- näyttää | looks
+- aivan | completely
+- uudelta | uusi | new | uu|de:st:si → de|lta:abl::(looks like)
+! Looks like :: näyttää takes -lta: näyttää uudelta, looks new.
+@ Isoisän rakentama sauna on yli sata vuotta vanha. = The sauna Grandad built is over a hundred years old. || The sauna Grandad built is over ten years old. || The sauna Grandma built is over a hundred years old.
+- Isoisän | isoisä | Grandad's | Isoisä|n:gen::(doer)
+- rakentama | rakentaa | built by | rakenta|ma:agt:-ma
+- sauna | sauna
+- yli | over
+- sata | a hundred
+- vuotta | vuosi | years | vuo|t:st:si → t|ta:par::(after number)
+- vanha | old
+ph 5-6 num a hundred years

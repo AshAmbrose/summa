@@ -1,0 +1,12 @@
+# Notes extracted from the Suomen mestari 1 textbook: copyrighted, kept out of the repo
+bank/data/
+
+# Personal planning notes and research
+reports/
+research_notes/
+
+# Generated files
+bank/export/
+__pycache__/
+*.pyc
+.DS_Store

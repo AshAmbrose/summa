@@ -1,0 +1,68 @@
+# y2m | At the mökki
+
+## y2m-a | home
+@ Mökki on järven rannalla. = The cottage is on the lakeshore. || The cottage is by the sea. || The cottage is in the forest.
+- Mökki | cottage
+@ Meidän mökkimme on pienen järven rannalla keskellä metsää. = Our cottage is on the shore of a small lake in the middle of the forest. || Our cottage is on the shore of a big lake in the middle of the forest. || Our cottage is on the shore of a small lake at the edge of the forest.
+- mökkimme | mökki | our cottage | mökki|mme:px4
+- pienen | pieni | small | pien|e:st:i → e|n:gen::(matching)
+- keskellä | in the middle of
+- metsää | metsä | the forest | metsä|ä:par::(after keskellä)
+ph 3-4 agr a small lake's
+@ Meidän mökkimme on pienen järven rannalla keskellä metsää, eikä siellä ole sähköä eikä juoksevaa vettä. = Our cottage is on the shore of a small lake in the middle of the forest, and there's no electricity or running water. || Our cottage is on the shore of a small lake in the middle of the forest, and there's electricity and running water. || Our cottage is on the shore of a small lake in the middle of the forest, and there's no electricity, but there is running water.
+- eikä | ei | and not | ei|kä:kaan:-kä:and not
+- siellä | there
+- sähköä | sähkö | electricity | sähkö|ä:par::(none)
+- juoksevaa | juosta | running | juokse|va:pva:-va|a:par::(matching)
+- vettä | vesi | water | ve|t:st:si → t|tä:par::(none)
+ph 3-4 agr a small lake's
+ph 8-10 neg there isn't
+ph 13-14 agr running water
+! Neither, nor :: eikä … eikä means and no … nor. Both things are partitive because the sentence is negative.
+
+## y2m-b | home
+@ Lämmitin saunan. = I heated the sauna. || I'm heating the sauna. || I cleaned the sauna.
+- Lämmitin | lämmittää | I heated | Lämmi|t:gr:tt → t|i:past|n:p1
+- saunan | sauna | the sauna (whole) | sauna|n:acc
+! Heating the sauna :: A wood-fired sauna takes an hour or more to heat.
+@ Lämmitin saunan, ja kun se oli valmis, menimme uimaan järveen. = I heated the sauna, and when it was ready, we went swimming in the lake. || I heated the sauna, and when it was ready, we went to the shop. || I heated the sauna, and when it was ready, we went to bed.
+- valmis | ready
+- menimme | mennä | we went | men|i:past|mme:p4
+- järveen | järvi | into the lake | järv|e:st:i → e|en:ill
+! Swimming into :: Finns go swimming into the lake: uimaan järveen.
+@ Lämmitin saunan, ja kun olimme saunoneet, uimme kylmässä järvessä ja istuimme laiturilla myöhään yöhön. = I heated the sauna, and when we had finished in the sauna, we swam in the cold lake and sat on the jetty late into the night. || I heated the sauna, and when we had finished in the sauna, we swam in the warm lake and sat on the jetty late into the night. || I heated the sauna, and before we went in, we swam in the cold lake and sat on the jetty late into the night.
+- olimme | olla | we had | ol|i:past|mme:p4
+- saunoneet | saunoa | had a sauna | sauno|neet:part:-neet:(plural)
+- uimme | uida | we swam | ui|mme:p4
+- kylmässä | kylmä | cold | kylmä|ssä:ine::in (matching)
+- järvessä | järvi | in the lake | järv|e:st:i → e|ssä:ine
+- istuimme | istua | we sat | istu|i:past|mme:p4
+- laiturilla | laituri | on the jetty | laituri|lla:ade
+- myöhään | late
+- yöhön | yö | into the night | yö|hön:ill
+ph 4-5 plup we had had a sauna
+ph 7-8 agr in the cold lake
+! Had done :: oli + -nut/-neet puts one past event before another: kun olimme saunoneet, when we had finished in the sauna.
+! uida :: uimme is both we swim and we swam.
+
+## y2m-c | home
+? Mitä te teitte mökillä? = What did you do at the cottage?
+@ Kalastimme, poimimme mustikoita ja luimme kirjoja. = We fished, picked blueberries and read books. || We fished, picked lingonberries and played cards. || We'll fish, pick blueberries and read books.
+- Kalastimme | kalastaa | we fished | Kalast|i:past|mme:p4
+- poimimme | poimia | we picked | poim|i:past|mme:p4
+- luimme | lukea | we read | lu:gr:luke → lu:softened|i:past|mme:p4
+- kirjoja | kirja | books | kirj|o:st:a → o|j:pl:-j-|a:par::some
+? Onko mökillä paljon hyttysiä? = Are there lots of mosquitoes at the cottage?
+@ Kesäkuussa on, mutta elokuussa niitä on jo vähemmän. = In June there are, but in August there are fewer. || In June there aren't, but in August there are more. || In July there are, but in September there are none.
+- Kesäkuussa | kesäkuu | in June | Kesäkuu|ssa:ine::in (month)
+- elokuussa | elokuu | in August | elokuu|ssa:ine::in (month)
+- niitä | ne | them | nii|tä:par::some
+- vähemmän | fewer
+! Fewer :: vähemmän means less or fewer. Its opposite is enemmän, more.
+@ Olemme käyneet samalla mökillä joka kesä jo kaksikymmentä vuotta. = We've been going to the same cottage every summer for twenty years. || We went to the same cottage every summer twenty years ago. || We've been going to a different cottage every summer for twenty years.
+- käyneet | käydä | been | käy|neet:part:-neet:(plural)
+- samalla | sama | the same | sama|lla:ade::(matching)
+- kesä | summer
+ph 0-1 perf we have been
+ph 2-3 agr at the same cottage
+ph 7-8 num twenty years

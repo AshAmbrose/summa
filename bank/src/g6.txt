@@ -1,0 +1,77 @@
+# g6 | k, p, t changes
+
+## g6a | travel
+@ Ostan kaupasta kengät. = I'm buying shoes at the shop. || I'm buying a shoe at the shop. || I'm selling shoes to the shop.
+- kengät | kenkä | shoes | ke|ng:gr:nk → ng|ä|t:pl
+! Two changes :: kenkä → kengät: the plural -t closes the syllable, so nk softens to ng.
+@ Ostan kaupasta uudet kengät. = I'm buying new shoes at the shop. || I'm buying old shoes at the shop. || I'm buying new shoes online.
+- uudet | uusi | new | uu|de:st:si → de|t:pl
+@ Ostan kaupasta uudet kengät, koska vanhat ovat liian pienet. = I'm buying new shoes at the shop because the old ones are too small. || I'm buying new shoes at the shop because the old ones are too big. || I'm buying new shoes at the shop because the old ones are broken.
+- vanhat | vanha | the old ones | vanha|t:pl
+- liian | too
+- pienet | pieni | small | pien|e:st:i → e|t:pl
+
+## g6b | home
+@ Luen kirjaa. = I'm reading a book. || I'm writing a book. || You're reading a book.
+- Luen | lukea | I read | Lue:gr:luke → lue:softened|n:p1
+- kirjaa | kirja | a book | kirja|a:par::(ongoing)
+! k disappears :: In lukea → luen, the k doesn't change into another letter. It simply drops.
+@ Luen illalla kirjaa sängyssä. = In the evening I read a book in bed. || In the morning I read a book in bed. || In the evening I read a book on the sofa.
+- sängyssä | sänky | in bed | sä|ng:gr:nk → ng|y|ssä:ine
+@ Luen joka ilta kirjaa sängyssä, kunnes nukahdan. = Every evening I read a book in bed until I fall asleep. || Every morning I read a book in bed until I wake up. || Every evening you read a book in bed until you fall asleep.
+- joka | every
+- ilta | evening
+- kunnes | until
+- nukahdan | nukahtaa | I fall asleep | nukah|d:gr:t → d|a|n:p1
+
+## g6c | food
+@ Otan kupin kahvia. = I'll have a cup of coffee. || I'll have two cups of coffee. || I'll have a cup of tea.
+- Otan | ottaa | I take | O|t:gr:tt → t|a|n:p1
+- kupin | kuppi | a cup | ku|p:gr:pp → p|i|n:acc
+! Having food or drink :: ottaa (take) is how you order or accept: otan kahvia, I'll have coffee.
+@ Otan kupin kahvia ja palan kakkua. = I'll have a cup of coffee and a piece of cake. || I'll have a cup of coffee and a whole cake. || I'll have a piece of cake and a cup of tea.
+- palan | pala | a piece | pala|n:acc
+- kakkua | kakku | cake | kakku|a:par::of
+@ Otan kupin kahvia ja palan kakkua, mutta en ota sokeria. = I'll have a cup of coffee and a piece of cake, but no sugar. || I'll have a cup of coffee and a piece of cake, with sugar. || I'll have a cup of coffee, but no cake and no sugar.
+- en | ei | I don't | e|n:p1
+- ota | ottaa | take
+- sokeria | sokeri | sugar | sokeri|a:par::(negative)
+! The negative verb :: en ota is "not-I take". The person ending moves to the negative verb (en, et, ei) and ota stays bare.
+
+## g6d | home
+@ Pidätkö saunasta? = Do you like the sauna? || I like the sauna. || Are you going to the sauna?
+- Pidätkö | pitää | do you like | Pi|d:gr:t → d|ä|t:p2|kö:ko
+- saunasta | sauna | the sauna | sauna|sta:ela::(after pitää)
+@ Pidätkö kuumasta saunasta? = Do you like a hot sauna? || Do you like a cold sauna? || Are you coming out of a hot sauna?
+- kuumasta | kuuma | hot | kuuma|sta:ela::(matching)
+@ Pidätkö kuumasta saunasta, vai menetkö mieluummin uimaan? = Do you like a hot sauna, or would you rather go swimming? || Do you like a hot sauna, and would you rather go swimming? || I like a hot sauna, but I'd rather go swimming.
+- menetkö | mennä | do you go | men|e:st:nä → e|t:p2|kö:ko
+- uimaan | uida | swimming | ui|ma:inf|an:ill::to (do)
+
+## g6e | home
+@ Lapsi nukkuu. = The child is sleeping. || The children are sleeping. || The child is waking up.
+- Lapsi | child
+- nukkuu | nukkua | sleeps | nukku|u:p3:-V:he/she
+! No change here :: nukkuu keeps kk because the he/she form doesn't close the syllable. Compare nukun, I sleep.
+@ Lapsi nukkuu, joten puhumme hiljaa. = The child is sleeping, so we're talking quietly. || The child is sleeping, so we're talking loudly. || The child is awake, so we can talk normally.
+- puhumme | puhua | we speak | puhu|mme:p4
+- hiljaa | quietly
+@ Nukun huonosti, koska naapuri soittaa pianoa yöllä. = I sleep badly because the neighbour plays the piano at night. || I sleep well even though the neighbour plays the piano at night. || I sleep badly because the neighbour plays the guitar at night.
+- Nukun | nukkua | I sleep | Nu|k:gr:kk → k|u|n:p1
+- huonosti | badly
+- naapuri | neighbour
+- soittaa | soittaa | plays | soitta|a:p3:-V:he/she
+- pianoa | piano | the piano | piano|a:par::(object)
+- yöllä | yö | at night | yö|llä:ade::at (night)
+
+## g6f | people
+@ Tapaan ystävää kahvilassa. = I'm meeting a friend at a café. || I'm meeting friends at a café. || You're meeting a friend at a café.
+- Tapaan | tavata | I meet | Ta|p:gr:v → p:strengthened|aa|n:p1
+- ystävää | ystävä | a friend | ystävä|ä:par::(object)
+! Strengthening :: tavata works the other way round: v becomes p in tapaan. Verbs like this are called type 4.
+@ Tapaan ystävää kahvilassa kello kaksi. = I'm meeting a friend at a café at two o'clock. || I'm meeting a friend at a café at ten o'clock. || I met a friend at a café at two o'clock.
+@ Tapaan vanhaa ystävääni kahvilassa kello kaksi, ja sitten menemme elokuviin. = I'm meeting an old friend at a café at two, and then we're going to the cinema. || I'm meeting an old friend at a café at two, and then we're going to a restaurant. || I'm meeting an old friend at the cinema at two, and then we're going to a café.
+- vanhaa | vanha | old | vanha|a:par::(matching)
+- sitten | then
+- elokuviin | elokuva | to the cinema | elokuv|i:pl|in:ill
+! Going to the movies :: "the cinema" is plural in Finnish: mennä elokuviin, literally "into the films".

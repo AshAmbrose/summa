@@ -1,0 +1,105 @@
+# y2c | Yesterday
+
+## y2c-a | time
+@ Eilen olin kotona. = Yesterday I was at home. || Today I'm at home. || Yesterday I wasn't at home.
+- Eilen | yesterday
+- olin | olla | I was | ol|i:past|n:p1
+- kotona | at home
+! The past -i- :: The past tense puts -i- before the person ending: olen → olin, I was.
+@ Eilen olin koko päivän kotona ja luin kirjaa. = Yesterday I was at home all day and read a book. || Yesterday I was at home all day and wrote a book. || Tomorrow I'll be at home all day and read a book.
+- päivän | päivä | day | päivä|n:dur::all
+- luin | lukea | I read | lu:gr:luke → lu:softened|i:past|n:p1
+- kirjaa | kirja | book | kirja|a:par::(ongoing)
+! lukea in the past :: lukea → luin. The k disappears (gradation) and -e- gives way to the past -i-.
+@ Lauantaina kävimme torilla ja söimme lounasta kahvilassa. = On Saturday we went to the market and had lunch in a café. || On Sunday we went to the market and had lunch in a café. || On Saturday we went to the market and had dinner at home.
+- Lauantaina | lauantai | on Saturday | lauantai|na:ess::on (day)
+- kävimme | käydä | we visited | kä|v:st:y → v|i:past|mme:p4
+- torilla | tori | at the market | tori|lla:ade
+- söimme | syödä | we ate | s|ö:st:yö → ö|i:past|mme:p4
+- lounasta | lounas | lunch | lounas|ta:par::(object)
+- kahvilassa | kahvila | in a café | kahvila|ssa:ine
+! Long vowels shorten :: Before the past -i-, yö becomes ö and uo becomes o: syön → söin, juon → join.
+@ Viime lauantaina kävimme Kauppatorilla, söimme lounasta pienessä kahvilassa ja ostimme tuoreita mansikoita. = Last Saturday we went to Market Square, had lunch in a small café and bought fresh strawberries. || Next Saturday we're going to Market Square to have lunch in a small café and buy fresh strawberries. || Last Saturday we went to Market Square, had lunch in a big café and sold fresh strawberries.
+- lauantaina | lauantai | on Saturday | lauantai|na:ess::on (day)
+- Kauppatorilla | Kauppatori | at Market Square | Kauppatori|lla:ade
+- ostimme | ostaa | we bought | ost|i:past|mme:p4
+- tuoreita | tuore | fresh | tuore|i:pl|ta:par::(matching)
+- mansikoita | mansikka | strawberries | mansi|k:gr:kk → k|o:st:a → o|i:pl|ta:par::some
+ph 6-7 agr in a small café
+ph 10-11 agr fresh strawberries
+! Some strawberries :: An unspecified amount of plural things takes the plural partitive: ostimme mansikoita.
+
+## y2c-b | verbs
+@ Pelasin jalkapalloa. = I played football. || I play football. || I watched football.
+- Pelasin | pelata | I played | pela|si:past:-si|n:p1
+- jalkapalloa | jalkapallo | football | jalkapallo|a:par::(object)
+! Games take the partitive :: pelata always takes the partitive: pelata jalkapalloa, pelata shakkia.
+@ Pelasin nuorena jalkapalloa joka viikko. = When I was young I played football every week. || I play football every week. || When I was young I played tennis every week.
+- nuorena | nuori | when young | nuor|e:st:i → e|na:ess::as
+- viikko | week
+! As a young person :: -na means as: nuorena, when I was young; lapsena, as a child.
+@ Pelasin nuorena jalkapalloa joka viikko, mutta nykyään käyn mieluummin lenkillä. = When I was young I played football every week, but these days I'd rather go running. || When I was young I went running every week, but these days I'd rather play football. || When I was young I played football every week, and these days I still do.
+- nykyään | these days
+- käyn | käydä | I go | käy|n:p1
+- mieluummin | rather
+- lenkillä | lenkki | on a run | len|k:gr:kk → k|i|llä:ade::on (a run)
+! Going for a run :: käydä lenkillä, visit on a run: go for a run and come back.
+
+## y2c-c | people
+@ Soitin äidille. = I called mum. || I'm calling mum. || Mum called me.
+- Soitin | soittaa | I called | Soi|t:gr:tt → t|i:past|n:p1
+- äidille | äiti | to mum | äi|d:gr:t → d|i|lle:all
+@ Soitin eilen illalla äidille, ja puhuimme tunnin. = I called mum yesterday evening and we talked for an hour. || Mum called me yesterday evening and we talked for an hour. || I called mum yesterday morning and we talked for a minute.
+- eilen | yesterday
+- illalla | ilta | in the evening | il|l:gr:t → l|a|lla:ade::in (the evening)
+- puhuimme | puhua | we talked | puhu|i:past|mme:p4
+- tunnin | tunti | an hour | tun|n:gr:nt → nn|i|n:dur::for
+! For an hour :: Time that something filled takes -n: puhuimme tunnin, we talked for an hour.
+@ Soitin eilen illalla äidille, ja hän kertoi, että isä osti uuden auton. = I called mum yesterday evening, and she told me that dad bought a new car. || I called mum yesterday evening, and she told me that dad was selling the old car. || I called dad yesterday evening, and he told me that mum bought a new car.
+- kertoi | kertoa | told | kerto|i:past
+- että | that
+- isä | dad
+- osti | ostaa | bought | ost|i:past
+- auton | auto | a car (whole) | auto|n:acc
+ph 10-11 agr a new car
+! He/she in the past :: The he/she past has no person ending: hän kertoi, isä osti.
+
+## y2c-d | people
+? Mitä teit viikonloppuna? = What did you do at the weekend?
+@ Kävin mökillä ja saunoin joka ilta. = I went to the cottage and had a sauna every evening. || I went to the cottage and swam every morning. || I'm going to the cottage and will have a sauna every evening.
+- Kävin | käydä | I visited | Kä|v:st:y → v|i:past|n:p1
+- mökillä | mökki | at the cottage | mö|k:gr:kk → k|i|llä:ade
+- saunoin | saunoa | I had a sauna | sauno|i:past|n:p1
+? Missä olit eilen? = Where were you yesterday?
+@ Olin töissä myöhään, ja tulin kotiin vasta yhdeksältä. = I was at work late and didn't get home until nine. || I was at home all day and went to work at nine. || I was at work early and got home at five.
+- Olin | olla | I was | Ol|i:past|n:p1
+- töissä | työ | at work | t|ö:st:yö → ö|i:pl|ssä:ine::at (work)
+- myöhään | late
+- tulin | tulla | I came | tul|i:past|n:p1
+- kotiin | home (to)
+- vasta | not until
+- yhdeksältä | yhdeksän | at nine | yhdeks|ä:st:än → ä|ltä:abl::at (time)
+! At work, plural :: Finnish says in the works: olen töissä, I'm at work.
+? Näitkö elokuvan? = Did you see the film?
+@ Näin sen eilen, ja se oli tosi hyvä. = I saw it yesterday and it was really good. || I'm seeing it tomorrow, I hear it's really good. || I saw it yesterday and it was really bad.
+- Näin | nähdä | I saw | Nä|i:past|n:p1
+- sen | se | it | se|n:acc
+- se | it
+- oli | olla | was | ol|i:past
+- tosi | really
+- hyvä | good
+! nähdä is irregular :: näen (I see), näin (I saw), hän näki (he/she saw).
+
+## y2c-e | verbs
+@ Viime kesänä opin uimaan. = Last summer I learned to swim. || Next summer I'll learn to swim. || Last summer I learned to skate.
+- kesänä | kesä | that summer | kesä|nä:ess::in (that)
+- opin | oppia | I learned | o|p:gr:pp → p|i:past|n:p1
+- uimaan | uida | to swim | ui|ma:inf|an:ill::to (do)
+! Same in both tenses :: Verbs whose stem ends in -i look the same in the present and past: opin is I learn or I learned.
+@ Viime kesänä opin vihdoin uimaan, kun kävin uimakoulua järvellä. = Last summer I finally learned to swim, when I went to swimming lessons at the lake. || Last summer I finally learned to swim, when I went to swimming lessons at the pool. || Next summer I'll finally learn to swim at swimming lessons at the lake.
+- vihdoin | finally
+- kun | when
+- kävin | käydä | I attended | kä|v:st:y → v|i:past|n:p1
+- uimakoulua | uimakoulu | swimming lessons | uimakoulu|a:par::(ongoing)
+- järvellä | järvi | at the lake | järv|e:st:i → e|llä:ade
+! Attending :: käydä koulua or käydä kurssia means to attend school or a course. The partitive shows it went on for a while.

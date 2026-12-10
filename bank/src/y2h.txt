@@ -1,0 +1,82 @@
+# y2h | I have done
+
+## y2h-a | travel
+@ Olen käynyt Lapissa. = I've been to Lapland. || I'm going to Lapland. || I've never been to Lapland.
+- Olen | olla | I have | Ole|n:p1
+- käynyt | käydä | been | käy|nyt:part:-nyt
+- Lapissa | Lappi | in Lapland | La|p:gr:pp → p|i|ssa:ine
+ph 0-1 perf I've been
+! Been to :: käydä + -ssa means been somewhere and come back: olen käynyt Lapissa.
+@ Oletko koskaan käynyt Lapissa talvella? = Have you ever been to Lapland in winter? || Have you ever been to Lapland in summer? || Are you going to Lapland in winter?
+- Oletko | olla | have you | Ole|t:p2|ko:ko
+ph 0-2 perf have you ever been
+? Oletko koskaan käynyt Lapissa? = Have you ever been to Lapland?
+@ En ole koskaan käynyt, mutta haluaisin nähdä revontulet. = I've never been, but I'd like to see the northern lights. || I've been many times, and I've seen the northern lights. || I've never been, and I don't want to see the northern lights.
+- nähdä | to see
+- revontulet | revontuli | the northern lights | revontul|e:st:i → e|t:pl
+ph 0-3 neg I've never been
+! Haven't :: The negative perfect is en ole + -nut: en ole käynyt, I haven't been.
+
+## y2h-b | work
+@ Olen työskennellyt sairaalassa. = I've worked in a hospital. || I work in a hospital. || I've worked in a school.
+- työskennellyt | työskennellä | worked | työskennel|lyt:part:-lyt
+- sairaalassa | sairaala | in a hospital | sairaala|ssa:ine
+ph 0-1 perf I've worked
+@ Olen työskennellyt sairaalassa kymmenen vuotta. = I've worked in a hospital for ten years. || I worked in a hospital ten years ago. || I've worked in a hospital for two years.
+ph 0-1 perf I've worked
+ph 3-4 num ten years
+! Still true :: The perfect with a length of time means it's still going on: I've worked there for ten years (and still do).
+@ Olen työskennellyt sairaanhoitajana kymmenen vuotta, mutta nyt opiskelen lääkäriksi. = I've worked as a nurse for ten years, but now I'm studying to be a doctor. || I've worked as a doctor for ten years, but now I'm studying to be a nurse. || I worked as a nurse ten years ago, and now I'm a doctor.
+- sairaanhoitajana | sairaanhoitaja | as a nurse | sairaanhoitaja|na:ess::as
+- nyt | now
+- opiskelen | opiskella | I study | opiske|le:st:lla → le|n:p1
+- lääkäriksi | lääkäri | to be a doctor | lääkäri|ksi:tra::to become
+ph 0-1 perf I've worked
+ph 3-4 num ten years
+! Studying to be :: -ksi shows what you are becoming: opiskelen lääkäriksi, I'm studying to be a doctor.
+? Mitä olet tehnyt tänään? = What have you done today?
+@ Olen ollut kokouksissa koko päivän, enkä ole vielä syönyt lounasta. = I've been in meetings all day, and I haven't had lunch yet. || I've been in meetings all morning, and I've already had lunch. || I've been at home all day, and I haven't had lunch yet.
+- ollut | olla | been | ol|lut:part:-lut
+- kokouksissa | kokous | in meetings | kokou|ks:st:s → ks|i:pl|ssa:ine
+- enkä | ei | and I don't | e|n:p1|kä:kaan:-kä:and not
+- ole | olla | be
+- vielä | yet
+- syönyt | syödä | eaten | syö|nyt:part:-nyt
+ph 0-1 perf I've been
+ph 5-8 neg I haven't eaten
+! And not :: enkä is ja + en, and I don't: enkä ole syönyt, and I haven't eaten.
+
+## y2h-c | people
+@ Olemme asuneet Vancouverissa viisi vuotta. = We've lived in Vancouver for five years. || We lived in Vancouver five years ago. || We've lived in Vancouver for fifteen years.
+- Olemme | olla | we have | Ole|mme:p4
+- asuneet | asua | lived | asu|neet:part:-neet:(plural)
+- Vancouverissa | Vancouver | in Vancouver | Vancouver|i:hv:+i|ssa:ine
+ph 0-1 perf we have lived
+ph 3-4 num five years
+! Plural -neet :: With me, te or he, -nut becomes -neet: olemme asuneet, we have lived.
+@ Olemme asuneet Vancouverissa viisi vuotta, mutta emme ole vieläkään oppineet hiihtämään. = We've lived in Vancouver for five years, but we still haven't learned to ski. || We've lived in Vancouver for five years, and we've already learned to ski. || We've lived in Vancouver for five years, but we still haven't learned to skate.
+- emme | ei | we don't | e|mme:p4
+- vieläkään | vielä | still (not) | vielä|kään:kaan
+- oppineet | oppia | learned | oppi|neet:part:-neet:(plural)
+- hiihtämään | hiihtää | to ski | hiihtä|mä:inf|än:ill::to (do)
+ph 0-1 perf we have lived
+ph 6-9 neg we haven't learned
+! Still not :: vieläkään in a negative sentence means still not: emme ole vieläkään oppineet.
+? Kauanko olet opiskellut suomea? = How long have you been studying Finnish?
+@ Olen opiskellut suomea vuoden, mutta ymmärrän jo aika paljon. = I've studied Finnish for a year, but I already understand quite a lot. || I've studied Finnish for two years, but I don't understand much yet. || I studied Finnish a year ago, but I've forgotten a lot.
+- opiskellut | opiskella | studied | opiskel|lut:part:-lut
+- suomea | suomi | Finnish | suom|e:st:i → e|a:par::(object)
+- vuoden | vuosi | a year | vuo|de:st:si → de|n:dur::for
+- ymmärrän | ymmärtää | I understand | ymmär|r:gr:t → r|ä|n:p1
+- jo | already
+- aika | quite
+ph 0-1 perf I've studied
+? Oletko jo syönyt? = Have you eaten yet?
+@ Olen, söin ison lounaan juuri ennen kokousta. = Yes, I had a big lunch just before the meeting. || No, I haven't eaten all day. || Yes, I had a small breakfast just after the meeting.
+- söin | syödä | I ate | s|ö:st:yö → ö|i:past|n:p1
+- ison | iso | big | iso|n:acc::(matching)
+- lounaan | lounas | lunch (whole) | louna|a:st:s → a|n:acc
+- juuri | just
+- kokousta | kokous | the meeting | kokous|ta:par::(after ennen)
+ph 2-3 agr a big lunch
+! Yes, the Finnish way :: Finns often say yes by repeating the verb: Oletko syönyt? Olen.

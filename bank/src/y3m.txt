@@ -1,0 +1,83 @@
+# y3m | Up to Lapland
+
+## y3m-a | travel
+@ Lähdemme jouluksi Lappiin. = We're going to Lapland for Christmas. || We're going to Lapland for New Year. || We're coming back from Lapland for Christmas.
+- jouluksi | joulu | for Christmas | joulu|ksi:tra::for (time)
+- Lappiin | Lappi | to Lapland | Lappi|in:ill
+! For a time :: -ksi on a holiday or time means for: jouluksi, for Christmas.
+@ Junalla matkustaminen Lappiin kestää jopa kaksitoista tuntia, mutta yöjunassa ehtii nukkua. = Travelling to Lapland by train can take up to twelve hours, but on the night train you can get some sleep. || Travelling to Lapland by train takes two hours, so you can't sleep on the night train. || Travelling to Lapland by plane takes up to twelve hours, but you can sleep on the way.
+- Junalla | juna | by train | Juna|lla:ade::by
+- matkustaminen | matkustaa | travelling | matkusta|minen:nom
+- kestää | kestää | takes (time) | kestä|ä:p3:-V:it
+- jopa | up to
+- kaksitoista | twelve
+- tuntia | tunti | hours | tunti|a:par::(after number)
+- yöjunassa | yöjuna | on the night train | yöjuna|ssa:ine
+- ehtii | ehtiä | one has time | ehti|i:p3:-V:one
+ph 5-6 num twelve hours
+! One can :: ehtii with no person means anyone has time: yöjunassa ehtii nukkua.
+@ Hotellista varatut huskysafarit peruttiin kovan pakkasen takia. = The husky safaris booked through the hotel were cancelled because of the hard frost. || The husky safaris booked through the hotel were cancelled because there wasn't enough snow. || The husky safaris booked through the hotel were moved because of the hard frost.
+- Hotellista | hotelli | from the hotel | Hotelli|sta:ela::from (via)
+- varatut | varata | booked | vara|tut:ptu:-tut:(plural)
+- huskysafarit | huskysafari | husky safaris | huskysafari|t:pl
+- peruttiin | perua | were cancelled | peru|ttiin:ppas
+- kovan | kova | hard | kova|n:gen::(matching)
+- pakkasen | pakkanen | the frost's | pakka|se:st:nen → se|n:gen
+ph 1-2 agr the booked safaris
+ph 4-5 agr the hard frost's
+! Booked, plural :: -tut is the plural of -ttu: varatut safarit, the booked safaris.
+
+## y3m-b | travel
+@ Jos olisimme tienneet, että tulee niin kylmä, olisimme ottaneet mukaan paksummat vaatteet. = If we'd known it would get so cold, we'd have brought thicker clothes. || If we'd known it would get so cold, we'd have brought thinner clothes. || If we know it'll get cold, we'll bring thicker clothes.
+- tienneet | tietää | known | tie|nneet:part:-nneet
+- niin | so
+- ottaneet | ottaa | taken | otta|neet:part:-neet
+- paksummat | paksu | thicker | paksu|mma:cmp:-mma-|t:pl
+- vaatteet | vaate | clothes | vaa|tt:gr:t → tt:strengthened|e|e:st:e → ee|t:pl
+ph 1-2 cpast if we had known
+ph 7-8 cpast we would have brought
+ph 10-11 agr thicker clothes
+@ Viimeisenä iltana näimme vihdoin revontulet, ja se oli koko matkan paras hetki. = On the last evening we finally saw the northern lights, and it was the best moment of the whole trip. || On the first evening we finally saw the northern lights, and it was the best moment of the whole trip. || On the last evening we finally saw the northern lights, but it wasn't the best moment of the trip.
+- Viimeisenä | viimeinen | on the last | Viimei|se:st:nen → se|nä:ess::on (matching)
+- iltana | ilta | evening | ilta|na:ess::on
+- matkan | matka | the trip's | matka|n:gen
+- hetki | moment
+ph 0-1 agr on the last evening
+? Miltä Lappi tuntui? = What was Lapland like?
+@ Hiljaisuus tuntui aluksi oudolta, mutta lopulta en olisi halunnut lähteä kotiin. = The silence felt strange at first, but in the end I didn't want to go home. || The silence felt nice at first, but in the end I really wanted to go home. || The cold felt strange at first, but in the end I didn't want to go home.
+- Hiljaisuus | silence
+- tuntui | tuntua | felt | tuntu|i:past
+- aluksi | at first
+- oudolta | outo | strange | ou|d:gr:t → d|o|lta:abl::(felt like)
+- lopulta | in the end
+- halunnut | haluta | wanted | halu|nnut:part:-nnut
+ph 6-8 cpast I wouldn't have wanted
+! Felt like :: tuntua takes -lta: tuntui oudolta, it felt strange.
+
+## y3m-c | nature
+@ Pohjois-Lapissa on talvella kaamos, jolloin aurinko ei nouse lainkaan. = In northern Lapland there's the polar night in winter, when the sun doesn't rise at all. || In northern Lapland there's the midnight sun in winter, when the sun doesn't set at all. || In southern Finland there's the polar night in winter, when the sun doesn't rise at all.
+- Pohjois-Lapissa | Pohjois-Lappi | in northern Lapland | Pohjois-La|p:gr:pp → p|i|ssa:ine
+- kaamos | polar night
+- jolloin | when
+- nouse | nousta | rise | nous|e:st:ta → e
+- lainkaan | at all
+ph 6-7 neg doesn't rise
+! Kaamos :: In the far north of Finland the sun stays below the horizon for weeks in midwinter.
+@ Kesällä taas on yötön yö, eikä aurinko laske moneen viikkoon. = In summer, on the other hand, there's the midnight sun, and the sun doesn't set for weeks. || In summer, on the other hand, the sun sets early every night. || In winter, on the other hand, there's the midnight sun, and the sun doesn't set for weeks.
+- taas | on the other hand
+- yötön | yö | nightless | yö|tön:car
+- yö | night
+- laske | laskea | set
+- moneen | moni | many | mon|e:st:i → e|en:ill::(matching)
+- viikkoon | viikko | weeks | viikko|on:ill::(for)
+ph 5-7 neg the sun doesn't set
+ph 8-9 agr for many weeks
+! The nightless night :: yötön yö is the Finnish name for the midnight sun.
+! For weeks, negatively :: In a negative sentence a length of time takes the into-ending: moneen viikkoon, (not) for many weeks.
+@ Saamelaiset ovat Euroopan unionin ainoa alkuperäiskansa. = The Sámi are the only indigenous people in the European Union. || The Sámi are one of many indigenous peoples in the European Union. || The Sámi are the only indigenous people in Finland's cities.
+- Saamelaiset | saamelainen | the Sámi | Saamelai|se:st:nen → se|t:pl
+- Euroopan | Eurooppa | Europe's | Euroo|p:gr:pp → p|a|n:gen
+- unionin | unioni | the union's | unioni|n:gen
+- ainoa | only
+- alkuperäiskansa | indigenous people
+! The Sámi :: The Sámi live in the north of Finland, Sweden and Norway, and on Russia's Kola peninsula.

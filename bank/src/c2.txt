@@ -1,0 +1,325 @@
+// Chapter 2 · Minkämaalainen sinä olet? Our own sentences following the book's chapter 2 topics and grammar.
+
+# c2a | Countries and languages
+
+## c2a1 | people | flat
+@ Olen kotoisin Kanadasta. = I'm from Canada. || I live in Canada. || You're from Canada.
+- kotoisin | kotoisin | from (originally)
+- Kanadasta | Kanada | from Canada | Kanada|sta:ela::from
+! Where you're from :: olla kotoisin + -sta/-stä: olen kotoisin Kanadasta, I'm from Canada.
+@ Hän on suomalainen. = She's Finnish. || I'm Finnish. || She's Swedish.
+- suomalainen | suomalainen | Finnish, a Finn
+! Nationalities :: Most nationalities end in -lainen or -läinen and start with a small letter: suomalainen, kanadalainen.
+@ Minä olen englantilainen. = I'm English. || I'm Finnish. || You're English.
+- englantilainen | englantilainen | English (person)
+@ Hän on ruotsalainen, mutta hän asuu Suomessa. = He's Swedish, but he lives in Finland. || He's Finnish, but he lives in Sweden. || I'm Swedish, but I live in Finland.
+- ruotsalainen | ruotsalainen | Swedish (person)
+- asuu | asua | lives | asu|u:p3
+- Suomessa | Suomi | in Finland | Suom|e:st:i → e|ssa:ine::in
+
+## c2a2 | travel | flat
+@ Puhun englantia ja vähän suomea. = I speak English and a little Finnish. || I speak Finnish and a little English. || You speak English and a little Finnish.
+- Puhun | puhua | I speak | Puhu|n:p1
+- englantia | englanti | English | englanti|a:par::(language)
+- vähän | vähän | a little
+- suomea | suomi | Finnish | suom|e:st:i → e|a:par::(language)
+! Languages :: Countries take a capital (Suomi), languages don't (suomi). After puhua the language takes the partitive: puhun suomea.
+@ Hän on kotoisin Japanista ja puhuu japania. = She's from Japan and speaks Japanese. || She lives in Japan and speaks Japanese. || She's from China and speaks Chinese.
+- Japanista | Japani | from Japan | Japani|sta:ela::from
+- puhuu | puhua | speaks | puhu|u:p3
+- japania | japani | Japanese | japani|a:par::(language)
+@ Tukholma on Ruotsissa. = Stockholm is in Sweden. || Stockholm is in Finland. || Oslo is in Sweden.
+- Tukholma | Tukholma | Stockholm
+- Ruotsissa | Ruotsi | in Sweden | Ruotsi|ssa:ine::in
+
+## c2a3 | travel | flat
+@ Kiina on iso maa. = China is a big country. || China is a small country. || Japan is a big country.
+- Kiina | Kiina | China
+- iso | big
+- maa | country
+@ Ranska on kaunis maa. = France is a beautiful country. || France is a big country. || Spain is a beautiful country.
+- Ranska | Ranska | France
+- kaunis | beautiful
+@ Oulu on pohjoisessa ja Helsinki on etelässä. = Oulu is in the north and Helsinki is in the south. || Oulu is in the south and Helsinki is in the north. || Oulu is in the east and Helsinki is in the west.
+- Oulu | Oulu | Oulu
+- pohjoisessa | pohjoinen | in the north | pohjoi|se:st:nen → se|ssa:ine::in
+- Helsinki | Helsinki | Helsinki
+- etelässä | etelä | in the south | etelä|ssä:ine::in
+
+# c2b | Verbs: I speak, you speak
+
+## c2b1 | home
+@ Asun Kanadassa. = I live in Canada. || You live in Canada. || I'm from Canada.
+- Asun | asua | I live | Asu|n:p1
+- Kanadassa | Kanada | in Canada | Kanada|ssa:ine::in
+@ Asun Kanadassa, mutta olen kotoisin Englannista. = I live in Canada, but I'm from England. || I live in England, but I'm from Canada. || You live in Canada, but you're from England.
+- Englannista | Englanti | from England | Englan|n:gr:nt → nn|i|sta:ela::from
+@ Me asumme Kanadassa, mutta vaimoni on kotoisin Suomesta. = We live in Canada, but my wife is from Finland. || We live in Finland, but my wife is from Canada. || They live in Canada, but my wife is from Finland.
+- asumme | asua | we live | asu|mme:p4
+- vaimoni | vaimo | my wife | vaimo|ni:px1
+- Suomesta | Suomi | from Finland | Suom|e:st:i → e|sta:ela::from
+
+## c2b2 | people
+@ Maija puhuu ruotsia. = Maija speaks Swedish. || I speak Swedish. || Maija speaks Finnish.
+- ruotsia | ruotsi | Swedish | ruotsi|a:par::(language)
+@ Maija puhuu ruotsia ja vähän suomea. = Maija speaks Swedish and a little Finnish. || Maija speaks Finnish and a little Swedish. || They speak Swedish and a little Finnish.
+@ He puhuvat kotona ruotsia, mutta töissä he puhuvat suomea. = They speak Swedish at home, but at work they speak Finnish. || They speak Finnish at home, but at work they speak Swedish. || We speak Swedish at home, but at work we speak Finnish.
+- puhuvat | puhua | they speak | puhu|vat:p6
+! Type 1 verbs :: Verbs ending in two vowels (puhua, asua, ostaa) are type 1. Drop the last -a/-ä and add the person ending: puhu-n, puhu-t, puhu-u, puhu-mme, puhu-tte, puhu-vat.
+
+## c2b3 | food
+@ Ostan jäätelöä. = I'm buying ice cream. || You're buying ice cream. || I'm eating ice cream.
+- Ostan | ostaa | I buy | Osta|n:p1
+- jäätelöä | jäätelö | (some) ice cream | jäätelö|ä:par::some
+@ Ostan jäätelöä ja kahvia. = I'm buying ice cream and coffee. || I'm buying coffee and tea. || You're buying ice cream and coffee.
+- kahvia | kahvi | (some) coffee | kahvi|a:par::some
+@ Ostamme kaksi jäätelöä ja maksamme kortilla. = We buy two ice creams and pay by card. || We buy two coffees and pay in cash. || They buy two ice creams and pay by card.
+- Ostamme | ostaa | we buy | Osta|mme:p4
+- kaksi | two
+- maksamme | maksaa | we pay | maksa|mme:p4
+- kortilla | kortti | by card | kor|t:gr:tt → t|i|lla:ade::by
+- jäätelöä | jäätelö | ice creams | jäätelö|ä:par::(after a number)
+ph 1-2 num two ice creams
+
+## c2b4 | people
+@ Te laulatte hyvin. = You sing well. || We sing well. || You dance well.
+- laulatte | laulaa | you (all) sing | laula|tte:p5
+- hyvin | well
+@ Te laulatte ja tanssitte hyvin. = You sing and dance well. || We sing and dance well. || You sing well but dance badly.
+- tanssitte | tanssia | you (all) dance | tanssi|tte:p5
+@ Lauantaina laulamme ja tanssimme. = On Saturday we sing and dance. || On Saturday they sing and dance. || On Sunday we sing and dance.
+- laulamme | laulaa | we sing | laula|mme:p4
+- tanssimme | tanssia | we dance | tanssi|mme:p4
+
+## c2b5 | home
+@ Istumme kahvilassa. = We're sitting in a café. || We're standing in a café. || They're sitting in a café.
+- Istumme | istua | we sit | Istu|mme:p4
+- kahvilassa | kahvila | in a café | kahvila|ssa:ine::in
+@ Istumme kahvilassa ja puhumme suomea. = We sit in a café and speak Finnish. || We sit in a café and speak English. || They sit in a café and speak Finnish.
+- puhumme | puhua | we speak | puhu|mme:p4
+@ Istut kahvilassa ja katsot ulos ikkunasta. = You sit in a café and look out of the window. || I sit in a café and look out of the window. || You sit at home and look out of the window.
+- Istut | istua | you sit | Istu|t:p2
+- katsot | katsoa | you look | katso|t:p2
+- ulos | out
+- ikkunasta | ikkuna | out of the window | ikkuna|sta:ela::out of
+
+# c2c | Saying no
+
+## c2c1 | people
+@ En puhu ruotsia. = I don't speak Swedish. || I speak Swedish. || You don't speak Swedish.
+- En | ei | I don't | E|n:p1
+- puhu | puhua | speak (stem)
+ph 0-1 neg I don't speak
+! The no-verb :: Finnish says no with a verb that takes the person ending (en, et, ei, emme, ette, eivät). The main verb loses its own ending: puhun → en puhu.
+@ En puhu ruotsia, mutta puhun vähän suomea. = I don't speak Swedish, but I speak a little Finnish. || I speak Swedish, but I don't speak Finnish. || You don't speak Swedish, but you speak a little Finnish.
+- puhun | puhua | I speak | puhu|n:p1
+ph 0-1 neg I don't speak
+@ En puhu ruotsia, mutta vaimoni puhuu sitä hyvin. = I don't speak Swedish, but my wife speaks it well. || I speak Swedish well, but my wife doesn't. || I don't speak Swedish, and my wife doesn't either.
+- sitä | se | it | si:st:se → si|tä:par::(object)
+ph 0-1 neg I don't speak
+
+## c2c2 | home
+@ Hän ei asu Helsingissä. = She doesn't live in Helsinki. || She lives in Helsinki. || I don't live in Helsinki.
+- ei | ei | doesn't
+- asu | asua | live (stem)
+- Helsingissä | Helsinki | in Helsinki | Helsin|g:gr:nk → ng|i|ssä:ine::in
+ph 1-2 neg doesn't live
+@ Hän ei asu Helsingissä, mutta hän on siellä töissä. = She doesn't live in Helsinki, but she works there. || She lives in Helsinki, but she doesn't work there. || She doesn't live in Helsinki, and she doesn't work there.
+- siellä | there
+ph 1-2 neg doesn't live
+@ Emme ole lauantaina kotona, koska olemme mökillä. = We're not at home on Saturday, because we're at the cottage. || We're at home on Saturday, because we're not at the cottage. || They're not at home on Saturday, because they're at the cottage.
+- Emme | ei | we don't | E|mme:p4
+- ole | olla | be (stem)
+- koska | because
+- mökillä | mökki | at the cottage | mö|k:gr:kk → k|i|llä:ade::at
+ph 0-1 neg we're not
+
+## c2c3 | people
+@ Et ole yksin. = You're not alone. || I'm not alone. || You're alone.
+- Et | ei | you don't | E|t:p2
+- yksin | alone
+ph 0-1 neg you're not
+@ Et ole yksin. Me olemme täällä. = You're not alone. We're here. || You're alone. We're not here. || I'm not alone. You're here.
+ph 0-1 neg you're not
+@ Et ole yksin, koska me olemme täällä joka päivä. = You're not alone, because we're here every day. || You're alone, because we're here every day. || You're not alone, because we're here on Mondays.
+- joka | every
+ph 0-1 neg you're not
+ph 7-8 agr every day
+
+## c2c4 | people
+@ He eivät puhu englantia. = They don't speak English. || They speak English. || We don't speak English.
+- eivät | ei | they don't | ei|vät:p6
+ph 1-2 neg don't speak
+@ He eivät puhu englantia, mutta he puhuvat ranskaa. = They don't speak English, but they speak French. || They speak English, but they don't speak French. || We don't speak English, but we speak French.
+- ranskaa | ranska | French | ranska|a:par::(language)
+ph 1-2 neg don't speak
+@ Te ette puhu ranskaa, mutta lapset puhuvat sitä koulussa. = You don't speak French, but the children speak it at school. || You speak French, but the children don't speak it at school. || We don't speak French, but the children speak it at school.
+- ette | ei | you (all) don't | e|tte:p5
+- lapset | lapsi | the children | lap|se:st:si → se|t:pl
+ph 1-2 neg don't speak
+
+# c2d | Asking questions
+
+## c2d1 | home
+@ Asutko Kanadassa? = Do you live in Canada? || Do I live in Canada? || Does she live in Canada?
+- Asutko | asua | do you live | Asu|t:p2|ko:ko
+! Yes/no questions :: Add -ko/-kö to the verb and put it first: asut → asutko? You answer by repeating the verb: asun (yes) or en asu (no).
+@ Asutko Kanadassa vai Suomessa? = Do you live in Canada or in Finland? || Do you live in Canada and in Finland? || Does she live in Canada or in Finland?
+- vai | or (in questions)
+@ Asutko vielä Kanadassa vai oletko jo Suomessa? = Do you still live in Canada, or are you already in Finland? || Do you already live in Canada, or are you still in Finland? || Does she still live in Canada, or is she already in Finland?
+- vielä | still
+- oletko | olla | are you | ol|e:st:la → e|t:p2|ko:ko
+- jo | already
+
+## c2d2 | people
+@ Puhutko ruotsia? = Do you speak Swedish? || Do you speak Finnish? || Does she speak Swedish?
+- Puhutko | puhua | do you speak | Puhu|t:p2|ko:ko
+@ Puhutko ruotsia vai englantia? = Do you speak Swedish or English? || Do you speak Swedish and English? || Does she speak Swedish or English?
+@ Puhuuko sinun vaimosi englantia? = Does your wife speak English? || Does my wife speak English? || Does your wife speak Finnish?
+- Puhuuko | puhua | does (he/she) speak | Puhu|u:p3|ko:ko
+- sinun | sinä | your | sin|u:st:ä → u|n:gen::your
+- vaimosi | vaimo | your wife | vaimo|si:px2
+
+## c2d3 | travel
+@ Mistä sinä olet kotoisin? = Where are you from? || Where do you live? || Where is she from?
+- Mistä | mikä | where from | Mi:st:mikä → mi|stä:ela::from
+! Question words :: mikä (what), kuka (who), missä (where), mistä (where from), mihin (where to), milloin (when). They go first in the sentence.
+@ Mistä sinä olet kotoisin ja missä asut nyt? = Where are you from, and where do you live now? || Where do you live, and where are you from now? || Where is she from, and where does she live now?
+- missä | mikä | where | mi:st:mikä → mi|ssä:ine::where
+- asut | asua | you live | asu|t:p2
+- nyt | now
+@ Missä Pedro asuu, ja mitä kieltä hän puhuu? = Where does Pedro live, and what language does he speak? || Where is Pedro from, and what language does he speak? || Where does Pedro live, and what does he eat?
+- Missä | mikä | where | Mi:st:mikä → mi|ssä:ine::where
+- mitä | mikä | what | mi:st:mikä → mi|tä:par::(what)
+- Pedro | Pedro | Pedro
+- kieltä | kieli | language | kiel:st:kieli → kiel|tä:par::(partitive)
+
+## c2d4 | people
+@ Kuka hän on? = Who is she? || Who are you? || What is it?
+- Kuka | who
+@ Minkämaalainen hän on? = What nationality is he? || Where does he live? || Who is he?
+- Minkämaalainen | minkämaalainen | of what nationality
+@ Mikä tämä on? = What's this? || Who is this? || Where is this?
+- Mikä | what
+- tämä | this
+
+## c2d5 | food
+@ Paljonko lippu maksaa? = How much does the ticket cost? || How much does the coffee cost? || Where is the ticket?
+- Paljonko | how much
+- lippu | ticket
+- maksaa | maksaa | costs | maksa|a:p3
+@ Onko teillä kahvia? = Do you have coffee? || Do we have coffee? || Is there coffee?
+- Onko | olla | is there | On|ko:ko
+- teillä | te | you (all) have | tei:st:te → tei|llä:ade::(owner)
+ph 0-1 poss do you have
+! Onko teillä…? :: Finnish has no verb for "have". It says "is there at you": teillä on (you have), onko teillä? (do you have?).
+@ Onko teillä kahvia vai vain teetä? = Do you have coffee or only tea? || Do you have tea or only coffee? || Do you have coffee and tea?
+- vain | only
+- teetä | tee | tea | tee|tä:par::some
+ph 0-1 poss do you have
+
+# c2e | k, p, t: first look
+
+## c2e1 | home
+@ Asun Englannissa. = I live in England. || I'm from England. || You live in England.
+- Englannissa | Englanti | in England | Englan|n:gr:nt → nn|i|ssa:ine::in
+! k, p, t can change :: Before many endings, k, p and t weaken: Englanti → Englannissa, kauppa → kaupassa, Turkki → Turkissa. You'll see these changes everywhere.
+@ Olen kotoisin Englannista, mutta nyt asun Suomessa. = I'm from England, but now I live in Finland. || I'm from Finland, but now I live in England. || You're from England, but now you live in Finland.
+@ Olen kotoisin Englannista, mutta asun nyt Suomessa ja puhun vähän suomea. = I'm from England, but I now live in Finland and speak a little Finnish. || I'm from Finland, but I now live in England and speak a little English. || I'm from England, but I now live in Finland and don't speak Finnish.
+
+## c2e2 | food
+@ Pekka on kaupassa. = Pekka is at the shop. || Pekka is at home. || I'm at the shop.
+- Äiti | äiti | mum
+- kaupassa | kauppa | in the shop | kau|p:gr:pp → p|a|ssa:ine::in
+@ Pekka on kaupassa ja ostaa leipää. = Pekka is at the shop buying bread. || Pekka is at home eating bread. || I'm at the shop buying bread.
+- ostaa | ostaa | buys | osta|a:p3
+- leipää | leipä | (some) bread | leipä|ä:par::some
+@ Äiti on kaupassa ja ostaa leipää, maitoa ja juustoa. = Mum is at the shop buying bread, milk and cheese. || Dad is at the shop buying bread, milk and cheese. || Mum is at home eating bread, milk and cheese.
+- juustoa | juusto | (some) cheese | juusto|a:par::some
+- maitoa | maito | (some) milk | maito|a:par::some
+
+## c2e3 | travel
+@ Olemme Turkissa. = We're in Turkey. || We're from Turkey. || They're in Turkey.
+- Olemme | olla | we are | Ol|e:st:la → e|mme:p4
+- Turkissa | Turkki | in Turkey | Tur|k:gr:kk → k|i|ssa:ine::in
+@ Olemme lomalla Turkissa. = We're on holiday in Turkey. || We're at work in Turkey. || They're on holiday in Turkey.
+- lomalla | loma | on holiday | loma|lla:ade::on
+@ Olemme lomalla Turkissa, mutta huomenna olemme taas kotona. = We're on holiday in Turkey, but tomorrow we're home again. || We're at home, but tomorrow we're on holiday in Turkey. || They're on holiday in Turkey, but tomorrow they're home again.
+- taas | again
+
+## c2e4 | weather
+@ Lapissa on kylmä. = It's cold in Lapland. || It's warm in Lapland. || It's cold in Helsinki.
+- Lapissa | Lappi | in Lapland | La|p:gr:pp → p|i|ssa:ine::in
+@ Lapissa on talvella kylmä. = It's cold in Lapland in winter. || It's cold in Lapland in summer. || It's warm in Lapland in winter.
+- talvella | talvi | in winter | talv|e:st:i → e|lla:ade::in (season)
+@ Lapissa on talvella kylmä, mutta kesällä on lämmin. = It's cold in Lapland in winter, but warm in summer. || It's warm in Lapland in winter, but cold in summer. || It's cold in Helsinki in winter, but warm in summer.
+- kesällä | kesä | in summer | kesä|llä:ade::in (season)
+- lämmin | warm
+
+# c2f | Numbers and prices
+
+## c2f1 | numbers | flat
+@ Kahvi maksaa kaksi euroa. = The coffee costs two euros. || The tea costs two euros. || The coffee costs three euros.
+- Kahvi | kahvi | coffee
+- euroa | euro | euros | euro|a:par::(after a number)
+ph 2-3 num two euros
+! Numbers and the partitive :: After any number except yksi, the noun takes the partitive singular: kaksi euroa, kymmenen euroa.
+@ Lippu maksaa kaksikymmentä euroa. = The ticket costs twenty euros. || The ticket costs twelve euros. || The book costs twenty euros.
+- Lippu | lippu | ticket
+ph 2-3 num twenty euros
+@ Se maksaa viisikymmentä senttiä. = It costs fifty cents. || It costs fifteen cents. || It costs fifty euros.
+- Se | se | it
+- viisikymmentä | fifty
+- senttiä | sentti | cents | sentti|ä:par::(after a number)
+ph 2-3 num fifty cents
+@ Kirja maksaa kaksitoista euroa. = The book costs twelve euros. || The book costs twenty euros. || The ticket costs twelve euros.
+- Kirja | kirja | book
+- kaksitoista | twelve
+ph 2-3 num twelve euros
+
+## c2f2 | numbers | flat
+@ Olen kolmekymmentäviisi vuotta vanha. = I'm thirty-five years old. || I'm fifty-three years old. || You're thirty-five years old.
+- kolmekymmentäviisi | thirty-five
+ph 1-2 num thirty-five years
+@ Hän on yhdeksänkymmentä vuotta vanha. = She's ninety years old. || She's nineteen years old. || I'm ninety years old.
+- yhdeksänkymmentä | ninety
+ph 2-3 num ninety years
+@ Bussi numero kaksikymmentäkolme on tuolla. = Bus number twenty-three is over there. || Bus number thirty-two is over there. || Bus number twenty-three is here.
+- Bussi | bussi | bus
+- kaksikymmentäkolme | twenty-three
+- tuolla | over there
+@ Kurssilla on neljäkymmentäkaksi opiskelijaa. = There are forty-two students on the course. || There are twenty-four students on the course. || There are forty-two teachers on the course.
+- Kurssilla | kurssi | on the course | Kurssi|lla:ade::on
+- neljäkymmentäkaksi | forty-two
+- opiskelijaa | opiskelija | students | opiskelija|a:par::(after a number)
+ph 2-3 num forty-two students
+
+# c2g | At the ice-cream kiosk
+
+## c2g1 | food | flat
+? Hei! Mitä saisi olla? = Hi! What can I get you?
+@ Yksi mansikkajäätelö, kiitos. = One strawberry ice cream, please. || One coffee, please. || Two strawberry ice creams, please.
+- Yksi | yksi | one
+- mansikkajäätelö | mansikkajäätelö | strawberry ice cream
+! Kiitos for please :: When ordering, kiitos at the end does the job of please.
+? Tötteröön vai kuppiin? = In a cone or a cup?
+@ Tötteröön, kiitos. = In a cone, please. || In a cup, please. || No, thanks.
+- Tötteröön | tötterö | in a cone | Tötterö|ön:ill::into
+? Se tekee kolme euroa. = That comes to three euros.
+@ Tässä, ole hyvä. = Here you are. || Thank you, goodbye. || Sorry, I don't have it.
+- ole | olla | be | ol|e:st:la → e
+- Tässä | tämä | here | Tä:st:tämä → tä|ssä:ine::in (this)
+! Tässä :: Literally "in this". Tässä, ole hyvä is what you say as you hand over money or a thing.
+
+## c2g2 | food | flat
+? Kortilla vai käteisellä? = Card or cash?
+@ Kortilla, kiitos. = By card, please. || In cash, please. || No, thanks.
+- Kortilla | kortti | by card | Kor|t:gr:tt → t|i|lla:ade::by
+? Tuleeko muuta? = Anything else?
+@ Ei kiitos, siinä kaikki. = No thanks, that's all. || Yes, one coffee, please. || Thanks, goodbye.
+- Ei | ei | no
+- siinä | se | there
+- kaikki | all
+! Siinä kaikki :: Literally "there, all". It's how you say that's everything at a counter.
+? Kiitos ja hyvää päivänjatkoa! = Thanks, and have a nice rest of the day!
+@ Kiitos, samoin, hei hei! = Thanks, you too, bye bye! || Sorry, you too, bye bye! || Thanks, good morning!

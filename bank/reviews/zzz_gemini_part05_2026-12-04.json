@@ -1,0 +1,378 @@
+[
+ {
+  "id": "y3h-a-1",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "The word breakdown for 'ty\u00f6skentelee' incorrectly labels the consonant gradation from 'nn' to 'nt' as 'softened'. It is actually a strengthening change (reverse consonant gradation)."
+  ],
+  "corrected_pieces": "For 'ty\u00f6skentelee': [{\"text\": \"ty\u00f6ske\", \"type\": \"stem\"}, {\"text\": \"nt\", \"type\": \"change\", \"label\": \"nn \u2192 nt\", \"means\": \"strengthened\"}, {\"text\": \"el\", \"type\": \"stem\"}, {\"text\": \"e\", \"type\": \"change\", \"label\": \"l\u00e4 \u2192 e\", \"means\": \"stem\"}, {\"text\": \"e\", \"type\": \"gram\", \"label\": \"-V\", \"means\": \"he/she\"}]"
+ },
+ {
+  "id": "y3h-a-2",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "The word breakdown for 'ty\u00f6skenteli' incorrectly labels the consonant gradation from 'nn' to 'nt' as 'softened'. It is actually a strengthening change (reverse consonant gradation)."
+  ],
+  "corrected_pieces": "For 'ty\u00f6skenteli': [{\"text\": \"ty\u00f6ske\", \"type\": \"stem\"}, {\"text\": \"nt\", \"type\": \"change\", \"label\": \"nn \u2192 nt\", \"means\": \"strengthened\"}, {\"text\": \"el\", \"type\": \"stem\"}, {\"text\": \"i\", \"type\": \"gram\", \"label\": \"-i\", \"means\": \"past\"}]"
+ },
+ {
+  "id": "y3h-a-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3h-b-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3h-b-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3h-b-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3h-c-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3h-c-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3h-c-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3h-d-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3h-d-2",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "In 'Kodittomille', the stem 'Kodi' misses the 't \u2192 d' softening label from 'koti', and the suffix 'ttom' misses the 't \u2192 tt' strengthening label from '-ton'.",
+   "In 'jaetaan' (from 'jakaa'), the change 'ka \u2192 e' obscures the consonant gradation (k drops) and the vowel change (a \u2192 e). It should show both."
+  ],
+  "corrected_pieces": "For 'Kodittomille': [{\"text\": \"Ko\", \"type\": \"stem\"}, {\"text\": \"d\", \"type\": \"change\", \"label\": \"t \u2192 d\", \"means\": \"softened\"}, {\"text\": \"i\", \"type\": \"stem\"}, {\"text\": \"ttom\", \"type\": \"change\", \"label\": \"ton \u2192 ttom\", \"means\": \"strengthened\"}, {\"text\": \"i\", \"type\": \"gram\", \"label\": \"-i\", \"means\": \"plural\"}, {\"text\": \"lle\", \"type\": \"role\", \"label\": \"-lle\", \"means\": \"to / onto\"}]. For 'jaetaan': [{\"text\": \"ja\", \"type\": \"stem\"}, {\"text\": \"e\", \"type\": \"change\", \"label\": \"k drops, a \u2192 e\", \"means\": \"stem\"}, {\"text\": \"taan\", \"type\": \"gram\", \"label\": \"-taan\", \"means\": \"one / people\"}]"
+ },
+ {
+  "id": "y3h-d-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3i-a-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3i-a-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3i-a-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3i-b-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3i-b-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3i-b-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3i-c-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3i-c-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3i-c-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3i-d-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3i-d-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3i-d-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3j-a-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3j-a-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3j-a-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3j-a-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3j-a-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3j-b-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3j-b-2",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "The breakdown for 'Puhelimen' arbitrarily splits the stem into 'Puhelim' + 'e', which contradicts the label 'n \u2192 me'. The split should be 'Puheli' + 'me'."
+  ],
+  "corrected_pieces": "For 'Puhelimen': [{\"text\": \"Puheli\", \"type\": \"stem\"}, {\"text\": \"me\", \"type\": \"change\", \"label\": \"n \u2192 me\", \"means\": \"stem\"}, {\"text\": \"n\", \"type\": \"role\", \"label\": \"-n\", \"means\": \"'s / of\"}]"
+ },
+ {
+  "id": "y3j-b-3",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "The breakdown for 'l\u00f6ysimme' (from 'l\u00f6yt\u00e4\u00e4') uses a non-existent phonological rule 'yt \u2192 ys' to split the stem into 'l\u00f6' + 'ys'. It should isolate the 't \u2192 s' change for the past tense stem."
+  ],
+  "corrected_pieces": "For 'l\u00f6ysimme': [{\"text\": \"l\u00f6y\", \"type\": \"stem\"}, {\"text\": \"s\", \"type\": \"change\", \"label\": \"t \u2192 s\", \"means\": \"stem\"}, {\"text\": \"i\", \"type\": \"gram\", \"label\": \"-i\", \"means\": \"past\"}, {\"text\": \"mme\", \"type\": \"gram\", \"label\": \"-mme\", \"means\": \"we\"}]"
+ },
+ {
+  "id": "y3k-a-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3k-a-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3k-a-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3k-b-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3k-b-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3k-b-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3k-c-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3k-c-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3k-c-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3l-a-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3l-a-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3l-a-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3l-b-1",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "In 'kaipaan', the consonant gradation from 'v' to 'p' (kaivata \u2192 kaipaa) is a strengthening change, but it is incorrectly labeled as 'softened'."
+  ],
+  "corrected_pieces": "For 'kaipaan': [{\"text\": \"kai\", \"type\": \"stem\"}, {\"text\": \"p\", \"type\": \"change\", \"label\": \"v \u2192 p\", \"means\": \"strengthened\"}, {\"text\": \"aa\", \"type\": \"stem\"}, {\"text\": \"n\", \"type\": \"gram\", \"label\": \"-n\", \"means\": \"I\"}]"
+ },
+ {
+  "id": "y3l-b-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3l-b-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3l-c-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3l-c-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3l-c-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3m-a-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3m-a-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3m-a-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3m-b-1",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "The breakdown for 'vaatteet' (from 'vaate') uses 'vaatte' + 'e' and attributes the entire morphological change to 'e \u2192 ttee'. This is fundamentally wrong and completely ignores the consonant strengthening 't \u2192 tt' and the vowel stem change 'e \u2192 ee'."
+  ],
+  "corrected_pieces": "For 'vaatteet': [{\"text\": \"vaa\", \"type\": \"stem\"}, {\"text\": \"tte\", \"type\": \"change\", \"label\": \"t \u2192 tt\", \"means\": \"strengthened\"}, {\"text\": \"e\", \"type\": \"change\", \"label\": \"e \u2192 ee\", \"means\": \"stem\"}, {\"text\": \"t\", \"type\": \"gram\", \"label\": \"-t\", \"means\": \"plural\"}]"
+ },
+ {
+  "id": "y3m-b-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3m-b-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3m-c-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3m-c-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ },
+ {
+  "id": "y3m-c-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": []
+ }
+]

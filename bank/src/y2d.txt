@@ -1,0 +1,103 @@
+# y2d | Bigger and best
+
+## y2d-a | shopping
+@ Tämä paita on halpa. = This shirt is cheap. || This shirt is expensive. || These shirts are cheap.
+- paita | shirt
+- halpa | cheap
+@ Tämä paita on halvempi kuin tuo. = This shirt is cheaper than that one. || This shirt is more expensive than that one. || That shirt is cheaper than this one.
+- halvempi | halpa | cheaper | hal|v:gr:p → v|e:st:a → e|mpi:cmp
+- kuin | than
+- tuo | that (one)
+ph 3-5 comp cheaper than that
+! -mpi means more :: halpa → halvempi. The p softens to v, and -a becomes -e- before -mpi.
+@ Tämä sininen paita on halvempi kuin tuo punainen, mutta se on myös huonompi. = This blue shirt is cheaper than that red one, but it's also worse. || This blue shirt is cheaper than that red one, and it's also better. || This blue shirt is more expensive than that red one, but it's also better.
+- sininen | blue
+- punainen | red
+- huonompi | huono | worse | huono|mpi:cmp
+ph 4-7 comp cheaper than that red one
+@ Ostan mieluummin kalliimman paidan, koska se kestää pidempään. = I'd rather buy the more expensive shirt, because it lasts longer. || I'd rather buy the cheaper shirt, because it lasts longer. || I'd rather buy the more expensive shirt, because it looks better.
+- Ostan | ostaa | I buy | osta|n:p1
+- kalliimman | kallis | more expensive | kalli|i:st:s → i|mma:cmp:-mma-|n:acc::(matching)
+- paidan | paita | the shirt (whole) | pai|d:gr:t → d|a|n:acc
+- kestää | kestää | it lasts | kestä|ä:p3:-V:he/she/it
+- pidempään | pitkä | for longer
+ph 2-3 agr the more expensive shirt
+! -mpi before endings :: Before another ending, -mpi becomes -mma- or -mpa-: kalliimpi → kalliimman paidan.
+
+## y2d-b | shopping
+@ Mikä on halvin? = Which is the cheapest? || Which is the most expensive? || Which is cheaper?
+- Mikä | which / what
+- halvin | halpa | cheapest | hal|v:gr:p → v|in:sup
+! -in means most :: halpa → halvin. The final -a drops before -in.
+@ Mikä näistä puhelimista on halvin? = Which of these phones is the cheapest? || Which of these phones is the best? || Which of these computers is the cheapest?
+- näistä | nämä | of these | nä|i:pl|stä:ela::out of
+- puhelimista | puhelin | of the phones | puhelim|i:pl|sta:ela::out of
+ph 1-2 agr of these phones
+! Which of :: Picking from a group uses -sta: mikä näistä, which of these.
+@ Tämä on halvin, mutta tuo on paras, koska siinä on paras kamera. = This one is the cheapest, but that one is the best, because it has the best camera. || This one is the best, but that one is the cheapest, because it has the best camera. || This one is the cheapest, but that one is the best, because it has the biggest screen.
+- paras | hyvä | best
+- siinä | se | in it
+- kamera | camera
+! hyvä is irregular :: hyvä (good), parempi (better), paras (best).
+! Phones have things in them :: Finnish says in it is a camera: siinä on kamera, it has a camera.
+@ Kaupan halvin puhelin maksaa sata euroa, mutta paras maksaa melkein tuhat. = The shop's cheapest phone costs a hundred euros, but the best one costs almost a thousand. || The shop's best phone costs a hundred euros, but the cheapest costs almost a thousand. || The shop's cheapest phone costs ten euros, but the best one costs almost a hundred.
+- Kaupan | kauppa | the shop's | Kau|p:gr:pp → p|a|n:gen
+- puhelin | phone
+- maksaa | maksaa | costs | maksa|a:p3:-V:he/she/it
+- sata | a hundred
+- euroa | euro | euros | euro|a:par::(after number)
+- melkein | almost
+- tuhat | a thousand
+ph 4-5 num a hundred euros
+
+## y2d-c | shopping
+@ Maksan kortilla. = I'll pay by card. || I'll pay in cash. || I paid by card.
+- Maksan | maksaa | I pay | maksa|n:p1
+- kortilla | kortti | by card | kor|t:gr:tt → t|i|lla:ade::by
+! Paying with :: How you pay takes -lla: kortilla, käteisellä.
+@ Voinko maksaa kortilla vai pitääkö maksaa käteisellä? = Can I pay by card, or do I have to pay in cash? || Can I pay in cash, or do I have to pay by card? || Can I pay by card, or should I pay later?
+- Voinko | voida | can I | Voi|n:p1|ko:ko
+- maksaa | maksaa | to pay
+- vai | or
+- pitääkö | pitää | do I have to | pitää|kö:ko
+- käteisellä | käteinen | in cash | käte|ise:st:inen → ise|llä:ade::by
+! Either-or :: In questions, or is vai: kortilla vai käteisellä?
+? Maksatteko kortilla vai käteisellä? = Are you paying by card or in cash?
+@ Kortilla, kiitos. Käykö lähimaksu? = By card, thanks. Is contactless OK? || In cash, thanks. Do you have change? || By card, thanks. Can I have a receipt?
+- Kortilla | kortti | by card | Kor|t:gr:tt → t|i|lla:ade::by
+- kiitos | thanks
+- Käykö | käydä | does it work | Käy|kö:ko
+- lähimaksu | contactless payment
+! käydä, to be OK :: Käykö? means does it work, is that OK? Käykö kortti? Can I pay by card?
+? Paljonko tämä maksaa? = How much does this cost?
+@ Se maksaa kaksikymmentä euroa, mutta tänään saat sen halvemmalla. = It costs twenty euros, but today you can get it for less. || It costs twelve euros, but today you can get it for less. || It costs twenty euros, but today it costs more.
+- Se | it
+- kaksikymmentä | twenty
+- saat | saada | you get | saa|t:p2
+- halvemmalla | halpa | for less | hal|v:gr:p → v|e:st:a → e|mma:cmp:-mma-|lla:ade::at (price)
+ph 2-3 num twenty euros
+! For less :: Prices take -lla: halvemmalla, at a lower price.
+
+## y2d-d | people
+@ Siskoni on minua vanhempi. = My sister is older than me. || My sister is younger than me. || My brother is older than me.
+- Siskoni | sisko | my sister | sisko|ni:px1
+- minua | minä | than me | min|u:st:ä → u|a:par::than (me)
+- vanhempi | vanha | older | vanh|e:st:a → e|mpi:cmp
+ph 2-3 comp older than me
+! Than, with the partitive :: Instead of kuin, the thing compared can take the partitive in front: minua vanhempi, older than me.
+@ Siskoni on kaksi vuotta minua vanhempi, mutta minä olen pidempi. = My sister is two years older than me, but I'm taller. || My sister is two years younger than me, but I'm taller. || My sister is two years older than me, but she's taller.
+- kaksi | two
+- vuotta | vuosi | years | vuo|t:st:si → t|ta:par::(after number)
+- minä | I
+- pidempi | pitkä | taller
+ph 2-3 num two years
+ph 4-5 comp older than me
+! pitkä is irregular :: pitkä (long, tall) becomes pidempi (taller).
+@ Perheemme nuorin on pikkuveljeni, joka on vasta viisivuotias. = The youngest in our family is my little brother, who is only five. || The oldest in our family is my little brother, who is only five. || The youngest in our family is my little sister, who is only five.
+- Perheemme | perhe | of our family | Perhe|e:st:e → ee|mme:px4
+- nuorin | nuori | youngest | nuor|in:sup
+- pikkuveljeni | pikkuveli | my little brother | pikkuvel|je:st:i → je|ni:px1
+- joka | who
+- vasta | only
+- viisivuotias | five years old
+! Our, with no -n :: perheemme means of our family. The genitive -n disappears before a possessive ending.

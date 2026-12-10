@@ -1,0 +1,92 @@
+# g1 | I am, I live
+
+## g1a | home
+@ Asun Helsingissä. = I live in Helsinki. || You live in Helsinki. || I'm moving to Helsinki.
+- Asun | asua | I live | Asu|n:p1
+- Helsingissä | Helsinki | in Helsinki | Helsin|g:gr:nk → ng|i|ssä:ine
+@ Asun pienessä asunnossa Helsingissä. = I live in a small flat in Helsinki. || You live in a small flat in Helsinki. || I live in a big house in Helsinki.
+- pienessä | pieni | in a small | pien|e:st:i → e|ssä:ine
+- asunnossa | asunto | in a flat | asun|n:gr:nt → nn|o|ssa:ine
+@ Asun perheeni kanssa pienessä asunnossa Helsingin keskustassa. = I live with my family in a small flat in central Helsinki. || I live with your family in a small flat in central Helsinki. || I live with my family in a small flat outside Helsinki.
+- perheeni | perhe | my family | perhe|e:st:e → ee:long stem|ni:px1
+- kanssa | with
+- Helsingin | Helsinki | Helsinki's | Helsin|g:gr:nk → ng|i|n:gen
+- keskustassa | keskusta | in the city centre | keskusta|ssa:ine
+! "Central Helsinki" :: Finnish says Helsingin keskustassa, literally "in Helsinki's centre", using the genitive -n.
+
+## g1b | people
+@ Olen opettaja. = I'm a teacher. || You're a teacher. || I'm a student.
+- Olen | olla | I am | Ol|e:st:la → e|n:p1
+- opettaja | teacher
+! No "a" :: Finnish has no word for a or the. Olen opettaja is simply "am-I teacher".
+@ Olen opettaja ja opetan englantia. = I'm a teacher and I teach English. || I'm a teacher and you teach English. || I'm a teacher and I'm learning English.
+- ja | and
+- opetan | opettaa | I teach | ope|t:gr:tt → t|a|n:p1
+- englantia | englanti | English | englanti|a:par::(object)
+@ Olen opettaja, ja opetan englantia aikuisille iltaisin. = I'm a teacher, and I teach English to adults in the evenings. || I'm a teacher, and I teach English to children in the evenings. || I'm a teacher, and adults teach me English in the evenings.
+- aikuisille | aikuinen | to adults | aikui|s:st:nen → s|i:pl|lle:all::to
+- iltaisin | ilta | in the evenings | ilta|isin:evr
+! Teaching a language :: opettaa takes the partitive for the subject taught (englantia) and -lle for the people taught (aikuisille).
+
+## g1c | people
+@ Puhun suomea. = I speak Finnish. || You speak Finnish. || I'm learning Finnish.
+- Puhun | puhua | I speak | Puhu|n:p1
+- suomea | suomi | Finnish | suom|e:st:i → e|a:par::(language)
+! Languages take the partitive :: After puhua (speak), the language takes the partitive: puhun suomea, englantia, ruotsia.
+@ Puhun vähän suomea ja paljon englantia. = I speak a little Finnish and a lot of English. || I speak a lot of Finnish and a little English. || You speak a little Finnish and a lot of English.
+- vähän | a little
+- paljon | a lot
+@ Puhun jo vähän suomea, koska vaimoni on suomalainen. = I already speak a little Finnish, because my wife is Finnish. || I already speak a little Finnish, because your wife is Finnish. || I don't speak any Finnish, but my wife is Finnish.
+- jo | already
+- koska | because
+- vaimoni | vaimo | my wife | vaimo|ni:px1
+- on | olla | is
+- suomalainen | Finnish (person)
+
+## g1d | home
+@ Asutko Suomessa? = Do you live in Finland? || You live in Finland. || Did you live in Finland?
+- Asutko | asua | do you live | Asu|t:p2|ko:ko
+- Suomessa | Suomi | in Finland | Suom|e:st:i → e|ssa:ine
+@ Asutko Suomessa vai Kanadassa? = Do you live in Finland or in Canada? || Do you live in Finland and in Canada? || Are you moving to Finland or to Canada?
+- vai | or (in questions)
+- Kanadassa | Kanada | in Canada | Kanada|ssa:ine
+! Two words for "or" :: vai is "or" in questions offering a choice; tai is "or" in statements.
+@ Kuinka kauan olet asunut Suomessa? = How long have you lived in Finland? || How long have I lived in Finland? || How long did you live in Finland?
+- Kuinka | how
+- kauan | long (time)
+- olet | olla | you have / are | ol|e:st:la → e|t:p2
+- asunut | asua | lived | asu|nut:part
+! Perfect tense :: olet asunut is built like English "have lived": olla + the -nut form.
+
+## g1e | food
+@ Me syömme kalaa. = We're eating fish. || You're eating fish. || We're eating the fish.
+- Me | we
+- syömme | syödä | we eat | syö|mme:p4
+- kalaa | kala | fish | kala|a:par::some
+! Me is optional :: syömme already means "we eat". Adding me puts a little stress on "we".
+@ Syömme kalaa ja perunoita perjantaisin. = We eat fish and potatoes on Fridays. || We ate fish and potatoes on Friday. || You eat fish and potatoes on Fridays.
+- Syömme | syödä | we eat | Syö|mme:p4
+- perunoita | peruna | potatoes | perun|o:st:a → o|i:pl|ta:par::some
+- perjantaisin | perjantai | on Fridays | perjantai|sin:evr
+! Habits :: The -isin ending on days (perjantaisin) means "every Friday". Perjantaina means "on Friday", just once.
+@ Lapset syövät kalaa, mutta minä syön mieluummin lihaa. = The children eat fish, but I prefer to eat meat. || The child eats fish, but I prefer to eat meat. || The children eat meat, but I prefer to eat fish.
+- Lapset | lapsi | the children | Laps|e:st:i → e|t:pl
+- syövät | syödä | they eat | syö|vät:p6
+- mutta | but
+- minä | I
+- syön | syödä | I eat | syö|n:p1
+- mieluummin | rather / preferably
+- lihaa | liha | meat | liha|a:par::some
+! Minä for contrast :: minä is added here to contrast "the children" with "I". Normally syön is enough.
+
+## g1f | home
+@ Olemme kotona. = We're at home. || You're at home. || We're going home.
+- Olemme | olla | we are | Ol|e:st:la → e|mme:p4
+- kotona | koti | at home
+@ Olemme kotona koko viikonlopun. = We're at home all weekend. || We're at home at the weekend. || We were at home all weekend.
+- koko | whole / all
+- viikonlopun | viikonloppu | the weekend | viikonlo|p:gr:pp → p|u|n:dur
+@ Olemme kotona koko viikonlopun, koska sataa lunta. = We're at home all weekend because it's snowing. || We're at home all weekend because it's raining. || We're going out all weekend because it's snowing.
+- sataa | sataa | it falls | sata|a:p3:-V:it
+- lunta | lumi | snow | lun:st:mi → n|ta:par::some
+! Weather has no "it" :: sataa lunta is literally "falls snow-some". Finnish needs no word for the English "it".

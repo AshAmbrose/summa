@@ -1,0 +1,100 @@
+# g3 | Into
+
+## g3a | travel
+@ Menen Italiaan. = I'm going to Italy. || I'm in Italy. || I'm coming from Italy.
+- Menen | mennä | I go | Men|e:st:nä → e|n:p1
+- Italiaan | Italia | to Italy | Italia|an:ill
+@ Menet Italiaan huomenna. = You're going to Italy tomorrow. || I'm going to Italy tomorrow. || You were in Italy yesterday.
+- Menet | mennä | you go | Men|e:st:nä → e|t:p2
+- huomenna | tomorrow
+@ Menemme Italiaan huomenna aamulla. = We're going to Italy tomorrow morning. || We're going to Italy tomorrow evening. || They're going to Italy tomorrow morning.
+- Menemme | mennä | we go | Men|e:st:nä → e|mme:p4
+- aamulla | aamu | in the morning | aamu|lla:ade::in the (morning)
+! Times of day :: Parts of the day take -lla: aamulla, illalla, yöllä.
+@ He matkustavat Italiaan huomenna aamulla. = They're travelling to Italy tomorrow morning. || We're travelling to Italy tomorrow morning. || They travelled to Italy yesterday morning.
+- He | they
+- matkustavat | matkustaa | they travel | matkusta|vat:p6
+@ Hän matkustaa Italiaan huomenna aamulla lentokoneella. = He's flying to Italy tomorrow morning. || He's travelling to Italy tomorrow morning by train. || She flew to Italy this morning.
+- Hän | he / she
+- matkustaa | matkustaa | he/she travels | matkusta|a:p3:-V:he/she
+- lentokoneella | lentokone | by plane | lentokone|e:st:e → ee:long stem|lla:ade::by
+! One word for he and she :: hän means both he and she. The English translation has to choose.
+@ Hän matkustaa Italiaan huomenna aamulla lentokoneella tapaamaan ystäväänsä. = He's flying to Italy tomorrow morning to visit his friend. || He's flying to Italy tomorrow morning to visit my friend. || He's flying to Italy tomorrow morning with his friend.
+- tapaamaan | tavata | to meet | ta|p:gr:v → p:strengthened|aa|ma:inf|an:ill::to (do)
+- ystäväänsä | ystävä | his/her friend | ystävä|ä:par::(object)|nsä:px3
+! Purpose after travelling :: After verbs of going, the purpose verb takes -maan: matkustaa tapaamaan, travel to meet.
+@ Koska minulla on lomaa, matkustan Italiaan huomenna aamulla lentokoneella tapaamaan parasta ystävääni, Mikkoa, joka asuu Roomassa. = Because I have a holiday, I'm flying to Italy tomorrow morning to visit my best friend, Mikko, who lives in Rome. || Because I have a holiday, I'm flying to Italy tomorrow morning to visit my best friend, Mikko, who is moving to Rome. || Because my best friend Mikko has a holiday, he's flying from Rome tomorrow morning to visit me.
+- Koska | because
+- minulla | minä | at me | min|u:st:ä → u|lla:ade::(owner)
+- lomaa | loma | holiday | loma|a:par::some
+- matkustan | matkustaa | I travel | matkusta|n:p1
+- parasta | paras | best | paras|ta:par::(matching)
+- ystävääni | ystävä | my friend | ystävä|ä:par::(object)|ni:px1
+- Mikkoa | Mikko | Mikko | Mikko|a:par::(matching)
+- joka | who
+- asuu | asua | lives | asu|u:p3:-V:he/she
+- Roomassa | Rooma | in Rome | Rooma|ssa:ine
+ph 1-2 poss I have
+! Names match too :: Mikkoa takes the same partitive ending as ystävääni, because it names the same person.
+
+## g3b | home
+@ Menen kotiin. = I'm going home. || I'm at home. || I'm coming from home.
+- kotiin | koti | home (to) | koti|in:ill
+@ Menen kotiin bussilla töiden jälkeen. = I'm going home by bus after work. || I'm going to work by bus after breakfast. || I'm going home by train after work.
+- bussilla | bussi | by bus | bussi|lla:ade::by
+- töiden | työ | work's
+@ Menen kotiin bussilla töiden jälkeen ja laitan ruokaa koko perheelle. = I go home by bus after work and cook for the whole family. || I go home by bus after work and eat with the whole family. || I go home by bus after work, and the whole family cooks for me.
+- laitan | laittaa | I make / prepare | lai|t:gr:tt → t|a|n:p1
+- ruokaa | ruoka | food | ruoka|a:par::some
+- perheelle | perhe | for the family | perhe|e:st:e → ee:long stem|lle:all::for
+! Laittaa ruokaa :: "to cook" is often laittaa ruokaa, literally "to put food".
+
+## g3c | home
+@ Menemme saunaan. = We're going to the sauna. || We're in the sauna. || We're coming from the sauna.
+- menemme | mennä | we go | men|e:st:nä → e|mme:p4
+- saunaan | sauna | to the sauna | sauna|an:ill
+@ Lauantaina menemme saunaan mökillä. = On Saturday we're going to the sauna at the cottage. || On Saturday we're going to the cottage. || Every Saturday we go to the sauna at the cottage.
+- Lauantaina | lauantai | on Saturday | Lauantai|na:ess::on (day)
+- mökillä | mökki | at the cottage | mö|k:gr:kk → k|i|llä:ade::at
+@ Lauantaina menemme saunaan mökillä ja käymme sen jälkeen uimassa järvessä. = On Saturday we're going to the sauna at the cottage, and after that we'll go for a swim in the lake. || On Saturday we're going to the sauna at the cottage, and before that we'll go for a swim in the lake. || On Saturday we're going to the sauna at the cottage, and after that we'll swim across the lake.
+- käymme | käydä | we go (and come back) | käy|mme:p4
+- uimassa | uida | swimming | ui|ma:inf|ssa:ine::(doing)
+! Going for a dip :: käydä uimassa means "go for a swim" and come back. The -massa form says what you're doing there.
+- järvessä | järvi | in the lake | järv|e:st:i → e|ssä:ine
+
+## g3d | food
+@ Menen ravintolaan. = I'm going to a restaurant. || I'm in a restaurant. || I'm coming from a restaurant.
+- ravintolaan | ravintola | to a restaurant | ravintola|an:ill
+@ Menemme illalla ravintolaan syömään. = We're going to a restaurant to eat this evening. || We're eating at a restaurant this evening. || We went to a restaurant to eat last night.
+- illalla | ilta | in the evening | il|l:gr:t → l|a|lla:ade::in the (evening)
+- syömään | syödä | to eat | syö|mä:inf|än:ill::to (do)
+@ Menemme illalla uuteen ravintolaan syömään, koska on äidin syntymäpäivä. = We're going to a new restaurant this evening because it's mum's birthday. || We're going to our usual restaurant this evening because it's mum's birthday. || We're going to a new restaurant this evening because it's dad's birthday.
+- uuteen | uusi | to a new | uu|te:st:si → te|en:ill
+- äidin | äiti | mum's | äi|d:gr:t → d|i|n:gen
+- syntymäpäivä | birthday
+
+## g3e | home
+@ Laitan maidon jääkaappiin. = I'll put the milk in the fridge. || I'll take the milk out of the fridge. || The milk is in the fridge.
+- Laitan | laittaa | I put | Lai|t:gr:tt → t|a|n:p1
+- maidon | maito | the milk | mai|d:gr:t → d|o|n:acc
+- jääkaappiin | jääkaappi | into the fridge | jääkaappi|in:ill
+! Putting is moving :: "put in the fridge" uses the into-ending: you move the milk into it.
+@ Laitan maidon ja juuston jääkaappiin. = I'll put the milk and the cheese in the fridge. || I'll put some milk and cheese in the fridge. || I'll take the milk and the cheese out of the fridge.
+- juuston | juusto | the cheese | juusto|n:acc
+@ Laitatko maidon jääkaappiin, kun olet syönyt? = Will you put the milk in the fridge when you've eaten? || I'll put the milk in the fridge when I've eaten. || Did you put the milk in the fridge before you ate?
+- Laitatko | laittaa | will you put | Lai|t:gr:tt → t|a|t:p2|ko:ko
+- kun | when
+- syönyt | syödä | eaten | syö|nyt:part
+
+## g3f | travel
+@ Muutamme Suomeen. = We're moving to Finland. || We're living in Finland. || We're moving away from Finland.
+- Muutamme | muuttaa | we move | Muu|t:gr:tt → t|a|mme:p4
+- Suomeen | Suomi | to Finland | Suom|e:st:i → e|en:ill
+! Suomi → Suomeen :: Words ending in -i usually switch to -e- before endings, then the vowel is copied: Suome + en.
+@ Muutamme Suomeen ensi vuonna. = We're moving to Finland next year. || We moved to Finland last year. || We're moving to Finland this year.
+- ensi | next
+- vuonna | vuosi | in (the) year
+@ Muutamme Suomeen ensi vuonna, koska vaimoni perhe asuu siellä. = We're moving to Finland next year because my wife's family lives there. || We're moving to Finland next year because my family lives there. || We're moving away from Finland next year because my wife's family lives here.
+- perhe | family
+- siellä | there
+! No 's needed here :: vaimoni perhe is "my wife's family": the possessive -ni already links the two words.

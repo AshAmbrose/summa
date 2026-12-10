@@ -1,0 +1,79 @@
+# y2f | Whole or some
+
+## y2f-a | verbs
+@ Luen kirjaa. = I'm reading a book. || I've finished the book. || I'm writing a book.
+! Unfinished :: The partitive says the action isn't finished: luen kirjaa, I'm reading a book.
+@ Luin kirjan eilen loppuun. = I finished reading the book yesterday. || I started reading the book yesterday. || I'm reading the book today.
+- Luin | lukea | I read | Lu:gr:luke → lu:softened|i:past|n:p1
+- kirjan | kirja | the book (whole) | kirja|n:acc
+- loppuun | loppu | to the end | loppu|un:ill
+! To the end :: lukea loppuun, read to the end. Now the book is a finished, whole object: kirjan.
+@ Vein kirjan takaisin kirjastoon ja lainasin kaksi uutta. = I took the book back to the library and borrowed two new ones. || I took the book back to the library and bought two new ones. || I borrowed the book from the library and returned two old ones.
+- Vein | viedä | I took | V|e:st:ie → e|i:past|n:p1
+- takaisin | back
+- kirjastoon | kirjasto | to the library | kirjasto|on:ill
+- lainasin | lainata | I borrowed | laina|si:past:-si|n:p1
+- uutta | uusi | new (ones) | uu|t:st:si → t|ta:par::(after number)
+ph 6-7 num two new ones
+@ Odotin bussia puoli tuntia, joten myöhästyin lääkäristä. = I waited for the bus for half an hour, so I was late for the doctor. || I waited for the train for half an hour, so I was late for work. || I waited for the bus for an hour, but I was on time for the doctor.
+- Odotin | odottaa | I waited | Odo|t:gr:tt → t|i:past|n:p1
+- bussia | bussi | the bus | bussi|a:par::(object)
+- myöhästyin | myöhästyä | I was late | myöhästy|i:past|n:p1
+- lääkäristä | lääkäri | for the doctor | lääkäri|stä:ela::from
+! Waiting takes the partitive :: odottaa always takes the partitive: odotan bussia, I'm waiting for the bus.
+! Late from :: myöhästyä takes -sta: myöhästyin lääkäristä, I was late for the doctor.
+
+## y2f-b | town
+@ Haen paketin postista. = I'm picking up a parcel from the post office. || I'm sending a parcel at the post office. || I picked up a letter from the post office.
+- Haen | hakea | I fetch | Hae:gr:hake → hae:softened|n:p1
+- paketin | paketti | the parcel (whole) | pake|t:gr:tt → t|i|n:acc
+- postista | posti | from the post office | posti|sta:ela
+! Fetching :: hakea means go and get. The k drops in the I-form: haen.
+@ Haen paketin postista ja ostan samalla postimerkkejä. = I'm picking up a parcel from the post office and buying some stamps while I'm there. || I'm picking up a parcel from the post office and sending some letters while I'm there. || I'm picking up stamps from the post office and buying a parcel while I'm there.
+- ostan | ostaa | I buy | osta|n:p1
+- samalla | at the same time
+- postimerkkejä | postimerkki | stamps | postimerkk|e:st:i → e|j:pl:-j-|ä:par::some
+! Some stamps :: An unknown number of things takes the plural partitive. Between vowels the plural -i- is written -j-: postimerkkejä.
+@ Täytyykö minun tuoda henkilökortti, kun haen paketin? = Do I need to bring ID when I pick up the parcel? || Do I need to bring ID when I send the parcel? || Do I need to bring money when I pick up the parcel?
+- Täytyykö | täytyä | must? | Täytyy|kö:ko
+- tuoda | to bring
+- henkilökortti | ID card
+- haen | hakea | I fetch | hae:gr:hake → hae:softened|n:p1
+ph 0-1 must do I need to
+! Objects after täytyy :: A whole object after täytyy stays in its basic form: täytyy tuoda henkilökortti.
+
+## y2f-c | food
+@ Ostin leipää ja maitoa. = I bought some bread and milk. || I bought the bread and the milk. || I bought bread and cheese.
+- Ostin | ostaa | I bought | Ost|i:past|n:p1
+- leipää | leipä | bread | leipä|ä:par::some
+- maitoa | maito | milk | maito|a:par::some
+! Some :: Food in an amount you don't say is partitive: leipää, maitoa.
+@ Ostin leivän ja kaksi litraa maitoa. = I bought a loaf of bread and two litres of milk. || I bought some bread and two litres of milk. || I bought a loaf of bread and two litres of juice.
+- leivän | leipä | a loaf (whole) | lei|v:gr:p → v|ä|n:acc
+- litraa | litra | litres | litra|a:par::(after number)
+ph 3-4 num two litres
+! A whole loaf :: leivän is one whole loaf. leipää is some bread.
+@ Söimme koko kakun, joten ostin huomiseksi uuden. = We ate the whole cake, so I bought a new one for tomorrow. || We ate some of the cake, so I bought a new one for tomorrow. || We ate the whole cake, so I'm baking a new one tomorrow.
+- Söimme | syödä | we ate | S|ö:st:yö → ö|i:past|mme:p4
+- kakun | kakku | the cake | ka|k:gr:kk → k|u|n:acc
+- huomiseksi | huominen | for tomorrow | huomi|se:st:nen → se|ksi:tra::for
+- uuden | uusi | a new one | uu|de:st:si → de|n:acc::(whole)
+! The whole cake :: koko kakun, with -n, means all of it was eaten.
+? Ostitko maitoa? = Did you buy milk?
+@ En ostanut, unohdin sen kokonaan. = No, I forgot all about it. || Yes, I bought two litres. || No, the shop was closed.
+- ostanut | ostaa | bought | osta|nut:part
+- unohdin | unohtaa | I forgot | unoh|d:gr:t → d|i:past|n:p1
+- kokonaan | completely
+ph 0-1 neg I didn't buy
+! Didn't :: The negative past is en + the -nut form: en ostanut, I didn't buy.
+
+## y2f-d | people
+@ Rakastan sinua. = I love you. || I miss you. || You love me.
+- Rakastan | rakastaa | I love | rakasta|n:p1
+- sinua | sinä | you | sin|u:st:ä → u|a:par::(object)
+! Love takes the partitive :: Feelings never reach an end: rakastan sinua.
+@ Autan naapuria muutossa lauantaina. = I'm helping the neighbour move on Saturday. || The neighbour is helping me move on Saturday. || I'm helping the neighbour paint on Saturday.
+- Autan | auttaa | I help | Au|t:gr:tt → t|a|n:p1
+- naapuria | naapuri | the neighbour | naapuri|a:par::(object)
+- muutossa | muutto | with the move | muu|t:gr:tt → t|o|ssa:ine::in (the move)
+! Helping takes the partitive :: auttaa always takes the partitive: autan naapuria.

@@ -1,0 +1,250 @@
+// Chapter 1 · Hei ja tervetuloa! Our own sentences following the book's chapter 1 topics and grammar.
+
+# c1a | Hello and thank you
+
+## c1a1 | greetings | flat
+@ Huomenta! = Morning! || Good night! || Goodbye!
+- Huomenta | huomen | morning | huomen|ta:par::(greeting)
+! Greetings take the partitive :: Huomenta, päivää, iltaa: greetings and wishes use the partitive ending -a, -ä or -ta.
+@ Hyvää päivää! = Good day! || Good evening! || Good night!
+- Hyvää | hyvä | good | Hyvä|ä:par::(greeting)
+- hyvää | hyvä | good | hyvä|ä:par::(greeting)
+- päivää | päivä | day | päivä|ä:par::(greeting)
+ph 0-1 agr good day
+@ Hyvää iltaa! = Good evening! || Good morning! || Good day!
+- iltaa | ilta | evening | ilta|a:par::(greeting)
+ph 0-1 agr good evening
+@ Hyvää yötä! = Good night! || Good evening! || Good morning!
+- yötä | yö | night | yö|tä:par::(greeting)
+ph 0-1 agr good night
+! -tä after two vowels :: yö ends in two vowels (a diphthong), so its partitive is -tä, not -ä: yötä.
+
+## c1a2 | greetings | flat
+@ Kiitos paljon! = Thanks a lot! || Sorry! || You're welcome!
+- Kiitos | kiitos | thank you
+- kiitos | kiitos | thank you
+- paljon | a lot
+@ Ole hyvä! = Here you are! || Thank you! || Excuse me!
+- Ole | olla | be | Ol|e:st:la → e
+- hyvä | good
+! Ole hyvä :: Literally "be good". You say it when handing something over, and as "you're welcome" after kiitos.
+@ Anteeksi! = Sorry! || Thanks! || Cheers!
+- Anteeksi | anteeksi | sorry / excuse me
+@ Kippis! = Cheers! || Sorry! || Goodbye!
+- Kippis | kippis | cheers
+
+## c1a3 | greetings | flat
+@ Mitä kuuluu? = How are you? || What's your name? || Where are you?
+- Mitä | mikä | what | Mi:st:mikä → mi|tä:par::(what)
+- kuuluu | kuulua | is heard | kuulu|u:p3
+! Mitä kuuluu :: Literally "what is heard?" It's the everyday "how are you?"
+@ Kiitos, hyvää. = Fine, thanks. || No, thanks. || Thanks, goodbye.
+- hyvää | hyvä | good | hyvä|ä:par::(partitive)
+@ Hauska tutustua! = Nice to meet you! || Welcome! || See you tomorrow!
+- Hauska | hauska | nice, fun
+- tutustua | tutustua | to get to know
+! Hauska tutustua :: Literally "nice to get to know". Say it when you meet someone new.
+@ Tervetuloa Suomeen! = Welcome to Finland! || Goodbye, Finland! || Welcome to Helsinki!
+- Tervetuloa | tervetuloa | welcome
+- Suomeen | Suomi | to Finland | Suom|e:st:i → e|en:ill::to
+
+## c1a4 | greetings | flat
+@ Näkemiin! = Goodbye! || Hello! || Good morning!
+- Näkemiin | näkemiin | goodbye
+@ Hei hei! = Bye bye! || Hello hello! || Thanks a lot!
+- Hei | hei | hi / bye
+- hei | hei | hi / bye
+! Hei both ways :: hei means hello, and hei hei means bye. Moi works the same way in speech.
+@ Moi, mitä kuuluu? = Hi, how are you? || Bye, how are you? || Hi, what's your name?
+- Moi | moi | hi
+
+# c1b | Days and numbers
+
+## c1b1 | days | flat
+@ Tänään on maanantai. = Today is Monday. || Tomorrow is Monday. || Today is Tuesday.
+- Tänään | tänään | today
+- on | olla | is
+- maanantai | Monday
+@ Huomenna on tiistai. = Tomorrow is Tuesday. || Today is Tuesday. || Tomorrow is Thursday.
+- Huomenna | huomenna | tomorrow
+- tiistai | Tuesday
+@ Ylihuomenna on keskiviikko. = The day after tomorrow is Wednesday. || Tomorrow is Wednesday. || The day after tomorrow is Friday.
+- Ylihuomenna | ylihuomenna | the day after tomorrow
+- keskiviikko | Wednesday
+! Keskiviikko :: Literally "middle of the week". Finnish weekdays aren't capitalised.
+@ Eilen oli sunnuntai. = Yesterday was Sunday. || Tomorrow is Sunday. || Yesterday was Saturday.
+- Eilen | eilen | yesterday
+- oli | olla | was | ol|i:past
+- sunnuntai | Sunday
+! oli :: oli means was. You'll meet the past tense properly in chapter 7.
+
+## c1b2 | days | flat
+@ Torstaina olen kotona. = On Thursday I'm at home. || On Tuesday I'm at home. || On Thursday I'm at work.
+- Torstaina | torstai | on Thursday | Torstai|na:ess::on (day)
+- olen | olla | I am | ol|e:st:la → e|n:p1
+- kotona | koti | at home | kot|o:st:i → o|na:ess::at
+! On a weekday :: Add -na for "on" a day: maanantaina, tiistaina, torstaina.
+@ Perjantaina olen töissä. = On Friday I'm at work. || On Friday I'm at home. || On Saturday I'm at work.
+- Perjantaina | perjantai | on Friday | Perjantai|na:ess::on (day)
+- töissä | työ | at work | t|ö:st:yö → ö|i:pl|ssä:ine::at
+@ Lauantaina ja sunnuntaina olen kotona. = On Saturday and Sunday I'm at home. || On Saturday and Sunday I'm at work. || On Friday and Saturday I'm at home.
+- Lauantaina | lauantai | on Saturday | Lauantai|na:ess::on (day)
+- ja | and
+- sunnuntaina | sunnuntai | on Sunday | sunnuntai|na:ess::on (day)
+@ Keskiviikkona olen koulussa. = On Wednesday I'm at school. || On Monday I'm at school. || On Wednesday I'm at work.
+- Keskiviikkona | keskiviikko | on Wednesday | Keskiviikko|na:ess::on (day)
+- koulussa | koulu | at school | koulu|ssa:ine::at
+
+## c1b3 | numbers | flat
+@ Tänään on lauantai, ja huomenna on sunnuntai. = Today is Saturday, and tomorrow is Sunday. || Today is Sunday, and tomorrow is Saturday. || Yesterday was Saturday, and today is Sunday.
+- lauantai | Saturday
+- huomenna | huomenna | tomorrow
+@ Tämä on huone numero viisi. = This is room number five. || This is room number nine. || This is house number five.
+- Tämä | tämä | this
+- huone | room
+- numero | number
+- viisi | five
+@ Olen kaksikymmentä vuotta vanha. = I'm twenty years old. || I'm twelve years old. || You're twenty years old.
+- Olen | olla | I am | Ol|e:st:la → e|n:p1
+- kaksikymmentä | twenty
+- vuotta | vuosi | years | vuo|t:st:si → t|ta:par::(after a number)
+- vanha | old
+ph 1-2 num twenty years
+! Saying your age :: Olen + number + vuotta vanha. After any number except yksi, the noun takes the partitive: kaksi vuotta, kymmenen vuotta (but yksi vuosi).
+
+# c1c | I am, you are
+
+## c1c1 | people
+@ Minä olen Anna. = I'm Anna. || You're Anna. || She's Anna.
+- Minä | minä | I
+- Anna | Anna | Anna
+@ Minä olen Anna ja olen opiskelija. = I'm Anna, and I'm a student. || I'm Anna, and you're a student. || I'm Anna, and I'm a teacher.
+- opiskelija | student
+@ Minä olen Anna ja olen uusi opiskelija tällä kurssilla. = I'm Anna, and I'm a new student on this course. || I'm Anna, and I'm a new teacher on this course. || I'm Anna, and you're a new student on this course.
+- uusi | new
+- tällä | tämä | on this | tä:st:tämä → tä|llä:ade::on
+- kurssilla | kurssi | on the course | kurssi|lla:ade::on
+ph 7-8 agr on this course
+
+## c1c2 | people
+@ Sinä olet opettaja. = You're a teacher. || I'm a teacher. || She's a teacher.
+- Sinä | sinä | you
+- olet | olla | you are | ol|e:st:la → e|t:p2
+- opettaja | teacher
+@ Sinä olet opettaja, ja minä olen opiskelija. = You're a teacher, and I'm a student. || I'm a teacher, and you're a student. || You're a student, and I'm a teacher.
+- minä | minä | I
+@ Sinä olet uusi opettaja, ja minä olen uusi opiskelija. = You're the new teacher, and I'm a new student. || You're a new student, and I'm the new teacher. || You're an old teacher, and I'm a new student.
+
+## c1c3 | people
+@ Hän on Liisa. = She's Liisa. || I'm Liisa. || You're Liisa.
+- Hän | hän | he / she
+- hän | hän | he / she
+- Liisa | Liisa | Liisa
+! One word for he and she :: hän means he or she. Finnish doesn't mark gender on pronouns.
+@ Hän on Liisa, ja hän on tänään kotona. = She's Liisa, and she's at home today. || She's Liisa, and she's at work today. || I'm Liisa, and I'm at home today.
+- tänään | tänään | today
+@ Hän on Liisa, ja hän on maanantaina ja tiistaina töissä. = She's Liisa, and she's at work on Monday and Tuesday. || She's Liisa, and she's at home on Monday and Tuesday. || She's Liisa, and she's at work on Wednesday and Thursday.
+- maanantaina | maanantai | on Monday | maanantai|na:ess::on (day)
+- tiistaina | tiistai | on Tuesday | tiistai|na:ess::on (day)
+
+## c1c4 | people
+@ Me olemme täällä. = We're here. || They're here. || We're at home.
+- Me | me | we
+- olemme | olla | we are | ol|e:st:la → e|mme:p4
+- täällä | here
+@ Me olemme täällä tänään. = We're here today. || We're here tomorrow. || They're here today.
+@ Me olemme täällä maanantaina ja keskiviikkona. = We're here on Monday and Wednesday. || We're here on Tuesday and Thursday. || They're here on Monday and Wednesday.
+- keskiviikkona | keskiviikko | on Wednesday | keskiviikko|na:ess::on (day)
+
+## c1c5 | people
+@ Te olette kotona. = You're at home. || We're at home. || They're at home.
+- Te | te | you (all)
+- olette | olla | you all are | ol|e:st:la → e|tte:p5
+! Te :: te is "you" for more than one person. It's also the polite "you" for one person.
+@ Te olette kotona tänään. = You're at home today. || You're at work today. || We're at home today.
+@ Te olette kotona lauantaina ja sunnuntaina. = You're at home on Saturday and Sunday. || You're at work on Saturday and Sunday. || We're at home on Saturday and Sunday.
+- lauantaina | lauantai | on Saturday | lauantai|na:ess::on (day)
+
+## c1c6 | people
+@ He ovat Matti ja Maija. = They're Matti and Maija. || We're Matti and Maija. || You're Matti and Maija.
+- He | he | they
+- he | he | they
+- ovat | olla | they are | o|vat:p6
+- Matti | Matti | Matti
+- Maija | Maija | Maija
+@ He ovat Matti ja Maija, ja he ovat kotona. = They're Matti and Maija, and they're at home. || They're Matti and Maija, and they're at work. || We're Matti and Maija, and we're at home.
+@ He ovat tänään töissä, mutta huomenna he ovat kotona. = They're at work today, but tomorrow they're at home. || They're at home today, but tomorrow they're at work. || We're at work today, but tomorrow we're at home.
+- mutta | but
+
+## c1c7 | people
+@ Olen täällä. = I'm here. || You're here. || We're here.
+@ Olen täällä tänään. = I'm here today. || I'm here tomorrow. || You're here today.
+@ Olen täällä tänään, mutta huomenna olen kotona. = I'm here today, but tomorrow I'm at home. || I'm at home today, but tomorrow I'm here. || You're here today, but tomorrow you're at home.
+! Leaving out minä :: The ending -n already says "I", so minä is usually dropped: olen täällä. Hän and he are kept.
+
+# c1d | Long and short sounds
+
+## c1d1 | weather
+@ Tuli on kuuma. = The fire is hot. || The wind is cold. || The fire is cold.
+- Tuli | tuli | fire
+- kuuma | hot
+@ Tuuli on kylmä. = The wind is cold. || The fire is hot. || The wind is warm.
+- Tuuli | tuuli | wind
+- kylmä | cold
+! Long and short vowels :: tuli (fire) and tuuli (wind) differ only in vowel length. A double letter is a long sound, and it changes the meaning.
+@ Tuli on kuuma, mutta tuuli on kylmä. = The fire is hot, but the wind is cold. || The fire is cold, but the wind is hot. || The wind is hot, but the fire is cold.
+- tuuli | tuuli | wind
+
+## c1d2 | food
+@ Sika on eläin. = A pig is an animal. || A whitefish is an animal. || A pig is a fish.
+- Sika | sika | pig
+- eläin | animal
+@ Siika on kala. = A whitefish is a fish. || A pig is a fish. || A whitefish is an animal.
+- Siika | siika | whitefish
+- kala | fish
+! sika and siika :: One i or two: sika is a pig, siika is a whitefish. Say the long ii for twice as long.
+@ Sika on iso, mutta siika on pieni. = The pig is big, but the whitefish is small. || The pig is small, but the whitefish is big. || The whitefish is big, but the pig is small.
+- iso | big
+- pieni | small
+- siika | siika | whitefish
+
+## c1d3 | weather
+@ Tänään on kylmä päivä. = Today is a cold day. || Today is a hot day. || Tomorrow is a cold day.
+- päivä | day
+@ Ilta on kylmä, mutta päivä on kuuma. = The evening is cold, but the day is hot. || The day is cold, but the evening is hot. || The night is cold, but the day is hot.
+- Ilta | ilta | evening
+! Front and back vowels :: Finnish words keep to one vowel family: a, o, u (back) or ä, ö, y (front). e and i are neutral and fit either family, so the other vowels decide: päivää (ä) but iltaa (a).
+@ Päivä on lämmin, mutta ilta on viileä. = The day is warm, but the evening is cool. || The day is cool, but the evening is warm. || The night is warm, but the evening is cool.
+- Päivä | päivä | day
+- lämmin | warm
+- viileä | cool
+
+# c1e | Meeting the class
+
+## c1e1 | greetings | flat
+? Hei! Kuka sinä olet? = Hi! Who are you?
+@ Olen Anna, uusi opiskelija. = I'm Anna, a new student. || I'm Anna, the new teacher. || You're Anna, a new student.
+? Mitä kuuluu? = How are you?
+@ Kiitos, hyvää. Entä sinulle? = Fine, thanks. And you? || Fine, thanks. Goodbye! || No, thanks. And you?
+- Entä | entä | and what about
+- sinulle | sinä | to you | sin|u:st:ä → u|lle:all::to
+! Entä sinulle? :: The reply to mitä kuuluu is often kiitos hyvää, entä sinulle? (fine thanks, and you?).
+? Hauska tutustua! = Nice to meet you!
+@ Samoin, hauska tutustua! = Likewise, nice to meet you! || Thanks, goodbye! || Sorry, nice to meet you!
+- Samoin | samoin | likewise
+
+## c1e2 | greetings | flat
+? Tervetuloa kurssille! = Welcome to the course!
+@ Kiitos, on kiva olla täällä! = Thanks, it's nice to be here! || Sorry, it's nice to be here! || Thanks, it's nice to be at home!
+- kiva | nice
+- olla | olla | to be
+? Anteeksi, kuka hän on? = Excuse me, who is he?
+@ Hän on Pekka, uusi opettaja. = He's Pekka, the new teacher. || I'm Pekka, the new teacher. || He's Pekka, a new student.
+- Pekka | Pekka | Pekka
+? Hyvää viikonloppua! = Have a good weekend!
+@ Kiitos, samoin! = Thanks, you too! || Sorry, you too! || Thanks, goodbye!
+- samoin | samoin | likewise
+? Näkemiin! = Goodbye!
+@ Näkemiin, huomiseen! = Goodbye, see you tomorrow! || Hello, see you tomorrow! || Goodbye, see you on Monday!
+- huomiseen | huominen | until tomorrow | huomi|se:st:nen → se|en:ill::until
+! Huomiseen :: Literally "into tomorrow". It means see you tomorrow.

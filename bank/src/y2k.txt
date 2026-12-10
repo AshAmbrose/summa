@@ -1,0 +1,82 @@
+# y2k | Dates and celebrations
+
+## y2k-a | time
+@ Tänään on joulukuun kuudes päivä. = Today is the sixth of December. || Today is the sixth of January. || Tomorrow is the sixth of December.
+- Tänään | today
+- joulukuun | joulukuu | December's | joulukuu|n:gen::of (month)
+- kuudes | kuusi | sixth | kuu|de:st:si → de|s:ord
+- päivä | day
+! Dates :: Finnish says the month's sixth day: joulukuun kuudes päivä.
+@ Joulukuun kuudentena päivänä Suomi juhlii itsenäisyyspäivää. = On the sixth of December, Finland celebrates Independence Day. || On the sixth of December, Finland celebrates Christmas. || On the sixth of May, Finland celebrates Independence Day.
+- kuudentena | kuusi | on the sixth | kuu|de:st:si → de|nte:ord:-nte-|na:ess::on (date)
+- päivänä | päivä | on the day | päivä|nä:ess::on
+- Suomi | Finland
+- juhlii | juhlia | celebrates | juhli|i:p3:-V:he/she/it
+- itsenäisyyspäivää | itsenäisyyspäivä | Independence Day | itsenäisyyspäivä|ä:par::(object)
+ph 1-2 agr on the sixth day
+! On a date :: The date takes -na: kuudentena päivänä. The ordinal swaps -s for -nte- first.
+! Celebrating takes the partitive :: juhlia takes the partitive: juhlimme joulua, we celebrate Christmas.
+@ Itsenäisyyspäivänä monet sytyttävät ikkunoille kaksi kynttilää. = On Independence Day, many people put two candles in their windows. || On Independence Day, many people put one candle in their windows. || On Christmas Day, many people put two candles in their windows.
+- Itsenäisyyspäivänä | itsenäisyyspäivä | on Independence Day | Itsenäisyyspäivä|nä:ess::on (day)
+- monet | moni | many people | mon|e:st:i → e|t:pl
+- sytyttävät | sytyttää | they light | sytyttä|vät:p6
+- ikkunoille | ikkuna | onto the windows | ikkun|o:st:a → o|i:pl|lle:all
+- kynttilää | kynttilä | candles | kynttilä|ä:par::(after number)
+ph 4-5 num two candles
+! A tradition :: Lighting two candles in the window on 6 December is an old Finnish tradition.
+
+## y2k-b | time
+@ Syntymäpäiväni on maaliskuussa. = My birthday is in March. || My birthday is in May. || Your birthday is in March.
+- Syntymäpäiväni | syntymäpäivä | my birthday | Syntymäpäivä|ni:px1
+- maaliskuussa | maaliskuu | in March | maaliskuu|ssa:ine::in (month)
+! Months :: Months end in -kuu (month, moon) and take -ssa: maaliskuussa, in March.
+@ Täytän neljäkymmentä vuotta maaliskuun kolmantena päivänä. = I turn forty on the third of March. || I turn fourteen on the third of March. || I turned forty on the third of May.
+- Täytän | täyttää | I turn (fill) | Täy|t:gr:tt → t|ä|n:p1
+- neljäkymmentä | forty
+- maaliskuun | maaliskuu | of March | maaliskuu|n:gen::of (month)
+- kolmantena | kolmas | on the third | kolma|nte:ord:-nte-|na:ess::on (date)
+ph 1-2 num forty years
+ph 4-5 agr on the third day
+! Turning an age :: täyttää vuotta, literally fill years: täytän neljäkymmentä, I turn forty.
+? Milloin sinulla on syntymäpäivä? = When is your birthday?
+@ Ensi viikolla. Järjestämme isot juhlat mökillä. = Next week. We're throwing a big party at the cottage. || Last week, and we had a big party at the cottage. || Next week, but we're not having a party.
+- Ensi | next
+- viikolla | viikko | week | vii|k:gr:kk → k|o|lla:ade::in (week)
+- järjestämme | järjestää | we organise | järjestä|mme:p4
+- isot | iso | big | iso|t:pl
+- juhlat | juhla | party | juhla|t:pl
+ph 4-5 agr a big party
+! A party is plural :: juhlat is always plural, so its adjective is too: isot juhlat.
+
+## y2k-c | time
+@ Hyvää joulua! = Merry Christmas! || Happy New Year! || Happy Easter!
+- Hyvää | hyvä | good | Hyvä|ä:par::(wish)
+- joulua | joulu | Christmas | joulu|a:par::(wish)
+ph 0-1 agr Merry Christmas
+! Wishes take the partitive :: hyvää joulua, hyvää huomenta: good wishes are partitive.
+@ Juhannuksena menemme mökille ja saunomme koko illan. = At midsummer we go to the cottage and have a sauna all evening. || At Christmas we go to the cottage and have a sauna all evening. || At midsummer we stay in town and have a sauna all evening.
+- Juhannuksena | juhannus | at midsummer | Juhannu|kse:st:s → kse|na:ess::at (holiday)
+- menemme | mennä | we go | men|e:st:nä → e|mme:p4
+- mökille | mökki | to the cottage | mö|k:gr:kk → k|i|lle:all
+- saunomme | saunoa | we have a sauna | sauno|mme:p4
+- illan | ilta | evening | il|l:gr:t → l|a|n:dur::all
+! Holidays take -na :: juhannuksena, jouluna, vappuna: at midsummer, at Christmas, on May Day.
+@ Vappuna syömme munkkeja ja juomme simaa, vaikka ulkona on usein vielä kylmä. = On May Day we eat doughnuts and drink sima, even though it's often still cold outside. || On May Day we eat doughnuts and drink sima, because it's often warm outside. || On May Day we eat pancakes and drink sima, even though it's often still cold outside.
+- Vappuna | vappu | on May Day | Vappu|na:ess::on (holiday)
+- syömme | syödä | we eat | syö|mme:p4
+- munkkeja | munkki | doughnuts | munkk|e:st:i → e|j:pl:-j-|a:par::some
+- juomme | juoda | we drink | juo|mme:p4
+- simaa | sima | sima | sima|a:par::some
+- vaikka | although
+- usein | often
+- kylmä | cold
+! Sima :: A sweet, lightly fermented lemon drink made for vappu, 1 May.
+? Mitä teette jouluna? = What are you doing at Christmas?
+@ Ajamme jouluaattona vanhempieni luo Tampereelle. = On Christmas Eve we're driving to my parents' in Tampere. || On Christmas Eve we're flying to my parents' in Helsinki. || On Christmas Day we're driving to my parents' in Tampere.
+- Ajamme | ajaa | we drive | Aja|mme:p4
+- jouluaattona | jouluaatto | on Christmas Eve | jouluaatto|na:ess::on (day)
+- vanhempieni | vanhempi | my parents' | vanhemp|i:pl|e:gen:-e(n):'s (n drops)|ni:px1
+- luo | to (someone's)
+- Tampereelle | Tampere | to Tampere | Tampere|e:st:e → ee|lle:all
+! To someone's place :: luo after the genitive means to someone's home: vanhempieni luo, to my parents'.
+! Christmas Eve :: In Finland the main Christmas celebration is on Christmas Eve, jouluaatto.

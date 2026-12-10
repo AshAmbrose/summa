@@ -1,0 +1,88 @@
+# g4 | At, on and having
+
+## g4a | home
+@ Minulla on koira. = I have a dog. || You have a dog. || I don't have a dog.
+- Minulla | minä | at me | Min|u:st:ä → u|lla:ade::(owner)
+- koira | dog
+ph 0-1 poss I have
+! No verb "have" :: Minulla on koira is literally "at me is dog".
+@ Minulla on iso koira ja kaksi kissaa. = I have a big dog and two cats. || I have a small dog and two cats. || You have a big dog and two cats.
+- iso | big
+- kaksi | two
+- kissaa | kissa | cats | kissa|a:par::of
+ph 0-1 poss I have
+ph 5-6 num two cats
+@ Minulla ei ole koiraa, mutta siskollani on kaksi kissaa. = I don't have a dog, but my sister has two cats. || I have a dog, and my sister has two cats. || I don't have a dog, but your sister has two cats.
+- ei | not (it)
+- ole | olla | is / have
+- koiraa | koira | a dog | koira|a:par::(negative)
+- siskollani | sisko | my sister (at) | sisko|lla:ade::(owner)|ni:px1
+ph 0-2 poss I don't have
+ph 5-6 poss my sister has
+ph 7-8 num two cats
+! Negatives take the partitive :: In "I don't have", the thing you don't have takes the partitive: koira → koiraa.
+
+## g4b | food
+@ Minulla on nälkä. = I'm hungry. || You're hungry. || I'm thirsty.
+- nälkä | hunger
+ph 0-1 poss I have
+! Feelings you "have" :: Hunger, thirst and hurry are things you have: minulla on nälkä, jano, kiire.
+@ Minulla on nälkä ja jano. = I'm hungry and thirsty. || I'm hungry but not thirsty. || We're hungry and thirsty.
+- jano | thirst
+ph 0-1 poss I have
+@ Minulla on nälkä, joten teen voileivän. = I'm hungry, so I'll make a sandwich. || I'm hungry, so you'll make a sandwich. || I'm not hungry, so I won't make a sandwich.
+- joten | so
+- teen | tehdä | I make | tee:st:tehdä → tee-|n:p1
+- voileivän | voileipä | a sandwich | voilei|v:gr:p → v|ä|n:acc
+ph 0-1 poss I have
+
+## g4c | home
+@ Kirja on pöydällä. = The book is on the table. || The book is under the table. || The book is in the drawer.
+- Kirja | book
+- pöydällä | pöytä | on the table | pöy|d:gr:t → d|ä|llä:ade::on
+@ Avaimet ovat pöydällä keittiössä. = The keys are on the table in the kitchen. || The key is on the table in the kitchen. || The keys are on the table in the living room.
+- Avaimet | avain | the keys | Avai|me:st:n → me|t:pl
+- keittiössä | keittiö | in the kitchen | keittiö|ssä:ine
+@ Avaimet ovat keittiön pöydällä, kahvikupin vieressä. = The keys are on the kitchen table, next to the coffee cup. || The keys are on the kitchen table, in the coffee cup. || The key is on the kitchen table, next to the coffee cups.
+- keittiön | keittiö | the kitchen's | keittiö|n:gen
+- kahvikupin | kahvikuppi | the coffee cup's | kahviku|p:gr:pp → p|i|n:gen
+
+## g4d | people
+@ Soitan äidille. = I'll call mum. || Mum will call me. || I'll call dad.
+- Soitan | soittaa | I call | Soi|t:gr:tt → t|a|n:p1
+- äidille | äiti | to mum | äi|d:gr:t → d|i|lle:all::to
+! äidille or äitille :: Written Finnish weakens t to d: äidille. When äiti is used like a name for your own mum, many people say äitille in speech.
+! Calling someone :: soittaa (to call) takes -lle: you call "to" the person.
+@ Soitan äidille illalla, koska hän on yksin kotona. = I'll call mum this evening because she's home alone. || I'll call mum this evening because she's not at home. || Mum will call me this evening because I'm home alone.
+- hän | he / she
+- yksin | alone
+@ Sain äidiltä kirjeen, ja vastaan siihen huomenna. = I got a letter from mum, and I'll answer it tomorrow. || I sent mum a letter, and she'll answer it tomorrow. || I got a letter from mum, and I answered it yesterday.
+- Sain | saada | I got | Sa|i:past|n:p1
+- äidiltä | äiti | from mum | äi|d:gr:t → d|i|ltä:abl
+- kirjeen | kirje | a letter | kirje|e:st:e → ee:long stem|n:acc
+- vastaan | vastata | I answer | vasta|a:st:ta → a|n:p1
+- siihen | se | to it
+! From a person :: Getting something from a person uses -lta: äidiltä, from mum.
+
+## g4e | travel
+@ Menen töihin bussilla. = I go to work by bus. || I go to work by car. || I come home from work by bus.
+- töihin | työ | to work | t|ö:st:yö → ö|i:pl|hin:ill::to (work)
+! Töihin :: Finns go to work in the plural: töihin, töissä, töistä. The yö of työ shortens to ö before the plural i.
+@ Menen töihin bussilla, mutta tänään menen pyörällä. = I go to work by bus, but today I'm cycling. || I go to work by bike, but today I'm taking the bus. || I go to work by bus, and today I'm taking the bus too.
+- tänään | today
+- menen | mennä | I go | men|e:st:nä → e|n:p1
+- pyörällä | pyörä | by bike | pyörä|llä:ade::by
+@ Yleensä menen töihin bussilla, mutta tänään menen pyörällä, koska on aurinkoista. = I usually go to work by bus, but today I'm cycling because it's sunny. || I usually go to work by bus, but today I'm cycling because it's raining. || I usually cycle to work, but today I'm taking the bus because it's sunny.
+- Yleensä | usually
+- aurinkoista | aurinkoinen | sunny | aurinkoi|s:st:nen → s|ta:par::(weather)
+! Weather in the partitive :: on aurinkoista (it's sunny) and on kylmää (it's cold) use the partitive.
+
+## g4f | food
+@ Aamulla juon kahvia. = In the morning I drink coffee. || In the evening I drink coffee. || In the morning you drink coffee.
+- Aamulla | aamu | in the morning | Aamu|lla:ade::in the (morning)
+- kahvia | kahvi | coffee | kahvi|a:par::some
+@ Aamulla juon kahvia ja illalla teetä. = In the morning I drink coffee, and in the evening tea. || In the morning I drink tea, and in the evening coffee. || In the morning I drink coffee, and at night water.
+- teetä | tee | tea | tee|tä:par::some
+@ Aamulla juon aina kahvia, mutta illalla juon mieluummin yrttiteetä. = In the morning I always drink coffee, but in the evening I'd rather drink herbal tea. || In the morning I never drink coffee, but in the evening I'd rather drink herbal tea. || In the evening I always drink coffee, but in the morning I'd rather drink herbal tea.
+- aina | always
+- yrttiteetä | yrttitee | herbal tea | yrttitee|tä:par::some

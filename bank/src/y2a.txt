@@ -1,0 +1,133 @@
+# y2a | Describing things
+
+## y2a-a | home
+@ Talo on iso. = The house is big. || The house is small. || The houses are big.
+- Talo | talo | house
+- on | is
+- iso | big
+@ Meillä on iso talo. = We have a big house. || We have a small house. || They have a big house.
+- Meillä | me | at us | Me|i:pl::plural|llä:ade::(owner)
+- talo | talo | house
+ph 0-1 poss we have
+@ Asumme isossa talossa. = We live in a big house. || We live in a small house. || We're moving into a big house.
+- Asumme | asua | we live | asu|mme:p4
+- isossa | iso | big | iso|ssa:ine::in (matching)
+- talossa | talo | in a house | talo|ssa:ine
+ph 1-2 agr in a big house
+! Adjectives match :: iso takes -ssa because talossa does. Finnish adjectives copy their noun's ending.
+@ Asumme isossa vanhassa talossa järven rannalla. = We live in a big old house on the lakeshore. || We live in a big new house on the lakeshore. || We live in a small old house by the sea.
+- vanhassa | vanha | old | vanha|ssa:ine::in (matching)
+- järven | järvi | the lake's | järv|e:st:i → e|n:gen
+- rannalla | ranta | on the shore | ra|nn:gr:nt → nn|a|lla:ade::on
+ph 1-3 agr in a big old house
+! Lakeshore :: Finnish says on the lake's shore: järven rannalla.
+@ Muutimme viime vuonna isoon vanhaan taloon järven rannalle. = Last year we moved into a big old house on the lakeshore. || Next year we're moving into a big old house on the lakeshore. || Last year we moved out of a big old house on the lakeshore.
+- Muutimme | muuttaa | we moved | muu|t:gr:tt → t|i:past|mme:p4
+- viime | last
+- vuonna | vuosi | in the year | vuo|nna:ess:-nna:in (that year)
+- isoon | iso | big | iso|on:ill::into (matching)
+- vanhaan | vanha | old | vanha|an:ill::into (matching)
+- taloon | talo | into a house | talo|on:ill
+- rannalle | ranta | to the shore | ra|nn:gr:nt → nn|a|lle:all
+ph 3-5 agr into a big old house
+! Moving house takes into :: muuttaa takes the into-ending, so every adjective takes it too: isoon vanhaan taloon.
+
+## y2a-b | home
+@ Tämä on uusi pöytä. = This is a new table. || This is an old table. || These are new tables.
+- Tämä | this
+- uusi | new
+- pöytä | table
+@ Teen uuden pöydän. = I'm making a new table. || I made a new table. || I'm making a new chair.
+- Teen | tehdä | I make | Te|e:st:hdä → e|n:p1
+- uuden | uusi | new | uu|de:st:si → de|n:acc::(matching)
+- pöydän | pöytä | a table (whole) | pöy|d:gr:t → d|ä|n:acc
+ph 1-2 agr a new table
+! Making a whole thing :: The table will be finished, so it is a whole object with -n. uusi copies it: uuden pöydän.
+@ Teen puusta uuden pöydän keittiöön. = I'm making a new wooden table for the kitchen. || I'm making a new metal table for the kitchen. || I'm buying a new wooden table for the kitchen.
+- puusta | puu | from wood | puu|sta:ela::out of
+- keittiöön | keittiö | into the kitchen | keittiö|ön:ill
+ph 2-3 agr a new table
+! Made out of :: The material takes -sta: puusta, out of wood. Where it goes takes the into-ending: keittiöön.
+@ Teen vanhasta koivusta ison uuden pöydän keittiöömme. = I'm making a big new table out of old birch for our kitchen. || I'm making a small new table out of old birch for our kitchen. || I'm making a big new table out of old pine for our sauna.
+- vanhasta | vanha | old | vanha|sta:ela::(matching)
+- koivusta | koivu | out of birch | koivu|sta:ela::out of
+- ison | iso | big | iso|n:acc::(matching)
+- keittiöömme | keittiö | into our kitchen | keittiö|ö:ill:-ö(n):into (n drops)|mme:px4
+ph 1-2 agr out of old birch
+ph 3-5 agr a big new table
+! The -n drops :: Before a possessive ending, the final -n of the into-ending disappears: keittiöön → keittiöömme.
+
+## y2a-c | home
+@ Makuuhuone on pieni ja valoisa. = The bedroom is small and bright. || The bedroom is big and bright. || The living room is small and dark.
+- Makuuhuone | makuuhuone | bedroom
+- pieni | small
+- ja | and
+- valoisa | bright
+@ Pienessä makuuhuoneessa on valkoiset seinät. = The small bedroom has white walls. || The big bedroom has white walls. || The small bedroom has grey walls.
+- Pienessä | pieni | small | pien|e:st:i → e|ssä:ine::in (matching)
+- makuuhuoneessa | makuuhuone | in the bedroom | makuuhuone|e:st:e → ee|ssa:ine
+- valkoiset | valkoinen | white | valkoi|se:st:nen → se|t:pl
+- seinät | seinä | walls | seinä|t:pl
+ph 0-1 agr in the small bedroom
+ph 3-4 agr white walls
+! Has, said with in :: Finnish says in the small bedroom are white walls. Rooms don't have things; things are in them.
+@ Maalaamme pienen makuuhuoneen seinät vaaleansinisiksi. = We're painting the small bedroom's walls light blue. || We're painting the big bedroom's walls light blue. || We painted the small bedroom's walls light green.
+- Maalaamme | maalata | we paint | maala|a:st:ta → a|mme:p4
+- pienen | pieni | small | pien|e:st:i → e|n:gen::(matching)
+- makuuhuoneen | makuuhuone | the bedroom's | makuuhuone|e:st:e → ee|n:gen
+- vaaleansinisiksi | vaaleansininen | light blue | vaaleansini|s:st:nen → s|i:pl|ksi:tra::into (colour)
+ph 1-2 agr the small bedroom's
+! Painting into a colour :: The new colour takes -ksi, the becoming ending. The walls are plural, so it's sinisiksi.
+@ Maalasimme viime viikonloppuna pienen makuuhuoneen seinät vaaleansinisiksi ja katon valkoiseksi. = Last weekend we painted the small bedroom's walls light blue and the ceiling white. || Next weekend we're painting the small bedroom's walls light blue and the ceiling white. || Last weekend we painted the small bedroom's walls white and the ceiling light blue.
+- Maalasimme | maalata | we painted | maala|si:past:-si|mme:p4
+- viikonloppuna | viikonloppu | at the weekend | viikonloppu|na:ess::on (time)
+- katon | katto | the ceiling | ka|t:gr:tt → t|o|n:acc
+- valkoiseksi | valkoinen | white | valkoi|se:st:nen → se|ksi:tra::into (colour)
+ph 3-4 agr the small bedroom's
+! Past of -ata verbs :: Verbs like maalata take -si- in the past: maalaan, maalasin.
+
+## y2a-d | home
+@ Tarvitsen uuden sohvan. = I need a new sofa. || I need a new table. || I have a new sofa.
+- Tarvitsen | tarvita | I need | tarvi|tse:st:ta → tse|n:p1
+- sohvan | sohva | a sofa (whole) | sohva|n:acc
+ph 1-2 agr a new sofa
+@ Etsin mukavaa ja halpaa sohvaa. = I'm looking for a comfortable, cheap sofa. || I'm looking for a comfortable, expensive sofa. || I found a comfortable, cheap sofa.
+- Etsin | etsiä | I look for | etsi|n:p1
+- mukavaa | mukava | comfortable | mukava|a:par::(matching)
+- halpaa | halpa | cheap | halpa|a:par::(matching)
+- sohvaa | sohva | sofa | sohva|a:par::(object)
+ph 1-4 agr all partitive
+! Looking for takes the partitive :: etsiä never reaches an end point, so its object is partitive: etsin sohvaa. The adjectives follow.
+@ Etsin kirpputorilta mukavaa ja halpaa sohvaa olohuoneeseen. = I'm looking for a comfortable, cheap sofa for the living room at the flea market. || I'm selling a comfortable, cheap sofa from the living room at the flea market. || I'm looking for a comfortable, cheap sofa for the bedroom at the flea market.
+- kirpputorilta | kirpputori | from the flea market | kirpputori|lta:abl
+- olohuoneeseen | olohuone | into the living room | olohuone|e:st:e → ee|seen:ill
+ph 2-5 agr all partitive
+! From, not at :: Finnish looks for things from a place: etsin kirpputorilta, I'm looking at (from) the flea market.
+@ Löysin kirpputorilta mukavan ja halvan sohvan uuteen olohuoneeseemme. = I found a comfortable, cheap sofa at the flea market for our new living room. || I didn't find a comfortable, cheap sofa at the flea market for our new living room. || I found a comfortable, expensive sofa at the flea market for our old living room.
+- Löysin | löytää | I found | löy|s:st:t → s|i:past|n:p1
+- mukavan | mukava | comfortable | mukava|n:acc::(matching)
+- halvan | halpa | cheap | hal|v:gr:p → v|a|n:acc::(matching)
+- uuteen | uusi | new | uu|te:st:si → te|en:ill::into (matching)
+- olohuoneeseemme | olohuone | into our living room | olohuone|e:st:e → ee|see:ill:-see(n):into (n drops)|mme:px4
+ph 2-5 agr a comfortable, cheap sofa
+ph 6-7 agr our new living room
+! Found is whole :: löytää completes the action, so the sofa now takes -n: mukavan ja halvan sohvan. Compare etsin sohvaa.
+
+## y2a-e | home
+? Millainen sinun kotisi on? = What's your home like?
+@ Meidän kotimme on pieni mutta valoisa. = Our home is small but bright. || Our home is big but dark. || Their home is small but bright.
+- Meidän | me | our
+- kotimme | koti | our home | koti|mme:px4
+- mutta | but
+? Onko teillä sauna? = Do you have a sauna?
+@ Meillä on pieni sähkösauna kylpyhuoneessa. = We have a small electric sauna in the bathroom. || We have a big wood-fired sauna in the garden. || We have a small electric sauna in the bedroom.
+- sähkösauna | sähkösauna | electric sauna
+- kylpyhuoneessa | kylpyhuone | in the bathroom | kylpyhuone|e:st:e → ee|ssa:ine
+ph 0-1 poss we have
+? Missä te asutte? = Where do you live?
+@ Asumme pienessä keltaisessa talossa lähellä keskustaa. = We live in a small yellow house near the centre. || We live in a big yellow house near the centre. || We live in a small red house far from the centre.
+- pienessä | pieni | small | pien|e:st:i → e|ssä:ine::in (matching)
+- keltaisessa | keltainen | yellow | keltai|se:st:nen → se|ssa:ine::in (matching)
+- lähellä | near
+- keskustaa | keskusta | the city centre | keskusta|a:par::(after lähellä)
+ph 1-3 agr in a small yellow house

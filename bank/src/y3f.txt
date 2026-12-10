@@ -1,0 +1,70 @@
+# y3f | Verbs as things
+
+## y3f-a | verbs
+@ Uiminen on hyvää liikuntaa. = Swimming is good exercise. || Running is good exercise. || Swimming is bad exercise.
+- Uiminen | uida | swimming | Ui|minen:nom
+- hyvää | hyvä | good | hyvä|ä:par::(matching)
+- liikuntaa | liikunta | exercise | liikunta|a:par::(substance)
+ph 2-3 agr good exercise
+! Verbs as nouns :: -minen turns a verb into a thing: uida → uiminen, swimming.
+@ Olen kiinnostunut valokuvaamisesta. = I'm interested in photography. || I'm interested in painting. || I'm tired of photography.
+- kiinnostunut | interested
+- valokuvaamisesta | valokuvata | photography | valokuvaa|mise:nom:-minen|sta:ela::in (about)
+! Interested in :: olla kiinnostunut + -sta: kiinnostunut valokuvaamisesta.
+@ Hän on juuri nyt kaupassa ostamassa ruokaa. = She's at the shop buying food right now. || She's just come back from the shop. || She's going to the shop to buy food.
+- ostamassa | ostaa | (out) buying | osta|ma:inf|ssa:ine::in (doing)
+- ruokaa | ruoka | food | ruoka|a:par::some
+! In the middle of :: -massa means busy doing, out doing: ostamassa, out buying.
+
+## y3f-b | verbs
+@ Tulin juuri juoksemasta, joten käyn ensin suihkussa. = I've just come back from a run, so I'll have a shower first. || I'm just going for a run, so I'll have a shower afterwards. || I've just come back from swimming, so I'll have a shower first.
+- Tulin | tulla | I came | Tul|i:past|n:p1
+- juoksemasta | juosta | from running | juokse|ma:inf|sta:ela::from (doing)
+- suihkussa | suihku | in the shower | suihku|ssa:ine
+! Coming back from doing :: -masta means coming back from doing: tulin juoksemasta.
+! Having a shower :: käydä suihkussa, visit in the shower.
+@ Lähdin kotoa syömättä aamupalaa, ja nyt minulla on kova nälkä. = I left home without eating breakfast, and now I'm really hungry. || I ate breakfast before leaving home, and now I'm full. || I left home without drinking coffee, and now I'm really tired.
+- Lähdin | lähteä | I left | Läh|d:gr:t → d|i:past|n:p1
+- kotoa | from home
+- syömättä | syödä | without eating | syö|mättä:inf:-mättä:without (doing)
+- kova | strong
+- nälkä | hunger
+ph 6-7 poss I have
+! Without doing :: -matta/-mättä means without doing: syömättä, without eating.
+? Mitä sinä teet työksesi? = What do you do for a living?
+@ Opetan aikuisille englantia, mutta haaveilen kirjojen kirjoittamisesta. = I teach English to adults, but I dream of writing books. || I write books, but I dream of teaching English. || I teach English to children, but I dream of writing books.
+- Opetan | opettaa | I teach | Ope|t:gr:tt → t|a|n:p1
+- aikuisille | aikuinen | to adults | aikui|s:st:nen → s|i:pl|lle:all
+- englantia | englanti | English | englanti|a:par::(object)
+- haaveilen | haaveilla | I dream | haavei|le:st:lla → le|n:p1
+- kirjojen | kirja | of books | kirj|o:st:a → o|j:pl:-j-|en:gen
+- kirjoittamisesta | kirjoittaa | about writing | kirjoitta|mise:nom:-minen|sta:ela::about
+! Dreaming about :: haaveilla takes -sta: haaveilen kirjoittamisesta.
+
+## y3f-c | verbs
+@ Menen uimaan. = I'm going swimming. || I've been swimming. || I'm swimming.
+- Menen | mennä | I go | Men|e:st:nä → e|n:p1
+! Going to do :: mennä + -maan: menen uimaan, I'm going swimming.
+@ Olin uimassa, kun puhelin soi. = I was swimming when the phone rang. || I was going swimming when the phone rang. || I had been swimming when the phone rang.
+- uimassa | uida | swimming | ui|ma:inf|ssa:ine::in (doing)
+- soi | soida | rang
+@ Tulin uimasta väsyneenä mutta onnellisena. = I came back from swimming tired but happy. || I came back from swimming cold and hungry. || I went swimming tired but happy.
+- uimasta | uida | from swimming | ui|ma:inf|sta:ela::from (doing)
+- väsyneenä | väsynyt | tired | väsy|nee:st:nyt → nee|nä:ess::(state)
+- onnellisena | onnellinen | happy | onnelli|se:st:nen → se|na:ess::(state)
+! How you were :: -na describes your state while doing something: väsyneenä, (being) tired.
+
+## y3f-d | work
+@ Lukeminen on lempiharrastukseni. = Reading is my favourite hobby. || Writing is my favourite hobby. || Reading is my least favourite hobby.
+- Lukeminen | lukea | reading | Luke|minen:nom
+- lempiharrastukseni | lempiharrastus | my favourite hobby | lempiharrastu|kse:st:s → kse|ni:px1
+@ Lopetin tupakoinnin kolme vuotta sitten. = I quit smoking three years ago. || I started smoking three years ago. || I quit drinking three years ago.
+- Lopetin | lopettaa | I stopped | Lope|t:gr:tt → t|i:past|n:p1
+- tupakoinnin | tupakointi | smoking | tupakoi|nn:gr:nt → nn|i|n:acc
+- sitten | ago
+ph 2-3 num three years
+! Ago :: sitten after a length of time means ago: kolme vuotta sitten.
+@ Hän lähti kotoa sanomatta sanaakaan. = She left home without saying a word. || She left home after saying goodbye. || She came home without saying a word.
+- lähti | lähteä | left | läht|i:past
+- sanomatta | sanoa | without saying | sano|matta:inf:-matta:without (doing)
+! Not a word :: sanomatta sanaakaan, without saying a single word.

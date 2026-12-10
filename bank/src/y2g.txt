@@ -1,0 +1,78 @@
+# y2g | More than one
+
+## y2g-a | nature
+@ Suomessa on paljon järviä. = There are a lot of lakes in Finland. || There are a few lakes in Finland. || There are a lot of forests in Finland.
+- Suomessa | Suomi | in Finland | Suom|e:st:i → e|ssa:ine
+- paljon | a lot
+- järviä | järvi | lakes | järv|i:pl|ä:par::(after paljon)
+ph 0-1 exist there are
+! Lots of :: paljon + plural partitive: paljon järviä.
+@ Suomessa on paljon järviä ja metsiä. = There are a lot of lakes and forests in Finland. || There are a lot of lakes and fells in Finland. || There are a few lakes and a lot of forests in Finland.
+- metsiä | metsä | forests | mets|i:pl|ä:par
+ph 0-1 exist there are
+! Vowels make way :: Before the plural -i-, a final -a or -ä often drops: metsä → metsiä.
+@ Kesäisin suomalaiset viettävät aikaa mökillä järven rannalla. = In summer Finns spend time at the cottage by the lake. || In winter Finns spend time at cottages on the shores of lakes. || In summer Finns spend time in saunas by the sea.
+- Kesäisin | kesä | in summers | kesä|isin:evr::every (summer)
+- suomalaiset | suomalainen | Finns | suomalai|se:st:nen → se|t:pl
+- viettävät | viettää | they spend | viettä|vät:p6
+- aikaa | aika | time | aika|a:par::some
+- mökillä | mökki | at the cottage | mö|k:gr:kk → k|i|llä:ade
+- järven | järvi | the lake's | järv|e:st:i → e|n:gen
+- rannalla | ranta | on the shore | ra|nn:gr:nt → nn|a|lla:ade
+! The general singular :: Talking about people in general, Finnish often keeps places singular: suomalaiset viettävät aikaa mökillä, Finns spend time at the cottage.
+
+## y2g-b | nature
+@ Metsässä on mustikoita. = There are blueberries in the forest. || There are lingonberries in the forest. || There are mushrooms in the forest.
+- Metsässä | metsä | in the forest | metsä|ssä:ine
+- mustikoita | mustikka | blueberries | musti|k:gr:kk → k|o:st:a → o|i:pl|ta:par::some
+ph 0-1 exist there are
+@ Syksyllä metsissä on paljon puolukoita ja sieniä. = In autumn there are lots of lingonberries and mushrooms in the forests. || In spring there are lots of lingonberries and mushrooms in the forests. || In autumn there are lots of blueberries and strawberries in the forests.
+- Syksyllä | syksy | in autumn | syksy|llä:ade::in (season)
+- metsissä | metsä | in the forests | mets|i:pl|ssä:ine
+- puolukoita | puolukka | lingonberries | puolu|k:gr:kk → k|o:st:a → o|i:pl|ta:par::some
+- sieniä | sieni | mushrooms | sien|i:pl|ä:par::some
+@ Loppukesällä keräämme koko perheen kanssa metsästä mustikoita ja puolukoita. = In late summer we pick blueberries and lingonberries in the forest with the whole family. || In late summer we buy blueberries and lingonberries at the market with the whole family. || In early spring we pick blueberries and lingonberries in the forest with the whole family.
+- Loppukesällä | loppukesä | in late summer | Loppukesä|llä:ade::in (season)
+- keräämme | kerätä | we pick | kerä|ä:st:tä → ä|mme:p4
+- perheen | perhe | the family's | perhe|e:st:e → ee|n:gen
+- kanssa | with
+- metsästä | metsä | out of the forest | metsä|stä:ela
+! Picking from :: You pick berries out of the forest: keräämme metsästä.
+@ Jokamiehenoikeudet antavat kaikille oikeuden kerätä marjoja ja sieniä Suomen metsistä. = Everyman's rights give everyone the right to pick berries and mushrooms in Finland's forests. || Everyman's rights give everyone the right to cut down trees in Finland's forests. || Everyman's rights give only Finns the right to pick berries and mushrooms in Finland's forests.
+- Jokamiehenoikeudet | jokamiehenoikeus | everyman's rights | Jokamiehenoikeu|de:st:s → de|t:pl
+- antavat | antaa | they give | anta|vat:p6
+- kaikille | kaikki | to everyone | kai|k:gr:kk → k|i|lle:all
+- oikeuden | oikeus | the right | oikeu|de:st:s → de|n:acc
+- kerätä | to pick
+- marjoja | marja | berries | marj|o:st:a → o|j:pl:-j-|a:par::some
+- metsistä | metsä | out of the forests | mets|i:pl|stä:ela
+- Suomen | Suomi | Finland's | Suom|e:st:i → e|n:gen
+! Everyman's rights :: In Finland anyone may walk in the forest and pick wild berries and mushrooms, even on private land.
+
+## y2g-c | nature
+@ Linnut laulavat. = The birds are singing. || The bird is singing. || The birds are flying.
+- Linnut | lintu | birds | Li|nn:gr:nt → nn|u|t:pl
+- laulavat | laulaa | they sing | laula|vat:p6
+@ Keväällä linnut palaavat etelästä ja laulavat aamuisin. = In spring the birds come back from the south and sing in the mornings. || In autumn the birds fly to the south and sing in the evenings. || In spring the birds come back from the north and sing at night.
+- Keväällä | kevät | in spring | Kevä|ä:st:t → ä|llä:ade::in (season)
+- linnut | lintu | birds | li|nn:gr:nt → nn|u|t:pl
+- palaavat | palata | they return | pala|a:st:ta → a|vat:p6
+- etelästä | etelä | from the south | etelä|stä:ela
+- aamuisin | aamu | in the mornings | aamu|isin:evr::every (morning)
+? Mitä teit kesälomalla? = What did you do on your summer holiday?
+@ Patikoimme Lapissa ja näimme poroja joka päivä. = We hiked in Lapland and saw reindeer every day. || We hiked in Lapland and saw bears every day. || We skied in Lapland and saw reindeer every day.
+- Patikoimme | patikoida | we hiked | Patiko|i:past|mme:p4
+- Lapissa | Lappi | in Lapland | La|p:gr:pp → p|i|ssa:ine
+- näimme | nähdä | we saw | nä|i:past|mme:p4
+- poroja | poro | reindeer | poro|j:pl:-j-|a:par::some
+- päivä | day
+! Reindeer :: poro is one reindeer; poroja is some reindeer.
+? Onko teillä lemmikkejä? = Do you have any pets?
+@ Meillä on kaksi kissaa ja kolme kanaa. = We have two cats and three hens. || We have three cats and two hens. || We have two dogs and three hens.
+- kissaa | kissa | cats | kissa|a:par::(after number)
+- kolme | three
+- kanaa | kana | hens | kana|a:par::(after number)
+ph 0-1 poss we have
+ph 2-3 num two cats
+ph 5-6 num three hens
+! Numbers take the singular :: After a number the noun is singular partitive, even for several: kaksi kissaa.

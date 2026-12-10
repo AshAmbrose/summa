@@ -1,0 +1,79 @@
+# y3l | In my opinion
+
+## y3l-a | people
+@ Minun mielestäni tämä elokuva oli liian pitkä. = In my opinion this film was too long. || In my opinion this film was too short. || In your opinion this film was too long.
+- mielestäni | mieli | in my mind | miel|e:st:i → e|stä:ela::from|ni:px1
+- elokuva | film
+- pitkä | long
+ph 0-1 opin in my opinion
+! In my opinion :: minun mielestäni, literally from my mind.
+@ Olen samaa mieltä kanssasi, mutta loppu oli kyllä hyvä. = I agree with you, but I'll admit the ending was good. || I disagree with you, but the ending was good. || I agree with you, and the ending was bad too.
+- samaa | sama | the same | sama|a:par::(matching)
+- mieltä | mieli | opinion | miel|tä:par
+- kanssasi | kanssa | with you | kanssa|si:px2
+- loppu | ending
+- kyllä | admittedly
+ph 1-2 agr the same opinion
+! Agreeing :: olla samaa mieltä, be of the same mind. To disagree: olla eri mieltä.
+? Mitä mieltä olet uudesta kirjastosta? = What do you think of the new library?
+@ Minusta se on upea, vaikka se maksoi paljon. = I think it's wonderful, even though it cost a lot. || I think it's ugly, because it cost a lot. || I think it's wonderful, because it was cheap.
+- Minusta | minä | I think | Min|u:st:ä → u|sta:ela::from (me)
+- upea | wonderful
+- maksoi | maksaa | cost | maks|o:st:a → o|i:past
+ph 0-0 opin I think
+! I think :: minusta, literally from me, is a quick way to say I think.
+
+## y3l-b | town
+@ Toisaalta ymmärrän, miksi ihmiset pitävät kaupungista, mutta toisaalta kaipaan luonnon rauhaa. = On the one hand I understand why people like the city, but on the other hand I miss the peace of nature. || On the one hand I understand why people dislike the city, but on the other hand I miss the peace of nature. || On the one hand I understand why people like the city, but on the other hand I miss the noise.
+- Toisaalta | on the one hand
+- miksi | why
+- pitävät | pitää | they like | pitä|vät:p6
+- kaupungista | kaupunki | the city | kaupu|ng:gr:nk → ng|i|sta:ela::(after pitää)
+- toisaalta | on the other hand
+- kaipaan | kaivata | I miss | kai|p:gr:v → p:strengthened|aa|n:p1
+- luonnon | luonto | nature's | luo|nn:gr:nt → nn|o|n:gen
+- rauhaa | rauha | peace | rauha|a:par::(object)
+! Missing :: kaivata takes the partitive: kaipaan rauhaa, I miss the peace.
+@ Olen eri mieltä: mielestäni etätyö on parempi sekä työntekijöille että ympäristölle. = I disagree: in my view, remote work is better for both employees and the environment. || I agree: in my view, remote work is worse for both employees and the environment. || I disagree: in my view, remote work is better only for employers.
+- eri | different
+- parempi | hyvä | better | pare|mpi:cmp
+- etätyö | remote work
+- sekä | both
+- työntekijöille | työntekijä | for employees | työntekij|ö:st:ä → ö|i:pl|lle:all
+- ympäristölle | ympäristö | for the environment | ympäristö|lle:all
+ph 0-2 opin I disagree
+ph 3-3 opin in my view
+! Both … and :: sekä X että Y, both X and Y.
+? Pitäisikö meidän ostaa sähköauto? = Should we buy an electric car?
+@ Riippuu siitä, kuinka paljon ajamme, mutta periaatteessa kannatan ajatusta. = It depends on how much we drive, but in principle I support the idea. || It depends on how much we drive, but in principle I'm against the idea. || It depends on the price, but in principle I support the idea.
+- Riippuu | riippua | depends | Riippu|u:p3:-V:it
+- siitä | se | on it | sii|tä:ela::on (that)
+- kuinka | how
+- ajamme | ajaa | we drive | aja|mme:p4
+- periaatteessa | in principle
+- kannatan | kannattaa | I support | kanna|t:gr:tt → t|a|n:p1
+- ajatusta | ajatus | the idea | ajatus|ta:par::(object)
+! Depends on :: riippua takes -sta: riippuu siitä, it depends on that.
+! Two meanings :: kannattaa means it's worth it; kannatan means I support.
+
+## y3l-c | work
+@ Olen sitä mieltä, että kokouksia on liikaa. = I think there are too many meetings. || I think there are too few meetings. || I think there are too many emails.
+- kokouksia | kokous | meetings | kokou|ks:st:s → ks|i:pl|a:par::(amount)
+- liikaa | too many
+ph 0-2 opin I'm of the opinion
+! I'm of the opinion :: olen sitä mieltä, että … I think that …
+@ Kollegani mielestä meidän pitäisi kokeilla nelipäiväistä työviikkoa. = My colleague thinks we should try a four-day working week. || My boss thinks we should try a four-day working week. || My colleague thinks we should stop the four-day working week.
+- Kollegani | kollega | my colleague's | Kollega|ni:px1
+- mielestä | mieli | in the opinion of | miel|e:st:i → e|stä:ela::from (mind)
+- kokeilla | to try
+- nelipäiväistä | nelipäiväinen | four-day | nelipäiväi|s:st:nen → s|tä:par::(matching)
+- työviikkoa | työviikko | working week | työviikko|a:par::(object)
+ph 0-1 opin in my colleague's opinion
+ph 2-3 nec2 we should
+ph 5-6 agr a four-day week
+@ Ymmärrän pointtisi, mutta en ole siitä aivan varma. = I see your point, but I'm not entirely sure about it. || I don't see your point, and I'm not sure about it. || I see your point, and I'm completely sure about it.
+- Ymmärrän | ymmärtää | I understand | Ymmär|r:gr:t → r|ä|n:p1
+- pointtisi | pointti | your point | pointti|si:px2
+- varma | sure
+ph 3-4 neg I'm not
+! Sure about :: olla varma + -sta, be sure about something.

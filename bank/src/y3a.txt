@@ -1,0 +1,95 @@
+# y3a | We do things
+
+## y3a-a | food
+@ Suomessa juodaan paljon kahvia. = Finns drink a lot of coffee. || Finns drink a lot of tea. || Finns drink very little coffee.
+- juodaan | juoda | is drunk | juod|aan:pass
+- kahvia | kahvi | coffee | kahvi|a:par::some
+! No one named :: The passive says what happens without saying who: Suomessa juodaan, people in Finland drink.
+@ Suomessa juodaan enemmän kahvia kuin useimmissa muissa maissa. = Finns drink more coffee than people in most other countries. || Finns drink less coffee than people in most other countries. || Finns drink more tea than people in most other countries.
+- enemmän | more
+- useimmissa | useimmat | in most | useimm|i:pl|ssa:ine::(matching)
+- muissa | muu | other | mu|i:pl|ssa:ine::(matching)
+- maissa | maa | countries | ma|i:pl|ssa:ine
+ph 2-7 comp more than in most other countries
+ph 5-7 agr in most other countries
+@ Töissä pidetään yleensä kaksi kahvitaukoa päivässä. = At work there are usually two coffee breaks a day. || At work there's usually one coffee break a day. || At school there are usually two coffee breaks a day.
+- pidetään | pitää | are held | pi|d:gr:t → d|e:st:ä → e|tään:pass
+- yleensä | usually
+- kahvitaukoa | kahvitauko | coffee breaks | kahvitauko|a:par::(after number)
+ph 3-4 num two coffee breaks
+! Having a break :: pitää taukoa, to have a break. Many Finnish workplaces have two coffee breaks a day.
+
+## y3a-b | home
+@ Saunassa ei puhuta paljon. = People don't talk much in the sauna. || People talk a lot in the sauna. || People don't sing in the sauna.
+- Saunassa | sauna | in the sauna | Sauna|ssa:ine
+- puhuta | puhua | is spoken | puhu|ta:pass:-ta:(negative)
+ph 1-2 neg not talked
+! Negative passive :: ei + the passive without its final -an: puhutaan → ei puhuta.
+@ Saunaan mennään alasti, ja löylyä heitetään kiukaalle kauhalla. = People go into the sauna naked, and water is thrown onto the stove with a ladle to make löyly. || People go into the sauna in swimsuits, and water is thrown onto the stove with a ladle to make löyly. || People go into the sauna naked, and water is thrown onto the benches with a ladle.
+- Saunaan | sauna | into the sauna | Sauna|an:ill
+- mennään | mennä | people go | menn|ään:pass
+- alasti | naked
+- löylyä | löyly | sauna steam | löyly|ä:par::some
+- heitetään | heittää | is thrown | hei|t:gr:tt → t|e:st:ä → e|tään:pass
+- kiukaalle | kiuas | onto the stove | kiuka|a:st:as → kaa|lle:all
+- kauhalla | kauha | with a ladle | kauha|lla:ade::with
+! Löyly :: löyly is the wave of steam that rises when water hits the hot stones. English has no word for it.
+@ Saunan jälkeen mennään usein uimaan, vaikka vesi on kylmää. = After the sauna, people often go for a swim, even when the water is cold. || Before the sauna, people often go for a swim, even when the water is cold. || After the sauna, people only go for a swim when the water is warm.
+- Saunan | sauna | the sauna's | Sauna|n:gen
+- jälkeen | after
+- kylmää | kylmä | cold | kylmä|ä:par::(state)
+! Cold water :: Substances take the partitive after on: vesi on kylmää, the water is cold.
+
+## y3a-c | time
+@ Juhannuksena poltetaan kokkoja. = At midsummer, people light bonfires. || At Christmas, people light bonfires. || At midsummer, people light candles.
+- poltetaan | polttaa | are burned | pol|t:gr:tt → t|e:st:a → e|taan:pass
+- kokkoja | kokko | bonfires | kokko|j:pl:-j-|a:par::some
+@ Jouluna syödään kinkkua ja laatikoita, ja lahjat avataan jouluaattona. = At Christmas people eat ham and baked casseroles, and presents are opened on Christmas Eve. || At Christmas people eat ham and baked casseroles, and presents are opened on Christmas Day. || At Christmas people eat fish and baked casseroles, and presents are opened on Christmas Eve.
+- Jouluna | joulu | at Christmas | Joulu|na:ess::at (holiday)
+- syödään | syödä | is eaten | syöd|ään:pass
+- kinkkua | kinkku | ham | kinkku|a:par::some
+- laatikoita | laatikko | casseroles | laati|k:gr:kk → k|o|i:pl|ta:par::some
+- lahjat | lahja | the presents | lahja|t:pl
+- avataan | avata | are opened | ava|taan:pass
+! Whole objects in the passive :: A whole object in a passive sentence has no -n: lahjat avataan, the presents are opened.
+! Laatikot :: Christmas laatikot are baked dishes of swede, carrot or potato.
+? Miten Suomessa juhlitaan vappua? = How is May Day celebrated in Finland?
+@ Vappuna juodaan simaa, ja ylioppilaat laittavat valkoiset lakit päähän. = On May Day people drink sima, and graduates put on their white caps. || On May Day people drink sima, and graduates put on their black caps. || On May Day people drink beer, and teachers put on their white caps.
+- ylioppilaat | ylioppilas | graduates | ylioppila|a:st:s → a|t:pl
+- laittavat | laittaa | they put | laitta|vat:p6
+- valkoiset | valkoinen | white | valkoi|se:st:nen → se|t:pl
+- lakit | lakki | caps | la|k:gr:kk → k|i|t:pl
+- päähän | pää | onto the head | pää|hän:ill
+ph 6-7 agr white caps
+! White caps :: Upper secondary school graduates in Finland get a white student cap, and many wear it every vappu.
+@ Meillä on tapana syödä pullaa ja juoda kahvia sunnuntaisin. = We usually have pulla and coffee on Sundays. || We usually have pulla and coffee on Saturdays. || We never have pulla and coffee on Sundays.
+- tapana | tapa | as a habit | tapa|na:ess::as (habit)
+- pullaa | pulla | sweet bun | pulla|a:par::some
+- juoda | to drink
+- sunnuntaisin | sunnuntai | on Sundays | sunnuntai|sin:evr::every (Sunday)
+ph 0-1 poss we have (a habit)
+! A habit :: minulla on tapana + the dictionary form means I usually, I tend to.
+
+## y3a-d | people
+@ Me mennään huomenna Helsinkiin. = We're going to Helsinki tomorrow. || We went to Helsinki yesterday. || They're going to Helsinki tomorrow.
+~ Menemme huomenna Helsinkiin.
+- Helsinkiin | Helsinki | to Helsinki | Helsinki|in:ill
+! Passive as we :: In everyday speech me + passive is the normal we-form: me mennään.
+? Mitä me tehdään tänään? = What are we doing today?
+@ Mennään ensin kauppaan ja syödään sitten jossain kaupungilla. = Let's go to the shop first and then eat somewhere in town. || Let's eat first and then go to the shop. || Let's go to the shop and then eat at home.
+- ensin | first
+- kauppaan | kauppa | to the shop | kauppa|an:ill
+- syödään | syödä | let's eat | syöd|ään:pass:-ään:let's
+- sitten | then
+- jossain | somewhere
+- kaupungilla | kaupunki | around town | kaupu|ng:gr:nk → ng|i|lla:ade::(around)
+! Let's :: The passive on its own means let's: mennään, let's go; syödään, let's eat.
+! Around town :: kaupungilla means out and about in town; kaupungissa simply means in the town.
+@ Me ollaan asuttu tässä talossa jo kymmenen vuotta. = We've lived in this house for ten years now. || We lived in this house ten years ago. || We've lived in this house for two years now.
+~ Olemme asuneet tässä talossa jo kymmenen vuotta.
+- asuttu | asua | lived | asu|ttu:ptu:-ttu:(passive)
+- tässä | tämä | in this | tä|ssä:ine::(matching)
+ph 1-2 perf we've lived
+ph 3-4 agr in this house
+ph 6-7 num ten years
+! Spoken perfect :: The spoken we-perfect is me ollaan + -ttu: me ollaan asuttu, we've lived.

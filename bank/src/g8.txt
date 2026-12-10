@@ -1,0 +1,69 @@
+# g8 | Going to do
+
+## g8a | home
+@ Menen nukkumaan. = I'm going to bed. || I'm going to sleep in. || I'm getting up.
+- nukkumaan | nukkua | to sleep | nukku|ma:inf|an:ill::to (do)
+! Going to bed :: menen nukkumaan is literally "I go into sleeping".
+@ Menen nukkumaan aikaisin, koska olen väsynyt. = I'm going to bed early because I'm tired. || I'm going to bed late because I'm not tired. || You're going to bed early because you're tired.
+- aikaisin | early
+@ Menen tänään nukkumaan aikaisin, koska huomenna lähden töihin jo kuudelta. = I'm going to bed early tonight because tomorrow I leave for work at six. || I'm going to bed late tonight because tomorrow I don't have to go to work. || I went to bed early last night because today I left for work at six.
+- lähden | lähteä | I leave | läh|d:gr:t → d|e|n:p1
+- kuudelta | kuusi | at six | kuu|de:st:si → de|lta:abl::at (time)
+! Clock times :: Times when something starts often take -lta: kuudelta, at six.
+
+## g8b | weather
+@ Lähdemme uimaan. = We're going swimming. || We've been swimming. || You're going swimming.
+- Lähdemme | lähteä | we leave | Läh|d:gr:t → d|e|mme:p4
+@ Lähdemme uimaan järvelle. = We're going swimming at the lake. || We're going swimming at the pool. || We're coming back from swimming at the lake.
+- järvelle | järvi | to the lake | järv|e:st:i → e|lle:all::to
+! To the lake :: Going to a lake for swimming uses -lle (järvelle): you go to its shore, not into it.
+@ Lähdemme huomenna aamulla uimaan järvelle, jos sää on hyvä. = We're going swimming at the lake tomorrow morning if the weather is good. || We're going swimming at the lake tomorrow morning even if the weather is bad. || We went swimming at the lake this morning because the weather was good.
+- jos | if
+- sää | weather
+- hyvä | good
+
+## g8c | people
+@ Tulen auttamaan. = I'll come and help. || I'll come and watch. || You'll come and help.
+- Tulen | tulla | I come | Tul|e:st:la → e|n:p1
+- auttamaan | auttaa | to help | autta|ma:inf|an:ill::to (do)
+@ Tulen auttamaan muutossa lauantaina. = I'll come and help with the move on Saturday. || I'll come and help with the move on Sunday. || I came and helped with the move on Saturday.
+- muutossa | muutto | with the move | muu|t:gr:tt → t|o|ssa:ine::with (in)
+- lauantaina | lauantai | on Saturday | lauantai|na:ess::on (day)
+! Help with :: auttaa takes -ssa for the task: auttaa muutossa, help with the move.
+@ Tulen auttamaan sinua muutossa lauantaina, jos tarvitset apua. = I'll come and help you with the move on Saturday if you need help. || I'll come and help you with the move on Saturday even if you don't need help. || You'll come and help me with the move on Saturday if I need help.
+- sinua | sinä | you | sin|u:st:ä → u|a:par::(object)
+- tarvitset | tarvita | you need | tarvit|se:st:a → se|t:p2
+- apua | apu | help | apu|a:par::some
+
+## g8d | food
+@ Menemme kauppaan ostamaan ruokaa. = We're going to the shop to buy food. || We're in the shop buying food. || We're coming from the shop with food.
+- kauppaan | kauppa | to the shop | kauppa|an:ill
+- ostamaan | ostaa | to buy | osta|ma:inf|an:ill::to (do)
+@ Menemme illalla kauppaan ostamaan ruokaa. = We're going to the shop this evening to buy food. || We're going to the shop this morning to buy food. || We went to the shop last night to buy food.
+@ Menemme illalla kauppaan ostamaan ruokaa viikonlopuksi. = We're going to the shop this evening to buy food for the weekend. || We're going to the shop this evening to buy food for tomorrow. || We're going to the shop this evening to buy food for the party.
+- viikonlopuksi | viikonloppu | for the weekend | viikonlo|p:gr:pp → p|u|ksi:tra::for
+
+## g8e | people
+@ Opettelen puhumaan suomea. = I'm learning to speak Finnish. || You're learning to speak Finnish. || I'm learning to write Finnish.
+- Opettelen | opetella | I'm learning | Ope|t:gr:t → tt:strengthened|tel|e:st:la → e|n:p1
+- puhumaan | puhua | to speak | puhu|ma:inf|an:ill::to (do)
+! Learning to do :: opetella (learn, practise) takes the -maan form: opettelen puhumaan.
+@ Opettelen puhumaan suomea kurssilla. = I'm learning to speak Finnish on a course. || I'm learning to speak Finnish at home. || I'm teaching Finnish on a course.
+- kurssilla | kurssi | on a course | kurssi|lla:ade::on
+@ Opettelen puhumaan suomea, jotta voin jutella vaimoni perheen kanssa. = I'm learning to speak Finnish so I can chat with my wife's family. || I'm learning to speak Finnish so my wife can chat with my family. || I'm learning to speak Finnish because my wife's family can't speak English.
+- jotta | so that
+- voin | voida | I can | voi|n:p1
+- jutella | to chat
+- perheen | perhe | the family's | perhe|e:st:e → ee:long stem|n:gen
+
+## g8f | home
+@ Hän lähtee kävelemään. = She's going for a walk. || She's coming back from a walk. || I'm going for a walk.
+- lähtee | lähteä | leaves | lähte|e:p3:-V:he/she
+- kävelemään | kävellä | to walk | kävel|e:st:lä → e|mä:inf|än:ill::to (do)
+@ Hän lähtee koiran kanssa lenkille. = She's taking the dog out for a walk. || She's going for a walk without the dog. || The dog is going out for a walk with her.
+- koiran | koira | the dog's | koira|n:gen::(with kanssa)
+- lenkille | lenkki | (out) for a walk | len|k:gr:kk → k|i|lle:all::for (a walk)
+! Walking the dog :: With a dog, Finns say lähteä lenkille (go out on a walk) rather than kävelemään.
+@ Joka ilta hän lähtee koiran kanssa lenkille, ja sitten hän menee nukkumaan. = Every evening she takes the dog out for a walk, and then she goes to bed. || Every evening she goes to bed, and then she takes the dog out for a walk. || Every evening she takes the dog out for a walk, and then the dog goes to bed.
+- Joka | every
+- menee | mennä | goes | men|e:st:nä → e|e:p3:-V:he/she

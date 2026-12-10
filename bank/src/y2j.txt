@@ -1,0 +1,71 @@
+# y2j | Aches and pains
+
+## y2j-a | body
+@ Minulla on päänsärky. = I have a headache. || I have a stomach ache. || I have a cold.
+- päänsärky | headache
+ph 0-1 poss I have
+@ Minulla on päänsärky ja vähän kuumetta. = I have a headache and a bit of a temperature. || I have a headache and a sore throat. || I have a headache, but no temperature.
+- kuumetta | kuume | a temperature | kuume|tta:par::some
+ph 0-1 poss I have
+! Some fever :: A temperature is an amount, so it's partitive: kuumetta.
+@ Olen ollut kipeänä kaksi päivää, ja minulla on vieläkin kuumetta. = I've been ill for two days, and I still have a temperature. || I've been ill for three days, and I still have a temperature. || I was ill two days ago, but I don't have a temperature any more.
+- kipeänä | kipeä | ill | kipeä|nä:ess::(state)
+- päivää | päivä | days | päivä|ä:par::(after number)
+- vieläkin | vielä | still | vielä|kin:kin
+ph 0-1 perf I've been
+ph 3-4 num two days
+ph 6-7 poss I have
+! Being ill :: olla kipeänä, being in an ill state, takes -na: olen kipeänä.
+
+## y2j-b | body
+@ Päähäni sattuu. = My head hurts. || My foot hurts. || Your head hurts.
+- Päähäni | pää | into my head | Pää|hä:ill:-hä(n):into|ni:px1
+- sattuu | sattua | hurts | sattu|u:p3:-V:it
+! Hurting into :: sattua takes the into-ending: päähäni sattuu, literally it hurts into my head.
+@ Juoksin eilen kymmenen kilometriä, ja nyt jalkoihini sattuu. = I ran ten kilometres yesterday, and now my legs hurt. || I ran ten kilometres yesterday, and now my arms hurt. || I walked ten kilometres yesterday, and now my legs hurt.
+- Juoksin | juosta | I ran | Juo|ks:st:s → ks|i:past|n:p1
+- kilometriä | kilometri | kilometres | kilometri|ä:par::(after number)
+- jalkoihini | jalka | into my legs | jalk|o:st:a → o|i:pl|hi:ill:-hi(n):into|ni:px1
+ph 2-3 num ten kilometres
+? Mikä sinua vaivaa? = What's the matter?
+@ Kurkkuni on kipeä, ja minulla on nuha. = I have a sore throat and a runny nose. || I have a sore throat and a headache. || My throat is fine, but I have a runny nose.
+- Kurkkuni | kurkku | my throat | Kurkku|ni:px1
+- kipeä | sore
+- nuha | runny nose
+ph 4-5 poss I have
+! My sore throat :: Finnish says my throat is sore: kurkkuni on kipeä.
+
+## y2j-c | body
+@ Haluaisin varata ajan lääkärille. = I'd like to book a doctor's appointment. || I'd like to cancel a doctor's appointment. || I'd like to book a dentist's appointment.
+- varata | to book
+- ajan | aika | a time | a|j:gr:ik → j:softened|a|n:acc
+- lääkärille | lääkäri | to the doctor | lääkäri|lle:all
+! Booking a time :: Finnish books a time to someone: varata aika lääkärille.
+@ Haluaisin varata ajan lääkärille mahdollisimman pian, koska selkääni särkee. = I'd like to book a doctor's appointment as soon as possible, because my back aches. || I'd like to book a doctor's appointment as soon as possible, because my head hurts. || I'd like to book a doctor's appointment for next week, because my back aches.
+- mahdollisimman | as … as possible
+- pian | soon
+- selkääni | selkä | my back | selkä|ä:par::(sufferer)|ni:px1
+- särkee | särkeä | aches | särke|e:p3:-V:it
+! Aching takes the partitive :: särkeä takes the partitive: selkääni särkee, my back aches.
+@ Lääkäri sanoi, että minun pitää ottaa tätä lääkettä kolme kertaa päivässä. = The doctor said I have to take this medicine three times a day. || The doctor said I have to take this medicine twice a day. || The doctor said I don't need to take this medicine.
+- Lääkäri | doctor
+- sanoi | sanoa | said | sano|i:past
+- pitää | pitää | has to
+- tätä | tämä | this | tä|tä:par::(matching)
+- lääkettä | lääke | medicine | lääke|ttä:par::some
+- kertaa | kerta | times | kerta|a:par::(after number)
+- päivässä | päivä | a day | päivä|ssä:ine::per
+ph 3-4 must I have to
+ph 6-7 agr this medicine
+ph 8-9 num three times
+! Per day :: Finnish says three times in a day: kolme kertaa päivässä.
+? Voinko tulla töihin huomenna? = Can I come to work tomorrow?
+@ Et voi, sinun täytyy levätä ainakin kolme päivää. = No, you have to rest for at least three days. || Yes, you can come to work tomorrow. || No, you have to rest for at least a week.
+- Et | ei | you can't | E|t:p2
+- voi | voida | can
+- sinun | sinä | your | sin|u:st:ä → u|n:gen::(must)
+- täytyy | must
+- ainakin | at least
+ph 0-1 neg you can't
+ph 2-3 must you have to
+ph 6-7 num three days

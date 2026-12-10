@@ -1,0 +1,405 @@
+[
+  {
+    "id": "y2i-a-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2i-a-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2i-a-3",
+    "verdict": "fix",
+    "naturalness": 5,
+    "issues": [
+      "The word breakdown for 'Tykkään' incorrectly labels 'k → kk' as 'softened'. It is a strengthening change (reverse consonant gradation)."
+    ],
+    "corrected_pieces": "For 'Tykkään': [{\"text\": \"Ty\", \"type\": \"stem\"}, {\"text\": \"kk\", \"type\": \"change\", \"label\": \"k → kk\", \"means\": \"strengthened\"}, {\"text\": \"ää\", \"type\": \"change\", \"label\": \"ätä → ää\", \"means\": \"stem\"}, {\"text\": \"n\", \"type\": \"gram\", \"label\": \"-n\", \"means\": \"I\"}]"
+  },
+  {
+    "id": "y2i-b-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2i-b-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2i-b-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2i-c-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2i-c-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2i-c-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2i-c-4",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2j-a-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2j-a-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2j-a-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2j-b-1",
+    "verdict": "ok",
+    "naturalness": 4,
+    "issues": []
+  },
+  {
+    "id": "y2j-b-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2j-b-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2j-c-1",
+    "verdict": "fix",
+    "naturalness": 5,
+    "issues": [
+      "The word breakdown for 'ajan' splits the stem 'aika' incorrectly, completely leaving out the 'i'. It should be split as 'ai' + 'j' + 'a' + 'n'."
+    ],
+    "corrected_pieces": "For 'ajan': [{\"text\": \"ai\", \"type\": \"stem\"}, {\"text\": \"j\", \"type\": \"change\", \"label\": \"k → j\", \"means\": \"softened\"}, {\"text\": \"a\", \"type\": \"stem\"}, {\"text\": \"n\", \"type\": \"role\", \"label\": \"-n\", \"means\": \"whole object\"}]"
+  },
+  {
+    "id": "y2j-c-2",
+    "verdict": "fix",
+    "naturalness": 5,
+    "issues": [
+      "The word breakdown for 'ajan' splits the stem 'aika' incorrectly, completely leaving out the 'i'. It should be split as 'ai' + 'j' + 'a' + 'n'."
+    ],
+    "corrected_pieces": "For 'ajan': [{\"text\": \"ai\", \"type\": \"stem\"}, {\"text\": \"j\", \"type\": \"change\", \"label\": \"k → j\", \"means\": \"softened\"}, {\"text\": \"a\", \"type\": \"stem\"}, {\"text\": \"n\", \"type\": \"role\", \"label\": \"-n\", \"means\": \"whole object\"}]"
+  },
+  {
+    "id": "y2j-c-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2j-c-4",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2k-a-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2k-a-2",
+    "verdict": "ok",
+    "naturalness": 4,
+    "issues": []
+  },
+  {
+    "id": "y2k-a-3",
+    "verdict": "ok",
+    "naturalness": 4,
+    "issues": []
+  },
+  {
+    "id": "y2k-b-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2k-b-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2k-b-3",
+    "verdict": "fix",
+    "naturalness": 3,
+    "issues": [
+      "Starting the main clause with 'ja' directly after a short time fragment in a reply makes for an unnatural, clunky run-on sentence. They should be separate sentences."
+    ],
+    "corrected_finnish": "Ensi viikolla. Järjestämme isot juhlat mökillä.",
+    "corrected_english": "Next week. We're throwing a big party at the cottage."
+  },
+  {
+    "id": "y2k-c-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2k-c-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2k-c-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2k-c-4",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2l-a-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2l-a-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2l-a-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2l-a-4",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2l-b-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2l-b-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2l-b-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2l-b-4",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2l-c-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2l-c-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2l-c-3",
+    "verdict": "fix",
+    "naturalness": 3,
+    "issues": [
+      "The phrase 'haluun nähä sen tosi paljon' is an unnatural calque from English 'want to see it a lot'. In Finnish, you want something 'kovasti'."
+    ],
+    "corrected_finnish": "En oo vielä, mut mä haluun kovasti nähä sen."
+  },
+  {
+    "id": "y2l-c-4",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2m-a-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2m-a-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2m-a-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2m-b-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2m-b-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2m-b-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2m-c-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2m-c-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2m-c-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y3a-a-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y3a-a-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y3a-a-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y3a-b-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y3a-b-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y3a-b-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y3a-c-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y3a-c-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y3a-c-3",
+    "verdict": "ok",
+    "naturalness": 4,
+    "issues": []
+  },
+  {
+    "id": "y3a-c-4",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y3a-d-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y3a-d-2",
+    "verdict": "fix",
+    "naturalness": 5,
+    "issues": [
+      "The word breakdown for 'kauppaan' incorrectly lists 'p → pp' as a softening change. The dictionary form 'kauppa' already has 'pp', so there is no consonant gradation here; it is simply the stem plus the illative ending."
+    ],
+    "corrected_pieces": "For 'kauppaan': [{\"text\": \"kauppa\", \"type\": \"stem\"}, {\"text\": \"an\", \"type\": \"role\", \"label\": \"-an\", \"means\": \"into / to\"}]"
+  },
+  {
+    "id": "y3a-d-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  }
+]

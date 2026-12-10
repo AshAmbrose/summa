@@ -1,0 +1,101 @@
+# y3b | It was done
+
+## y3b-a | time
+@ Talo rakennettiin vuonna 1950. = The house was built in 1950. || The house was sold in 1950. || The house will be built in 2050.
+- rakennettiin | rakentaa | was built | rake|nn:gr:nt → nn|e:st:a → e|ttiin:ppas
+- 1950 | 1950
+! Was done :: -ttiin/-tiin is the past passive: it happened, but we don't say who did it.
+@ Suomen itsenäisyys julistettiin joulukuun kuudentena päivänä vuonna 1917. = Finland's independence was declared on the sixth of December 1917. || Finland's independence was declared on the sixth of December 1918. || Finland's independence was celebrated for the first time on the sixth of December 1917.
+- itsenäisyys | independence
+- julistettiin | julistaa | was declared | julist|e:st:a → e|ttiin:ppas
+- 1917 | 1917
+ph 4-5 agr on the sixth day
+@ Helsinki tehtiin Suomen pääkaupungiksi vuonna 1812, ja sitä ennen pääkaupunki oli Turku. = Helsinki was made the capital of Finland in 1812; before that, the capital was Turku. || Helsinki was made the capital of Finland in 1917; before that, the capital was Turku. || Turku was made the capital of Finland in 1812; before that, the capital was Helsinki.
+- Helsinki | Helsinki
+- tehtiin | tehdä | was made | teh|tiin:ppas:-tiin
+- pääkaupungiksi | pääkaupunki | the capital | pääkaupu|ng:gr:nk → ng|i|ksi:tra::into (role)
+- 1812 | 1812
+- sitä | se | that | si|tä:par::(after ennen)
+- pääkaupunki | capital
+- Turku | Turku
+! Made into :: tehdä + -ksi means make into: tehtiin pääkaupungiksi, was made the capital.
+! Before that :: sitä ennen, literally before it.
+
+## y3b-b | people
+@ Kalevala julkaistiin vuonna 1835. = The Kalevala was published in 1835. || The Kalevala was written in 1935. || The Kalevala was translated in 1835.
+- Kalevala | Kalevala
+- julkaistiin | julkaista | was published | julkais|tiin:ppas:-tiin
+- 1835 | 1835
+@ Elias Lönnrot keräsi runot laulajilta Karjalassa, ja ne julkaistiin kirjana. = Elias Lönnrot collected the poems from singers in Karelia, and they were published as a book. || Elias Lönnrot collected the poems from singers in Lapland, and they were published as a book. || Elias Lönnrot wrote the poems himself in Karelia, and they were published as a book.
+- Elias | Elias
+- Lönnrot | Lönnrot
+- keräsi | kerätä | collected | kerä|si:past:-si
+- runot | runo | the poems | runo|t:pl
+- laulajilta | laulaja | from singers | laulaj|i:pl|lta:abl::from (people)
+- Karjalassa | Karjala | in Karelia | Karjala|ssa:ine
+- ne | they
+- kirjana | kirja | as a book | kirja|na:ess::as
+! From people :: Getting something from a person takes -lta: laulajilta, from singers.
+@ Suomalainen saunakulttuuri lisättiin Unescon aineettoman kulttuuriperinnön luetteloon vuonna 2020. = Finnish sauna culture was added to UNESCO's list of intangible cultural heritage in 2020. || Finnish sauna culture was added to UNESCO's list of intangible cultural heritage in 2010. || Finnish sauna culture was added to UNESCO's list of world heritage sites in 2020.
+- Suomalainen | Finnish
+- saunakulttuuri | sauna culture
+- lisättiin | lisätä | was added | lisä|ttiin:ppas
+- Unescon | Unesco | UNESCO's | Unesco|n:gen
+- aineettoman | aineeton | intangible | aine|e:st:e → ee|tto:car:-ton|ma:st:n → ma|n:gen::(matching)
+- kulttuuriperinnön | kulttuuriperintö | cultural heritage | kulttuuriperi|nn:gr:nt → nn|ö|n:gen
+- luetteloon | luettelo | onto the list | luettelo|on:ill
+- 2020 | 2020
+ph 4-5 agr of intangible heritage
+! Without matter :: aineeton is aine (matter) + -ton (without): intangible.
+
+## y3b-c | weather
+@ Koulut suljettiin myrskyn takia. = Schools were closed because of the storm. || Schools were opened after the storm. || Schools were closed because of the snow.
+- Koulut | koulu | schools | Koulu|t:pl
+- suljettiin | sulkea | were closed | sul|j:gr:k → j|e|ttiin:ppas
+- myrskyn | myrsky | the storm's | myrsky|n:gen
+- takia | because of
+! Because of :: takia follows a word with -n: myrskyn takia, because of the storm.
+@ Eilen illalla monet tiet suljettiin, koska lunta satoi yli kolmekymmentä senttiä. = Yesterday evening many roads were closed, because more than thirty centimetres of snow fell. || Yesterday evening many roads were opened, because more than thirty centimetres of snow had melted. || Yesterday evening many roads were closed, because about three centimetres of snow fell.
+- monet | moni | many | mon|e:st:i → e|t:pl
+- tiet | tie | roads | tie|t:pl
+- lunta | lumi | snow | lu|n:st:mi → n|ta:par::some
+- satoi | sataa | fell | sat|o:st:a → o|i:past
+- yli | over
+- kolmekymmentä | thirty
+- senttiä | sentti | centimetres | sentti|ä:par::(after number)
+ph 2-3 agr many roads
+ph 9-10 num thirty centimetres
+! Snow falls :: Finnish says it rains snow: sataa lunta.
+? Mitä uutisissa kerrottiin? = What did they say on the news?
+@ Kerrottiin, että uusi silta avataan liikenteelle ensi kuussa. = They said that the new bridge will be opened to traffic next month. || They said that the new bridge will be closed to traffic next month. || They said that the new bridge was opened to traffic last month.
+- Kerrottiin | kertoa | it was said | Ke|rr:gr:rt → rr|o|ttiin:ppas
+- silta | bridge
+- avataan | avata | will be opened | ava|taan:pass
+- liikenteelle | liikenne | to traffic | liike|nt:gr:nn → nt:strengthened|e|e:st:e → ee|lle:all
+- kuussa | kuu | month | kuu|ssa:ine::in (month)
+! No future tense :: The present passive covers the future too: avataan ensi kuussa, will be opened next month.
+
+## y3b-d | town
+@ Uusi kirjasto avattiin Helsingissä vuonna 2018. = The new library opened in Helsinki in 2018. || The new library closed in Helsinki in 2018. || The new library opened in Helsinki in 2008.
+- kirjasto | library
+- avattiin | avata | was opened | ava|ttiin:ppas
+- Helsingissä | Helsinki | in Helsinki | Helsi|ng:gr:nk → ng|i|ssä:ine
+- 2018 | 2018
+@ Kirjasto nimettiin Oodiksi, ja se valittiin vuoden 2019 parhaaksi yleiseksi kirjastoksi. = The library was named Oodi, and it was chosen as the best public library of 2019. || The library was named Oodi, and it was chosen as the best public library of 2009. || The library was named Oodi, and it was chosen as the worst public library of 2019.
+- Kirjasto | library
+- nimettiin | nimetä | was named | nime|ttiin:ppas
+- Oodiksi | Oodi | (as) Oodi | Oodi|ksi:tra::as (name)
+- valittiin | valita | was chosen | vali|ttiin:ppas
+- vuoden | vuosi | the year's | vuo|de:st:si → de|n:gen
+- 2019 | 2019
+- parhaaksi | paras | best | par|haa:st:as → haa|ksi:tra::as (chosen)
+- yleiseksi | yleinen | public | ylei|se:st:nen → se|ksi:tra::(matching)
+- kirjastoksi | kirjasto | as a library | kirjasto|ksi:tra::as
+ph 8-10 agr the best public library
+! Chosen as :: valita + -ksi: valittiin parhaaksi, was chosen as the best.
+@ Ennen kuin Oodi avattiin, sitä suunniteltiin ja rakennettiin monta vuotta. = Before Oodi opened, it was planned and built over many years. || Before Oodi opened, it was planned and built in a few months. || After Oodi opened, it was planned and built over many years.
+- Oodi | Oodi
+- suunniteltiin | suunnitella | was planned | suunnitel|tiin:ppas
+- monta | many
+- vuotta | vuosi | years | vuo|t:st:si → t|ta:par::(after number)
+ph 8-9 num many years

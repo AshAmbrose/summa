@@ -1,0 +1,106 @@
+# y3i | Must, may, should
+
+## y3i-a | town
+@ Täällä ei saa tupakoida. = Smoking isn't allowed here. || Smoking is allowed here. || Swimming isn't allowed here.
+- Täällä | here
+- saa | saada | is allowed
+- tupakoida | to smoke
+ph 1-2 neg isn't allowed
+! Not allowed :: ei saa + the dictionary form: täällä ei saa tupakoida.
+@ Kirjastossa ei saa puhua kovaa, mutta kahvilassa saa. = You're not allowed to talk loudly in the library, but in the café you are. || You're allowed to talk loudly in the library, but not in the café. || You're not allowed to eat in the library, but in the café you are.
+- Kirjastossa | kirjasto | in the library | Kirjasto|ssa:ine
+- puhua | to speak
+- kovaa | loudly
+ph 1-2 neg not allowed
+! Loudly :: kovaa, literally hard, means loudly or fast in everyday Finnish.
+@ Sinun ei tarvitse tuoda mitään, mutta voit ottaa mukaan juotavaa, jos haluat. = You don't need to bring anything, but you can bring something to drink if you like. || You need to bring food, and you can bring something to drink if you like. || You don't need to bring anything, and you mustn't bring anything to drink.
+- Sinun | sinä | you | Sin|u:st:ä → u|n:gen::(must)
+- tarvitse | tarvita | need | tarvi|tse:st:ta → tse
+- mitään | anything
+- voit | voida | you can | voi|t:p2
+- juotavaa | juoda | something to drink | juo|tava:pva:-tava:to be drunk|a:par::some
+- haluat | haluta | you want | halua|t:p2
+ph 0-2 nec2 you don't need to
+! Don't need to :: With ei tarvitse the person takes -n: sinun ei tarvitse tulla, you don't need to come.
+
+## y3i-b | travel
+? Kannattaako Helsingissä vuokrata auto? = Is it worth renting a car in Helsinki?
+@ Ei kannata, julkinen liikenne toimii hyvin ja pysäköinti on kallista. = It's not worth it: public transport works well and parking is expensive. || Yes, it is: public transport is poor and parking is cheap. || It's not worth it: public transport is poor, but parking is cheap.
+- kannata | kannattaa | be worth it | kanna|t:gr:tt → t|a
+- julkinen | public
+- liikenne | transport
+- toimii | toimia | works | toimi|i:p3:-V:it
+- pysäköinti | parking
+- kallista | kallis | expensive | kallis|ta:par::(activity)
+ph 0-1 neg not worth it
+! Expensive activities :: Activities and substances take the partitive after on: pysäköinti on kallista.
+@ Minun on pakko lähteä nyt, muuten myöhästyn bussista. = I really have to go now, otherwise I'll miss the bus. || I don't have to go yet, I won't miss the bus. || I have to go now, otherwise I'll miss the train.
+- Minun | minä | my | Min|u:st:ä → u|n:gen::(must)
+- pakko | necessity
+- lähteä | to leave
+- muuten | otherwise
+- myöhästyn | myöhästyä | I'm late | myöhästy|n:p1
+- bussista | bussi | from the bus | bussi|sta:ela::from (missing)
+ph 0-2 nec2 I have to
+! No choice :: minun on pakko, literally for me it is a necessity.
+@ Lääkärin mukaan minun pitäisi liikkua enemmän ja nukkua vähintään seitsemän tuntia yössä. = According to the doctor, I should exercise more and sleep at least seven hours a night. || According to the doctor, I should exercise less and sleep at least seven hours a night. || According to the doctor, I should exercise more and sleep at least five hours a night.
+- Lääkärin | lääkäri | the doctor's | Lääkäri|n:gen
+- mukaan | according to
+- pitäisi | pitää | should | pitä|isi:cond:-isi-
+- liikkua | to move about
+- nukkua | to sleep
+- vähintään | at least
+- seitsemän | seven
+- yössä | yö | a night | yö|ssä:ine::per
+ph 2-3 nec2 I should
+ph 9-10 num seven hours
+! Should :: The conditional softens must into should: minun pitäisi.
+! According to :: mukaan after a word with -n: lääkärin mukaan, according to the doctor.
+
+## y3i-c | people
+@ Saanko kysyä yhden asian? = Can I ask you something? || Can you ask me something? || Can I ask two things?
+- Saanko | saada | may I | Saa|n:p1|ko:ko
+- kysyä | to ask
+- yhden | yksi | one | yh|de:st:ksi → de|n:acc::(matching)
+- asian | asia | thing | asia|n:acc
+ph 2-3 agr one thing
+! May I :: saanko + the dictionary form asks permission: saanko kysyä?
+@ Sinun ei tarvitse vastata heti, voit miettiä rauhassa. = You don't have to answer straight away, you can think about it in peace. || You have to answer straight away, you can't think about it. || You don't have to answer at all.
+- vastata | to answer
+- miettiä | to think
+- rauhassa | rauha | in peace | rauha|ssa:ine
+ph 0-2 nec2 you don't have to
+@ Meidän pitäisi varmaan lähteä, jotta emme myöhästy viimeisestä bussista. = We should probably go so that we don't miss the last bus. || We don't need to go yet, we won't miss the last bus. || We should probably go so that we don't miss the first bus.
+- Meidän | me | our | Mei|dän:gen::(must)
+- varmaan | probably
+- myöhästy | myöhästyä | be late
+- viimeisestä | viimeinen | the last | viimei|se:st:nen → se|stä:ela::(matching)
+ph 0-1 nec2 we should
+ph 5-6 neg we don't miss
+ph 7-8 agr the last bus
+
+## y3i-d | travel
+@ Lentokoneessa täytyy käyttää turvavyötä. = On a plane you have to wear a seatbelt. || On a plane you don't need to wear a seatbelt. || On a bus you have to wear a seatbelt.
+- Lentokoneessa | lentokone | on a plane | Lentokone|e:st:e → ee|ssa:ine
+- käyttää | to use
+- turvavyötä | turvavyö | seatbelt | turvavyö|tä:par::(object)
+ph 1-1 must you have to
+@ Passia ei tarvitse näyttää, kun matkustaa Suomesta Ruotsiin, mutta henkilöllisyystodistus kannattaa ottaa mukaan. = You don't need to show a passport when travelling from Finland to Sweden, but it's worth bringing ID. || You need to show a passport when travelling from Finland to Sweden. || You don't need any ID when travelling from Finland to Sweden.
+- Passia | passi | a passport | Passi|a:par::(after not)
+- näyttää | to show
+- matkustaa | matkustaa | one travels | matkusta|a:p3:-V:one
+- Suomesta | Suomi | from Finland | Suom|e:st:i → e|sta:ela
+- Ruotsiin | Ruotsi | to Sweden | Ruotsi|in:ill
+- henkilöllisyystodistus | ID
+ph 1-2 neg don't need to
+! Nobody in particular :: kun matkustaa, with no person, means when anyone travels.
+? Saako täällä uida? = Is swimming allowed here?
+@ Saa, mutta rantavahtia ei ole, joten uiminen on omalla vastuulla. = Yes, but there's no lifeguard, so you swim at your own risk. || No, swimming isn't allowed. || Yes, and there's a lifeguard on duty.
+- Saa | saada | it's allowed
+- rantavahtia | rantavahti | lifeguard | rantavahti|a:par::(none)
+- uiminen | uida | swimming | ui|minen:nom
+- omalla | oma | own | oma|lla:ade::(matching)
+- vastuulla | vastuu | responsibility | vastuu|lla:ade::on
+ph 3-4 neg there isn't
+ph 8-9 agr at your own risk
+! At your own risk :: omalla vastuulla, literally on your own responsibility.

@@ -1,0 +1,368 @@
+[
+  {
+    "id": "g2c-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "g2c-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "g3a-6",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "g3a-7",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "g6b-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "g6b-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "g6b-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "g6f-1",
+    "verdict": "fix",
+    "naturalness": 3,
+    "issues": [
+      "For a planned meeting ('I am meeting a friend' in the sense of a scheduled arrangement), the verb 'tavata' is telic and takes a total object (ystävän), not partitive (ystävää). Partitive implies 'I am currently in the process of meeting' or 'I am dating'."
+    ],
+    "corrected_finnish": "Tapaan ystävän kahvilassa.",
+    "corrected_pieces": "ystävän: ystävä (stem) + n (whole object)"
+  },
+  {
+    "id": "g6f-2",
+    "verdict": "fix",
+    "naturalness": 3,
+    "issues": [
+      "A planned future meeting at a specific time ('kello kaksi') is a telic action and must take a total object (ystävän), not partitive (ystävää)."
+    ],
+    "corrected_finnish": "Tapaan ystävän kahvilassa kello kaksi.",
+    "corrected_pieces": "ystävän: ystävä (stem) + n (whole object)"
+  },
+  {
+    "id": "g6f-3",
+    "verdict": "fix",
+    "naturalness": 3,
+    "issues": [
+      "A planned future meeting requires a total object. For a noun with a possessive suffix, the genitive 'n' is dropped in the total object form, leaving 'ystäväni'. The adjective 'vanha' takes the matching genitive 'n' ('vanhan')."
+    ],
+    "corrected_finnish": "Tapaan vanhan ystäväni kahvilassa kello kaksi, ja sitten menemme elokuviin.",
+    "corrected_pieces": "vanhan: vanha (stem) + n (matching) | ystäväni: ystävä (stem) + ni (my)"
+  },
+  {
+    "id": "g7f-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "g8d-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "g8d-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "g8d-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "g8f-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "g8f-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2a-d-4",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2b-c-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2b-e-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2b-e-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2c-a-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2c-c-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2e-a-4",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2e-d-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2f-a-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2f-a-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2f-b-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2f-b-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2f-b-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2g-a-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2g-b-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2g-b-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2i-a-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2j-c-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2j-c-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2k-b-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2l-b-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2l-c-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y2m-c-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y3a-d-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y3b-c-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y3b-c-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y3b-c-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y3c-b-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y3d-a-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y3d-b-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y3d-c-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y3e-b-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y3e-d-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y3f-c-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y3g-b-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y3g-d-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y3h-a-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y3h-a-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y3h-d-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y3j-b-2",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y3j-b-3",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y3l-b-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  },
+  {
+    "id": "y3m-b-1",
+    "verdict": "ok",
+    "naturalness": 5,
+    "issues": []
+  }
+]

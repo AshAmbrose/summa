@@ -1,0 +1,402 @@
+{
+ "reviewer": "Gemini, via Ash, 2026-12-04",
+ "verdict": "ok",
+ "note": "All 79 forms and sample sentences correct; only cosmetic remarks (capitalisation in the export, he/she spacing, hän gender).",
+ "forms": [
+  [
+   "anna",
+   "anna",
+   "(whole word)"
+  ],
+  [
+   "asumme",
+   "asua",
+   "asu|mme:p4"
+  ],
+  [
+   "asun",
+   "asua",
+   "asu|n:p1"
+  ],
+  [
+   "asut",
+   "asua",
+   "asu|t:p2"
+  ],
+  [
+   "asutte",
+   "asua",
+   "asu|tte:p5"
+  ],
+  [
+   "asuu",
+   "asua",
+   "asu|u:p3:-v:he/she"
+  ],
+  [
+   "asuvat",
+   "asua",
+   "asu|vat:p6"
+  ],
+  [
+   "englannista",
+   "englanti",
+   "engla|nn:gr:nt → nn|i|sta:ela"
+  ],
+  [
+   "englantia",
+   "englanti",
+   "englanti|a:par::(language)"
+  ],
+  [
+   "espanjaa",
+   "espanja",
+   "espanja|a:par::(language)"
+  ],
+  [
+   "eteisessä",
+   "eteinen",
+   "etei|se:st:nen → se|ssä:ine"
+  ],
+  [
+   "he",
+   "he",
+   "(whole word)"
+  ],
+  [
+   "helsingissä",
+   "helsinki",
+   "helsi|ng:gr:nk → ng|i|ssä:ine"
+  ],
+  [
+   "hän",
+   "hän",
+   "(whole word)"
+  ],
+  [
+   "insinööri",
+   "insinööri",
+   "(whole word)"
+  ],
+  [
+   "isä",
+   "isä",
+   "(whole word)"
+  ],
+  [
+   "italiasta",
+   "italia",
+   "italia|sta:ela"
+  ],
+  [
+   "kahvilassa",
+   "kahvila",
+   "kahvila|ssa:ine"
+  ],
+  [
+   "kahvilasta",
+   "kahvila",
+   "kahvila|sta:ela"
+  ],
+  [
+   "kanadassa",
+   "kanada",
+   "kanada|ssa:ine"
+  ],
+  [
+   "kanadasta",
+   "kanada",
+   "kanada|sta:ela"
+  ],
+  [
+   "kaupassa",
+   "kauppa",
+   "kau|p:gr:pp → p|a|ssa:ine"
+  ],
+  [
+   "kaupasta",
+   "kauppa",
+   "kau|p:gr:pp → p|a|sta:ela"
+  ],
+  [
+   "keittiössä",
+   "keittiö",
+   "keittiö|ssä:ine"
+  ],
+  [
+   "kirjastossa",
+   "kirjasto",
+   "kirjasto|ssa:ine"
+  ],
+  [
+   "kirjastosta",
+   "kirjasto",
+   "kirjasto|sta:ela"
+  ],
+  [
+   "kokki",
+   "kokki",
+   "(whole word)"
+  ],
+  [
+   "kotoisin",
+   "kotoisin",
+   "(whole word)"
+  ],
+  [
+   "koulussa",
+   "koulu",
+   "koulu|ssa:ine"
+  ],
+  [
+   "koulusta",
+   "koulu",
+   "koulu|sta:ela"
+  ],
+  [
+   "kylpyhuoneessa",
+   "kylpyhuone",
+   "kylpyhuone|e:st:e → ee|ssa:ine"
+  ],
+  [
+   "lapset",
+   "lapsi",
+   "lap|se:st:si → se|t:pl"
+  ],
+  [
+   "lontoossa",
+   "lontoo",
+   "lontoo|ssa:ine"
+  ],
+  [
+   "lääkäri",
+   "lääkäri",
+   "(whole word)"
+  ],
+  [
+   "makuuhuoneessa",
+   "makuuhuone",
+   "makuuhuone|e:st:e → ee|ssa:ine"
+  ],
+  [
+   "me",
+   "me",
+   "(whole word)"
+  ],
+  [
+   "mikko",
+   "mikko",
+   "(whole word)"
+  ],
+  [
+   "minä",
+   "minä",
+   "(whole word)"
+  ],
+  [
+   "olemme",
+   "olla",
+   "ole|mme:p4"
+  ],
+  [
+   "olen",
+   "olla",
+   "ole|n:p1"
+  ],
+  [
+   "olet",
+   "olla",
+   "ole|t:p2"
+  ],
+  [
+   "olette",
+   "olla",
+   "ole|tte:p5"
+  ],
+  [
+   "olohuoneessa",
+   "olohuone",
+   "olohuone|e:st:e → ee|ssa:ine"
+  ],
+  [
+   "on",
+   "olla",
+   "(whole word)"
+  ],
+  [
+   "opettaja",
+   "opettaja",
+   "(whole word)"
+  ],
+  [
+   "opiskelija",
+   "opiskelija",
+   "(whole word)"
+  ],
+  [
+   "oulussa",
+   "oulu",
+   "oulu|ssa:ine"
+  ],
+  [
+   "ovat",
+   "olla",
+   "ova|t:p6"
+  ],
+  [
+   "puhumme",
+   "puhua",
+   "puhu|mme:p4"
+  ],
+  [
+   "puhun",
+   "puhua",
+   "puhu|n:p1"
+  ],
+  [
+   "puhut",
+   "puhua",
+   "puhu|t:p2"
+  ],
+  [
+   "puhutte",
+   "puhua",
+   "puhu|tte:p5"
+  ],
+  [
+   "puhuu",
+   "puhua",
+   "puhu|u:p3:-v:he/she"
+  ],
+  [
+   "puhuvat",
+   "puhua",
+   "puhu|vat:p6"
+  ],
+  [
+   "ranskaa",
+   "ranska",
+   "ranska|a:par::(language)"
+  ],
+  [
+   "ruotsia",
+   "ruotsi",
+   "ruotsi|a:par::(language)"
+  ],
+  [
+   "ruotsista",
+   "ruotsi",
+   "ruotsi|sta:ela"
+  ],
+  [
+   "sairaanhoitaja",
+   "sairaanhoitaja",
+   "(whole word)"
+  ],
+  [
+   "saksaa",
+   "saksa",
+   "saksa|a:par::(language)"
+  ],
+  [
+   "saunassa",
+   "sauna",
+   "sauna|ssa:ine"
+  ],
+  [
+   "saunasta",
+   "sauna",
+   "sauna|sta:ela"
+  ],
+  [
+   "sinä",
+   "sinä",
+   "(whole word)"
+  ],
+  [
+   "suomea",
+   "suomi",
+   "suom|e:st:i → e|a:par::(language)"
+  ],
+  [
+   "suomessa",
+   "suomi",
+   "suom|e:st:i → e|ssa:ine"
+  ],
+  [
+   "suomesta",
+   "suomi",
+   "suom|e:st:i → e|sta:ela"
+  ],
+  [
+   "te",
+   "te",
+   "(whole word)"
+  ],
+  [
+   "tukholmassa",
+   "tukholma",
+   "tukholma|ssa:ine"
+  ],
+  [
+   "tulee",
+   "tulla",
+   "tul|e:st:la → e|e:p3:-v:he/she"
+  ],
+  [
+   "tulemme",
+   "tulla",
+   "tul|e:st:la → e|mme:p4"
+  ],
+  [
+   "tulen",
+   "tulla",
+   "tul|e:st:la → e|n:p1"
+  ],
+  [
+   "tulet",
+   "tulla",
+   "tul|e:st:la → e|t:p2"
+  ],
+  [
+   "tulette",
+   "tulla",
+   "tul|e:st:la → e|tte:p5"
+  ],
+  [
+   "tulevat",
+   "tulla",
+   "tul|e:st:la → e|vat:p6"
+  ],
+  [
+   "turussa",
+   "turku",
+   "tu|r:gr:rk → r|u|ssa:ine"
+  ],
+  [
+   "töissä",
+   "työ",
+   "t|ö:st:yö → ö|i:pl|ssä:ine::at (work)"
+  ],
+  [
+   "töistä",
+   "työ",
+   "t|ö:st:yö → ö|i:pl|stä:ela::from (work)"
+  ],
+  [
+   "vancouverissa",
+   "vancouver",
+   "vancouver|i:hv:+i|ssa:ine"
+  ],
+  [
+   "virosta",
+   "viro",
+   "viro|sta:ela"
+  ],
+  [
+   "äiti",
+   "äiti",
+   "(whole word)"
+  ]
+ ]
+}

@@ -1,0 +1,74 @@
+# y3c | Would have
+
+## y3c-a | travel
+@ Matkustaisin Japaniin. = I would travel to Japan. || I travelled to Japan. || I will travel to Japan.
+- Matkustaisin | matkustaa | I would travel | Matkusta|isi:cond:-isi-|n:p1
+- Japaniin | Japani | to Japan | Japani|in:ill
+@ Jos minulla olisi rahaa, matkustaisin Japaniin. = If I had money, I'd travel to Japan. || If I have money, I'll travel to Japan. || If I had time, I'd travel to Japan.
+- Jos | if
+- minulla | minä | at me | min|u:st:ä → u|lla:ade::(owner)
+- olisi | olla | would be | ol|isi:cond
+- rahaa | raha | money | raha|a:par::some
+ph 1-2 poss I had
+! Unreal if :: Imagined situations put -isi- on both verbs: jos olisi, matkustaisin.
+@ Jos minulla olisi enemmän aikaa ja rahaa, matkustaisin kuukaudeksi Japaniin opiskelemaan japania. = If I had more time and money, I'd go to Japan for a month to study Japanese. || If I had more time and money, I'd go to Japan for a year to study Japanese. || If I had more time and money, I'd go to Japan for a month to work.
+- matkustaisin | matkustaa | I would travel | matkusta|isi:cond:-isi-|n:p1
+- kuukaudeksi | kuukausi | for a month | kuukau|de:st:si → de|ksi:tra::for (time)
+- opiskelemaan | opiskella | to study | opiske|le:st:lla → le|ma:inf|an:ill::to (do)
+- japania | japani | Japanese | japani|a:par::(object)
+ph 1-2 poss I had
+! For a planned time :: -ksi on a time word means for that long: kuukaudeksi, for a month.
+
+## y3c-b | people
+@ Voisitko auttaa minua? = Could you help me? || Can you help me? || Could I help you?
+- Voisitko | voida | could you | Vo|isi:cond:-isi-|t:p2|ko:ko
+- auttaa | to help
+! Polite requests :: The conditional makes a request polite: voisitko, could you; haluaisin, I'd like.
+@ Voisitko auttaa minua kantamaan nämä laatikot kolmanteen kerrokseen? = Could you help me carry these boxes up to the third floor? || Could you help me carry these boxes down from the third floor? || Could you help me carry these boxes up to the second floor?
+- kantamaan | kantaa | to carry | kanta|ma:inf|an:ill::to (do)
+- nämä | tämä | these
+- laatikot | laatikko | boxes | laati|k:gr:kk → k|o|t:pl
+- kolmanteen | kolmas | to the third | kolma|nte:ord:-nte-|en:ill::into (matching)
+- kerrokseen | kerros | to the floor | kerro|kse:st:s → kse|en:ill
+ph 4-5 agr these boxes
+ph 6-7 agr to the third floor
+! Helping to do :: auttaa + -maan: auttaa kantamaan, help carry.
+? Haluaisitko lähteä kanssamme mökille? = Would you like to come to the cottage with us?
+@ Lähtisin mielelläni, mutta minun pitää tehdä töitä viikonloppuna. = I'd love to, but I have to work at the weekend. || I'll come, I don't have to work. || I'd love to, and I'm free at the weekend.
+- Lähtisin | lähteä | I would go | Läht|isi:cond:-isi-|n:p1
+- mielelläni | gladly
+- tehdä | to do
+- töitä | työ | work | t|ö:st:yö → ö|i:pl|tä:par::(object)
+ph 3-4 must I have to
+! Gladly :: mielelläni, literally with my mind, means I'd love to.
+
+## y3c-c | people
+@ Olisin tullut. = I would have come. || I came. || I will come.
+- Olisin | olla | I would | Ol|isi:cond|n:p1
+- tullut | tulla | come | tul|lut:part:-lut
+ph 0-1 cpast I would have come
+! Would have :: olisi + -nut: olisin tullut, I would have come.
+@ Olisin tullut juhliin, jos olisin tiennyt niistä. = I would have come to the party if I'd known about it. || I came to the party because I knew about it. || I would have come to the party if I'd been invited.
+- juhliin | juhlat | to the party | juhl|i:pl|in:ill
+- olisin | olla | I would | ol|isi:cond|n:p1
+- tiennyt | tietää | known | tie|nnyt:part:-nnyt
+- niistä | ne | about them | nii|stä:ela::about
+ph 0-1 cpast I would have come
+ph 4-5 cpast if I had known
+! About :: -sta also means about: tietää niistä, know about it. The party is plural, so it's them.
+@ Jos olisimme lähteneet aikaisemmin, emme olisi myöhästyneet junasta. = If we'd left earlier, we wouldn't have missed the train. || If we'd left later, we wouldn't have missed the train. || If we leave earlier, we won't miss the train.
+- olisimme | olla | we would | ol|isi:cond|mme:p4
+- lähteneet | lähteä | left | lähte|neet:part:-neet
+- aikaisemmin | earlier
+- olisi | olla | would | ol|isi:cond
+- myöhästyneet | myöhästyä | been late | myöhästy|neet:part:-neet
+- junasta | juna | from the train | juna|sta:ela::from (missing)
+ph 1-2 cpast if we had left
+ph 4-6 cpast we wouldn't have missed
+! Missing a train :: myöhästyä junasta, literally be late from the train.
+? Miksi et tullut eilen? = Why didn't you come yesterday?
+@ Olisin tullut, mutta lapsi sairastui yllättäen. = I would have come, but my child suddenly fell ill. || I came, but you weren't there. || I would have come, but my car broke down.
+- lapsi | child
+- sairastui | sairastua | fell ill | sairastu|i:past
+- yllättäen | suddenly
+ph 0-1 cpast I would have come

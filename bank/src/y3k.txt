@@ -1,0 +1,69 @@
+# y3k | Spoken Finnish 2
+
+## y3k-a | people
+@ Se tulee kohta. = He'll be here soon. || She left a moment ago. || It's coming soon.
+~ Hän tulee kohta.
+- Se | hän | he / she | Se:sp:hän → se
+! se for people :: In speech, se usually means he or she, and ne means they.
+@ Ne lähti jo kotiin, koska niillä on huomenna aikainen herätys. = They've already gone home, because they've got an early start tomorrow. || They're still here, because they've got a late start tomorrow. || They went home because they had a late night.
+~ He lähtivät jo kotiin, koska heillä on huomenna aikainen herätys.
+- Ne | he | they | Ne:sp:he → ne
+- lähti | lähteä | left | läht|i:past:-i:(spoken plural)
+- niillä | ne | at them | nii|llä:ade::(owner)
+- aikainen | early
+- herätys | wake-up
+ph 5-6 poss they have
+! Spoken plural :: Speech often uses the it-form for they: ne lähti, not ne lähtivät.
+@ Tää on tosi kiva paikka, tullaan tänne uudestaan! = This is a really nice place, let's come here again! || This is a horrible place, let's never come back! || That was a nice place, let's go there again!
+~ Tämä on todella mukava paikka, tullaan tänne uudestaan!
+- Tää | tämä | this | Tää:sp:tämä → tää
+- kiva | nice
+- paikka | place
+- tullaan | tulla | let's come | tul|laan:pass:-laan:let's
+- tänne | here (to)
+- uudestaan | again
+! kiva :: kiva is the everyday word for nice. tosi kiva, really nice.
+
+## y3k-b | people
+? Mitä sä teet tänään? = What are you up to today?
+@ En mitään erikoista, ehkä mä käyn salilla. = Nothing special, maybe I'll go to the gym. || Lots of things: the gym and then the shop. || Nothing special, I went to the gym yesterday.
+~ En mitään erikoista, ehkä käyn kuntosalilla.
+- erikoista | erikoinen | special | erikoi|s:st:nen → s|ta:par::(matching)
+- ehkä | maybe
+- mä | minä | I | mä:sp:minä → mä
+- salilla | sali | at the gym | sali|lla:ade
+! Sali :: sali, short for kuntosali, is the gym.
+@ Kiitti, oli tosi kiva nähdä taas! = Thanks, it was really nice to see you again! || Sorry, it wasn't nice to see you again. || Thanks, it would be nice to see you again!
+~ Kiitos, oli todella mukava nähdä taas!
+- Kiitti | kiitos | thanks | Kiitti:sp:-tos → -tti
+@ Mä en jaksa tänään lähteä mihinkään, mä oon ihan poikki. = I can't be bothered to go anywhere today, I'm completely shattered. || I really want to go somewhere today, I've got loads of energy. || I can't be bothered to go anywhere today, I'm a bit bored.
+~ En jaksa tänään lähteä mihinkään, olen aivan uupunut.
+- jaksa | jaksaa | have the energy
+- mihinkään | anywhere
+- poikki | shattered
+ph 1-2 neg I can't be bothered
+! jaksaa :: jaksaa means to have the energy or patience. En jaksa is a very common way to say I can't be bothered.
+! Poikki :: poikki, literally broken in two, means exhausted.
+
+## y3k-c | people
+? Mitä sä tykkäät tosta? = What do you think of that?
+@ Ihan ok, mut en mä ostais sitä. = It's OK, but I wouldn't buy it. || It's great, I'd definitely buy it. || It's terrible, but I'd still buy it.
+~ Ihan hyvä, mutta en ostaisi sitä.
+- ok | OK
+- ostais | ostaa | would buy | osta|is:cond:-is(i):would (spoken)
+- sitä | se | it | si|tä:par::(after not)
+ph 3-5 neg I wouldn't buy
+! Spoken would :: The conditional loses its last -i in speech: ostaisi → ostais.
+@ Toi on mun naapuri, se on tosi mukava tyyppi. = That's my neighbour, he's a really nice guy. || That's my brother, he's a really nice guy. || That's my neighbour, he's really annoying.
+~ Tuo on minun naapurini, hän on todella mukava ihminen.
+- Toi | tuo | that | Toi:sp:tuo → toi
+- mun | minä | my | mu:sp:minu → mu|n:gen
+- se | hän | he / she | se:sp:hän → se
+- mukava | nice
+- tyyppi | guy
+! Spoken possessive :: Speech often drops the possessive ending: mun naapuri instead of minun naapurini.
+@ Mä soitan sulle huomenna, jooko? = I'll call you tomorrow, OK? || You'll call me tomorrow, OK? || I'll text you tomorrow, OK?
+~ Soitan sinulle huomenna, sopiiko?
+- soitan | soittaa | I call | soi|t:gr:tt → t|a|n:p1
+- jooko | OK?
+! jooko :: jooko at the end of a sentence means OK? or alright?
