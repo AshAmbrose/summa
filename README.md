@@ -4,7 +4,7 @@ Summa is a small web app I'm building to help me learn Finnish. Every sentence i
 
 The lessons follow the chapter order of *Suomen mestari 1*, the textbook used in my evening class, so it works as a companion to the course. The sentences and word lists are written for Summa, not copied from the book.
 
-**Try it:** https://ashambrose.github.io/summa/ (once GitHub Pages is switched on)
+**Try it:** https://ashambrose.github.io/summa/
 
 ## What's in it
 
