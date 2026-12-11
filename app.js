@@ -347,10 +347,10 @@ const STEP_NAMES = {vocab: ['Meet the words', 'Practise the words', 'Guided less
 const stepN = (u, k) => (u && STEP_NAMES[u.kind] ? STEP_NAMES[u.kind][k] : USTEPS[k].n);
 const USTEPS = [{k: 'learn', n: 'Learn the rule'}, {k: 'words', n: 'New words'}, {k: 'guided', n: 'Guided lesson'}, {k: 'practice', n: 'Practice lesson'}, {k: 'check', n: 'Checkpoint'}];
 function unitState(us){
-  const start = (profile.path && profile.path.start) || 0, sp = Math.max(0, us.findIndex(u => u.id === UNITS[start].id));
+  const chs = (profile.path && profile.path.chStart) || 1, start = (profile.path && profile.path.start) || 0, sp = Math.max(0, us.findIndex(u => u.id === UNITS[start].id));
   // chapter units form their own chain; the older Year 1 units after them stay open as extra practice
   let prevDone = true, grp = null;
-  return us.map((u, i) => { const g = u.chapter ? 'ch' : 'y'; if (grp && g !== grp) prevDone = true; grp = g; const d = stepsDone(u.id), out = !u.chapter && i < sp && d < USTEPS.length, open = prevDone || out || d > 0; const st = {u, i, d, open, out, done: d >= USTEPS.length}; prevDone = st.done || out; return st; });
+  return us.map((u, i) => { const g = u.chapter ? 'ch' : 'y'; if (grp && g !== grp) prevDone = true; grp = g; const d = stepsDone(u.id), out = (u.chapter ? u.chapter < chs : i < sp) && d < USTEPS.length, open = prevDone || out || d > 0; const st = {u, i, d, open, out, done: d >= USTEPS.length}; prevDone = st.done || out; return st; });
 }
 
 /* --- daily goal and streak --- */
@@ -547,7 +547,7 @@ function renderPath(v){
   const el = f.querySelector('.stone.now'); if (el) setTimeout(() => el.scrollIntoView({block: 'center'}), 60);
 }
 const unitById = id => MERGED.find(x => x.id === id);
-window.__summaTest = {queue: () => L ? L.queue.map(i => (i.unit || "") + ":" + i.fi.slice(0, 22)) : [], markSeen: () => L.queue.forEach(i => seen.add(keyOf(i.fi))), openStep: (u, k) => openStep(u, k), pool: () => pool, ace: () => { if (!L) return; L.results = L.queue.slice(0, L.n).map(it => ({it, type: 'read', good: true})); L.i = L.n; nextInLesson(); }, prof: () => JSON.parse(JSON.stringify(profile)), merge: (a, b) => mergeProfiles(normProfile(a), normProfile(b))};
+window.__summaTest = {queue: () => L ? L.queue.map(i => (i.unit || "") + ":" + i.fi.slice(0, 22)) : [], markSeen: () => L.queue.forEach(i => seen.add(keyOf(i.fi))), openStep: (u, k) => openStep(u, k), pool: () => pool, ace: () => { if (!L) return; L.results = L.queue.slice(0, L.n).map(it => ({it, type: 'read', good: true})); L.i = L.n; nextInLesson(); }, prof: () => JSON.parse(JSON.stringify(profile)), merge: (a, b) => mergeProfiles(normProfile(a), normProfile(b)), check: (fi, a) => { const it = pool.find(x => x.fi === fi); return it ? checkTranslation(it, a).good : null; }};
 function saveScore(uid, k, right, total){ const p = P(); p.scores = p.scores || {}; p.scores[uid] = p.scores[uid] || {}; const old = p.scores[uid][k]; const pct = total ? right / total : 1; if (!old || pct >= old.best) p.scores[uid][k] = {best: pct, r: right, t: total, at: Date.now()}; else p.scores[uid][k] = {...old, at: Date.now()}; saveProfile(); }
 const scoreOf = (uid, k) => profile.path && profile.path.scores && profile.path.scores[uid] && profile.path.scores[uid][k];
 function finishStep(uid, k){ const p = P(); p.steps[uid] = Math.max(stepsDone(uid), k + 1); saveProfile(); }
@@ -642,7 +642,7 @@ function renderUnitWords(v){
       const w = ws[i], byPic = !!(w.pic && i % 2), key = byPic ? 'fi' : 'en', ans = w[key];
       const others = shuffle(ws.filter(x => x !== w)).slice(0, 3).map(x => x[key]), opts = shuffle([ans, ...others]);
       v.innerHTML = `<div class="card1"><div class="prog">Quick check · ${i + 1} of ${ws.length}</div><div class="small muted" style="margin-top:8px">${byPic ? 'Which word is this?' : 'What does this mean?'}</div>${byPic ? `<div class="wpic" aria-hidden="true">${esc(w.pic)}</div><div class="small muted">${esc(w.en)}</div>` : `${w.pic ? `<div class="wpic sm" aria-hidden="true">${esc(w.pic)}</div>` : ''}<div class="w">${esc(w.fi)}</div>`}<div class="choices" style="margin-top:14px">${opts.map(o => `<button class="choice qopt${byPic ? ' fi' : ''}" data-o="${esc(o)}">${esc(o)}</button>`).join('')}</div></div>`;
-      v.querySelector('.choices').onclick = e => { const b = e.target.closest('.choice'); if (!b || v.querySelector('.choice.ok')) return; const r = b.dataset.o === ans; if (r) { score++; if (u.vocab) profile.vocab[w.fi] = Math.max(1, profile.vocab[w.fi] || 0); } v.querySelectorAll('.choice').forEach(c => { if (c.dataset.o === ans) c.classList.add('ok'); else if (c === b) c.classList.add('no'); }); if (byPic && tts) speak(w.fi); setTimeout(() => { i++; draw(); }, r ? 600 : 1300); };
+      v.querySelector('.choices').onclick = e => { const b = e.target.closest('.choice'); if (!b || v.querySelector('.choice.ok')) return; const r = b.dataset.o === ans; if (r) { score++; if (u.vocab) profile.vocab[w.fi] = Math.max(1, profile.vocab[w.fi] || 0); } v.querySelectorAll('.choice').forEach(c => { if (c.dataset.o === ans) c.classList.add('ok'); else if (c === b) c.classList.add('no'); }); if (byPic && hearFirst()) speak(w.fi); setTimeout(() => { i++; draw(); }, r ? 600 : 1300); };
     } else {
       finishStep(u.id, 1); saveScore(u.id, 1, score, ws.length);
       v.innerHTML = `<div class="card1"><div class="prog">New words</div><div class="w">${score} / ${ws.length}</div><p class="muted">${score === ws.length ? 'All of them. Nice.' : 'You\'ll see these again in the practice that follows.'}</p><div class="row" style="justify-content:center"><button class="btn pri" id="wgo">Continue to guided practice</button><button class="btn" id="wpath">Back to the path</button></div></div>`;
@@ -893,7 +893,9 @@ function checkTranslation(it, mine){
   (it.phrases || []).forEach(f => { const ws = it.words.slice(f.from, f.to + 1); units.push({text: ws.map(w => w.text).join(' '), gloss: f.label, parts: ws.flatMap(w => w.parts)}); });
   it.words.forEach((w, i) => { if (!inPh.has(i)) units.push(w); });
   const rows = units.map(w => {
-    const gl = (w.gloss.toLowerCase().match(/[a-z']+/g) || []);
+    // a gloss like "sorry / excuse me" offers alternatives: either one on its own is a full answer
+    const alts = w.gloss.toLowerCase().split(/\s*\/\s*/).map(a => a.match(/[a-z']+/g) || []);
+    const gl = alts.reduce((best, a) => { const k = a.filter(x => !STOP.has(x) && !DIR[x]); const sc = k.length ? k.filter(near).length / k.length : 0; return sc > best.sc ? {a, sc} : best; }, {a: alts[0], sc: -1}).a;
     // a case ending that a verb demands (pidän + -sta) isn't a direction in English, so don't ask for "from"
     const dirs = gov ? [] : gl.filter(x => DIR[x]), keys = gl.filter(x => !STOP.has(x) && !DIR[x]);
     const q = w.parts.some(p => p.note && p.note.id === 'question-ko');
@@ -922,6 +924,10 @@ function checkTranslation(it, mine){
     }
   }
   const counted = rows.filter(r => r.st !== 'skip'), good = counted.filter(r => r.st === 'ok').length;
+  // an answer that matches the reference English (or one side of a "sorry / excuse me" style reference) is right, whatever the word-by-word check says
+  const norm = x => String(x || '').toLowerCase().replace(/\(.*?\)/g, ' ').replace(/[^a-z0-9' ]+/g, ' ').replace(/\s+/g, ' ').trim();
+  const refs = [it.en, ...String(it.en || '').split(/\s*\/\s*/)].map(norm).filter(Boolean), mineN = norm(mine);
+  if (mineN && refs.includes(mineN)) { rows.forEach(r => { if (r.st !== 'skip') { r.st = 'ok'; r.why = ''; } }); return {rows, good: true, score: `${counted.length} of ${counted.length}`}; }
   return {rows, good: counted.length ? good / counted.length >= .75 && !counted.some(r => r.st === 'miss') : true, score: `${good} of ${counted.length}`};
 }
 
@@ -1078,14 +1084,16 @@ function show(it, type){
     $('compare').onclick = () => {
       const mine = $('mine').value.trim(); if (!mine) { $('merr').textContent = 'Write your translation first, or use a hint.'; $('mine').focus(); return; }
       $('compare').disabled = true; sent.classList.remove('blur');
-      const c = checkTranslation(it, mine);
+      const c = checkTranslation(it, mine); if (cur) cur.answer = mine;
       const icon = {ok: '✓', part: '~', miss: '✗'};
       const table = `<div class="wcheck">${c.rows.filter(r => r.st !== 'skip').map(r => `<div class="wc-r ${r.st}"><span class="wc-i">${icon[r.st]}</span><b class="fi">${esc(r.w.text)}</b><span class="muted small">${esc(r.why || r.w.gloss)}</span></div>`).join('')}</div>
         <p class="small muted">Checked by matching each word's meaning, so a good synonym can show as ~. ${hints ? `Hints used: ${hints}.` : ''}</p>`;
       done(hints >= 3 ? null : c.good, `${c.good ? 'Good translation.' : 'Close, but some words were missed.'} You got ${c.score} words.`, table);
       if (!c.good && hints < 3 && L) { const ov = document.createElement('div'); ov.className = 'row'; ov.innerHTML = `<button class="btn" id="imright">I think I'm right</button>`; $('out').querySelector('.res').after(ov);
         $('imright').onclick = () => { const last = L.results[L.results.length - 1]; if (last && last.it === it) last.good = true; const res = $('out').querySelector('.res'); res.className = 'res ok'; res.textContent = 'Counted as correct. Thanks, this helps improve the checker.'; ov.remove();
-          sendAuto({kind: 'override', text: `Learner says this translation is right: "${mine}" (reference: "${it.en}")`, ctx: {exercise: 'translate', sentence: it.fi, view: 'practise', width: innerWidth}}); }; }
+          const note = `I think my translation is right: "${mine}" (Summa expected "${it.en}")`;
+          if (fbcol) sendAuto({kind: 'override', text: note, ctx: {exercise: 'translate', sentence: it.fi, view: 'practise', width: innerWidth}});
+          else openFeedback('wrong', note); }; }
       if (sample) { const fb = document.createElement('div'); fb.className = 'row'; fb.innerHTML = `<button class="btn" id="fbb">Explain my mistakes</button>`; $('out').querySelector('.res').after(fb);
         $('fbb').onclick = async () => { const box = document.createElement('div'); box.className = 'fb'; fb.replaceWith(box);
           const ask = async () => { box.innerHTML = '<span class="spin" aria-hidden="true"></span> Claude is reading your translation… this takes a few seconds.'; box.setAttribute('aria-busy', 'true'); box.scrollIntoView({block: 'nearest', behavior: 'smooth'});
@@ -1249,6 +1257,8 @@ function plEstimate(t){
 function plFinish(t){
   const est = Math.max(0, plEstimate(t));
   P().start = est <= 3 ? 0 : est === 4 ? 1 : est === 5 ? 3 : est === 6 ? 5 : 7;
+  // the chapter path: earlier chapters stay open as review, and you start in the chapter that matches your level
+  P().chStart = est <= 3 ? 1 : est === 4 ? 2 : est === 5 ? 3 : 4;
   profile.tier = est >= 9 ? 3 : est >= 8 ? 2 : 1;
   profile.topics = {}; const tested = {};
   ORDER.forEach(id => {
@@ -1478,12 +1488,14 @@ function applyProfile(p){
 function firstRun(){ $('firstrun').hidden = !!profile.tested || Object.keys(profile.vocab).length > 0; }
 
 /* ---------- feedback ---------- */
+// remember the last answer picked, so feedback can say what the learner chose
+document.addEventListener('click', e => { const b = e.target.closest('#out .choice, #out .qopt'); if (b && cur) cur.answer = (b.dataset.o || b.textContent || '').trim(); }, true);
 let fbcol = null, fbKind = null;
 const CFG = window.SUMMA_CONFIG || {}, FB_EMAIL = (CFG.feedbackEmail || '').trim();
 function context(){
   const view = (location.hash.slice(1) || 'practise');
   const c = {view, width: window.innerWidth};
-  if (view === 'practise' && cur) { c.exercise = cur.type; c.sentence = cur.it.fi; }
+  if (view === 'practise' && cur) { c.exercise = cur.type; c.sentence = cur.it.fi; if (cur.answer) c['my answer'] = cur.answer; }
   if (view === 'analyse' && anCur) c.sentence = anCur.fi;
   if (view === 'setup') c.step = STEPS[su.step];
   return c;

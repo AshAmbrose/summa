@@ -51,7 +51,7 @@ ph 0-1 agr good night
 ## c1a4 | greetings | flat
 @ Näkemiin! = Goodbye! || Hello! || Good morning!
 - Näkemiin | näkemiin | goodbye
-@ Hei hei! = Bye bye! || Hello hello! || Thanks a lot!
+@ Hei hei! = Bye bye! || Good morning! || Thanks a lot!
 - Hei | hei | hi / bye
 - hei | hei | hi / bye
 ! Hei both ways :: hei means hello, and hei hei means bye. Moi works the same way in speech.
