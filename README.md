@@ -56,4 +56,6 @@ cd bank && python3 build.py
 
 ## Status
 
+See [ROADMAP.md](ROADMAP.md) for what's planned next.
+
 A personal project, built with Claude. Chapters 1 to 3 of the course are done; more follow as my class works through the book.
