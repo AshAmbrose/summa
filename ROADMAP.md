@@ -19,6 +19,7 @@ What's planned for Summa, roughly in order. Feedback that turns into work gets a
 - More number practice
 
 ## Ideas to try
+- More variety in number sentences: when building the bank, add copies of sentences like *Tämä on huone numero viisi* with other numbers the learner already knows (only where the number keeps its basic form)
 - Show the dictionary form (root) under each word in a sentence
 
 ## Later

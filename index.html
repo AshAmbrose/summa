@@ -190,7 +190,7 @@ textarea.in{width:100%;font:16px/1.4 var(--ff);padding:12px;border-radius:12px;b
 .wc-r{display:grid;grid-template-columns:24px auto 1fr;gap:8px;align-items:baseline;padding:6px 10px;border-radius:10px;background:var(--soft)}
 .wc-r .wc-i{font-weight:700}.wc-r.ok .wc-i{color:var(--ok)}.wc-r.part .wc-i{color:var(--chg)}.wc-r.miss .wc-i{color:var(--bad)}
 .wd span[id]{cursor:pointer}
-.goalbar{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin-bottom:12px}
+.goalbar{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin-bottom:12px;position:sticky;top:calc(var(--toph,60px) + 6px);z-index:7;box-shadow:0 2px 10px color-mix(in srgb,var(--ink) 8%,transparent)}
 .goalbar .streak{display:inline-flex;align-items:center;gap:4px;font-size:14px;white-space:nowrap}.goalbar .streak b{font-size:18px}
 .gmid{flex:1}.btn.small{min-height:36px;padding:0 12px;font-size:13px}
 .goals{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr))}
@@ -325,7 +325,7 @@ details.topic summary{cursor:pointer;min-height:52px;display:flex;justify-conten
 </style>
 <section class="view" id="v-rules" hidden></section>
 
-<p class="muted small" style="margin:10px 0 30px">The <span id="bankn">path</span> sentences were written by Claude. <span id="bankchk">They are checked by Gemini, and a native speaker settles the cases where we disagree.</span> Sentences you translate yourself, and extras in Free practice, come straight from Claude. Use "This looks wrong" to flag anything odd.</p>
+<div style="height:30px"></div>
 </main>
 
 <style>
@@ -350,12 +350,12 @@ details.topic summary{cursor:pointer;min-height:52px;display:flex;justify-conten
 <p class="small" id="fbnote" hidden style="margin:6px 0 0"><span id="fbnotet">You're not signed in to Claude, so this opens your share sheet. Send it to whoever shared Summa with you.</span></p><div class="err" id="fberr"></div><div id="fbmanual" hidden></div>
 <div class="row" style="margin-top:4px"><button class="btn" id="fbcancel">Cancel</button><button class="btn pri" id="fbsend">Send</button></div>
 </div>
-<script src="config.js"></script>
-<script src="data.js"></script>
-<script src="curriculum.js"></script>
-<script src="chapters.js"></script>
-<script src="bank.js"></script>
-<script src="lemma_en.js"></script>
-<script src="app.js"></script>
+<script src="config.js?v=20261212"></script>
+<script src="data.js?v=20261212"></script>
+<script src="curriculum.js?v=20261212"></script>
+<script src="chapters.js?v=20261212"></script>
+<script src="bank.js?v=20261212"></script>
+<script src="lemma_en.js?v=20261212"></script>
+<script src="app.js?v=20261212"></script>
 </body>
 </html>

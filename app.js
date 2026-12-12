@@ -313,7 +313,10 @@ function buildPool(){
   relocalizeVocab();
 }
 buildPool();
-try { const B = window.FWW_BANK || [], n = B.length, un = B.filter(i => !i.checked).length; if ($('bankn')) $('bankn').textContent = n + ' path'; if (un && $('bankchk')) $('bankchk').textContent = `${n - un} have been checked by Gemini, with a native speaker settling disagreements. ${un} new ones are still waiting for that check.`; } catch (e) {}
+function aboutText(){
+  const B = window.FWW_BANK || [], n = B.length, un = B.filter(i => !i.checked).length, repo = (window.SUMMA_CONFIG || {}).repo;
+  return `The ${n} sentences on the path were written with Claude and checked by Gemini, with a native speaker settling disagreements${un ? ` (${un} still waiting for that check)` : ''}. They follow the chapters of <i>Suomen mestari 1</i> but aren't copied from it. Spot something odd? Send it with Feedback.${repo ? ` The code is on <a href="${esc(repo)}" target="_blank" rel="noopener">GitHub</a>.` : ''}`;
+}
 let seen = (() => { try { return new Set(JSON.parse(localStorage.getItem('fww-seen') || '[]')); } catch (e) { return new Set(); } })(), generating = null, waiting = false, cur = null, L = null, mode = 'mixed';
 const ok = (it, type) => (type === 'reply' ? !!(it.prompt && replyOpts(it)) : false) || type === 'translate' || (type === 'read' && it.alts && it.alts.length >= 2) || (type === 'pick' && it.pick) || (type === 'build' && it.build) || (type === 'spot' && targetsOf(it).length >= 1);
 function replyOpts(it){
@@ -395,7 +398,7 @@ function wireGoalBar(){
   if ($('gedit')) $('gedit').onclick = () => { ph.view = 'goal'; renderPHome(); };
   if ($('greview')) $('greview').onclick = () => startLesson({kind: 'today', title: 'Quick review', target: null});
 }
-function renderPHome(){
+function renderPHome(){ drillNow = ''; try { const t = document.querySelector('header.top'); if (t) document.documentElement.style.setProperty('--toph', t.offsetHeight + 'px'); } catch (e) {}
   const v = $('phome');
   $('plesson').hidden = true; v.hidden = false;
   if (ph.view === 'goal') { goalEditor(v, () => { ph.view = 'path'; renderPHome(); }); return; }
@@ -678,7 +681,9 @@ function drillItems(u, o){
   if (!o || o.kind !== 'step' || ![2, 3].includes(o.step) || !u || !u.drills) return [];
   return u.drills.filter(d => d !== 'sounds' || tts).map(d => ({drill: d, unit: u.id, fi: '§' + d, tags: [], words: [], en: ''}));
 }
+let drillNow = '';
 function showDrill(it){
+  drillNow = DRILL_NAME[it.drill] || it.drill;
   const ex = $('ex'); if ($('out')) $('out').innerHTML = '';
   const u = unitById(it.unit) || {}, N = it.drill === 'verbtable' ? 1 : 5;
   let q = 0, right = 0;
@@ -694,24 +699,24 @@ function showDrill(it){
   const head = `<div class="exhead"><h3>${esc(DRILL_NAME[it.drill])}</h3><span class="small muted">${it.drill === 'verbtable' ? '' : `${q + 1} of ${N}`}</span></div>`;
   const choose = (prompt, opts, ans, after, say) => {
     ex.innerHTML = `<div class="exhead"><h3>${esc(DRILL_NAME[it.drill])}</h3><span class="small muted">${q + 1} of ${N}</span></div>${prompt}<div class="choices" style="margin-top:12px">${opts.map(o => `<button class="choice qopt" data-o="${esc(o)}">${esc(o)}</button>`).join('')}</div><div id="dnote" class="small muted" style="margin-top:8px"></div>`;
-    if (say) { const b = ex.querySelector('[data-hear]'); if (b) b.onclick = () => speak(say, +b.dataset.hear); speak(say); }
+    if (say) ex.querySelectorAll('[data-hear]').forEach(b => b.onclick = () => speak(say, +b.dataset.hear));
     ex.querySelector('.choices').onclick = e => { const b = e.target.closest('.choice'); if (!b || ex.querySelector('.choice.ok')) return; const r = b.dataset.o === ans; if (r) right++;
       ex.querySelectorAll('.choice').forEach(c => { if (c.dataset.o === ans) c.classList.add('ok'); else if (c === b) c.classList.add('no'); }); $('dnote').textContent = after || '';
       setTimeout(() => { q++; q < N ? round() : finish(); }, r ? 900 : 2200); };
   };
   const typeIn = (prompt, ans, after, say) => {
     ex.innerHTML = `<div class="exhead"><h3>${esc(DRILL_NAME[it.drill])}</h3><span class="small muted">${q + 1} of ${N}</span></div>${prompt}<div class="row" style="margin-top:10px"><input id="din" class="fi" autocomplete="off" autocapitalize="off" spellcheck="false" style="flex:1;font-size:20px;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)"><button class="btn pri" id="dgo">Check</button></div><div id="dnote" class="small" style="margin-top:8px"></div>`;
-    if (say) { ex.querySelectorAll('[data-hear]').forEach(b => b.onclick = () => speak(say, +b.dataset.hear)); speak(say); }
+    if (say) ex.querySelectorAll('[data-hear]').forEach(b => b.onclick = () => speak(say, +b.dataset.hear));
     const go = () => { const v = $('din').value.trim().toLowerCase().replace(/\s+/g, ''); if (!v) return; const r = v === String(ans).toLowerCase(); if (r) right++;
       $('din').disabled = true; $('dgo').disabled = true; $('dnote').innerHTML = r ? `<span style="color:var(--ok)">Right: ${esc(ans)}</span>` : `<span style="color:var(--bad)">It's ${esc(ans)}</span>${after ? ` · ${esc(after)}` : ''}`;
       setTimeout(() => { q++; q < N ? round() : finish(); }, r ? 900 : 2400); };
     $('dgo').onclick = go; $('din').onkeydown = e => { if (e.key === 'Enter') go(); };
   };
-  const hearBtns = tts ? `<div class="row"><button class="btn" data-hear="1">▶ Again</button><button class="btn" data-hear=".7">▶ Slowly</button></div>` : '';
+  const hearBtns = tts ? `<div class="row"><button class="btn pri" data-hear="1">🔊 Play</button><button class="btn" data-hear=".7">▶ Slowly</button></div>` : '';
   function round(){
     if (it.drill === 'numbers') {
       const max = u.numMax || 20, n = Math.floor(Math.random() * (max + 1)), w = numFi(n), mode = tts ? q % 3 : (q % 2) + 1;
-      if (mode === 0) typeIn(`<p class="ask">Listen and type the number in digits.</p>${hearBtns}`, String(n), w, w);
+      if (mode === 0) typeIn(`<p class="ask"><b>Listen.</b> Press Play, then type the number in digits.</p>${hearBtns}`, String(n), w, w);
       else if (mode === 1) { const opts = shuffle([n, ...shuffle([...Array(max + 1).keys()].filter(x => x !== n)).slice(0, 3)]).map(numFi); choose(`<p class="ask">Which word is this number?</p><div class="w">${n}</div>`, opts, w, '', null); }
       else typeIn(`<p class="ask">Write this number in digits.</p><div class="w fi">${esc(w)}</div>`, String(n), '', null);
     } else if (it.drill === 'harmony') {
@@ -721,7 +726,7 @@ function showDrill(it){
         choose(`<p class="ask">Which ending means <b>${esc(e[2])}</b> for this word?</p><div class="w fi">${esc(w)} + ?</div>`, [e[0], e[1]], a, backV(w) ? `${w} has a, o or u, so it takes -${e[0]}.` : `${w} has no a, o or u, so it takes -${e[1]}.`); }
     } else if (it.drill === 'sounds') {
       const p = SOUND_PAIRS[Math.floor(Math.random() * SOUND_PAIRS.length)], k = Math.random() < .5 ? 0 : 2, ans = p[k];
-      choose(`<p class="ask">Listen. Which word do you hear?</p>${hearBtns}`, [p[0], p[2]], ans, `${p[0]} = ${p[1]}, ${p[2]} = ${p[3]}.`, ans);
+      choose(`<p class="ask"><b>Listen.</b> Press Play: which word do you hear?</p>${hearBtns}`, [p[0], p[2]], ans, `${p[0]} = ${p[1]}, ${p[2]} = ${p[3]}.`, ans);
     } else if (it.drill === 'verbtable') {
       const verbs = Object.keys(VERB_TABLES).filter(v => !u.verbs || u.verbs.includes(v)), verb = (u.verbs && u.verbs[0]) || verbs[0], forms = VERB_TABLES[verb];
       ex.innerHTML = `${head}<p class="ask">Fill in every person of <b class="fi">${esc(verb)}</b>.</p><div class="vtab">${PERSONS.map((p, k) => `<label><span class="fi">${p}</span><input data-k="${k}" class="fi" autocomplete="off" autocapitalize="off" spellcheck="false"></label>`).join('')}</div><div class="row"><button class="btn pri" id="dgo">Check</button></div>`;
@@ -963,6 +968,7 @@ function askBox(host, it){
   };
 }
 function show(it, type){
+  drillNow = '';
   cur = {it, type};
   const ex = $('ex'), blur = hearFirst() ? ' blur' : '';
   const head = `<div class="exhead"><h3>${TYPE_NAME[type]}${it.spoken ? ' <span class="spk" title="Spoken, everyday Finnish">Spoken</span>' : ''}</h3><span id="nxslot"></span></div>`;
@@ -990,7 +996,7 @@ function show(it, type){
     const others = shuffle(replyOpts(it)).slice(0, 2), opts = shuffle([it, ...others]);
     body = `<p class="ask">Someone says this to you. Which reply fits?</p><div class="bubble"><span class="fi" lang="fi">${esc(it.prompt.fi)}</span><small>${esc(enV(it.prompt.en))}</small></div><div class="choices one">${opts.map(x => `<button class="choice qopt fi" lang="fi" data-o="${esc(x.fi)}">${esc(x.fi)}</button>`).join('')}</div><div class="row">${tts ? '<button class="btn" id="psay">▶ Listen</button>' : ''}</div><div id="sent" hidden></div>`;
   } else {
-    body = `<p class="ask">Translate into natural English.</p><div class="big${blur}" id="sent">${sentencePlain(it)}</div>
+    body = `<p class="ask">Write what this means <b>in English</b>.</p><div class="big${blur}" id="sent">${sentencePlain(it)}</div>
       <label class="small muted" for="mine">Your translation</label><textarea class="in" id="mine" lang="en" placeholder="Type your English here…"></textarea><div class="err small" id="merr" style="color:var(--bad);min-height:18px"></div>
       <div class="row"><button class="btn pri" id="compare">Check</button>${listen}</div>
       ${L && L.noHints ? '' : `<div class="hints"><span class="small muted">Stuck?</span><button class="chip" id="h1">Hint 1: show the endings</button><button class="chip" id="h2">Hint 2: reveal a word</button><button class="chip" id="h3">Hint 3: show the answer</button></div>`}<div id="hintbox"></div>`;
@@ -1082,7 +1088,12 @@ function show(it, type){
     if ($('h3')) $('h3').onclick = () => { used(3); $('h3').disabled = true; const p = document.createElement('div'); p.className = 'res info'; p.textContent = it.en; $('hintbox').appendChild(p); };
     $('mine').addEventListener('input', () => { $('merr').textContent = ''; });
     $('compare').onclick = () => {
-      const mine = $('mine').value.trim(); if (!mine) { $('merr').textContent = 'Write your translation first, or use a hint.'; $('mine').focus(); return; }
+      let mine = $('mine').value.trim(); if (!mine) { $('merr').textContent = 'Write your translation first, or use a hint.'; $('mine').focus(); return; }
+      // wrong language? Finnish copied from the sentence doesn't count against you: ask for English, or ignore the copied words
+      const fiW = new Set(it.words.filter(w => (w.gloss || '').toLowerCase().indexOf(w.text.toLowerCase()) < 0).map(w => w.text.toLowerCase())), toks = mine.toLowerCase().match(/[a-zåäö']+/g) || [];
+      const isFi = t => /[äöå]/.test(t) || (t.length > 2 && fiW.has(t)), fiN = toks.filter(isFi).length;
+      if (toks.length && fiN / toks.length >= .5) { $('merr').textContent = 'That looks like Finnish. Write what it means in English, then press Check.'; $('mine').focus(); return; }
+      if (fiN) mine = mine.split(/(\s+)/).filter(t => { const k = t.toLowerCase().replace(/[^a-zåäö']/g, ''); return !(k && isFi(k)); }).join('').replace(/\s+/g, ' ').trim();
       $('compare').disabled = true; sent.classList.remove('blur');
       const c = checkTranslation(it, mine); if (cur) cur.answer = mine;
       const icon = {ok: '✓', part: '~', miss: '✗'};
@@ -1390,6 +1401,8 @@ function renderRules(){
     <p class="small muted" style="margin:-4px 0 8px">Spoken sentences are marked <span class="spk">Spoken</span>. The spoken Finnish units on the path always include them.</p>
     <div class="rl"><span>Meanings under each word</span><div class="seg" data-gloss="1"><button data-g="1" class="${profile.gloss ? 'on' : ''}">On</button><button data-g="0" class="${profile.gloss ? '' : 'on'}">Off</button></div></div>
     ${groups}<button class="btn" id="rreset">Reset all to Explain</button>
+    <h3 class="lh" style="margin-top:28px">About Summa</h3>
+    <p class="small" style="margin-top:0">${aboutText()}</p>
     <h3 class="lh" style="margin-top:28px">Start over</h3>
     <p style="margin-top:0">Clears your level test, path progress, streak and daily goal, and takes you back to the welcome screen. Your settings and saved sentences are kept. This can't be undone.</p>
     <button class="btn" id="restart" style="color:var(--bad);border-color:var(--bad)">Start over</button>`;
@@ -1495,7 +1508,8 @@ const CFG = window.SUMMA_CONFIG || {}, FB_EMAIL = (CFG.feedbackEmail || '').trim
 function context(){
   const view = (location.hash.slice(1) || 'practise');
   const c = {view, width: window.innerWidth};
-  if (view === 'practise' && cur) { c.exercise = cur.type; c.sentence = cur.it.fi; if (cur.answer) c['my answer'] = cur.answer; }
+  if (view === 'practise' && drillNow) c.exercise = 'drill: ' + drillNow;
+  else if (view === 'practise' && cur) { c.exercise = cur.type; c.sentence = cur.it.fi; if (cur.answer) c['my answer'] = cur.answer; }
   if (view === 'analyse' && anCur) c.sentence = anCur.fi;
   if (view === 'setup') c.step = STEPS[su.step];
   return c;
