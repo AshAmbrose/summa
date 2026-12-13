@@ -272,7 +272,7 @@ function errMsg(e){
 }
 
 /* ---------- practice: bank, lessons, path, exercises ---------- */
-const TYPES = [['read','Read and choose'],['pick','Pick the ending'],['spot','Find and explain'],['build','Build the word'],['translate','Write it in English'],['reply','Reply']];
+const TYPES = [['read','Read and choose'],['pick','Pick the ending'],['spot','Find and explain'],['build','Build the word'],['translate','Write it in English'],['reply','Reply'],['verb','Fill in the verb']];
 const TYPE_NAME = Object.fromEntries(TYPES);
 const LESSON_LEN = 8;
 const BACKV = s => /[aou]/i.test(s);
@@ -318,7 +318,34 @@ function aboutText(){
   return `The ${n} sentences on the path were written with Claude and checked by Gemini, with a native speaker settling disagreements${un ? ` (${un} still waiting for that check)` : ''}. They follow the chapters of <i>Suomen mestari 1</i> but aren't copied from it. Spot something odd? Send it with Feedback.${repo ? ` The code is on <a href="${esc(repo)}" target="_blank" rel="noopener">GitHub</a>.` : ''}`;
 }
 let seen = (() => { try { return new Set(JSON.parse(localStorage.getItem('fww-seen') || '[]')); } catch (e) { return new Set(); } })(), generating = null, waiting = false, cur = null, L = null, mode = 'mixed';
-const ok = (it, type) => (type === 'reply' ? !!(it.prompt && replyOpts(it)) : false) || type === 'translate' || (type === 'read' && it.alts && it.alts.length >= 2) || (type === 'pick' && it.pick) || (type === 'build' && it.build) || (type === 'spot' && targetsOf(it).length >= 1);
+/* "Fill in the verb": blank out a verb that's marked for person and offer other forms of the same verb from the bank */
+let VFORMS = null;
+// what kind of form a word is, apart from its person: plain present, past, question (-ko), conditional...
+const pN = x => /^(he|she|it|one)\b/.test(x) ? '3sg' : x;
+const vSig = w => (w.parts || []).map(p => p.note && p.note.id).filter(x => x && x !== 'stem-change' && x !== 'verb-person').sort().join(',');
+const vPerson = w => { const vp = (w.parts || []).find(p => p.note && p.note.id === 'verb-person'); return vp ? (vp.note.sub || '?') : (w.lemma === 'olla' && /^on$/i.test(w.text) ? 'he/she/it' : ''); };
+function verbForms(){
+  if (VFORMS) return VFORMS; VFORMS = {};
+  for (const i of (window.FWW_BANK || [])) for (const w of (i.words || [])) {
+    const who = vPerson(w); if (!who || !w.lemma) continue;
+    const m = VFORMS[w.lemma] = VFORMS[w.lemma] || {}, k = w.text.toLowerCase();
+    if (!m[k]) m[k] = {who, sig: vSig(w)};
+  }
+  return VFORMS;
+}
+function verbGap(it){
+  if (!it.words) return null;
+  for (let wi = 0; wi < it.words.length; wi++) {
+    const w = it.words[wi], who = vPerson(w); if (!who || !w.lemma) continue;
+    const sig = vSig(w); if (/spoken/.test(sig) || it.words.some((x, j) => j !== wi && x.text.toLowerCase() === w.text.toLowerCase())) continue;
+    const forms = verbForms()[w.lemma] || {}, k = w.text.toLowerCase();
+    // only other persons of the same form, so every wrong option is clearly wrong
+    const others = Object.keys(forms).filter(f => f !== k && forms[f].sig === sig && pN(forms[f].who) !== pN(who) && !it.words.some(x => x.text.toLowerCase() === f));
+    if (others.length >= 2) return {word: wi, lemma: w.lemma, answer: w.text, who, others: others.map(f => ({f, who: forms[f].who}))};
+  }
+  return null;
+}
+const ok = (it, type) => (type === 'verb' ? !!verbGap(it) : false) || (type === 'reply' ? !!(it.prompt && replyOpts(it)) : false) || type === 'translate' || (type === 'read' && it.alts && it.alts.length >= 2) || (type === 'pick' && it.pick) || (type === 'build' && it.build) || (type === 'spot' && targetsOf(it).length >= 1);
 function replyOpts(it){
   const others = pool.filter(x => x.prompt && x !== it && x.unit === it.unit && normS(x.fi) !== normS(it.fi) && normS(x.prompt.fi) !== normS(it.prompt.fi));
   if (others.length < 2) return null;
@@ -550,7 +577,7 @@ function renderPath(v){
   const el = f.querySelector('.stone.now'); if (el) setTimeout(() => el.scrollIntoView({block: 'center'}), 60);
 }
 const unitById = id => MERGED.find(x => x.id === id);
-window.__summaTest = {queue: () => L ? L.queue.map(i => (i.unit || "") + ":" + i.fi.slice(0, 22)) : [], markSeen: () => L.queue.forEach(i => seen.add(keyOf(i.fi))), openStep: (u, k) => openStep(u, k), pool: () => pool, ace: () => { if (!L) return; L.results = L.queue.slice(0, L.n).map(it => ({it, type: 'read', good: true})); L.i = L.n; nextInLesson(); }, prof: () => JSON.parse(JSON.stringify(profile)), merge: (a, b) => mergeProfiles(normProfile(a), normProfile(b)), check: (fi, a) => { const it = pool.find(x => x.fi === fi); return it ? checkTranslation(it, a).good : null; }};
+window.__summaTest = {queue: () => L ? L.queue.map(i => (i.unit || "") + ":" + i.fi.slice(0, 22)) : [], markSeen: () => L.queue.forEach(i => seen.add(keyOf(i.fi))), openStep: (u, k) => openStep(u, k), pool: () => pool, ace: () => { if (!L) return; L.results = L.queue.slice(0, L.n).map(it => ({it, type: 'read', good: true})); L.i = L.n; nextInLesson(); }, prof: () => JSON.parse(JSON.stringify(profile)), merge: (a, b) => mergeProfiles(normProfile(a), normProfile(b)), vgap: fi => { const it = pool.find(x => x.fi === fi); return it ? verbGap(it) : null; }, vcount: () => pool.filter(i => verbGap(i)).length, check: (fi, a) => { const it = pool.find(x => x.fi === fi); return it ? checkTranslation(it, a).good : null; }};
 function saveScore(uid, k, right, total){ const p = P(); p.scores = p.scores || {}; p.scores[uid] = p.scores[uid] || {}; const old = p.scores[uid][k]; const pct = total ? right / total : 1; if (!old || pct >= old.best) p.scores[uid][k] = {best: pct, r: right, t: total, at: Date.now()}; else p.scores[uid][k] = {...old, at: Date.now()}; saveProfile(); }
 const scoreOf = (uid, k) => profile.path && profile.path.scores && profile.path.scores[uid] && profile.path.scores[uid][k];
 function finishStep(uid, k){ const p = P(); p.steps[uid] = Math.max(stepsDone(uid), k + 1); saveProfile(); }
@@ -754,6 +781,9 @@ function buildQueue(o){
   if (fit.length < n) fit = base.filter(i => !i.tier || i.tier <= Math.max(...tiers) + 1);
   if (fit.length < n) fit = base;
   let fresh = fit.filter(i => !seen.has(keyOf(i.fi))), rest = fit.filter(i => seen.has(keyOf(i.fi)));
+  // sentences from your last lesson go to the back of the queue, so the next lesson doesn't repeat them
+  let lastL = new Set(); try { lastL = new Set(JSON.parse(localStorage.getItem('fww-lastlesson') || '[]')); } catch (e) {}
+  rest = shuffle(rest).sort((a, b) => lastL.has(keyOf(a.fi)) - lastL.has(keyOf(b.fi)));
   // a thin unit you've already been through: mix in unseen sentences from units you've already opened (up to a third)
   if (o.target && o.target.unit && !o.noHints && fresh.length < n) {
     const cu = coveredUnits(), here = UNIT_ORDER_IDX(o.target.unit);
@@ -761,7 +791,7 @@ function buildQueue(o){
     fresh = fresh.concat(rev);
   }
   const byFam = {}; const q = [];
-  for (const it of [...shuffle(fresh), ...shuffle(rest)]) { const f = it.family || it.fi; if ((byFam[f] || 0) >= 2) continue; byFam[f] = (byFam[f] || 0) + 1; q.push(it); if (q.length >= n) break; }
+  for (const it of [...shuffle(fresh), ...rest]) { const f = it.family || it.fi; if ((byFam[f] || 0) >= 2) continue; byFam[f] = (byFam[f] || 0) + 1; q.push(it); if (q.length >= n) break; }
   for (const it of shuffle(fit)) { if (q.length >= n) break; if (!q.includes(it)) q.push(it); }
   return q;
 }
@@ -769,7 +799,9 @@ function startLesson(o){
   const free = o.kind === 'free';
   L = {...o, n: free ? Infinity : (o.n || LESSON_LEN), i: 0, results: [], typeCount: {}, queue: free ? [] : buildQueue(o)};
   const dr = free ? [] : drillItems(unitById(o.unit), o);
-  dr.forEach((d, j) => L.queue.splice(Math.min(L.queue.length, 2 + j * 3), 0, d)); if (dr.length && L.n !== Infinity) L.n += dr.length;
+  if (!free) try { localStorage.setItem('fww-lastlesson', JSON.stringify(L.queue.map(i => keyOf(i.fi)))); } catch (e) {}
+  // drills land at random places (never first), so lessons don't follow the same pattern every time
+  dr.forEach(d => L.queue.splice(1 + Math.floor(Math.random() * L.queue.length), 0, d)); if (dr.length && L.n !== Infinity) L.n += dr.length;
   if (!free && !L.queue.length) { $('phome').innerHTML = `<div class="res info">There aren't enough sentences for this yet.</div>` ; return; }
   if (!free) L.n = Math.min(L.n, L.queue.length);
   $('phome').hidden = true; $('plesson').hidden = false;
@@ -806,7 +838,8 @@ function nextInLesson(){
   let type = (L.kind === 'free' && mode !== 'mixed') ? mode : null;
   // redoing a lesson: give each sentence a different exercise from last time
   const lastT = LAST_TYPE[keyOf(it.fi)];
-  if (!type) { const ts = TYPES.map(t => t[0]).filter(t => ok(it, t)); ts.sort((a, b) => ((a === lastT) - (b === lastT)) || (L.typeCount[a] || 0) - (L.typeCount[b] || 0) || Math.random() - .5); type = ts[0]; }
+  if (!type) { const ts = TYPES.map(t => t[0]).filter(t => ok(it, t)); const rnd = Object.fromEntries(ts.map(t => [t, Math.random()])); ts.sort((a, b) => ((a === lastT) - (b === lastT)) || ((a === L.prevType) - (b === L.prevType)) || (L.typeCount[a] || 0) - (L.typeCount[b] || 0) || rnd[a] - rnd[b]); type = ts[0]; }
+  L.prevType = type;
   L.typeCount[type] = (L.typeCount[type] || 0) + 1;
   LAST_TYPE[keyOf(it.fi)] = type; try { const ks = Object.keys(LAST_TYPE); if (ks.length > 600) ks.slice(0, ks.length - 600).forEach(k => delete LAST_TYPE[k]); localStorage.setItem('fww-lasttype', JSON.stringify(LAST_TYPE)); } catch (e) {}
   forceExplain = !!L.explain;
@@ -982,6 +1015,10 @@ function show(it, type){
   } else if (type === 'pick') {
     const opts = shuffle(it.pick.options.map((o, i) => ({o, i})));
     body = `<p class="ask">${esc(it.en)}</p><p class="small muted">Which form fills the gap?</p><div class="big${blur}" id="sent">${sentencePlain(it, it.pick.word)}</div><div class="choices">${opts.map(x => `<button class="choice" data-i="${x.i}">${esc(x.o)}<small class="mean" hidden>${esc(it.pick.meanings ? it.pick.meanings[x.i] : '')}</small></button>`).join('')}</div><div class="row">${listen}</div>`;
+  } else if (type === 'verb') {
+    const g = verbGap(it), cap = /^[A-ZÄÖ]/.test(g.answer), fix = f => cap ? f[0].toUpperCase() + f.slice(1) : f;
+    const opts = shuffle([{f: g.answer, who: g.who, ok: 1}, ...shuffle(g.others).slice(0, 3).map(o => ({f: fix(o.f), who: o.who}))]);
+    body = `<p class="ask">${esc(it.en)}</p><p class="small muted">Fill the gap with the right form of <b class="fi">${esc(g.lemma)}</b>.</p><div class="big${blur}" id="sent">${sentencePlain(it, g.word)}</div><div class="choices">${opts.map(x => `<button class="choice fi" lang="fi" data-o="${esc(x.f)}" data-ok="${x.ok ? 1 : ''}">${esc(x.f)}<small class="mean" hidden>${esc(x.who)}</small></button>`).join('')}</div><div class="row">${listen}</div>`;
   } else if (type === 'spot') {
     const T = targetsOf(it);
     const s = it.words.map((w, wi) => `<span class="sw" data-w="${wi}">${w.parts.map((p, pi) => [...p.t].map(ch => `<span class="lt" data-w="${wi}" data-p="${pi}">${esc(ch)}</span>`).join('')).join('')}</span>${esc(w.after || '')}`).join(' ') + esc(it.punct);
@@ -1027,6 +1064,13 @@ function show(it, type){
       done(right, right ? `Right. It means: ${enV(it.en)}` : `Not quite. A good reply is: ${it.fi} (${enV(it.en)})`);
     });
   }
+  if (type === 'verb') ex.querySelector('.choices').addEventListener('click', e => {
+    const b = e.target.closest('.choice'); if (!b || ex.querySelector('.choice.ok')) return;
+    const right = !!b.dataset.ok, g = verbGap(it);
+    ex.querySelectorAll('.choice').forEach(c => { c.querySelector('.mean').hidden = false; if (c.dataset.ok) c.classList.add('ok'); else if (c === b) c.classList.add('no'); });
+    sent.classList.remove('blur'); sent.innerHTML = sentencePlain(it);
+    done(right, right ? `Right: ${g.answer}${g.who ? ` (${g.who})` : ''}.` : `Not quite. It's ${g.answer}${g.who ? ` (${g.who})` : ''}.`);
+  });
   if (type === 'pick') ex.querySelector('.choices').addEventListener('click', e => {
     const b = e.target.closest('.choice'); if (!b || ex.querySelector('.choice.ok')) return;
     const right = +b.dataset.i === it.pick.answer;
@@ -1502,7 +1546,7 @@ function firstRun(){ $('firstrun').hidden = !!profile.tested || Object.keys(prof
 
 /* ---------- feedback ---------- */
 // remember the last answer picked, so feedback can say what the learner chose
-document.addEventListener('click', e => { const b = e.target.closest('#out .choice, #out .qopt'); if (b && cur) cur.answer = (b.dataset.o || b.textContent || '').trim(); }, true);
+document.addEventListener('click', e => { const b = e.target.closest('#ex .choice, #ex .qopt'); if (b && cur) cur.answer = (b.dataset.o || b.textContent || '').trim(); }, true);
 let fbcol = null, fbKind = null;
 const CFG = window.SUMMA_CONFIG || {}, FB_EMAIL = (CFG.feedbackEmail || '').trim();
 function context(){
