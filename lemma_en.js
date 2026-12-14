@@ -1,7 +1,7 @@
 // Dictionary-form meanings for the "new words" step, where the sentence gloss doesn't fit the root form.
 const LEMMA_EN_FIX = {
 aikuinen:'adult', suomi:'Finnish (language)', ruotsi:'Swedish (language)', saksa:'German (language)', englanti:'English (language)', japani:'Japanese (language)', italia:'Italian (language)',
-peruna:'potato', perjantai:'Friday', lauantai:'Saturday', sunnuntai:'Sunday', arki:'weekday', vuosi:'year', joka:'who / which', ostaa:'to buy', sataa:'to rain, to snow (fall)',
+peruna:'potato', perjantai:'Friday', lauantai:'Saturday', sunnuntai:'Sunday', arki:'weekday', vuosi:'year', ostaa:'to buy', sataa:'to rain, to snow (fall)',
 pitää:'to like (+ -sta)', matkustaa:'to travel', uida:'to swim', äiti:'mum', avain:'key', soittaa:'to call, to play (an instrument)', saada:'to get', omena:'apple', haluta:'to want',
 maksaa:'to cost, to pay', päästä:'to get (in / to)', aika:'time', voida:'can, to be able to', aste:'degree', kenkä:'shoe', ei:'not (the "no" verb)', nukkua:'to sleep', lemmikki:'pet',
 tietää:'to know (a fact)', opetella:'to learn, to practise', kävellä:'to walk', lenkki:'a walk or run (exercise)', tehdä:'to do, to make', muutto:'a move (house)', minä:'I', me:'we', sinä:'you',
@@ -28,4 +28,5 @@ alkaa:'to begin', saapua:'to arrive', selvitä:'to become clear', muistaa:'to re
 mieli:'mind', kanssa:'with', keskusta:'city centre', työntekijä:'employee', riippua:'to depend', kollega:'colleague', varata:'to book', huskysafari:'husky safari', perua:'to cancel', kova:'hard, strong', paksu:'thick',
 vaate:'item of clothing', tuntua:'to feel, to seem', nousta:'to rise, to get up', eurooppa:'Europe', matka:'trip, journey', kahvikuppi:'coffee cup', rautatieasema:'railway station',
 lapsi:'child', kuusi:'six', lentokenttä:'airport', kolme:'three', ilmainen:'free (no cost)', pakkanen:'frost (below zero)', ystävä:'friend', ne:'they, those', se:'it, that', tämä:'this',
+paljon:'a lot, much', kuulua:'to be heard (Mitä kuuluu? How are you?)', vähän:'a little', laulaa:'to sing', tanssia:'to dance', tuulla:'to blow (of wind)', paistaa:'to shine', sentti:'cent', huomen:'morning (as in Huomenta)', joka:'every; who / which', myös:'also, too',
 };

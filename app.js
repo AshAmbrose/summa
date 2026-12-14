@@ -425,7 +425,7 @@ function wireGoalBar(){
   if ($('gedit')) $('gedit').onclick = () => { ph.view = 'goal'; renderPHome(); };
   if ($('greview')) $('greview').onclick = () => startLesson({kind: 'today', title: 'Quick review', target: null});
 }
-function renderPHome(){ drillNow = ''; try { const t = document.querySelector('header.top'); if (t) document.documentElement.style.setProperty('--toph', t.offsetHeight + 'px'); } catch (e) {}
+function renderPHome(){ drillNow = ''; if (ph && ph.view === 'path') here = null; try { const t = document.querySelector('header.top'); if (t) document.documentElement.style.setProperty('--toph', t.offsetHeight + 'px'); } catch (e) {}
   const v = $('phome');
   $('plesson').hidden = true; v.hidden = false;
   if (ph.view === 'goal') { goalEditor(v, () => { ph.view = 'path'; renderPHome(); }); return; }
@@ -557,7 +557,7 @@ function renderPath(v){
   const html = [];
   banners.forEach(b => { const Y = YEARS[b.yr] || {}, C = b.ch && (window.FWW_DATA.CHAPTERS || {})[b.ch];
     html.push(C ? `<div class="yearb" style="top:${b.y + 6}px"><b>Chapter ${b.ch}</b><span>${esc(C.fi)} · ${esc(C.en)}</span></div>`
-      : b.extra ? `<div class="yearb" style="top:${b.y + 6}px"><b>Year 1 extras</b><span>More practice · ${esc(Y.level || '')}</span></div>`
+      : b.extra ? `<div class="yearb" style="top:${b.y + 6}px"><b>Chapter ${Math.max(0, ...CH_UNITS.map(u => u.chapter || 0)) + 1} is coming soon</b><span>Until then: Year 1 extras, more practice</span></div>`
       : `<div class="yearb" style="top:${b.y + 6}px"><b>Year ${b.yr}</b><span>${esc(Y.place || '')} · ${esc(Y.level || '')}</span></div>`); });
   signs.forEach(g => {
     const s = g.s, sc = USTEPS.map((_, k) => scoreOf(s.u.id, k)).filter(x => x && x.t), avg = sc.length ? Math.round(sc.reduce((a, x) => a + x.best, 0) / sc.length * 100) : null;
@@ -577,11 +577,13 @@ function renderPath(v){
   const el = f.querySelector('.stone.now'); if (el) setTimeout(() => el.scrollIntoView({block: 'center'}), 60);
 }
 const unitById = id => MERGED.find(x => x.id === id);
-window.__summaTest = {queue: () => L ? L.queue.map(i => (i.unit || "") + ":" + i.fi.slice(0, 22)) : [], markSeen: () => L.queue.forEach(i => seen.add(keyOf(i.fi))), openStep: (u, k) => openStep(u, k), pool: () => pool, ace: () => { if (!L) return; L.results = L.queue.slice(0, L.n).map(it => ({it, type: 'read', good: true})); L.i = L.n; nextInLesson(); }, prof: () => JSON.parse(JSON.stringify(profile)), merge: (a, b) => mergeProfiles(normProfile(a), normProfile(b)), vgap: fi => { const it = pool.find(x => x.fi === fi); return it ? verbGap(it) : null; }, vcount: () => pool.filter(i => verbGap(i)).length, check: (fi, a) => { const it = pool.find(x => x.fi === fi); return it ? checkTranslation(it, a).good : null; }};
+window.__summaTest = {queue: () => L ? L.queue.map(i => (i.unit || "") + ":" + i.fi.slice(0, 22)) : [], markSeen: () => L.queue.forEach(i => seen.add(keyOf(i.fi))), openStep: (u, k) => openStep(u, k), pool: () => pool, ace: () => { if (!L) return; L.results = L.queue.slice(0, L.n).map(it => ({it, type: 'read', good: true})); L.i = L.n; nextInLesson(); }, prof: () => JSON.parse(JSON.stringify(profile)), merge: (a, b) => mergeProfiles(normProfile(a), normProfile(b)), vgap: fi => { const it = pool.find(x => x.fi === fi); return it ? verbGap(it) : null; }, newin: () => CH_UNITS.map(u => u.id + ': ' + newInUnit(u.id).map(x => x.fi + '=' + x.en).join('; ')), vcount: () => pool.filter(i => verbGap(i)).length, check: (fi, a) => { const it = pool.find(x => x.fi === fi); return it ? checkTranslation(it, a).good : null; }};
 function saveScore(uid, k, right, total){ const p = P(); p.scores = p.scores || {}; p.scores[uid] = p.scores[uid] || {}; const old = p.scores[uid][k]; const pct = total ? right / total : 1; if (!old || pct >= old.best) p.scores[uid][k] = {best: pct, r: right, t: total, at: Date.now()}; else p.scores[uid][k] = {...old, at: Date.now()}; saveProfile(); }
 const scoreOf = (uid, k) => profile.path && profile.path.scores && profile.path.scores[uid] && profile.path.scores[uid][k];
 function finishStep(uid, k){ const p = P(); p.steps[uid] = Math.max(stepsDone(uid), k + 1); saveProfile(); }
+let here = null;
 function openStep(uid, k){
+  here = {u: uid, k};
   const u = unitById(uid), st = USTEPS[k].k, target = u.topic ? {topic: u.topic, maxUnit: u.maxUnit} : {unit: u.id};
   if (st === 'learn') { ph = {view: 'learn', unit: uid}; renderPHome(); toTop(); return; }
   if (st === 'words') { ph = {view: 'words', unit: uid}; renderPHome(); toTop(); return; }
@@ -594,7 +596,7 @@ function renderMeet(v, u){
   const grid = scene ? `<div class="scene-list">${pairs.map(i => `<div class="sx"><div class="sq"><span class="fi" lang="fi">${esc(i.prompt.fi)}</span><small>${esc(i.prompt.en)}</small></div><div class="sa"><span class="fi" lang="fi">${esc(i.fi)}</span><small>${esc(i.en)}</small></div></div>`).join('')}</div>`
     : `<div class="pgrid">${u.vocab.map((w, k) => `<button class="pw" data-k="${k}"><span class="pp" aria-hidden="true">${esc(w.pic || '')}</span><b class="fi" lang="fi">${esc(w.fi)}</b><small>${esc(w.en)}</small></button>`).join('')}</div>`;
   v.innerHTML = `<p style="margin-top:0"><a href="#practise" id="pback" class="small">← Path</a></p><div class="card1 lesson" style="text-align:left"><div class="prog">Step 1 · ${esc(stepN(u, 0))}</div><h2 class="sec" style="margin-top:4px">${esc(u.title)}</h2>
-    <p class="lead">${esc(u.intro)}</p>${tts ? `<p class="small muted" style="margin-top:0">Tap ${scene ? 'a line' : 'a word'} to hear it.</p>` : ''}${grid}
+    <p class="lead">${esc(u.intro)}</p>${tts ? `<p class="small muted" style="margin-top:0">Tap ${scene ? 'a line' : 'a word'} to hear it.</p>` : ''}${grid}${(() => { const xs = u.chapter ? newInUnit(u.id).filter(x => !(u.vocab || []).some(v => v.fi.toLowerCase() === x.fi)) : []; return xs.length ? `<h3 class="lh">Also in this unit</h3><div class="tchips">${xs.map(x => `<span class="tp"><b class="fi" lang="fi">${esc(x.fi)}</b>&nbsp;${esc(x.en)}</span>`).join('')}</div>` : ''; })()}
     <div class="row"><button class="btn pri" id="lok">Got it, next: ${esc(stepN(u, 1).toLowerCase())}</button></div></div>`;
   v.querySelectorAll('.pw').forEach(b => b.onclick = () => speak(u.vocab[+b.dataset.k].fi));
   v.querySelectorAll('.sx .fi').forEach(b => b.onclick = () => speak(b.textContent));
@@ -618,6 +620,7 @@ function renderLearn(v){
       <h3 class="lh">How it works</h3><ul class="ticks">${L0.when.map(w => `<li>${esc(enV(w))}</li>`).join('')}</ul>
       <div class="trap"><b>Watch out</b><span>${esc(enV(L0.trap))}</span></div>`
     : `<p class="lead">${esc(u.intro)}</p><h3 class="lh">Key words</h3><div class="tchips">${words.map(w => `<span class="tp${used.has(w.fi.toLowerCase()) ? ' inex' : ''}"><b class="fi">${esc(w.fi)}</b>&nbsp;${esc(w.en)}</span>`).join('')}</div>`}
+    ${(() => { const xs = u.chapter ? newInUnit(u.id) : []; return xs.length ? `<h3 class="lh">New words in this unit</h3><div class="tchips">${xs.map(x => `<span class="tp"><b class="fi" lang="fi">${esc(x.fi)}</b>&nbsp;${esc(x.en)}</span>`).join('')}</div>` : ''; })()}
     ${ex.length ? `<h3 class="lh">In real sentences</h3><p class="small muted" style="margin-top:0">Tap the pencil notes for each rule.</p>` : ''}${ex.map((_, i) => `<div id="lx${i}" style="margin:10px 0"></div>`).join('')}
     <div class="row"><button class="btn pri" id="lok">Got it, next: new words</button></div></div>`;
   forceExplain = true; ex.forEach((it, i) => { Breakdown($('lx' + i)).render(it); }); forceExplain = false;
@@ -645,8 +648,27 @@ function rootGloss(w){
   g = g.replace(/^(in|into|to|from|out of|at|on|onto|off|of|by|with|some|for|as)\s+/i, '').replace(/^(the|a|an|my|your|our|their|his|her)\s+/i, '').replace(/'s\b/, '');
   return g || w.gloss;
 }
+// Words each chapter unit uses before any earlier unit has taught them (same rule as tools/untaught.js).
+// They're added to that unit's word step, so nothing turns up in a sentence before you've met it.
+let NEW_IN = null;
+function newInUnit(id){
+  if (!NEW_IN) { NEW_IN = {}; const seenL = new Set();
+    for (const u of CH_UNITS) {
+      (u.vocab || []).forEach(v => seenL.add(v.fi.toLowerCase()));
+      const fresh = [];
+      for (const it of pool.filter(i => i.unit === u.id)) for (const w of it.words || []) {
+        const raw = w.lemma || w.text, l = raw.toLowerCase();
+        if (raw[0] !== raw[0].toLowerCase() || seenL.has(l) || fresh.some(f => f.fi === l)) continue;
+        fresh.push({fi: l, en: rootGloss(w), seen: lowerUnlessName(w), seenEn: w.gloss, lemma: l});
+      }
+      pool.filter(i => i.unit === u.id).forEach(it => (it.words || []).forEach(w => seenL.add((w.lemma || w.text).toLowerCase())));
+      NEW_IN[u.id] = fresh;
+    } }
+  return NEW_IN[id] || [];
+}
 function unitWordList(u){
-  if (u.vocab) { const vs = u.vocab.map(w => ({fi: w.fi, en: w.en, pic: w.pic, lemma: w.fi})); return shuffle(vs.filter(w => (profile.vocab[w.fi] ?? 0) < 1)).concat(shuffle(vs.filter(w => (profile.vocab[w.fi] ?? 0) >= 1))).slice(0, 8); }
+  if (u.chapter && !u.vocab) { const nw = newInUnit(u.id); if (nw.length) return nw.slice(0, 10); }
+  if (u.vocab) { const vs = u.vocab.map(w => ({fi: w.fi, en: w.en, pic: w.pic, lemma: w.fi})), extra = u.chapter ? newInUnit(u.id).filter(x => !vs.some(v => v.fi.toLowerCase() === x.fi)).slice(0, 4) : []; return shuffle(vs.filter(w => (profile.vocab[w.fi] ?? 0) < 1)).concat(shuffle(vs.filter(w => (profile.vocab[w.fi] ?? 0) >= 1))).slice(0, 8).concat(extra); }
   if (u.topic) { const c = catOf(u.topic); return shuffle(c.words.filter(w => (profile.vocab[w.fi] ?? 0) < 2)).concat(shuffle(c.words)).filter((w, i, a) => a.findIndex(x => x.fi === w.fi) === i).slice(0, 5).map(w => ({fi: w.fi, en: w.en, lemma: w.fi})); }
   const ws = [];
   const exs = LAST_EX.filter(i => i.unit === u.id);
@@ -706,7 +728,7 @@ const PERSONS = ['minä', 'sinä', 'hän', 'me', 'te', 'he'];
 const DRILL_NAME = {numbers: 'Numbers', harmony: 'Which ending?', sounds: 'Long or short?', verbtable: 'Verb table', wordend: 'Word + ending'};
 function drillItems(u, o){
   if (!o || o.kind !== 'step' || ![2, 3].includes(o.step) || !u || !u.drills) return [];
-  return u.drills.filter(d => d !== 'sounds' || tts).map(d => ({drill: d, unit: u.id, fi: '§' + d, tags: [], words: [], en: ''}));
+  return u.drills.map(d => ({drill: d, unit: u.id, fi: '§' + d, tags: [], words: [], en: ''}));
 }
 let drillNow = '';
 function showDrill(it){
@@ -726,23 +748,24 @@ function showDrill(it){
   const head = `<div class="exhead"><h3>${esc(DRILL_NAME[it.drill])}</h3><span class="small muted">${it.drill === 'verbtable' ? '' : `${q + 1} of ${N}`}</span></div>`;
   const choose = (prompt, opts, ans, after, say) => {
     ex.innerHTML = `<div class="exhead"><h3>${esc(DRILL_NAME[it.drill])}</h3><span class="small muted">${q + 1} of ${N}</span></div>${prompt}<div class="choices" style="margin-top:12px">${opts.map(o => `<button class="choice qopt" data-o="${esc(o)}">${esc(o)}</button>`).join('')}</div><div id="dnote" class="small muted" style="margin-top:8px"></div>`;
-    if (say) ex.querySelectorAll('[data-hear]').forEach(b => b.onclick = () => speak(say, +b.dataset.hear));
+    if (say) ex.querySelectorAll('[data-hear]').forEach(b => b.onclick = () => speak(say, +b.dataset.hear)); wireNoListen();
     ex.querySelector('.choices').onclick = e => { const b = e.target.closest('.choice'); if (!b || ex.querySelector('.choice.ok')) return; const r = b.dataset.o === ans; if (r) right++;
       ex.querySelectorAll('.choice').forEach(c => { if (c.dataset.o === ans) c.classList.add('ok'); else if (c === b) c.classList.add('no'); }); $('dnote').textContent = after || '';
       setTimeout(() => { q++; q < N ? round() : finish(); }, r ? 900 : 2200); };
   };
   const typeIn = (prompt, ans, after, say) => {
     ex.innerHTML = `<div class="exhead"><h3>${esc(DRILL_NAME[it.drill])}</h3><span class="small muted">${q + 1} of ${N}</span></div>${prompt}<div class="row" style="margin-top:10px"><input id="din" class="fi" autocomplete="off" autocapitalize="off" spellcheck="false" style="flex:1;font-size:20px;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)"><button class="btn pri" id="dgo">Check</button></div><div id="dnote" class="small" style="margin-top:8px"></div>`;
-    if (say) ex.querySelectorAll('[data-hear]').forEach(b => b.onclick = () => speak(say, +b.dataset.hear));
+    if (say) ex.querySelectorAll('[data-hear]').forEach(b => b.onclick = () => speak(say, +b.dataset.hear)); wireNoListen();
     const go = () => { const v = $('din').value.trim().toLowerCase().replace(/\s+/g, ''); if (!v) return; const r = v === String(ans).toLowerCase(); if (r) right++;
       $('din').disabled = true; $('dgo').disabled = true; $('dnote').innerHTML = r ? `<span style="color:var(--ok)">Right: ${esc(ans)}</span>` : `<span style="color:var(--bad)">It's ${esc(ans)}</span>${after ? ` · ${esc(after)}` : ''}`;
       setTimeout(() => { q++; q < N ? round() : finish(); }, r ? 900 : 2400); };
     $('dgo').onclick = go; $('din').onkeydown = e => { if (e.key === 'Enter') go(); };
   };
-  const hearBtns = tts ? `<div class="row"><button class="btn pri" data-hear="1">🔊 Play</button><button class="btn" data-hear=".7">▶ Slowly</button></div>` : '';
+  const hearBtns = tts ? `<div class="row"><button class="btn pri" data-hear="1">🔊 Play</button><button class="btn" data-hear=".7">▶ Slowly</button><button class="btn" data-nolisten="1">Can't listen now</button></div>` : '';
+  const wireNoListen = () => ex.querySelectorAll('[data-nolisten]').forEach(b => b.onclick = () => { setNoListen(true); round(); });
   function round(){
     if (it.drill === 'numbers') {
-      const max = u.numMax || 20, n = Math.floor(Math.random() * (max + 1)), w = numFi(n), mode = tts ? q % 3 : (q % 2) + 1;
+      const max = u.numMax || 20, n = Math.floor(Math.random() * (max + 1)), w = numFi(n), mode = canListen() ? q % 3 : (q % 2) + 1;
       if (mode === 0) typeIn(`<p class="ask"><b>Listen.</b> Press Play, then type the number in digits.</p>${hearBtns}`, String(n), w, w);
       else if (mode === 1) { const opts = shuffle([n, ...shuffle([...Array(max + 1).keys()].filter(x => x !== n)).slice(0, 3)]).map(numFi); choose(`<p class="ask">Which word is this number?</p><div class="w">${n}</div>`, opts, w, '', null); }
       else typeIn(`<p class="ask">Write this number in digits.</p><div class="w fi">${esc(w)}</div>`, String(n), '', null);
@@ -753,6 +776,7 @@ function showDrill(it){
         choose(`<p class="ask">Which ending means <b>${esc(e[2])}</b> for this word?</p><div class="w fi">${esc(w)} + ?</div>`, [e[0], e[1]], a, backV(w) ? `${w} has a, o or u, so it takes -${e[0]}.` : `${w} has no a, o or u, so it takes -${e[1]}.`); }
     } else if (it.drill === 'sounds') {
       const p = SOUND_PAIRS[Math.floor(Math.random() * SOUND_PAIRS.length)], k = Math.random() < .5 ? 0 : 2, ans = p[k];
+      if (!canListen()) return choose(`<p class="ask">One letter or two: which word means <b>${esc(p[k + 1])}</b>?</p>`, [p[0], p[2]], ans, `${p[0]} = ${p[1]}, ${p[2]} = ${p[3]}.`);
       choose(`<p class="ask"><b>Listen.</b> Press Play: which word do you hear?</p>${hearBtns}`, [p[0], p[2]], ans, `${p[0]} = ${p[1]}, ${p[2]} = ${p[3]}.`, ans);
     } else if (it.drill === 'verbtable') {
       const verbs = Object.keys(VERB_TABLES).filter(v => !u.verbs || u.verbs.includes(v)), verb = (u.verbs && u.verbs[0]) || verbs[0], forms = VERB_TABLES[verb];
@@ -907,7 +931,12 @@ Return ONLY JSON: {"items": [ ...5 objects... ]}`;
 function sentencePlain(it, blankWord){
   return it.words.map((w, i) => (i === blankWord ? '<span class="blank">&nbsp;</span>' : `<span class="tw" data-w="${i}">${esc(w.text)}</span>`) + esc(w.after || '')).join(' ') + esc(it.punct);
 }
-const hearFirst = () => $('hear').checked && tts;
+// "Can't listen now": listening exercises switch off until tomorrow
+const today0 = () => new Date().toDateString();
+const noListen = () => { try { return localStorage.getItem('fww-nolisten') === today0(); } catch (e) { return false; } };
+const setNoListen = on => { try { on ? localStorage.setItem('fww-nolisten', today0()) : localStorage.removeItem('fww-nolisten'); } catch (e) {} };
+const canListen = () => !!tts && !noListen();
+const hearFirst = () => $('hear').checked && canListen();
 const STOP = new Set(['i','you','he','she','it','we','they','me','him','her','us','them','the','a','an','of','is','am','are','was','be','do','does','some','my','your','his','its','our','their','this','that','very','with','and']);
 const DIR = {to:['to','into','for','towards'], into:['to','into','for'], in:['in','inside','at'], from:['from','out','off'], at:['at','on','in'], on:['on','at','onto'], onto:['on','onto','to'], off:['off','from'], out:['out','from']};
 const NUM = {'1':'one','2':'two','3':'three','4':'four','5':'five','6':'six','7':'seven','8':'eight','9':'nine','10':'ten'};
@@ -1435,6 +1464,9 @@ function renderRules(){
     <div class="rl" style="border:0"><span>Progress</span><span class="small" style="text-align:right;max-width:60%">${fbcol ? 'Saved to your Claude account' : 'Saved in this browser only. Clearing site data resets it.'}</span></div>
     <div class="rl"><span>Listening</span><span class="small" style="text-align:right;max-width:60%">${!tts ? 'No Finnish voice found on this device' : ttsDevice ? 'Using your device\'s Finnish voice' : 'On'}</span></div>
     <div class="rl"><span>Claude features</span><span class="small" style="text-align:right;max-width:60%">${sample ? 'On' : 'Needs a Claude account. Lessons, practice and the path all work without one.'}</span></div>
+    <h3 class="lh" style="margin-top:22px">Listening</h3>
+    <p style="margin-top:0" id="nlmsg">${noListen() ? 'Listening exercises are off for today. They come back on tomorrow.' : 'Somewhere you can\'t use sound? Turn listening exercises off until tomorrow.'}</p>
+    <div class="row"><button class="btn" id="nolisten">${noListen() ? 'Turn listening back on' : 'Can\'t listen today'}</button></div>
     <h3 class="lh" style="margin-top:22px">Move your progress</h3>
     <p style="margin-top:0">Save your progress and saved sentences as a file, then load it into Summa on another device or another copy of the app. Loading merges with what's here, so nothing already done is lost.</p>
     <div class="row"><button class="btn" id="pexport">Save progress file</button><button class="btn" id="pimport">Load progress file</button><input type="file" id="pfile" accept=".json,application/json" hidden></div>
@@ -1457,6 +1489,7 @@ $('v-rules').addEventListener('click', e => {
   if (b && b.dataset.th !== undefined) { setTheme(b.dataset.th); renderRules(); return; }
   if (b && b.dataset.en) { profile.english = b.dataset.en; saveProfile(); buildPool(); rerenderAll(); renderRules(); return; }
   if (e.target.id === 'sgoal') { ph = {view: 'goal'}; }
+  if (e.target.id === 'nolisten') { setNoListen(!noListen()); $('nlmsg').textContent = noListen() ? 'Listening exercises are off for today. They come back on tomorrow.' : 'Listening is on.'; e.target.textContent = noListen() ? 'Turn listening back on' : 'Can\'t listen today'; return; }
   if (e.target.id === 'pexport') { exportProgress(); return; }
   if (e.target.id === 'pimport') { $('pfile').value = ''; $('pfile').click(); return; }
   if (e.target.id === 'restart') {
@@ -1552,6 +1585,7 @@ const CFG = window.SUMMA_CONFIG || {}, FB_EMAIL = (CFG.feedbackEmail || '').trim
 function context(){
   const view = (location.hash.slice(1) || 'practise');
   const c = {view, width: window.innerWidth};
+  if (view === 'practise' && here) { const u = unitById(here.u); if (u) c.lesson = `${u.title} (${u.id}) · step ${here.k + 1}: ${stepN(u, here.k)}`; }
   if (view === 'practise' && drillNow) c.exercise = 'drill: ' + drillNow;
   else if (view === 'practise' && cur) { c.exercise = cur.type; c.sentence = cur.it.fi; if (cur.answer) c['my answer'] = cur.answer; }
   if (view === 'analyse' && anCur) c.sentence = anCur.fi;

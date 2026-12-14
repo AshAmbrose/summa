@@ -289,3 +289,13 @@ def main():
 
 if __name__ == '__main__':
     main()
+
+
+# Report words each chapter unit introduces outside its word list (needs node; skipped if missing)
+try:
+    import subprocess, shutil, os as _os
+    if shutil.which('node'):
+        _r = subprocess.run(['node', _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', 'tools', 'untaught.js')], capture_output=True, text=True, timeout=60)
+        print('Untaught words:', (_r.stdout.strip().splitlines() or ['(no output)'])[-1])
+except Exception as _e:
+    print('Untaught-word check skipped:', _e)
