@@ -112,6 +112,17 @@ class TestCompiledBank(unittest.TestCase):
         ids = [s['id'] for s in self.bank]
         self.assertEqual(len(ids), len(set(ids)))
 
+    def test_chapter_units_have_min_sentences_and_balanced_pattern_ratio(self):
+        by_unit = {}
+        for s in self.bank:
+            if s['unit'].startswith('c'):
+                by_unit.setdefault(s['unit'], []).append(s)
+        self.assertGreaterEqual(len(by_unit), 19)
+        for uid, items in sorted(by_unit.items()):
+            self.assertGreaterEqual(len(items), 10, f"Chapter unit {uid} has only {len(items)} sentences (< 10)")
+            gen_n = sum(1 for x in items if x.get('gen'))
+            self.assertLessEqual(gen_n / len(items), 0.55, f"Chapter unit {uid} has too many pattern sentences ({gen_n}/{len(items)})")
+
 
 if __name__ == '__main__':
     unittest.main()

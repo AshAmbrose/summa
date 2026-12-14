@@ -323,3 +323,17 @@ ph 2-3 num forty-two students
 ! Siinä kaikki :: Literally "there, all". It's how you say that's everything at a counter.
 ? Kiitos ja hyvää päivänjatkoa! = Thanks, and have a nice rest of the day!
 @ Kiitos, samoin, hei hei! = Thanks, you too, bye bye! || Sorry, you too, bye bye! || Thanks, good morning!
+? Kahvia vai teetä? = Coffee or tea?
+@ Yksi kahvi, kiitos. = One coffee, please. || One tea, please. || Two coffees, please.
+- kahvi | kahvi | coffee
+? Paljonko jäätelö maksaa? = How much does an ice cream cost?
+@ Jäätelö maksaa kolme euroa. = An ice cream costs three euros. || An ice cream costs two euros. || Coffee costs three euros.
+- Jäätelö | jäätelö | ice cream
+- kolme | three
+? Tuleeko vielä jotain? = Anything else?
+@ Vielä yksi tee, kiitos. = One more tea, please. || One more coffee, please. || No thanks, that's all.
+- Vielä | vielä | (one) more
+- tee | tee | tea
+? Ole hyvä! = Here you are!
+@ Kiitos paljon, näkemiin! = Thank you very much, goodbye! || Sorry, goodbye! || Thank you very much, good morning!
+- näkemiin | goodbye

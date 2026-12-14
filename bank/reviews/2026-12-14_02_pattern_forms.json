@@ -1,0 +1,28 @@
+{
+  "reviewer": "Claude Opus 5.5, 2026-12-14 (approved forms; ovat and euroa revised per review)",
+  "verdict": "ok",
+  "note": "All new c1-c2 pattern forms approved except ovat (fixed to o|vat:p6) and euroa (label updated to (after a number)); Lapset+työ excluded.",
+  "forms": [
+    ["ei", "ei", "(whole word)"],
+    ["eivät", "ei", "ei|vät:p6"],
+    ["emme", "ei", "e|mme:p4"],
+    ["en", "ei", "e|n:p1"],
+    ["et", "ei", "e|t:p2"],
+    ["ette", "ei", "e|tte:p5"],
+    ["jäätelö", "jäätelö", "(whole word)"],
+    ["kahdeksan", "kahdeksan", "(whole word)"],
+    ["kahvi", "kahvi", "(whole word)"],
+    ["kaksi", "kaksi", "(whole word)"],
+    ["kirja", "kirja", "(whole word)"],
+    ["kotona", "koti", "kot|o:st:i → o|na:ess::at"],
+    ["kymmenen", "kymmenen", "(whole word)"],
+    ["lippu", "lippu", "(whole word)"],
+    ["maksaa", "maksaa", "maksa|a:p3:-v:it"],
+    ["neljä", "neljä", "(whole word)"],
+    ["puhu", "puhua", "(whole word)"],
+    ["seitsemän", "seitsemän", "(whole word)"],
+    ["tee", "tee", "(whole word)"],
+    ["täällä", "täällä", "(whole word)"],
+    ["viisi", "viisi", "(whole word)"]
+  ]
+}

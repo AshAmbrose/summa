@@ -377,7 +377,8 @@ const BANK_TOPICS = ORDER.filter(id => pool.filter(i => i.topic === id).length >
 const UIDX = Object.fromEntries(UNITS.map((u, i) => [u.id, i]));
 const TU = (id, after) => ({id: 't-' + id, title: VOCAB.find(c => c.id === id).name, topic: id, maxUnit: after, intro: `A topic stop: everyday sentences about ${VOCAB.find(c => c.id === id).name.toLowerCase()}, using only grammar you've already met on the path.`});
 const CH_UNITS = UNITS.filter(u => u.chapter && pool.some(i => i.unit === u.id)).sort((a, b) => (a.chapter - b.chapter) || a.id.localeCompare(b.id));
-const MERGED = [...CH_UNITS, UNITS[0], TU('home', 0), UNITS[1], TU('people', 1), UNITS[2], TU('travel', 2), UNITS[3], TU('food', 3), UNITS[4], UNITS[5], UNITS[6], UNITS[7], TU('weather', 7), ...UNITS.filter(u => (u.year || 1) > 1 && pool.some(i => i.unit === u.id))];
+const LEGACY_Y1 = [UNITS[0], TU('home', 0), UNITS[1], TU('people', 1), UNITS[2], TU('travel', 2), UNITS[3], TU('food', 3), UNITS[4], UNITS[5], UNITS[6], UNITS[7], TU('weather', 7)].filter(u => u.topic || pool.some(i => i.unit === u.id));
+const MERGED = [...CH_UNITS, ...LEGACY_Y1, ...UNITS.filter(u => (u.year || 1) > 1 && pool.some(i => i.unit === u.id))];
 MERGED.forEach(u => { u.year = u.year || 1; });
 const unitsFor = () => MERGED;
 const P = () => { profile.path = profile.path || {}; profile.path.steps = profile.path.steps || {}; return profile.path; };
@@ -845,8 +846,8 @@ function buildQueue(o){
     const rev = shuffle(pool.filter(i => i.unit && i.unit !== o.target.unit && cu.includes(i.unit) && UNIT_ORDER_IDX(i.unit) < here && (!i.tier || i.tier <= Math.max(...tiers)) && !seen.has(keyOf(i.fi)) && spokenOK(i))).slice(0, Math.min(Math.ceil(n / 3), n - fresh.length));
     fresh = fresh.concat(rev);
   }
-  const byFam = {}; const q = [];
-  for (const it of [...shuffle(fresh), ...rest]) { const f = it.family || it.fi; if ((byFam[f] || 0) >= 2) continue; byFam[f] = (byFam[f] || 0) + 1; q.push(it); if (q.length >= n) break; }
+  const byFam = {}, genCap = Math.max(2, Math.floor(n * .4)); let genN = 0; const q = [];
+  for (const it of [...shuffle(fresh), ...rest]) { const f = it.family || it.fi; if ((byFam[f] || 0) >= 2) continue; if (it.gen && genN >= genCap) continue; byFam[f] = (byFam[f] || 0) + 1; if (it.gen) genN++; q.push(it); if (q.length >= n) break; }
   for (const it of shuffle(fit)) { if (q.length >= n) break; if (!q.includes(it)) q.push(it); }
   return q;
 }

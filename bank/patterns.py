@@ -39,7 +39,7 @@ ASUA = conj('asua', 'live', [('asun', 'asu|n:p1'), ('asut', 'asu|t:p2'), ('asuu'
 PUHUA = conj('puhua', 'speak', [('puhun', 'puhu|n:p1'), ('puhut', 'puhu|t:p2'), ('puhuu', 'puhu|u:p3:-V:he/she'),
                                ('puhumme', 'puhu|mme:p4'), ('puhutte', 'puhu|tte:p5'), ('puhuvat', 'puhu|vat:p6')])
 OLLA = conj('olla', 'be', [('olen', 'ole|n:p1'), ('olet', 'ole|t:p2'), ('on', None),
-                          ('olemme', 'ole|mme:p4'), ('olette', 'ole|tte:p5'), ('ovat', 'ova|t:p6')])
+                          ('olemme', 'ole|mme:p4'), ('olette', 'ole|tte:p5'), ('ovat', 'o|vat:p6')])
 TULLA = conj('tulla', 'come', [('tulen', 'tul|e:st:la → e|n:p1'), ('tulet', 'tul|e:st:la → e|t:p2'), ('tulee', 'tul|e:st:la → e|e:p3:-V:he/she'),
                               ('tulemme', 'tul|e:st:la → e|mme:p4'), ('tulette', 'tul|e:st:la → e|tte:p5'), ('tulevat', 'tul|e:st:la → e|vat:p6')])
 
@@ -176,6 +176,108 @@ ALWAYS = {'minä', 'sinä', 'hän', 'me', 'te', 'he'}
 DROPPED = []
 KNOWN = {u: known_upto(u) for u in UNIT_ORDER}  # (pattern, word) pairs left out because not yet taught; build.py prints them
 
+NEG_VERBS = {
+    1: w('en', 'ei', "don't", 'e|n:p1'),
+    2: w('et', 'ei', "don't", 'e|t:p2'),
+    3: w('ei', 'ei', "doesn't"),
+    4: w('emme', 'ei', "don't", 'e|mme:p4'),
+    5: w('ette', 'ei', "don't", 'e|tte:p5'),
+    6: w('eivät', 'ei', "don't", 'ei|vät:p6'),
+}
+PUHU_STEM = w('puhu', 'puhua', 'speak')
+MAKSAA_3 = w('maksaa', 'maksaa', 'costs', 'maksa|a:p3:-V:it')
+EUROA = w('euroa', 'euro', 'euros', 'euro|a:par::(after a number)')
+
+C1C_PLACES = [
+    (w('täällä', 'täällä', 'here'), 'here'),
+    (w('kotona', 'koti', 'at home', 'kot|o:st:i → o|na:ess::at'), 'at home'),
+    (w('koulussa', 'koulu', 'at school', 'koulu|ssa:ine'), 'at school'),
+    (w('töissä', 'työ', 'at work', 't|ö:st:yö → ö|i:pl|ssä:ine::at (work)'), 'at work'),
+]
+C2_LANGS = LANGS[:4]  # suomi, englanti, ruotsi, ranska (all in c2a vocab)
+C2F_ITEMS = [
+    (w('Kahvi', 'kahvi', 'coffee'), 'Coffee'),
+    (w('Tee', 'tee', 'tea'), 'Tea'),
+    (w('Jäätelö', 'jäätelö', 'ice cream'), 'Ice cream'),
+    (w('Lippu', 'lippu', 'the ticket'), 'The ticket'),
+    (w('Kirja', 'kirja', 'the book'), 'The book'),
+]
+C2F_NUMS = [
+    (w('kaksi', 'kaksi', 'two'), 'two'),
+    (w('kolme', 'kolme', 'three'), 'three'),
+    (w('neljä', 'neljä', 'four'), 'four'),
+    (w('viisi', 'viisi', 'five'), 'five'),
+    (w('kuusi', 'kuusi', 'six'), 'six'),
+    (w('seitsemän', 'seitsemän', 'seven'), 'seven'),
+    (w('kahdeksan', 'kahdeksan', 'eight'), 'eight'),
+    (w('yhdeksän', 'yhdeksän', 'nine'), 'nine'),
+    (w('kymmenen', 'kymmenen', 'ten'), 'ten'),
+]
+CH_SUBJECTS = [s for s in SUBJECTS if s[0] in (None, 'Minä', 'Sinä', 'Hän', 'Me', 'Te', 'He')]
+
+def P_neg_speak(s, o):
+    neg = "doesn't" if s[1] == 3 else "don't"
+    return [NEG_VERBS[s[1]], PUHU_STEM, o[0]], f"{s[2]} {neg} speak {o[1]}"
+
+def P_price(item, num):
+    return [item[0], MAKSAA_3, num[0], EUROA], f"{item[1]} costs {num[1]} euros"
+
+CH_PATTERNS = [
+    ('c1c-pat-olla', 'c1c', 'home', 1, CH_SUBJECTS, C1C_PLACES, P_at, 10),
+    ('c2a-pat-origin', 'c2a', 'people', 1, CH_SUBJECTS, COUNTRIES, P_origin, 10),
+    ('c2b-pat-speak', 'c2b', 'people', 1, CH_SUBJECTS, C2_LANGS, P_speak, 10),
+    ('c2c-pat-neg', 'c2c', 'people', 1, CH_SUBJECTS, C2_LANGS, P_neg_speak, 10),
+]
+
+def generate_chapters(existing_fi=None, seed=2026):
+    rng = random.Random(seed)
+    out, forms = [], {}
+    existing = set(existing_fi or ())
+    for pid, unit, topic, tier, subs, opts, build, cap in CH_PATTERNS:
+        combos = [(s, o) for s in subs for o in opts]
+        rng.shuffle(combos)
+        picked, seen = [], set()
+        for s, o in combos:
+            if s[0] == 'Lapset' and o[0][1] == 'työ': continue
+            words, en = sentence(s, o, build)
+            fi = ' '.join(x[0] for x in words) + '.'
+            if fi in seen or fi.lower() in existing: continue
+            others = [t for t in subs if sentence(t, o, build)[1] != en and t[1] != s[1] and not {t[1], s[1]} == {2, 5}]
+            alt1 = sentence(rng.choice(others), o, build)[1] if others else None
+            pool = [x for x in opts if x is not o]
+            if not pool: continue
+            alt2 = sentence(s, rng.choice(pool), build)[1]
+            if not alt1 or alt1 == alt2: continue
+            notes = []
+            if s[0] is None: notes.append(NOTES['dropped'])
+            elif s[0] in ('Minä', 'Sinä', 'Me', 'Te'): notes.append(NOTES['kept'])
+            if s[0] == 'Hän': notes.append(NOTES['han'])
+            seen.add(fi)
+            picked.append({'pattern': pid, 'unit': unit, 'topic': topic, 'tier': tier, 'fi': fi, 'words': words,
+                           'en': en, 'alts': [alt1, alt2], 'notes': notes})
+            for x in words: forms[x[0].lower()] = x
+            if len(picked) >= cap: break
+        out += picked
+    # Price pattern for c2f (item + maksaa + number + euroa)
+    combos = [(it, num) for it in C2F_ITEMS for num in C2F_NUMS]
+    rng.shuffle(combos)
+    picked, seen = [], set()
+    for it, num in combos:
+        words, en = P_price(it, num)
+        words = capital(list(words))
+        fi = ' '.join(x[0] for x in words) + '.'
+        en = en[0].upper() + en[1:] + '.'
+        if fi in seen or fi.lower() in existing: continue
+        alt1 = P_price(it, rng.choice([n for n in C2F_NUMS if n is not num]))[1] + '.'
+        alt2 = P_price(rng.choice([x for x in C2F_ITEMS if x is not it]), num)[1] + '.'
+        seen.add(fi)
+        picked.append({'pattern': 'c2f-pat-price', 'unit': 'c2f', 'topic': 'numbers', 'tier': 1, 'fi': fi, 'words': words,
+                       'en': en, 'alts': [alt1, alt2], 'notes': []})
+        for x in words: forms[x[0].lower()] = x
+        if len(picked) >= 8: break
+    out += picked
+    return out, forms
+
 def generate(seed=1917):
     rng = random.Random(seed)
     out = []  # list of dicts: {pattern, unit, topic, tier, words, en, alts, notes}
@@ -199,6 +301,7 @@ def generate(seed=1917):
         rng.shuffle(combos)
         picked, seen = [], set()
         for s, o in combos:
+            if s[0] == 'Lapset' and o[0][1] == 'työ': continue
             words, en = sentence(s, o, build)
             fi = ' '.join(x[0] for x in words) + '.'
             if fi in seen: continue
@@ -220,6 +323,9 @@ def generate(seed=1917):
             for x in words: forms[x[0].lower()] = x
             if len(picked) >= cap: break
         out += picked
+    ch_out, ch_forms = generate_chapters({x['fi'].lower() for x in out})
+    out += ch_out
+    forms.update(ch_forms)
     return out, forms
 
 def as_dsl(gen):

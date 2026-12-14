@@ -218,6 +218,8 @@ ph 7-8 agr on this course
 - Päivä | päivä | day
 - lämmin | warm
 - viileä | cool
+@ Huomenna on lämmin päivä. = Tomorrow is a warm day. || Today is a warm day. || Tomorrow is a cold day.
+- Huomenna | huomenna | tomorrow
 
 # c1e | Meeting the class
 
@@ -248,3 +250,11 @@ ph 7-8 agr on this course
 @ Näkemiin, huomiseen! = Goodbye, see you tomorrow! || Hello, see you tomorrow! || Goodbye, see you on Monday!
 - huomiseen | huominen | until tomorrow | huomi|se:st:nen → se|en:ill::until
 ! Huomiseen :: Literally "into tomorrow". It means see you tomorrow.
+? Hyvää huomenta! = Good morning!
+@ Huomenta! Mitä kuuluu? = Morning! How are you? || Goodbye! How are you? || Good night! How are you?
+! Huomenta & Mitä kuuluu :: Huomenta is the partitive of huomen (morning), shortened from Hyvää huomenta. Mitä kuuluu? is a set phrase meaning "How are you?" (literally "what is heard?").
+? Oletko uusi opiskelija? = Are you a new student?
+@ Olen. Olen uusi opiskelija. = Yes, I am a new student. || No, I'm not a student. || Yes, I'm the new teacher.
+? Kuka sinä olet? = Who are you?
+@ Hei! Minä olen Mikko. = Hi! I'm Mikko. || Hi! You're Mikko. || Hi! He's Mikko.
+- Mikko | Mikko | Mikko

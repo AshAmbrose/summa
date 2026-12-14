@@ -1,0 +1,19 @@
+[
+  {"id": "c1d3-4", "verdict": "ok", "naturalness": 5, "issues": []},
+  {"id": "c1e2-5", "verdict": "fix", "naturalness": 5, "issues": ["Added teaching note for Huomenta (partitive of huomen) and Mitä kuuluu fixed greeting."]},
+  {"id": "c1e2-6", "verdict": "fix", "naturalness": 3, "issues": ["Changed 'Olen, olen uusi opiskelija.' to 'Olen. Olen uusi opiskelija.'"]},
+  {"id": "c1e2-7", "verdict": "ok", "naturalness": 4, "issues": []},
+  {"id": "c2g2-4", "verdict": "ok", "naturalness": 5, "issues": []},
+  {"id": "c2g2-5", "verdict": "ok", "naturalness": 5, "issues": []},
+  {"id": "c2g2-6", "verdict": "fix", "naturalness": 3, "issues": ["Changed word order to 'Vielä yksi tee, kiitos.' and gloss of vielä to '(one) more'."]},
+  {"id": "c2g2-7", "verdict": "ok", "naturalness": 5, "issues": []},
+  {"id": "c3b2-5", "verdict": "ok", "naturalness": 4, "issues": []},
+  {"id": "c3f2-5", "verdict": "ok", "naturalness": 5, "issues": []},
+  {"id": "c3f2-6", "verdict": "ok", "naturalness": 4, "issues": []},
+  {"id": "c3g1-3", "verdict": "ok", "naturalness": 5, "issues": []},
+  {"id": "c3g2-3", "verdict": "ok", "naturalness": 5, "issues": []},
+  {"id": "c3g2-4", "verdict": "ok", "naturalness": 5, "issues": []},
+  {"id": "c3g2-5", "verdict": "ok", "naturalness": 4, "issues": []},
+  {"id": "c3g2-6", "verdict": "ok", "naturalness": 5, "issues": []},
+  {"id": "c3g2-7", "verdict": "fix", "naturalness": 4, "issues": ["Changed English to 'The course teacher is Pekka.' (and updated prompt/distractor)."]}
+]

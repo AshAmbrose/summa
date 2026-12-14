@@ -171,8 +171,12 @@ def parse_file(path, lex, items, gloss_warns=None):
             finish(); unit = s[2:].split('|')[0].strip(); continue
         if s.startswith('@ '):
             finish(); level += 1
-            body = s[2:]; fi, rest = body.split(' = ', 1); bits = [x.strip() for x in rest.split('||')]
-            cur = {'id': f"{fam}-{level}", 'unit': unit, 'year': int(unit[1]) if re.match(r'^y\d', unit) else 1, 'family': fam, 'level': level, 'topic': topic,
+            body = s[2:]
+            m_id = re.match(r'^\[([^\]]+)\]\s+', body)
+            explicit_id = m_id.group(1).strip() if m_id else None
+            if m_id: body = body[m_id.end():]
+            fi, rest = body.split(' = ', 1); bits = [x.strip() for x in rest.split('||')]
+            cur = {'id': explicit_id or f"{fam}-{level}", 'unit': unit, 'year': int(unit[1]) if re.match(r'^y\d', unit) else 1, 'family': fam, 'level': level, 'topic': topic,
                    'fi': fi.strip(), 'en': bits[0], 'alts': bits[1:], 'phrases': [], 'misses': [], 'checked': False, 'flat': flat}
             if pending.get('prompt'): cur['prompt'] = pending.pop('prompt')
             continue

@@ -18,6 +18,7 @@ ph 1-2 agr it's snowing
 @ Tänään tuulee kovasti. = It's very windy today. || It's very sunny today. || It's a little windy today.
 - tuulee | tuulla | it's windy | tuul|e:st:la → e|e:p3
 - kovasti | hard, a lot
+@ [g5f-1] Ulkona sataa lunta. = It's snowing outside. || It's raining outside. || It snowed outside.
 
 ## c3a2 | weather | flat
 @ Taivas on pilvinen. = The sky is cloudy. || The sky is blue. || The day is cloudy.
@@ -76,6 +77,8 @@ ph 2-3 num twenty degrees
 - hiljaista | hiljainen | quiet | hiljai|s:st:nen → s|ta:par::(it's)
 @ Iltapäivällä olen töissä. = In the afternoon I'm at work. || In the morning I'm at work. || In the afternoon I'm at home.
 - Iltapäivällä | iltapäivä | in the afternoon | Iltapäivä|llä:ade::in (time of day)
+@ Aamupäivällä olen kurssilla. = In the late morning I'm on the course. || In the afternoon I'm on the course. || In the late morning I'm at home.
+- Aamupäivällä | aamupäivä | in the late morning | Aamupäivä|llä:ade::in (time of day)
 
 # c3c | When: -na, -ssa, -lla
 
@@ -268,6 +271,12 @@ ph 0-1 neg I don't know
 - vaikeaa | vaikea | difficult | vaikea|a:par::(partitive)
 @ Tämä kirja on hyvä, mutta tuo kirja on huono. = This book is good, but that book is bad. || This book is bad, but that book is good. || That book is good, but this book is bad.
 - kirja | book
+@ Kesä on lämmin, mutta talvi on kylmä. = Summer is warm, but winter is cold. || Winter is warm, but summer is cold. || Summer is hot, but spring is cold.
+- Kesä | kesä | summer
+- talvi | talvi | winter
+@ Päivä on valoisa, mutta yö on pimeä. = The day is light, but the night is dark. || The day is dark, but the night is light. || The evening is light, but the morning is dark.
+- valoisa | light
+- pimeä | dark
 
 # c3g | Signing up for a course
 
@@ -292,3 +301,18 @@ ph 0-1 neg I don't know
 @ Sopii hyvin, kiitos. = That suits me well, thanks. || That doesn't suit me, sorry. || Thanks, goodbye.
 - Sopii | sopia | suits | Sopi|i:p3
 ! Sopii :: sopia means to suit or fit. Sopii hyvin is a handy "that works for me".
+? Puhutko suomea? = Do you speak Finnish?
+@ Puhun vähän suomea. = I speak a little Finnish. || I speak Finnish well. || I don't speak Finnish.
+? Missä sinä asut? = Where do you live?
+@ Asun nyt Suomessa. = I live in Finland now. || I'm from Finland. || You live in Finland now.
+? Oletko töissä vai kurssilla? = Are you at work or on the course?
+@ Olen töissä päivällä ja kurssilla illalla. = I'm at work during the day and on the course in the evening. || I'm at home during the day and at work in the evening. || I'm on the course during the day and at work in the evening.
+- päivällä | päivä | during the day | päivä|llä:ade::during
+? Milloin kurssi on? = When is the course?
+@ Kurssi on tiistaina ja torstaina. = The course is on Tuesday and Thursday. || The course is on Monday and Wednesday. || The course is on Friday.
+- Kurssi | kurssi | the course
+- tiistaina | tiistai | on Tuesday | tiistai|na:ess::on (day)
+- torstaina | torstai | on Thursday | torstai|na:ess::on (day)
+? Kuka on kurssin opettaja? = Who is the course teacher?
+@ Kurssin opettaja on Pekka. = The course teacher is Pekka. || The course student is Pekka. || My teacher is Anna.
+- Kurssin | kurssi | the course's | Kurssi|n:gen
