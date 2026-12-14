@@ -4,7 +4,7 @@
 @ Eilen olin kotona. = Yesterday I was at home. || Today I'm at home. || Yesterday I wasn't at home.
 - Eilen | yesterday
 - olin | olla | I was | ol|i:past|n:p1
-- kotona | at home
+- kotona | koti | at home | kot|o:st:i → o|na:ess::at
 ! The past -i- :: The past tense puts -i- before the person ending: olen → olin, I was.
 @ Eilen olin koko päivän kotona ja luin kirjaa. = Yesterday I was at home all day and read a book. || Yesterday I was at home all day and wrote a book. || Tomorrow I'll be at home all day and read a book.
 - päivän | päivä | day | päivä|n:dur::all
@@ -76,7 +76,7 @@ ph 10-11 agr a new car
 - töissä | työ | at work | t|ö:st:yö → ö|i:pl|ssä:ine::at (work)
 - myöhään | late
 - tulin | tulla | I came | tul|i:past|n:p1
-- kotiin | home (to)
+- kotiin | koti | home (to) | koti|in:ill
 - vasta | not until
 - yhdeksältä | yhdeksän | at nine | yhdeks|ä:st:än → ä|ltä:abl::at (time)
 ! At work, plural :: Finnish says in the works: olen töissä, I'm at work.

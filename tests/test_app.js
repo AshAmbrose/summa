@@ -1,0 +1,226 @@
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const vm = require('node:vm');
+
+const ROOT = path.resolve(__dirname, '..');
+
+function makeMockEl(id = '') {
+  const listeners = {};
+  const attrs = {};
+  const el = {
+    id,
+    tagName: 'DIV',
+    hidden: false,
+    innerHTML: '',
+    textContent: '',
+    value: '',
+    checked: false,
+    disabled: false,
+    dataset: {},
+    style: { setProperty() {}, getPropertyValue() { return ''; } },
+    classList: { add() {}, remove() {}, toggle() {}, contains() { return false; } },
+    parentElement: { hidden: false, dataset: {} },
+    children: [],
+    isConnected: true,
+    clientWidth: 400,
+    scrollWidth: 400,
+    offsetWidth: 100,
+    offsetHeight: 40,
+    addEventListener(ev, fn) { (listeners[ev] = listeners[ev] || []).push(fn); },
+    removeEventListener() {},
+    setAttribute(k, v) { attrs[k] = v; },
+    getAttribute(k) { return attrs[k] || ''; },
+    removeAttribute(k) { delete attrs[k]; },
+    querySelector() { return makeMockEl(); },
+    querySelectorAll() { return []; },
+    closest() { return null; },
+    appendChild() {},
+    prepend() {},
+    insertAdjacentHTML() {},
+    after() {},
+    remove() {},
+    focus() {},
+    blur() {},
+    scrollIntoView() {},
+    getBoundingClientRect() { return { left: 0, right: 100, top: 0, bottom: 40, width: 100, height: 40 }; },
+  };
+  return el;
+}
+
+function loadApp(hostname = 'localhost', search = '') {
+  const els = new Map();
+  const getEl = id => {
+    if (!els.has(id)) els.set(id, makeMockEl(id));
+    return els.get(id);
+  };
+  const storage = new Map();
+  const localStorage = {
+    getItem: k => (storage.has(k) ? storage.get(k) : null),
+    setItem: (k, v) => storage.set(k, String(v)),
+    removeItem: k => storage.delete(k),
+  };
+  const doc = {
+    documentElement: { dataset: {}, style: { setProperty() {} }, scrollHeight: 800 },
+    body: makeMockEl('body'),
+    activeElement: null,
+    scrollingElement: { scrollTop: 0 },
+    getElementById: getEl,
+    querySelector: () => makeMockEl(),
+    querySelectorAll: () => [],
+    createElement: () => makeMockEl(),
+    createElementNS: () => makeMockEl(),
+    addEventListener() {},
+    fonts: null,
+  };
+  const ctx = {
+    console,
+    setTimeout: () => 0,
+    clearTimeout() {},
+    setInterval: () => 0,
+    clearInterval() {},
+    requestAnimationFrame: () => 0,
+    TextEncoder,
+    URL,
+    Blob,
+    ResizeObserver: class { observe() {} disconnect() {} },
+    matchMedia: () => ({ matches: false }),
+    localStorage,
+    navigator: { userAgent: 'node-test' },
+    location: { hostname, host: hostname, search, hash: '#practise', href: `https://${hostname}/${search}` },
+    document: doc,
+    scrollTo() {},
+    innerWidth: 900,
+    innerHeight: 800,
+    addEventListener() {},
+  };
+  ctx.window = ctx;
+  ctx.globalThis = ctx;
+  vm.createContext(ctx);
+  for (const file of ['config.js', 'data.js', 'curriculum.js', 'chapters.js', 'bank.js', 'lemma_en.js', 'app.js']) {
+    const code = fs.readFileSync(path.join(ROOT, file), 'utf8');
+    vm.runInContext(code, ctx, { filename: file });
+  }
+  return ctx;
+}
+
+const appCtx = loadApp('localhost');
+const T = appCtx.__summaTest;
+
+test('bank.js hydrates FWW_RULES into every note, phrase, and word rule', () => {
+  const pool = T.pool();
+  assert.ok(pool.length >= 880, `expected >= 880 sentences, got ${pool.length}`);
+  for (const it of pool) {
+    for (const w of it.words) {
+      assert.equal(typeof w.rule, 'string');
+      assert.ok(w.rule.length > 0, `empty word rule on ${it.fi} / ${w.text}`);
+      for (const p of w.parts) {
+        if (p.note) {
+          assert.equal(typeof p.note.rule, 'string');
+          assert.ok(p.note.rule.length > 0, `empty note rule on ${it.fi} / ${w.text}`);
+        }
+      }
+    }
+    for (const f of it.phrases || []) {
+      assert.equal(typeof f.rule, 'string');
+      assert.ok(f.rule.length > 0, `empty phrase rule on ${it.fi}`);
+    }
+  }
+});
+
+test('clean() sanitizes malicious part kinds and rejects empty/invalid analyses', () => {
+  const cleaned = T.clean({
+    fi: 'Talo.',
+    en: 'House.',
+    words: [{ text: 'Talo', gloss: 'house', lemma: 'talo', parts: [{ t: 'Talo', k: '"><img src=x onerror=alert(1)>' }] }],
+  });
+  assert.equal(cleaned.words[0].parts[0].k, 'plain');
+  assert.throws(() => T.clean({ fi: 'Empty', words: [] }));
+  assert.throws(() => T.clean(null));
+});
+
+test('normProfile() clamps out-of-range numeric fields safely', () => {
+  const p = T.normProfile({
+    daily: { goal: 0 },
+    tier: 99,
+    path: { start: 999, chStart: -5, startUnit: 123 },
+    english: 'fr',
+  });
+  assert.equal(p.daily.goal, 1);
+  assert.equal(p.tier, 3);
+  assert.ok(p.path.start < appCtx.FWW_DATA.UNITS.length);
+  assert.equal(p.path.chStart, 1);
+  assert.equal(p.path.startUnit, undefined);
+  assert.equal(p.english, 'uk');
+});
+
+test('mergeProfiles() keeps max progress and honours newer resetAt', () => {
+  const a = { at: 100, path: { steps: { c1a: 3 } }, days: { '2026-12-10': 1 } };
+  const b = { at: 200, path: { steps: { c1a: 1, c1b: 2 } }, days: { '2026-12-10': 3 } };
+  const m = T.merge(a, b);
+  assert.equal(m.path.steps.c1a, 3);
+  assert.equal(m.path.steps.c1b, 2);
+  assert.equal(m.days['2026-12-10'], 3);
+
+  const reset = T.merge(m, { at: 300, resetAt: 300, path: { steps: {} } });
+  assert.deepEqual(reset.path.steps, {});
+});
+
+test('unitWordList() does not truncate untaught words and paginateWords() covers all words', () => {
+  const c2b = T.unitWordList('c2b');
+  assert.ok(c2b.length >= 14, `expected c2b to keep all >=14 untaught words, got ${c2b.length}`);
+  const pages = T.paginateWords(c2b);
+  assert.ok(pages.length >= 2);
+  assert.ok(pages.every(pg => pg.length <= 7));
+  assert.equal(pages.flat().length, c2b.length);
+
+  const c1a = T.unitWordList('c1a');
+  assert.ok(c1a.length >= 16, `expected c1a to keep all vocab + untaught words, got ${c1a.length}`);
+});
+
+test('chapter-based placement starts at first missed unit and marks earlier units out', () => {
+  const ctx = loadApp('localhost');
+  const t0 = ctx.__summaTest.newPlacement();
+  ctx.__summaTest.plQuestion(t0);
+  // Miss the very first unit (c1a)
+  assert.equal(ctx.__summaTest.plAnswer(t0, false), false);
+  ctx.__summaTest.plFinish(t0);
+  assert.equal(ctx.__summaTest.prof().path.startUnit, 'c1a');
+  assert.equal(ctx.__summaTest.unitState().filter(s => s.out).length, 0);
+
+  // Pass 3 units (c1a, c1b, c1c), miss c1d
+  const t1 = ctx.__summaTest.newPlacement();
+  for (let i = 0; i < 3; i++) {
+    ctx.__summaTest.plQuestion(t1);
+    assert.equal(ctx.__summaTest.plAnswer(t1, true), true);
+  }
+  ctx.__summaTest.plQuestion(t1);
+  assert.equal(ctx.__summaTest.plAnswer(t1, false), false);
+  ctx.__summaTest.plFinish(t1);
+  assert.equal(ctx.__summaTest.prof().path.startUnit, 'c1d');
+  const st1 = ctx.__summaTest.unitState();
+  assert.deepEqual(Array.from(st1.filter(s => s.out).map(s => s.u.id)), ['c1a', 'c1b', 'c1c']);
+  const cur1 = st1.find(s => s.open && !s.done && !s.out);
+  assert.equal(cur1.u.id, 'c1d');
+
+  // Pass every chapter unit -> lands on g1 with all chapter units tested out
+  const t2 = ctx.__summaTest.newPlacement();
+  let more = true;
+  while (more) {
+    ctx.__summaTest.plQuestion(t2);
+    more = ctx.__summaTest.plAnswer(t2, true);
+  }
+  ctx.__summaTest.plFinish(t2);
+  assert.equal(ctx.__summaTest.prof().path.startUnit, 'g1');
+  const st2 = ctx.__summaTest.unitState();
+  const cur2 = st2.find(s => s.open && !s.done && !s.out);
+  assert.equal(cur2.u.id, 'g1');
+});
+
+test('window.__summaTest is hidden in production hosts and shown on localhost or ?test=1', () => {
+  const prod = loadApp('ashambrose.github.io', '');
+  assert.equal(prod.__summaTest, undefined);
+  const optIn = loadApp('ashambrose.github.io', '?test=1');
+  assert.equal(typeof optIn.__summaTest, 'object');
+});

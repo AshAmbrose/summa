@@ -3,7 +3,7 @@
 ## y3d-a | weather
 @ Jään kotiin, koska sataa. = I'm staying at home because it's raining. || I'm going out because it's raining. || I'm staying at home even though it's raining.
 - Jään | jäädä | I stay | Jää|n:p1
-- kotiin | home (to)
+- kotiin | koti | home (to) | koti|in:ill
 ! Because :: koska gives the reason: koska sataa, because it's raining.
 @ Jään tänään kotiin, vaikka aurinko paistaa, koska minulla on paljon töitä. = I'm staying at home today, even though the sun is shining, because I have a lot of work. || I'm staying at home today because the sun is shining. || I'm going out today, even though it's raining, because I have a lot of work.
 - aurinko | the sun

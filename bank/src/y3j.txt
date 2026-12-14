@@ -56,7 +56,7 @@ ph 5-6 num many times
 - loppunut | loppua | run out | loppu|nut:part
 - kukaan | anyone
 - tiennyt | tietää | known | tie|nnyt:part:-nnyt
-- missä | where
+- missä | mikä | where | mi:st:mikä → mi|ssä:ine::where
 ph 2-3 plup had run out
 ph 4-6 neg nobody knew
 ! Nobody :: eikä kukaan, and not anyone: and nobody.
@@ -67,7 +67,7 @@ ph 4-6 neg nobody knew
 - laavun | laavu | shelter | laavu|n:acc
 - jossa | joka | in which | jo|ssa:ine::in (which)
 - sytytimme | sytyttää | we lit | syty|t:gr:tt → t|i:past|mme:p4
-- tulen | tuli | a fire | tul|e:st:i → e|n:acc
+-! tulen | tuli | a fire | tul|e:st:i → e|n:acc
 - odotimme | odottaa | we waited | odo|t:gr:tt → t|i:past|mme:p4
 - aamua | aamu | morning | aamu|a:par::(object)
 ph 2-3 agr an old shelter

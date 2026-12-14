@@ -67,14 +67,14 @@ ph 0-1 poss do you have
 ## g7f | travel
 @ Tiedätkö, missä asema on? = Do you know where the station is? || I know where the station is. || Do you know when the train leaves?
 - Tiedätkö | tietää | do you know | Tie|d:gr:t → d|ä|t:p2|kö:ko
-- missä | where
+- missä | mikä | where | mi:st:mikä → mi|ssä:ine::where
 - asema | station
 @ Tiedätkö, missä lähin apteekki on? = Do you know where the nearest pharmacy is? || Do you know where the nearest shop is? || I know where the nearest pharmacy is.
 - lähin | nearest
 - apteekki | pharmacy
 @ Anteeksi, tiedätkö, mistä bussi lentokentälle lähtee? = Excuse me, do you know where the bus to the airport leaves from? || Excuse me, do you know where the bus from the airport arrives? || Excuse me, do you know when the bus to the airport leaves?
 - tiedätkö | tietää | do you know | tie|d:gr:t → d|ä|t:p2|kö:ko
-- mistä | from where
+- mistä | mikä | from where | mi:st:mikä → mi|stä:ela::from
 - lähtee | lähteä | leaves | lähte|e:p3:-V:it
 - lentokentälle | lentokenttä | to the airport | lentoken|t:gr:tt → t|ä|lle:all::to
 ! Where from :: mistä (from where) matches lähtee (leaves). In questions like this inside a sentence, the verb usually comes last.

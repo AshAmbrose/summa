@@ -6,7 +6,7 @@ global.window = {}; global.document = undefined;
 require('../data.js'); require('../curriculum.js'); try { require('../chapters.js'); } catch (e) { console.error('chapters.js:', e.message); }
 require('../bank.js');
 const D = window.FWW_DATA, B = window.FWW_BANK;
-const units = (D.UNITS || []).filter(u => u.chapter).sort((a, b) => a.id < b.id ? -1 : 1);
+const units = (D.UNITS || []).filter(u => u.chapter).sort((a, b) => (a.chapter - b.chapter) || a.id.localeCompare(b.id));
 const seen = new Set(); let total = 0;
 for (const u of units) {
   const vocab = new Set((u.vocab || []).map(v => v.fi.toLowerCase()));

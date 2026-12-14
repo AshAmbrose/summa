@@ -61,7 +61,7 @@ ph 7-8 agr in the cold lake
 ! Fewer :: vähemmän means less or fewer. Its opposite is enemmän, more.
 @ Olemme käyneet samalla mökillä joka kesä jo kaksikymmentä vuotta. = We've been going to the same cottage every summer for twenty years. || We went to the same cottage every summer twenty years ago. || We've been going to a different cottage every summer for twenty years.
 - käyneet | käydä | been | käy|neet:part:-neet:(plural)
-- samalla | sama | the same | sama|lla:ade::(matching)
+-! samalla | sama | the same | sama|lla:ade::(matching)
 - kesä | summer
 ph 0-1 perf we have been
 ph 2-3 agr at the same cottage

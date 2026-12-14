@@ -7,6 +7,7 @@ Source format (bank/src/*.txt):
   @ Finnish sentence. = English. || wrong translation 1 || wrong translation 2
   - surface | lemma | gloss | seg|seg:code|seg:code:label:sub   (full word)
   - surface | gloss                                               (fixed word, learn whole)
+  -! surface | ...                                                (sentence-local homograph override)
   ph 0-1 poss I have                 phrase across words (from-to, code, label)
   ! Title :: text                    what word-for-word misses
 Words not defined in a sentence are looked up in everything defined earlier.
@@ -131,7 +132,7 @@ def reslice(parts, surface):
         n = len(p['t']); q = dict(p); q['t'] = surface[i:i+n]; i += n; new.append(q)
     return new
 
-def parse_file(path, lex, items):
+def parse_file(path, lex, items, gloss_warns=None):
     unit = fam = topic = None; cur = None; local = {}; pending = {}
     def finish():
         nonlocal cur, local
@@ -175,8 +176,9 @@ def parse_file(path, lex, items):
                    'fi': fi.strip(), 'en': bits[0], 'alts': bits[1:], 'phrases': [], 'misses': [], 'checked': False, 'flat': flat}
             if pending.get('prompt'): cur['prompt'] = pending.pop('prompt')
             continue
-        if s.startswith('- '):
-            f = [x.strip() for x in s[2:].split('|', 3)]
+        if s.startswith('- ') or s.startswith('-! '):
+            local_only = s.startswith('-! ')
+            f = [x.strip() for x in s[3 if local_only else 2:].split('|', 3)]
             if len(f) == 2:
                 surface, gloss = f; e = {'lemma': surface.lower(), 'gloss': gloss, 'parts': [{'t': surface, 'k': 'plain', 'note': None}]}
             elif len(f) == 3:
@@ -184,7 +186,18 @@ def parse_file(path, lex, items):
             elif len(f) == 4:
                 surface, lemma, gloss, segs = f; e = {'lemma': lemma, 'gloss': gloss, 'parts': parse_segs(surface, segs, ctx)}
             else: die('word line needs 2, 3 or 4 fields', ctx)
-            local[surface.lower()] = e; lex[surface.lower()] = e; continue
+            key = surface.lower()
+            is_spoken = any(p['note'] and p['note']['id'] == 'spoken' for p in e['parts'])
+            if key in lex:
+                prev = lex[key]
+                if prev['lemma'].lower() != e['lemma'].lower():
+                    if not local_only and not is_spoken:
+                        die(f"word '{surface}' changes lemma from '{prev['lemma']}' to '{e['lemma']}' (use '-! ' for a sentence-local homograph)", ctx)
+                elif prev['gloss'] != e['gloss'] and gloss_warns is not None:
+                    gloss_warns.append((ctx, surface, prev['gloss'], e['gloss']))
+            elif not local_only:
+                lex[key] = e
+            local[key] = e; continue
         if s.startswith('ph '):
             m = re.match(r'ph (\d+)-(\d+) (\w+) (.+)$', s)
             if not m or m.group(3) not in PHRASES: die('bad phrase line', ctx)
@@ -200,8 +213,10 @@ def parse_file(path, lex, items):
     finish()
 
 def main():
-    lex, items = {}, []
-    for p in sorted((ROOT / 'src').glob('*.txt')): parse_file(p, lex, items)
+    lex, items, gloss_warns = {}, [], []
+    for p in sorted((ROOT / 'src').glob('*.txt')): parse_file(p, lex, items, gloss_warns)
+    if gloss_warns:
+        print(f"Gloss overrides (local only, {len(gloss_warns)}): " + ', '.join(f"{s} ({a} -> {b})" for _, s, a, b in gloss_warns[:8]) + (' ...' if len(gloss_warns) > 8 else ''))
     # generated sentences from patterns.py (slots filled from checked word lists)
     import sys; sys.path.insert(0, str(ROOT))
     from patterns import generate, as_dsl
@@ -239,7 +254,7 @@ def main():
         if r and r.get('verdict') == 'ok': i['checked'] = True
         elif r: flagged.append((i['id'], r.get('verdict'), '; '.join(r.get('issues', []))))
     okforms = set()
-    for p in (ROOT / 'reviews').glob('pattern_forms_*.json'):
+    for p in (ROOT / 'reviews').glob('*pattern_forms*.json'):
         d = json.loads(p.read_text(encoding='utf-8'))
         if d.get('verdict') == 'ok': okforms |= {tuple(x) for x in d['forms']}
     for i in items:
@@ -248,9 +263,27 @@ def main():
     print(f"Patterns checked: {sum(1 for i in items if i.get('gen') and i['checked'])} of {sum(1 for i in items if i.get('gen'))}")
     if revs: print(f"Reviews: {sum(1 for i in items if i['checked'])} confirmed, {len(flagged)} flagged")
     for f in flagged: print('  FLAG', *f)
-    # app bundle
+    # app bundle: deduplicate rule prose into FWW_RULES and omit derivable word.rule strings
+    rules_pool, rule_idx = [], {}
+    def intern_rule(txt):
+        if txt not in rule_idx:
+            rule_idx[txt] = len(rules_pool)
+            rules_pool.append(txt)
+        return rule_idx[txt]
+    slim = []
+    for i in items:
+        s = dict(i)
+        s['words'] = []
+        for w in i['words']:
+            w2 = {k: v for k, v in w.items() if k != 'rule'}
+            w2['parts'] = [{**p, 'note': ({**p['note'], 'rule': intern_rule(p['note']['rule'])} if p['note'] else None)} for p in w['parts']]
+            s['words'].append(w2)
+        s['phrases'] = [{**f, 'rule': intern_rule(f['rule'])} for f in i['phrases']]
+        slim.append(s)
     out = ROOT.parent / 'bank.js'
-    out.write_text('window.FWW_BANK = ' + json.dumps(items, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c') + ';\n', encoding='utf-8')
+    rules_js = 'window.FWW_RULES = ' + json.dumps(rules_pool, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c') + ';\n'
+    bank_js = 'window.FWW_BANK = ' + json.dumps(slim, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c') + ';\n'
+    out.write_text(rules_js + bank_js, encoding='utf-8')
     # review export
     review = []
     for i in [x for x in items if not x.get('gen')]:
@@ -286,16 +319,14 @@ def main():
     tiers = {t: sum(1 for i in items if i['tier'] == t) for t in (1, 2, 3)}
     print('By year:', {y: sum(1 for i in items if i['year'] == y) for y in (1, 2, 3)}, '· spoken:', sum(1 for i in items if i.get('spoken')), '· replies:', sum(1 for i in items if i.get('prompt')))
     print(f"OK {len(items)} sentences, {len(lex)} word forms. By unit: {units}. By tier: {tiers}")
+    # Report words each chapter unit introduces outside its word list (needs node; skipped if missing)
+    try:
+        import subprocess, shutil, os as _os
+        if shutil.which('node'):
+            _r = subprocess.run(['node', _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', 'tools', 'untaught.js')], capture_output=True, text=True, timeout=60)
+            print('Untaught words:', (_r.stdout.strip().splitlines() or ['(no output)'])[-1])
+    except Exception as _e:
+        print('Untaught-word check skipped:', _e)
 
 if __name__ == '__main__':
     main()
-
-
-# Report words each chapter unit introduces outside its word list (needs node; skipped if missing)
-try:
-    import subprocess, shutil, os as _os
-    if shutil.which('node'):
-        _r = subprocess.run(['node', _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', 'tools', 'untaught.js')], capture_output=True, text=True, timeout=60)
-        print('Untaught words:', (_r.stdout.strip().splitlines() or ['(no output)'])[-1])
-except Exception as _e:
-    print('Untaught-word check skipped:', _e)

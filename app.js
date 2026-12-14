@@ -20,10 +20,16 @@ const VOCAB_EN = VOCAB.map(c => c.words.map(w => w.en));
 function relocalizeVocab(){ VOCAB.forEach((c, i) => c.words.forEach((w, j) => { w.en = enV(VOCAB_EN[i][j]); })); }
 let saved = [];
 let store = null, sample = null, tts = null;
-let forceExplain = false, downloads = null;
+let forceExplain = false, downloads = null, navEpoch = 0;
 const ruleLevel = id => forceExplain ? 'explain' : (profile.rules[id] || 'explain');
 
 /* ---------- cleaning analyses from Claude ---------- */
+const ruleText = r => typeof r === 'number' ? String((window.FWW_RULES || [])[r] || '') : String(r || '');
+function autoWordRule(lemma, parts, surface){
+  const noted = parts.filter(p => p.note).map(p => p.note);
+  if (!noted.length) return lemma.toLowerCase() === surface.toLowerCase() ? 'A fixed word. Learn it whole.' : `From ${lemma}.`;
+  return `From ${lemma}: ${noted.map(n => `${n.label} (${n.sub})`).join(', ')}.`;
+}
 function clean(a){
   if (!a || !Array.isArray(a.words) || !a.words.length) throw new Error('no words');
   a.words = a.words.map(w => {
@@ -32,7 +38,7 @@ function clean(a){
       const k = KINDS.includes(p.k) ? p.k : 'plain';
       let note = null;
       if (p.note && p.note.label && !['stem','plain'].includes(k)) {
-        note = {id: RULES[p.note.id] ? p.note.id : 'other', label: String(p.note.label).slice(0,14), sub: String(p.note.sub || '').slice(0,18), rule: String(p.note.rule || '')};
+        note = {id: RULES[p.note.id] ? p.note.id : 'other', label: String(p.note.label).slice(0,14), sub: String(p.note.sub || '').slice(0,18), rule: ruleText(p.note.rule)};
       }
       return {t: String(p.t || ''), k, note};
     });
@@ -47,12 +53,13 @@ function clean(a){
         else { parts = [{t:text, k:'plain', note:null}]; failed = true; }
       }
     }
-    return {text, gloss:String(w.gloss||''), lemma:String(w.lemma||''), pos:String(w.pos||''), rule:String(w.rule||''), parts, failed, after: w.after ? String(w.after).slice(0, 2) : ''};
+    const lemma = String(w.lemma || '');
+    return {text, gloss:String(w.gloss||''), lemma, pos:String(w.pos||''), rule: w.rule ? String(w.rule) : autoWordRule(lemma || text, parts, text), parts, failed, after: w.after ? String(w.after).slice(0, 2) : ''};
   }).filter(w => w.text);
   const n = a.words.length;
   a.fi = String(a.fi || a.words.map(w => w.text).join(' '));
   a.en = String(a.en || ''); a.literal = String(a.literal || ''); a.punct = String(a.punct || '').slice(0,3); a.topic = String(a.topic || '');
-  a.phrases = (Array.isArray(a.phrases) ? a.phrases : []).map(f => ({from:+f.from, to:+f.to, id: RULES[f.id] ? f.id : 'other', label:String(f.label||'').slice(0,20), rule:String(f.rule||'')}))
+  a.phrases = (Array.isArray(a.phrases) ? a.phrases : []).map(f => ({from:+f.from, to:+f.to, id: RULES[f.id] ? f.id : 'other', label:String(f.label||'').slice(0,20), rule:ruleText(f.rule)}))
     .filter(f => Number.isInteger(f.from) && Number.isInteger(f.to) && f.from >= 0 && f.to < n && f.from <= f.to && f.label).slice(0,3);
   a.misses = (Array.isArray(a.misses) ? a.misses : []).slice(0,4).map(m => ({title:String(m.title||''), text:String(m.text||'')}));
   a.tags = (Array.isArray(a.tags) ? a.tags : []).map(String).filter(t => RULES[t]).slice(0,10);
@@ -120,7 +127,6 @@ function deviceVoice(){
     try { ss.addEventListener('voiceschanged', fin, {once: true}); } catch (e) {} setTimeout(fin, 1500); });
 }
 function speak(text, rate){ if (tts) tts.speak(text, {language:'fi', rate: rate || 1}).catch(() => {}); }
-const listenBtns = () => tts ? `<button class="btn" data-say="1">▶ Listen</button><button class="btn" data-say=".7">▶ Slowly</button>` : '';
 
 /* ---------- breakdown component ---------- */
 const registry = new Set();
@@ -130,7 +136,6 @@ function Breakdown(host){
   host.innerHTML = `<div class="bd"><div class="scroller"><div class="track"><svg class="ov" aria-hidden="true"></svg><div class="nrow nt"></div><div class="words"></div><div class="nrow np"></div></div></div><div class="scrollhint">Tap a note for its rule<span class="sh" hidden> · scroll sideways for more →</span></div><div class="det" hidden></div><div class="expl"></div></div>`;
   const q = s => host.querySelector(s);
   const track = q('.track'), svg = q('.ov'), top = q('.nrow.nt'), ph = q('.nrow.np'), words = q('.words'), det = q('.det'), expl = q('.expl'), scroller = q('.scroller'), hint = q('.scrollhint');
-  const DEF = 'Tap a note, or a meaning under a word, for the rule.';
   let a = null, phs = [], opt = {};
 
   function render(x, o){
@@ -147,7 +152,7 @@ function Breakdown(host){
           else if (lv === 'faint') cls = ' faint';
           else { tops.push({wi, pi, k:p.k, lv, n:p.note}); if (lv === 'explain') ex.push({label:p.note.label, word:w.text, rule:p.note.rule}); }
         }
-        return `<span class="k-${k}${cls}" id="${uid}-p${wi}-${pi}">${esc(p.t)}</span>`;
+        return `<span class="k-${esc(k)}${cls}" id="${uid}-p${wi}-${pi}">${esc(p.t)}</span>`;
       }).join('');
       const punct = (w.after ? `<span class="punct">${esc(w.after)}</span>` : '') + ((wi === a.words.length - 1 && a.punct) ? `<span class="punct">${esc(a.punct)}</span>` : '');
       cols.push(`<div class="col" id="${uid}-w${wi}"><span class="wd">${ps}${punct}</span>${showGloss && w.gloss ? `<button class="gl" data-w="${wi}">${esc(w.gloss)}</button>` : ''}</div>`);
@@ -155,7 +160,7 @@ function Breakdown(host){
     phs = (a.phrases || []).map((f, i) => ({i, f, lv: ruleLevel(f.id)})).filter(x => x.lv !== 'off');
     phs.forEach(x => { if (x.lv === 'explain') ex.push({label:x.f.label, word:'across words', rule:x.f.rule}); });
     words.innerHTML = cols.join('');
-    top.innerHTML = tops.map(t => `<button class="note ${t.k}" data-w="${t.wi}" data-p="${t.pi}" data-k="${t.k}" data-t="${uid}-p${t.wi}-${t.pi}"><b>${esc(t.n.label)}</b>${t.lv === 'explain' && t.n.sub ? `<span>${esc(t.n.sub)}</span>` : ''}</button>`).join('');
+    top.innerHTML = tops.map(t => `<button class="note ${esc(t.k)}" data-w="${t.wi}" data-p="${t.pi}" data-k="${esc(t.k)}" data-t="${uid}-p${t.wi}-${t.pi}"><b>${esc(t.n.label)}</b>${t.lv === 'explain' && t.n.sub ? `<span>${esc(t.n.sub)}</span>` : ''}</button>`).join('');
     ph.innerHTML = phs.filter(x => x.lv !== 'faint').map(x => `<button class="note phrase" data-ph="${x.i}" data-k="phrase"><b>${esc(x.f.label)}</b>${x.lv === 'explain' ? '<span>across words</span>' : ''}</button>`).join('');
     det.hidden = true; det.innerHTML = '';
     expl.innerHTML = ex.length ? `<details><summary>All explanations (${ex.length})</summary><ul>${ex.map(e => `<li><b>${esc(e.label)}</b> <span class="small">· ${esc(e.word)}</span><br>${esc(e.rule)}</li>`).join('')}</ul></details>` : '';
@@ -191,7 +196,8 @@ function Breakdown(host){
     row.style.minWidth = Math.ceil(Math.max(...items.map(it => it.l + it.w))) + 'px';
   }
   function draw(){
-    if (!a || !host.isConnected) return;
+    if (!host.isConnected) { cleanup(); return; }
+    if (!a) return;
     svg.setAttribute('width', 0); svg.setAttribute('height', 0);
     place(top); place(ph);
     svg.setAttribute('width', track.scrollWidth); svg.setAttribute('height', track.offsetHeight); svg.innerHTML = '';
@@ -232,12 +238,16 @@ function Breakdown(host){
     else { const w = a.words[+g.dataset.w]; det.innerHTML = `<b>${esc(w.text)}</b> = ${esc(w.gloss)}<span class="tag">${esc(w.pos)}</span><br>${w.lemma && w.lemma.toLowerCase() !== w.text.toLowerCase() ? 'From ' + esc(w.lemma) + '. ' : ''}${esc(w.rule)}`; }
     draw();
   });
-  let lastW = 0; const ro = new ResizeObserver(() => requestAnimationFrame(() => { if (Math.abs(scroller.clientWidth - lastW) > 2) { lastW = scroller.clientWidth; track.style.setProperty('--ws', 1); draw(); for (let i = 0; i < 3 && fit(); i++) draw(); } else draw(); })); ro.observe(scroller);
-  const api = {render, draw, host};
+  let lastW = 0;
+  const ro = new ResizeObserver(() => requestAnimationFrame(() => { if (!host.isConnected) { cleanup(); return; } if (Math.abs(scroller.clientWidth - lastW) > 2) { lastW = scroller.clientWidth; track.style.setProperty('--ws', 1); draw(); for (let i = 0; i < 3 && fit(); i++) draw(); } else draw(); }));
+  ro.observe(scroller);
+  const api = {render, draw, host, destroy: cleanup};
+  function cleanup(){ ro.disconnect(); registry.delete(api); }
   registry.add(api);
   return api;
 }
-function rerenderAll(){ registry.forEach(b => { if (!b.host.isConnected) registry.delete(b); else b.render(); }); }
+function drawAll(){ registry.forEach(b => { if (!b.host.isConnected) b.destroy(); else b.draw(); }); }
+function rerenderAll(){ registry.forEach(b => { if (!b.host.isConnected) b.destroy(); else b.render(); }); }
 function setRule(id, lv){ if (lv === 'explain') delete profile.rules[id]; else profile.rules[id] = lv; saveProfile(); rerenderAll(); if (!$('v-rules').hidden) renderRules(); }
 
 function transHTML(a){
@@ -317,7 +327,7 @@ function aboutText(){
   const B = window.FWW_BANK || [], n = B.length, un = B.filter(i => !i.checked).length, repo = (window.SUMMA_CONFIG || {}).repo;
   return `The ${n} sentences on the path were written with Claude and checked by Gemini, with a native speaker settling disagreements${un ? ` (${un} still waiting for that check)` : ''}. They follow the chapters of <i>Suomen mestari 1</i> but aren't copied from it. Spot something odd? Send it with Feedback.${repo ? ` The code is on <a href="${esc(repo)}" target="_blank" rel="noopener">GitHub</a>.` : ''}`;
 }
-let seen = (() => { try { return new Set(JSON.parse(localStorage.getItem('fww-seen') || '[]')); } catch (e) { return new Set(); } })(), generating = null, waiting = false, cur = null, L = null, mode = 'mixed';
+let seen = (() => { try { return new Set(JSON.parse(localStorage.getItem('fww-seen') || '[]')); } catch (e) { return new Set(); } })(), generating = null, cur = null, L = null, mode = 'mixed';
 /* "Fill in the verb": blank out a verb that's marked for person and offer other forms of the same verb from the bank */
 let VFORMS = null;
 // what kind of form a word is, apart from its person: plain present, past, question (-ko), conditional...
@@ -362,25 +372,32 @@ function matches(it, tg){
   return true;
 }
 const userTier = () => profile.tier || 1;
-const BANK_TOPICS = ORDER_ALL().filter(id => pool.filter(i => i.topic === id).length >= 8);
-function ORDER_ALL(){ return ['greetings','numbers','people','food','colours','time','days','home','weather','travel','body','verbs']; }
+const ORDER = ['greetings','numbers','people','food','colours','time','days','home','weather','travel','body','verbs'];
+const BANK_TOPICS = ORDER.filter(id => pool.filter(i => i.topic === id).length >= 8);
 const UIDX = Object.fromEntries(UNITS.map((u, i) => [u.id, i]));
 const TU = (id, after) => ({id: 't-' + id, title: VOCAB.find(c => c.id === id).name, topic: id, maxUnit: after, intro: `A topic stop: everyday sentences about ${VOCAB.find(c => c.id === id).name.toLowerCase()}, using only grammar you've already met on the path.`});
-const CH_UNITS = UNITS.filter(u => u.chapter && pool.some(i => i.unit === u.id)).sort((a, b) => a.id < b.id ? -1 : 1);
+const CH_UNITS = UNITS.filter(u => u.chapter && pool.some(i => i.unit === u.id)).sort((a, b) => (a.chapter - b.chapter) || a.id.localeCompare(b.id));
 const MERGED = [...CH_UNITS, UNITS[0], TU('home', 0), UNITS[1], TU('people', 1), UNITS[2], TU('travel', 2), UNITS[3], TU('food', 3), UNITS[4], UNITS[5], UNITS[6], UNITS[7], TU('weather', 7), ...UNITS.filter(u => (u.year || 1) > 1 && pool.some(i => i.unit === u.id))];
 MERGED.forEach(u => { u.year = u.year || 1; });
 const unitsFor = () => MERGED;
-const pathMode = () => (profile.path && profile.path.mode) || 'grammar';
 const P = () => { profile.path = profile.path || {}; profile.path.steps = profile.path.steps || {}; return profile.path; };
 const stepsDone = id => (profile.path && profile.path.steps && profile.path.steps[id]) || 0;
 const STEP_NAMES = {vocab: ['Meet the words', 'Practise the words', 'Guided lesson', 'Practice lesson', 'Checkpoint'], scenario: ['Set the scene', 'Key words', 'Guided lesson', 'Practice lesson', 'Chapter checkpoint']};
 const stepN = (u, k) => (u && STEP_NAMES[u.kind] ? STEP_NAMES[u.kind][k] : USTEPS[k].n);
 const USTEPS = [{k: 'learn', n: 'Learn the rule'}, {k: 'words', n: 'New words'}, {k: 'guided', n: 'Guided lesson'}, {k: 'practice', n: 'Practice lesson'}, {k: 'check', n: 'Checkpoint'}];
 function unitState(us){
+  const suId = profile.path && profile.path.startUnit, suIdx = suId ? us.findIndex(u => u.id === suId) : -1;
   const chs = (profile.path && profile.path.chStart) || 1, start = (profile.path && profile.path.start) || 0, sp = Math.max(0, us.findIndex(u => u.id === UNITS[start].id));
   // chapter units form their own chain; the older Year 1 units after them stay open as extra practice
   let prevDone = true, grp = null;
-  return us.map((u, i) => { const g = u.chapter ? 'ch' : 'y'; if (grp && g !== grp) prevDone = true; grp = g; const d = stepsDone(u.id), out = (u.chapter ? u.chapter < chs : i < sp) && d < USTEPS.length, open = prevDone || out || d > 0; const st = {u, i, d, open, out, done: d >= USTEPS.length}; prevDone = st.done || out; return st; });
+  return us.map((u, i) => {
+    const g = u.chapter ? 'ch' : 'y'; if (grp && g !== grp) prevDone = true; grp = g;
+    const d = stepsDone(u.id);
+    const out = (suIdx >= 0 ? i < suIdx : (u.chapter ? u.chapter < chs : i < sp)) && d < USTEPS.length;
+    const open = prevDone || out || d > 0;
+    const st = {u, i, d, open, out, done: d >= USTEPS.length};
+    prevDone = st.done || out; return st;
+  });
 }
 
 /* --- daily goal and streak --- */
@@ -425,7 +442,7 @@ function wireGoalBar(){
   if ($('gedit')) $('gedit').onclick = () => { ph.view = 'goal'; renderPHome(); };
   if ($('greview')) $('greview').onclick = () => startLesson({kind: 'today', title: 'Quick review', target: null});
 }
-function renderPHome(){ drillNow = ''; if (ph && ph.view === 'path') here = null; try { const t = document.querySelector('header.top'); if (t) document.documentElement.style.setProperty('--toph', t.offsetHeight + 'px'); } catch (e) {}
+function renderPHome(){ navEpoch++; drillNow = ''; if (ph && ph.view === 'path') here = null; try { const t = document.querySelector('header.top'); if (t) document.documentElement.style.setProperty('--toph', t.offsetHeight + 'px'); } catch (e) {}
   const v = $('phome');
   $('plesson').hidden = true; v.hidden = false;
   if (ph.view === 'goal') { goalEditor(v, () => { ph.view = 'path'; renderPHome(); }); return; }
@@ -444,7 +461,6 @@ function renderPHome(){ drillNow = ''; if (ph && ph.view === 'path') here = null
   }
   return renderPath(v);
 }
-let pathOpen = null;
 const SEASONS = [
   {n: 'Spring', bg: '#E4EEDB', trail: '#D9CFB8', tree: 'birch', leaf: '#A9CF7A', flower: '#FFFFFF', print: 'bird'},
   {n: 'Summer', bg: '#D3E6CB', trail: '#D2C6A9', tree: 'mix', leaf: '#5E9B4E', flower: '#F3D35B', print: 'bare'},
@@ -524,7 +540,6 @@ function renderPath(v){
   });
   const H = y + 30, r = rng(7 + nU);
   // season bands with soft transitions
-  const bands = us.map((s, i) => Math.min(3, Math.floor(i * 4 / nU)));
   const stops = []; signs.forEach((g, i) => { const off = g.y / H; stops.push(`<stop offset="${Math.max(0, off).toFixed(4)}" stop-color="${SEASONS[g.se].bg}"/>`); const end = (i + 1 < signs.length ? signs[i + 1].y : H) / H; stops.push(`<stop offset="${(end - .015).toFixed(4)}" stop-color="${SEASONS[g.se].bg}"/>`); });
   let svg = `<defs><linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">${stops.join('')}</linearGradient></defs><rect width="${W}" height="${H}" fill="url(#sea)" fill-opacity=".78" rx="22"/>`;
   // trail
@@ -577,7 +592,9 @@ function renderPath(v){
   const el = f.querySelector('.stone.now'); if (el) setTimeout(() => el.scrollIntoView({block: 'center'}), 60);
 }
 const unitById = id => MERGED.find(x => x.id === id);
-window.__summaTest = {queue: () => L ? L.queue.map(i => (i.unit || "") + ":" + i.fi.slice(0, 22)) : [], markSeen: () => L.queue.forEach(i => seen.add(keyOf(i.fi))), openStep: (u, k) => openStep(u, k), pool: () => pool, ace: () => { if (!L) return; L.results = L.queue.slice(0, L.n).map(it => ({it, type: 'read', good: true})); L.i = L.n; nextInLesson(); }, prof: () => JSON.parse(JSON.stringify(profile)), merge: (a, b) => mergeProfiles(normProfile(a), normProfile(b)), vgap: fi => { const it = pool.find(x => x.fi === fi); return it ? verbGap(it) : null; }, newin: () => CH_UNITS.map(u => u.id + ': ' + newInUnit(u.id).map(x => x.fi + '=' + x.en).join('; ')), vcount: () => pool.filter(i => verbGap(i)).length, check: (fi, a) => { const it = pool.find(x => x.fi === fi); return it ? checkTranslation(it, a).good : null; }};
+if (typeof location === 'undefined' || ['localhost', '127.0.0.1', ''].includes(location.hostname) || location.search.includes('test=1')) {
+  window.__summaTest = {queue: () => L ? L.queue.map(i => (i.unit || "") + ":" + i.fi.slice(0, 22)) : [], markSeen: () => L.queue.forEach(i => seen.add(keyOf(i.fi))), openStep: (u, k) => openStep(u, k), pool: () => pool, ace: () => { if (!L) return; L.results = L.queue.slice(0, L.n).map(it => ({it, type: 'read', good: true})); L.i = L.n; nextInLesson(); }, prof: () => JSON.parse(JSON.stringify(profile)), merge: (a, b) => mergeProfiles(normProfile(a), normProfile(b)), normProfile: p => normProfile(p), clean, unitState: () => unitState(MERGED), unitWordList: id => unitWordList(unitById(id)), paginateWords, newPlacement, plQuestion, plAnswer, plFinish, vgap: fi => { const it = pool.find(x => x.fi === fi); return it ? verbGap(it) : null; }, newin: () => CH_UNITS.map(u => u.id + ': ' + newInUnit(u.id).map(x => x.fi + '=' + x.en).join('; ')), vcount: () => pool.filter(i => verbGap(i)).length, check: (fi, a) => { const it = pool.find(x => x.fi === fi); return it ? checkTranslation(it, a).good : null; }};
+}
 function saveScore(uid, k, right, total){ const p = P(); p.scores = p.scores || {}; p.scores[uid] = p.scores[uid] || {}; const old = p.scores[uid][k]; const pct = total ? right / total : 1; if (!old || pct >= old.best) p.scores[uid][k] = {best: pct, r: right, t: total, at: Date.now()}; else p.scores[uid][k] = {...old, at: Date.now()}; saveProfile(); }
 const scoreOf = (uid, k) => profile.path && profile.path.scores && profile.path.scores[uid] && profile.path.scores[uid][k];
 function finishStep(uid, k){ const p = P(); p.steps[uid] = Math.max(stepsDone(uid), k + 1); saveProfile(); }
@@ -667,8 +684,8 @@ function newInUnit(id){
   return NEW_IN[id] || [];
 }
 function unitWordList(u){
-  if (u.chapter && !u.vocab) { const nw = newInUnit(u.id); if (nw.length) return nw.slice(0, 10); }
-  if (u.vocab) { const vs = u.vocab.map(w => ({fi: w.fi, en: w.en, pic: w.pic, lemma: w.fi})), extra = u.chapter ? newInUnit(u.id).filter(x => !vs.some(v => v.fi.toLowerCase() === x.fi)).slice(0, 4) : []; return shuffle(vs.filter(w => (profile.vocab[w.fi] ?? 0) < 1)).concat(shuffle(vs.filter(w => (profile.vocab[w.fi] ?? 0) >= 1))).slice(0, 8).concat(extra); }
+  if (u.chapter && !u.vocab) { const nw = newInUnit(u.id); if (nw.length) return nw; }
+  if (u.vocab) { const vs = u.vocab.map(w => ({fi: w.fi, en: w.en, pic: w.pic, lemma: w.fi})), extra = u.chapter ? newInUnit(u.id).filter(x => !vs.some(v => v.fi.toLowerCase() === x.fi)) : []; return shuffle(vs.filter(w => (profile.vocab[w.fi] ?? 0) < 1)).concat(shuffle(vs.filter(w => (profile.vocab[w.fi] ?? 0) >= 1))).concat(extra); }
   if (u.topic) { const c = catOf(u.topic); return shuffle(c.words.filter(w => (profile.vocab[w.fi] ?? 0) < 2)).concat(shuffle(c.words)).filter((w, i, a) => a.findIndex(x => x.fi === w.fi) === i).slice(0, 5).map(w => ({fi: w.fi, en: w.en, lemma: w.fi})); }
   const ws = [];
   const exs = LAST_EX.filter(i => i.unit === u.id);
@@ -680,21 +697,33 @@ function unitWordList(u){
   }));
   return ws.slice(0, 5);  // words from the examples you just saw come first
 }
+function paginateWords(ws){
+  if (ws.length <= 9) return [ws];
+  const pages = Math.ceil(ws.length / 7), size = Math.ceil(ws.length / pages), out = [];
+  for (let i = 0; i < ws.length; i += size) out.push(ws.slice(i, i + size));
+  return out;
+}
 function renderUnitWords(v){
-  const u = unitById(ph.unit), ws = unitWordList(u); let i = 0, phase = 'learn', score = 0, q = 0;
+  const ep = navEpoch, u = unitById(ph.unit), ws = unitWordList(u);
+  if (!ws.length) { finishStep(u.id, 1); ph = {view: 'path', unit: null}; renderPHome(); return; }
+  const pages = paginateWords(ws);
+  let pi = 0, i = 0, phase = 'learn', score = 0;
   const draw = () => {
+    if (navEpoch !== ep) return;
+    const page = pages[pi], partTag = pages.length > 1 ? ` · Part ${pi + 1} of ${pages.length}` : '';
     if (phase === 'learn') {
-      const w = ws[i];
-      v.innerHTML = `<p style="margin-top:0"><a href="#practise" id="pback" class="small">← Learning path</a></p><div class="card1"><div class="prog">Step 2 · ${esc(stepN(u, 1))} · ${i + 1} of ${ws.length}</div>${w.pic ? `<div class="wpic" aria-hidden="true">${esc(w.pic)}</div>` : ''}<div class="w">${esc(w.fi)}</div>
-        <div class="en" style="margin-top:10px;font-size:20px;color:var(--ink)">${esc(w.en)}</div>${w.seen && w.seen.toLowerCase() !== w.fi.toLowerCase() ? `<div class="small muted" style="margin-top:8px">In this unit you'll see it as <b class="fi">${esc(w.seen)}</b> (${esc(w.seenEn)})</div>` : ''}<div class="row" style="justify-content:center">${tts ? '<button class="btn" id="wsay">▶ Listen</button>' : ''}<button class="btn pri" id="wnext">${i + 1 < ws.length ? 'Next word' : 'Quick check'}</button></div></div>`;
+      const w = page[i];
+      v.innerHTML = `<p style="margin-top:0"><a href="#practise" id="pback" class="small">← Learning path</a></p><div class="card1"><div class="prog">Step 2 · ${esc(stepN(u, 1))}${partTag} · ${i + 1} of ${page.length}</div>${w.pic ? `<div class="wpic" aria-hidden="true">${esc(w.pic)}</div>` : ''}<div class="w">${esc(w.fi)}</div>
+        <div class="en" style="margin-top:10px;font-size:20px;color:var(--ink)">${esc(w.en)}</div>${w.seen && w.seen.toLowerCase() !== w.fi.toLowerCase() ? `<div class="small muted" style="margin-top:8px">In this unit you'll see it as <b class="fi">${esc(w.seen)}</b> (${esc(w.seenEn)})</div>` : ''}<div class="row" style="justify-content:center">${tts ? '<button class="btn" id="wsay">▶ Listen</button>' : ''}<button class="btn pri" id="wnext">${i + 1 < page.length ? 'Next word' : 'Quick check'}</button></div></div>`;
       if ($('wsay')) $('wsay').onclick = () => speak(w.fi);
-      $('wnext').onclick = () => { i++; if (i >= ws.length) { phase = 'quiz'; i = 0; } draw(); };
-    } else if (i < ws.length) {
+      $('wnext').onclick = () => { i++; if (i >= page.length) { phase = 'quiz'; i = 0; } draw(); };
+    } else if (phase === 'quiz' && i < page.length) {
       // with pictures, every other question goes picture -> Finnish word
-      const w = ws[i], byPic = !!(w.pic && i % 2), key = byPic ? 'fi' : 'en', ans = w[key];
-      const others = shuffle(ws.filter(x => x !== w)).slice(0, 3).map(x => x[key]), opts = shuffle([ans, ...others]);
-      v.innerHTML = `<div class="card1"><div class="prog">Quick check · ${i + 1} of ${ws.length}</div><div class="small muted" style="margin-top:8px">${byPic ? 'Which word is this?' : 'What does this mean?'}</div>${byPic ? `<div class="wpic" aria-hidden="true">${esc(w.pic)}</div><div class="small muted">${esc(w.en)}</div>` : `${w.pic ? `<div class="wpic sm" aria-hidden="true">${esc(w.pic)}</div>` : ''}<div class="w">${esc(w.fi)}</div>`}<div class="choices" style="margin-top:14px">${opts.map(o => `<button class="choice qopt${byPic ? ' fi' : ''}" data-o="${esc(o)}">${esc(o)}</button>`).join('')}</div></div>`;
-      v.querySelector('.choices').onclick = e => { const b = e.target.closest('.choice'); if (!b || v.querySelector('.choice.ok')) return; const r = b.dataset.o === ans; if (r) { score++; if (u.vocab) profile.vocab[w.fi] = Math.max(1, profile.vocab[w.fi] || 0); } v.querySelectorAll('.choice').forEach(c => { if (c.dataset.o === ans) c.classList.add('ok'); else if (c === b) c.classList.add('no'); }); if (byPic && hearFirst()) speak(w.fi); setTimeout(() => { i++; draw(); }, r ? 600 : 1300); };
+      const w = page[i], byPic = !!(w.pic && i % 2), key = byPic ? 'fi' : 'en', ans = w[key];
+      const dpool = page.length >= 4 ? page : ws;
+      const others = shuffle(dpool.filter(x => x !== w && x[key] !== ans)).slice(0, 3).map(x => x[key]), opts = shuffle([ans, ...others]);
+      v.innerHTML = `<p style="margin-top:0"><a href="#practise" id="pback" class="small">← Learning path</a></p><div class="card1"><div class="prog">Quick check${partTag} · ${i + 1} of ${page.length}</div><div class="small muted" style="margin-top:8px">${byPic ? 'Which word is this?' : 'What does this mean?'}</div>${byPic ? `<div class="wpic" aria-hidden="true">${esc(w.pic)}</div><div class="small muted">${esc(w.en)}</div>` : `${w.pic ? `<div class="wpic sm" aria-hidden="true">${esc(w.pic)}</div>` : ''}<div class="w">${esc(w.fi)}</div>`}<div class="choices" style="margin-top:14px">${opts.map(o => `<button class="choice qopt${byPic ? ' fi' : ''}" data-o="${esc(o)}">${esc(o)}</button>`).join('')}</div></div>`;
+      v.querySelector('.choices').onclick = e => { const b = e.target.closest('.choice'); if (!b || v.querySelector('.choice.ok')) return; const r = b.dataset.o === ans; if (r) { score++; if (u.vocab) profile.vocab[w.fi] = Math.max(1, profile.vocab[w.fi] || 0); } v.querySelectorAll('.choice').forEach(c => { if (c.dataset.o === ans) c.classList.add('ok'); else if (c === b) c.classList.add('no'); }); if (byPic && hearFirst()) speak(w.fi); setTimeout(() => { if (navEpoch !== ep) return; i++; if (i >= page.length) { pi++; if (pi < pages.length) { phase = 'learn'; i = 0; } else phase = 'done'; } draw(); }, r ? 600 : 1300); };
     } else {
       finishStep(u.id, 1); saveScore(u.id, 1, score, ws.length);
       v.innerHTML = `<div class="card1"><div class="prog">New words</div><div class="w">${score} / ${ws.length}</div><p class="muted">${score === ws.length ? 'All of them. Nice.' : 'You\'ll see these again in the practice that follows.'}</p><div class="row" style="justify-content:center"><button class="btn pri" id="wgo">Continue to guided practice</button><button class="btn" id="wpath">Back to the path</button></div></div>`;
@@ -703,7 +732,6 @@ function renderUnitWords(v){
     }
     const pb = $('pback'); if (pb) pb.onclick = e => { e.preventDefault(); ph = {view: 'path', unit: null}; renderPHome(); };
   };
-  if (!ws.length) { finishStep(u.id, 1); ph = {view: 'path', unit: null}; renderPHome(); return; }
   draw();
 }
 
@@ -718,7 +746,6 @@ function numFi(n){
   if (n < 1000) { const h = Math.floor(n / 100), r = n % 100; return NUM1[h] + 'sataa' + (r ? numFi(r) : ''); }
   return String(n);
 }
-const backV = w => /[aou]/i.test(w);
 const HARM_WORDS = ['talo', 'kylä', 'koulu', 'päivä', 'ilta', 'yö', 'sauna', 'metsä', 'järvi', 'tie', 'kirja', 'kynä', 'pöytä', 'tuoli', 'auto', 'bussi', 'kahvila', 'ravintola', 'keittiö', 'olohuone', 'Helsinki', 'Espoo', 'Tampere', 'Turku', 'Jyväskylä', 'Lahti', 'Kemi', 'Hyvinkää', 'Oulu', 'Pori'];
 const HARM_VERBS = ['asut', 'olet', 'puhut', 'menet', 'syöt', 'tiedät', 'haluat', 'tulet', 'nukut', 'käyt'];
 const HARM_END = [['ssa', 'ssä', 'in'], ['sta', 'stä', 'from'], ['lla', 'llä', 'at / on'], ['lta', 'ltä', 'from (off)']];
@@ -732,11 +759,13 @@ function drillItems(u, o){
 }
 let drillNow = '';
 function showDrill(it){
+  const ep = navEpoch;
   drillNow = DRILL_NAME[it.drill] || it.drill;
   const ex = $('ex'); if ($('out')) $('out').innerHTML = '';
   const u = unitById(it.unit) || {}, N = it.drill === 'verbtable' ? 1 : 5;
   let q = 0, right = 0;
   const finish = () => {
+    if (navEpoch !== ep) return;
     const good = right >= Math.ceil(N * .8);
     if (L) L.results.push({it, type: 'drill', good});
     if (!$('out')) ex.insertAdjacentHTML('beforeend', '<div id="out" style="margin-top:12px"></div>');
@@ -751,14 +780,14 @@ function showDrill(it){
     if (say) ex.querySelectorAll('[data-hear]').forEach(b => b.onclick = () => speak(say, +b.dataset.hear)); wireNoListen();
     ex.querySelector('.choices').onclick = e => { const b = e.target.closest('.choice'); if (!b || ex.querySelector('.choice.ok')) return; const r = b.dataset.o === ans; if (r) right++;
       ex.querySelectorAll('.choice').forEach(c => { if (c.dataset.o === ans) c.classList.add('ok'); else if (c === b) c.classList.add('no'); }); $('dnote').textContent = after || '';
-      setTimeout(() => { q++; q < N ? round() : finish(); }, r ? 900 : 2200); };
+      setTimeout(() => { if (navEpoch !== ep) return; q++; q < N ? round() : finish(); }, r ? 900 : 2200); };
   };
   const typeIn = (prompt, ans, after, say) => {
     ex.innerHTML = `<div class="exhead"><h3>${esc(DRILL_NAME[it.drill])}</h3><span class="small muted">${q + 1} of ${N}</span></div>${prompt}<div class="row" style="margin-top:10px"><input id="din" class="fi" autocomplete="off" autocapitalize="off" spellcheck="false" style="flex:1;font-size:20px;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)"><button class="btn pri" id="dgo">Check</button></div><div id="dnote" class="small" style="margin-top:8px"></div>`;
     if (say) ex.querySelectorAll('[data-hear]').forEach(b => b.onclick = () => speak(say, +b.dataset.hear)); wireNoListen();
     const go = () => { const v = $('din').value.trim().toLowerCase().replace(/\s+/g, ''); if (!v) return; const r = v === String(ans).toLowerCase(); if (r) right++;
       $('din').disabled = true; $('dgo').disabled = true; $('dnote').innerHTML = r ? `<span style="color:var(--ok)">Right: ${esc(ans)}</span>` : `<span style="color:var(--bad)">It's ${esc(ans)}</span>${after ? ` · ${esc(after)}` : ''}`;
-      setTimeout(() => { q++; q < N ? round() : finish(); }, r ? 900 : 2400); };
+      setTimeout(() => { if (navEpoch !== ep) return; q++; q < N ? round() : finish(); }, r ? 900 : 2400); };
     $('dgo').onclick = go; $('din').onkeydown = e => { if (e.key === 'Enter') go(); };
   };
   const hearBtns = tts ? `<div class="row"><button class="btn pri" data-hear="1">🔊 Play</button><button class="btn" data-hear=".7">▶ Slowly</button><button class="btn" data-nolisten="1">Can't listen now</button></div>` : '';
@@ -770,16 +799,18 @@ function showDrill(it){
       else if (mode === 1) { const opts = shuffle([n, ...shuffle([...Array(max + 1).keys()].filter(x => x !== n)).slice(0, 3)]).map(numFi); choose(`<p class="ask">Which word is this number?</p><div class="w">${n}</div>`, opts, w, '', null); }
       else typeIn(`<p class="ask">Write this number in digits.</p><div class="w fi">${esc(w)}</div>`, String(n), '', null);
     } else if (it.drill === 'harmony') {
-      if (q === N - 1) { const v = HARM_VERBS[Math.floor(Math.random() * HARM_VERBS.length)], a = backV(v) ? 'ko' : 'kö';
-        choose(`<p class="ask">Make it a question: which ending?</p><div class="w fi">${esc(v)} + ?</div>`, ['ko', 'kö'], a, `${v}${a}: ${backV(v) ? 'the word has a, o or u, so -ko' : 'no a, o or u, so -kö'}.`); }
-      else { const w = HARM_WORDS[Math.floor(Math.random() * HARM_WORDS.length)], e = HARM_END[Math.floor(Math.random() * HARM_END.length)], a = backV(w) ? e[0] : e[1];
-        choose(`<p class="ask">Which ending means <b>${esc(e[2])}</b> for this word?</p><div class="w fi">${esc(w)} + ?</div>`, [e[0], e[1]], a, backV(w) ? `${w} has a, o or u, so it takes -${e[0]}.` : `${w} has no a, o or u, so it takes -${e[1]}.`); }
+      if (q === N - 1) { const v = HARM_VERBS[Math.floor(Math.random() * HARM_VERBS.length)], a = BACKV(v) ? 'ko' : 'kö';
+        choose(`<p class="ask">Make it a question: which ending?</p><div class="w fi">${esc(v)} + ?</div>`, ['ko', 'kö'], a, `${v}${a}: ${BACKV(v) ? 'the word has a, o or u, so -ko' : 'no a, o or u, so -kö'}.`); }
+      else { const w = HARM_WORDS[Math.floor(Math.random() * HARM_WORDS.length)], e = HARM_END[Math.floor(Math.random() * HARM_END.length)], a = BACKV(w) ? e[0] : e[1];
+        choose(`<p class="ask">Which ending means <b>${esc(e[2])}</b> for this word?</p><div class="w fi">${esc(w)} + ?</div>`, [e[0], e[1]], a, BACKV(w) ? `${w} has a, o or u, so it takes -${e[0]}.` : `${w} has no a, o or u, so it takes -${e[1]}.`); }
     } else if (it.drill === 'sounds') {
       const p = SOUND_PAIRS[Math.floor(Math.random() * SOUND_PAIRS.length)], k = Math.random() < .5 ? 0 : 2, ans = p[k];
       if (!canListen()) return choose(`<p class="ask">One letter or two: which word means <b>${esc(p[k + 1])}</b>?</p>`, [p[0], p[2]], ans, `${p[0]} = ${p[1]}, ${p[2]} = ${p[3]}.`);
       choose(`<p class="ask"><b>Listen.</b> Press Play: which word do you hear?</p>${hearBtns}`, [p[0], p[2]], ans, `${p[0]} = ${p[1]}, ${p[2]} = ${p[3]}.`, ans);
     } else if (it.drill === 'verbtable') {
-      const verbs = Object.keys(VERB_TABLES).filter(v => !u.verbs || u.verbs.includes(v)), verb = (u.verbs && u.verbs[0]) || verbs[0], forms = VERB_TABLES[verb];
+      const verbs = Object.keys(VERB_TABLES).filter(v => !u.verbs || u.verbs.includes(v));
+      if (!verbs.length) { right = N; return finish(); }
+      const verb = verbs[Math.floor(Math.random() * verbs.length)], forms = VERB_TABLES[verb];
       ex.innerHTML = `${head}<p class="ask">Fill in every person of <b class="fi">${esc(verb)}</b>.</p><div class="vtab">${PERSONS.map((p, k) => `<label><span class="fi">${p}</span><input data-k="${k}" class="fi" autocomplete="off" autocapitalize="off" spellcheck="false"></label>`).join('')}</div><div class="row"><button class="btn pri" id="dgo">Check</button></div>`;
       $('dgo').onclick = () => { let all = 0; ex.querySelectorAll('.vtab input').forEach(inp => { const k = +inp.dataset.k, r = inp.value.trim().toLowerCase() === forms[k]; if (r) all++; inp.disabled = true; inp.classList.add(r ? 'good' : 'bad'); if (!r) inp.insertAdjacentHTML('afterend', `<small class="fix">${esc(forms[k])}</small>`); });
         $('dgo').disabled = true; right = all === 6 ? 1 : 0; finish(); };
@@ -820,6 +851,7 @@ function buildQueue(o){
   return q;
 }
 function startLesson(o){
+  navEpoch++;
   const free = o.kind === 'free';
   L = {...o, n: free ? Infinity : (o.n || LESSON_LEN), i: 0, results: [], typeCount: {}, queue: free ? [] : buildQueue(o)};
   const dr = free ? [] : drillItems(unitById(o.unit), o);
@@ -914,7 +946,7 @@ ${known} Mix cases, verb person endings, consonant gradation and a -ko question.
 
 ${SCHEMA}
 
-Each item also has: "topic": one of ${ORDER_ALL().join(', ')}; "alts": 2 wrong English translations that look plausible but change the meaning of ONE ending or person.
+Each item also has: "topic": one of ${ORDER.join(', ')}; "alts": 2 wrong English translations that look plausible but change the meaning of ONE ending or person.
 
 Return ONLY JSON: {"items": [ ...5 objects... ]}`;
   try {
@@ -1110,7 +1142,6 @@ function show(it, type){
   if (type === 'spot') {
     const T = targetsOf(it), found = new Set(); let matched = 0, wrong = 0, busy = false, fin = false;
     const key = (w, p) => `${w}-${p}`, isT = (w, p) => T.find(t => t.wi === w && t.pi === p);
-    const notePool = null;
     const mark = (t, cls) => sent.querySelectorAll(`.lt[data-w="${t.wi}"][data-p="${t.pi}"]`).forEach(l => { l.classList.remove('hit'); l.classList.add(cls); });
     const finish = (gaveUp) => {
       if (fin) return; fin = true; T.forEach(t => { if (!found.has(key(t.wi, t.pi))) mark(t, 'ok'); }); $('giveup').remove(); $('match').innerHTML = '';
@@ -1130,11 +1161,12 @@ function show(it, type){
       const right = meaningOf(t.p), others = shuffle(FAMILY[t.p.k].filter(x => x !== right)).slice(0, 2);
       $('match').innerHTML = `<p class="small" style="margin:10px 0 6px">${t.p.k === 'change' ? 'What happened to' : 'What does'} <b class="fi">${esc(t.p.t)}</b> in <span class="fi">${esc(t.w.text)}</span>${t.p.k === 'change' ? '' : ' mean'}?</p><div class="choices">${shuffle([right, ...others]).map(o => `<button class="choice qopt" data-o="${esc(o)}">${esc(o)}</button>`).join('')}</div>`;
       $('match').querySelector('.choices').onclick = ev => {
-        const b = ev.target.closest('.choice'); if (!b) return;
+        const b = ev.target.closest('.choice'); if (!b || $('match').querySelector('.choice.ok')) return;
         const good = b.dataset.o === right; if (good) matched++;
         $('match').querySelectorAll('.choice').forEach(c => { if (c.dataset.o === right) c.classList.add('ok'); else if (c === b) c.classList.add('no'); });
         mark(t, good ? 'ok' : 'nok'); found.add(key(t.wi, t.pi)); $('spc').textContent = `Found ${found.size} of ${T.length}`;
-        setTimeout(() => { busy = false; if (!fin) $('match').innerHTML = ''; if (found.size === T.length) finish(false); }, good ? 500 : 1300);
+        const ep = navEpoch;
+        setTimeout(() => { if (navEpoch !== ep) return; busy = false; if (!fin) $('match').innerHTML = ''; if (found.size === T.length) finish(false); }, good ? 500 : 1300);
       };
     });
     $('giveup').onclick = () => finish(true);
@@ -1280,21 +1312,10 @@ $('list').addEventListener('click', async e => {
   if (d) { const k = d.dataset.del, old = saved; saved = saved.filter(x => x.k !== k); renderList(); updSave(); try { await store.del(k); } catch (err) { saved = old; renderList(); updSave(); } }
 });
 
-/* ---------- topics and adaptive placement ---------- */
-const ORDER = ['greetings','numbers','people','food','colours','time','days','home','weather','travel','body','verbs'];
-const SIMILAR = [['numbers','days','time'], ['people','body'], ['home','travel']];
+/* ---------- topics and chapter placement ---------- */
 const TL = [['New', 'muted', 'Not yet'], ['Some', 'lv1', 'Some words'], ['Comfortable', 'lv2', 'Comfortable']];
 const catOf = id => VOCAB.find(c => c.id === id);
 const diffOf = fi => DIFF.easy.includes(fi) ? 1 : DIFF.hard.includes(fi) ? 3 : 2;
-function topicOrder(){
-  for (let k = 0; k < 80; k++) { const o = shuffle(ORDER); if (o.every((id, i) => i === 0 || !SIMILAR.some(g => g.includes(id) && g.includes(o[i - 1])))) return o; }
-  return shuffle(ORDER);
-}
-function pickWord(id, d, avoid){
-  const c = catOf(id); let ws2 = c.words.filter(w => diffOf(w.fi) === d && w.fi !== avoid);
-  if (!ws2.length) ws2 = c.words.filter(w => w.fi !== avoid);
-  return ws2[Math.floor(Math.random() * ws2.length)];
-}
 function applyTopics(tested){
   const v = profile.vocab;
   ORDER.forEach(id => {
@@ -1311,66 +1332,61 @@ function topicLevels(){
   ORDER.forEach(id => { const c = catOf(id), k = c.words.filter(w => (profile.vocab[w.fi] ?? 0) > 0).length / c.words.length; out[id] = k >= .6 ? 2 : k > 0 ? 1 : 0; });
   return out;
 }
-// Levels 1-3: words (easy, medium, hard). 4-7: short sentences from units 1-2, 3-4, 5-6, 7-8. 8: medium sentences. 9: long sentences.
-const PL_MAX = 12;
-const PL_SEL = {4: i => i.tier === 1 && ['g1','g2'].includes(i.unit), 5: i => i.tier === 1 && ['g3','g4'].includes(i.unit), 6: i => i.tier === 1 && ['g5','g6'].includes(i.unit), 7: i => i.tier === 1 && ['g7','g8'].includes(i.unit), 8: i => i.tier === 2 && !!i.unit, 9: i => i.tier === 3 && !!i.unit};
-function newPlacement(){ return {lvl: 2, n: 0, hist: [], order: topicOrder(), ti: 0, topicRes: {}, q: null, locked: false}; }
+// Chapter-ordered placement: ask one question per chapter unit in order and start at the first mistake.
+function newPlacement(){ return {units: CH_UNITS, i: 0, hist: [], q: null, locked: false}; }
 function plQuestion(t){
-  if (t.lvl <= 3) {
-    const id = t.order[t.ti++ % t.order.length], c = catOf(id), w = pickWord(id, t.lvl);
-    t.q = {kind: 'word', id, w, prompt: w.fi, ans: w.en, opts: shuffle([w.en, ...shuffle(c.words.filter(x => x.fi !== w.fi && x.en !== w.en)).slice(0, 3).map(x => x.en)])};
+  const u = t.units[t.i];
+  if (!u) { t.q = null; return; }
+  if (u.kind === 'vocab' && u.vocab && u.vocab.length >= 4) {
+    const w = u.vocab[Math.floor(Math.random() * u.vocab.length)];
+    const others = shuffle(u.vocab.filter(x => x.fi !== w.fi && x.en !== w.en)).slice(0, 3).map(x => x.en);
+    t.q = {kind: 'word', u, w, prompt: w.fi, ans: w.en, opts: shuffle([w.en, ...others])};
   } else {
-    const used = new Set(t.hist.map(h => h.fi)), c = shuffle(pool.filter(i => PL_SEL[t.lvl](i) && i.alts && i.alts.length >= 2 && !used.has(i.fi)));
-    const it = c[0]; t.q = {kind: 'sent', it, prompt: it.fi, ans: it.en, opts: shuffle([it.en, ...it.alts.slice(0, 2)])};
+    let c = shuffle(pool.filter(i => i.unit === u.id && i.alts && i.alts.length >= 2 && (!i.tier || i.tier <= 2)));
+    if (!c.length) c = shuffle(pool.filter(i => i.unit === u.id && i.alts && i.alts.length >= 2));
+    const it = c[0];
+    t.q = {kind: 'sent', u, it, prompt: it.fi, ans: it.en, opts: shuffle([it.en, ...it.alts.slice(0, 2)])};
   }
 }
 function plAnswer(t, right){
-  t.hist.push({lvl: t.lvl, ok: right, fi: t.q.prompt});
-  if (t.q.kind === 'word') t.topicRes[t.q.id] = {lvl: t.lvl, ok: right, fi: t.q.w.fi};
-  t.n++;
-  if (t.n === 3 && t.hist.every(h => !h.ok)) return false;
-  t.lvl = Math.max(1, Math.min(9, t.lvl + (right ? 1 : -1)));
-  return t.n < PL_MAX;
-}
-function plEstimate(t){
-  const okL = t.hist.filter(h => h.ok).map(h => h.lvl), cnt = {};
-  okL.forEach(l => { cnt[l] = (cnt[l] || 0) + 1; });
-  const twice = Object.keys(cnt).filter(l => cnt[l] >= 2).map(Number);
-  return twice.length ? Math.max(...twice) : okL.length ? Math.max(...okL) - 1 : 0;
+  const u = t.units[t.i];
+  t.hist.push({unit: u.id, chapter: u.chapter, ok: right, fi: t.q.prompt});
+  if (!right) return false;
+  t.i++;
+  return t.i < t.units.length;
 }
 function plFinish(t){
-  const est = Math.max(0, plEstimate(t));
-  P().start = est <= 3 ? 0 : est === 4 ? 1 : est === 5 ? 3 : est === 6 ? 5 : 7;
-  // the chapter path: earlier chapters stay open as review, and you start in the chapter that matches your level
-  P().chStart = est <= 3 ? 1 : est === 4 ? 2 : est === 5 ? 3 : 4;
-  profile.tier = est >= 9 ? 3 : est >= 8 ? 2 : 1;
-  profile.topics = {}; const tested = {};
-  ORDER.forEach(id => {
-    const r = t.topicRes[id], dflt = est >= 8 ? 2 : est >= 6 ? 1 : 0;
-    profile.topics[id] = r ? (r.ok ? (r.lvl >= 2 ? 2 : 1) : (r.lvl >= 2 ? Math.min(1, dflt + 1) : 0)) : dflt;
-    tested[id] = r ? [r] : [];
+  const passed = new Set(t.hist.filter(h => h.ok).map(h => h.unit));
+  const startU = t.i < t.units.length ? t.units[t.i] : (MERGED[CH_UNITS.length] || CH_UNITS[0]);
+  P().startUnit = startU ? startU.id : CH_UNITS[0].id;
+  P().chStart = startU && startU.chapter ? startU.chapter : (Math.max(0, ...CH_UNITS.map(u => u.chapter || 0)) + 1);
+  P().start = 0;
+  profile.tier = passed.size >= t.units.length ? 2 : 1;
+  t.units.forEach(u => {
+    if (passed.has(u.id) && u.vocab) u.vocab.forEach(w => { profile.vocab[w.fi] = Math.max(profile.vocab[w.fi] || 0, 2); });
   });
-  applyTopics(tested);
-  profile.placed = {est, at: Date.now()};
+  profile.placed = {unit: P().startUnit, passed: passed.size, at: Date.now()};
   profile.tested = Date.now(); saveProfile(); firstRun();
 }
 function renderPlacement(v, t, done){
-  const q = t.q;
-  v.innerHTML = `<div class="card1"><div class="prog">Question ${t.n + 1} of ${PL_MAX} · ${q.kind === 'word' ? 'words' : 'sentences'}</div>
-    <div class="bar" style="margin:8px 0 14px"><i style="width:${t.n / PL_MAX * 100}%;background:var(--stem)"></i></div>
+  const ep = navEpoch, q = t.q;
+  if (!q) { done(t); return; }
+  const total = t.units.length;
+  v.innerHTML = `<div class="card1"><div class="prog">Chapter ${q.u.chapter} · ${esc(q.u.title)} (${t.i + 1} of ${total})</div>
+    <div class="bar" style="margin:8px 0 14px"><i style="width:${t.i / total * 100}%;background:var(--stem)"></i></div>
     <div class="small muted">What does this mean?</div>
     <div class="${q.kind === 'word' ? 'w' : 'big'}" style="${q.kind === 'sent' ? 'white-space:normal;text-align:center;font-size:clamp(22px,5.5vw,30px)' : ''}">${esc(q.prompt)}</div>
     ${tts ? '<button class="btn" id="tsay">▶ Listen</button>' : ''}
     <div class="choices${q.kind === 'sent' ? ' one' : ''}" style="margin-top:16px">${q.opts.map(o => `<button class="choice qopt" data-o="${esc(o)}">${esc(o)}</button>`).join('')}</div>
     <div class="row" style="justify-content:center"><button class="btn" id="tdk">I don't know</button></div>
-    <p class="small" style="margin-bottom:0">${t.n === 0 ? '<a href="#setup" id="tbeg">I\'m a complete beginner, skip the test</a>' : '<a href="#setup" id="tstop">Stop here and use what I\'ve answered</a>'}</p></div>`;
+    <p class="small" style="margin-bottom:0">${t.i === 0 ? '<a href="#setup" id="tbeg">I\'m a complete beginner, skip the test</a>' : '<a href="#setup" id="tstop">Stop here and start at this unit</a>'}</p></div>`;
   if ($('tsay')) $('tsay').onclick = () => speak(q.prompt);
   const answer = o => {
     if (t.locked) return; t.locked = true;
     const right = o === q.ans;
     v.querySelectorAll('.choice').forEach(b => { if (b.dataset.o === q.ans) b.classList.add('ok'); else if (b.dataset.o === o) b.classList.add('no'); });
     const more = plAnswer(t, right);
-    setTimeout(() => { t.locked = false; if (more) { plQuestion(t); renderPlacement(v, t, done); } else done(t); }, right ? 450 : 1100);
+    setTimeout(() => { if (navEpoch !== ep) return; t.locked = false; if (more) { plQuestion(t); renderPlacement(v, t, done); } else done(t); }, right ? 450 : 1100);
   };
   v.querySelector('.choices').onclick = e => { const b = e.target.closest('.choice'); if (b) answer(b.dataset.o); };
   $('tdk').onclick = () => answer(null);
@@ -1382,6 +1398,7 @@ function renderPlacement(v, t, done){
 let su = {step: 0, t: null};
 const STEPS = ['Welcome', 'Typing', 'Level test', 'Your start', 'Daily goal'];
 function renderSetup(){
+  navEpoch++;
   const v = $('v-setup');
   const dots = `<div class="steps">${STEPS.map((s, i) => `<span class="${i === su.step ? 'on' : i < su.step ? 'done' : ''}">${s}</span>`).join('')}</div>`;
   if (su.step === 0) {
@@ -1404,15 +1421,16 @@ function renderSetup(){
     $('snext').onclick = () => { su.step = 2; su.t = null; renderSetup(); };
   } else if (su.step === 2) {
     if (!su.t) { su.t = newPlacement(); plQuestion(su.t); }
-    v.innerHTML = dots + `<p class="muted small" style="text-align:center;margin:0 0 10px">It starts with words and moves on to sentences, getting harder when you're right and easier when you're not. Guessing is fine.</p><div id="qh"></div>`;
+    v.innerHTML = dots + `<p class="muted small" style="text-align:center;margin:0 0 10px">One quick question per unit in chapter order. The quiz stops at the first one you miss so you start right where you need to.</p><div id="qh"></div>`;
     renderPlacement($('qh'), su.t, t => { plFinish(t); su.step = 3; renderSetup(); });
   } else if (su.step === 3) {
-    const T = topicLevels(), us = UNITS, st = (profile.path && profile.path.start) || 0, comf = ORDER.filter(id => T[id] === 2).map(id => catOf(id).name);
-    const tierTxt = ['short sentences', 'medium-length sentences', 'long sentences'][(profile.tier || 1) - 1];
+    const us = unitState(MERGED), curU = us.find(s => s.open && !s.done && !s.out) || us[0];
+    const u = curU.u, skipped = us.filter(s => s.out).length;
+    const startLabel = u.chapter ? `Chapter ${u.chapter}: ${u.title}` : `Year 1 extras: ${u.title}`;
+    const note = !u.chapter ? ' You passed every available chapter — Chapters 1 to ' + Math.max(0, ...CH_UNITS.map(x => x.chapter || 0)) + ' stay open for review.' : skipped ? ' Earlier units stay open if you want a refresher.' : '';
     v.innerHTML = dots + `<div class="card1" style="text-align:left"><h2 class="sec" style="margin-top:0">Your starting point</h2>
-      <p>You'll start the path at <b>Unit ${st + 1}: ${esc(us[st].title)}</b>, with ${tierTxt}.${st ? ' Earlier units stay open if you want a refresher.' : ''}</p>
-      ${comf.length ? `<div class="lab">Words you already know well</div><div class="tchips">${comf.map(x => `<span class="tp">${esc(x)}</span>`).join('')}</div>` : '<p class="muted small">We\'ll introduce the key words as you go.</p>'}
-      <p class="muted small" style="margin-top:12px">You can adjust topics any time in My words.</p>
+      <p>You'll start the path at <b>${esc(startLabel)}</b>.${esc(note)}</p>
+      <p class="muted small" style="margin-top:12px">You can adjust topics any time in My words, or retake the quiz later.</p>
       <div class="row"><button class="btn pri" id="snext">Next: daily goal</button></div></div>`;
     $('snext').onclick = () => { su.step = 4; renderSetup(); };
   } else {
@@ -1524,7 +1542,11 @@ async function importProgress(file){
     const d = JSON.parse(await file.text());
     if (!d || d.app !== 'summa' || !d.profile) throw new Error('not summa');
     applyProfile(d.profile); saveProfile();
-    const have = new Set(saved.map(x => x.k)), add = (Array.isArray(d.saved) ? d.saved : []).filter(x => x && x.k && x.a && !have.has(x.k));
+    const have = new Set(saved.map(x => x.k)), add = [];
+    for (const x of (Array.isArray(d.saved) ? d.saved : [])) {
+      if (!x || typeof x.k !== 'string' || !x.a || have.has(x.k)) continue;
+      try { const a = clean(clone(x.a)); add.push({k: x.k, a, at: Number(x.at) || Date.now()}); have.add(x.k); } catch (err) {}
+    }
     for (const it of add) { saved.push(it); try { await store.put(it); } catch (e) {} }
     saved.sort((x, y) => (y.at || 0) - (x.at || 0)); renderList(); updSave();
     msg('Loaded. Your progress is merged' + (add.length ? ' and ' + add.length + ' saved sentence' + (add.length > 1 ? 's were' : ' was') + ' added' : '') + '.');
@@ -1551,7 +1573,17 @@ async function flushProfile(){
   finally { pWriting = false; if (pDirty) { pDirty = false; flushProfile(); } }
 }
 function saveProfile(){ profile.at = Date.now(); try { localStorage.setItem('fww-profile', JSON.stringify(profile)); } catch (e) {} clearTimeout(ptimer); ptimer = setTimeout(flushProfile, 500); }
-const normProfile = p => ({vocab: p.vocab || {}, topics: p.topics || {}, rules: p.rules || {}, gloss: p.gloss !== false, flags: p.flags || [], tested: p.tested || 0, tier: p.tier || 1, path: p.path || {}, daily: p.daily || {}, days: p.days || {}, placed: p.placed || null, english: p.english || 'uk', spoken: p.spoken !== false, classCh: p.classCh || 0, resetAt: p.resetAt || 0, at: p.at || 0});
+const clamp = (n, lo, hi, def) => { const v = Number(n); return Number.isFinite(v) ? Math.max(lo, Math.min(hi, Math.round(v))) : def; };
+const normProfile = p => {
+  p = (p && typeof p === 'object') ? p : {};
+  const path = (p.path && typeof p.path === 'object') ? {...p.path} : {};
+  if (path.start !== undefined) path.start = clamp(path.start, 0, Math.max(0, UNITS.length - 1), 0);
+  if (path.chStart !== undefined) path.chStart = clamp(path.chStart, 1, 99, 1);
+  if (path.startUnit !== undefined && typeof path.startUnit !== 'string') delete path.startUnit;
+  const daily = (p.daily && typeof p.daily === 'object') ? {...p.daily} : {};
+  if (daily.goal !== undefined) daily.goal = clamp(daily.goal, 1, 10, 1);
+  return {vocab: (p.vocab && typeof p.vocab === 'object') ? p.vocab : {}, topics: (p.topics && typeof p.topics === 'object') ? p.topics : {}, rules: (p.rules && typeof p.rules === 'object') ? p.rules : {}, gloss: p.gloss !== false, flags: Array.isArray(p.flags) ? p.flags : [], tested: Number(p.tested) || 0, tier: clamp(p.tier, 1, 3, 1), path, daily, days: (p.days && typeof p.days === 'object') ? p.days : {}, placed: p.placed || null, english: p.english === 'us' ? 'us' : 'uk', spoken: p.spoken !== false, classCh: clamp(p.classCh, 0, 99, 0), resetAt: Number(p.resetAt) || 0, at: Number(p.at) || 0};
+};
 /* Progress from two devices or tabs is merged, never overwritten: steps, scores and streak days only go up.
    A deliberate Start over carries a newer resetAt and replaces older progress wholesale. */
 function mergeProfiles(a, b){
@@ -1662,17 +1694,17 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('fbshee
 /* ---------- router ---------- */
 const VIEWS = ['practise', 'analyse', 'words', 'rules', 'setup'];
 function route(){
+  navEpoch++;
   let h = location.hash.slice(1);
   if (!VIEWS.includes(h)) { let skip = false; try { skip = !!localStorage.getItem('fww-skip'); } catch (e) {} h = (!profile.tested && !Object.keys(profile.vocab).length && !skip) ? 'setup' : 'practise'; }
   VIEWS.forEach(v => $('v-' + v).hidden = v !== h);
-  $('tabs').querySelectorAll('a').forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + h));
   if (h === 'practise' && !L) renderPHome();
   window.scrollTo({top: 0});
   if (h === 'analyse' && !anCur) showAnalysis(pool[0]);
   if (h === 'words') renderWords();
   if (h === 'rules') renderRules();
   if (h === 'setup') renderSetup();
-  requestAnimationFrame(() => registry.forEach(b => b.draw()));
+  requestAnimationFrame(drawAll);
 }
 window.addEventListener('hashchange', route);
 
@@ -1680,7 +1712,7 @@ window.addEventListener('hashchange', route);
 store = localStore();
 store.load((items, p) => { saved = Array.isArray(items) ? items : []; if (p) applyProfile(p); renderList(); });
 $('frgo').onclick = () => { su = {step: 2, t: null}; };
-function setTheme(t){ try { if (t) localStorage.setItem('fww-theme', t); else localStorage.removeItem('fww-theme'); } catch (e) {} if (t) document.documentElement.dataset.theme = t; else delete document.documentElement.dataset.theme; themeIcon(); registry.forEach(b => b.draw()); }
+function setTheme(t){ try { if (t) localStorage.setItem('fww-theme', t); else localStorage.removeItem('fww-theme'); } catch (e) {} if (t) document.documentElement.dataset.theme = t; else delete document.documentElement.dataset.theme; themeIcon(); drawAll(); }
 function isDark(){ const t = document.documentElement.dataset.theme; return t ? t === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches; }
 function themeIcon(){ $('themeicon').setAttribute('d', isDark() ? 'M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zM12 1v3M12 20v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M1 12h3M20 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1' : 'M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z'); $('themeicon').setAttribute('stroke', isDark() ? 'currentColor' : 'none'); $('themeicon').setAttribute('stroke-width', '2'); $('themeicon').setAttribute('fill', isDark() ? 'none' : 'currentColor'); }
 try { const t0 = localStorage.getItem('fww-theme'); if (t0) document.documentElement.dataset.theme = t0; } catch (e) {}
@@ -1693,7 +1725,7 @@ $('menu').addEventListener('click', e => {
   const a = e.target.closest('a,button'); if (!a) return;
   if (a.id === 'mfb') { openMenu(false); openFeedback(); return; }
   if (a.dataset.ph) { L = null; ph = {view: a.dataset.ph, unit: null}; if (location.hash === '#practise') { e.preventDefault(); route(); } }
-  if (a.dataset.saved) setTimeout(() => { const t = document.querySelector('h2.sec'); const el = $('list'); if (el) el.scrollIntoView({block: 'start'}); }, 120);
+  if (a.dataset.saved) setTimeout(() => { const el = $('list'); if (el) el.scrollIntoView({block: 'start'}); }, 120);
   openMenu(false);
 });
 document.addEventListener('keydown', e => { if (e.key === 'Escape') openMenu(false); });
@@ -1718,7 +1750,7 @@ $('where').textContent = 'Saved sentences, filterable by rule. ' + store.where;
       const docsOf = s => (Array.isArray(s) ? s : (s && s.docs) || []).map(d => typeof d.data === 'function' ? d.data() : d).filter(Boolean);
       bankcol.onSnapshot(s => docsOf(s).forEach(d => { if (d.k && Array.isArray(d.entries)) d.entries.forEach(e => { try { const w = clean({words: [e.w]}).words[0]; bankAdd(w, !!e.checked); } catch (err) {} }); }), () => {});
       sentcol.onSnapshot(s => docsOf(s).forEach(d => { if (d.k && d.a) { try { SENTS.set(d.k, clean(d.a)); } catch (err) {} } }), () => {});
-      try { const q = JSON.parse(localStorage.getItem('fww-feedback') || '[]'); if (q.length) { for (const it of q) await fbcol.doc('fb-' + it.at).set(it); localStorage.removeItem('fww-feedback'); } } catch (e) {}
+      try { const q = JSON.parse(localStorage.getItem('fww-feedback') || '[]'); if (q.length) { for (const it of q) await fbcol.doc('fb-' + it.at + '-' + Math.random().toString(36).slice(2, 6)).set(it); localStorage.removeItem('fww-feedback'); } } catch (e) {}
       let first = true;
       store = {where: 'Saved to your account, so it follows you across devices.',
         load(){},
@@ -1738,7 +1770,7 @@ $('where').textContent = 'Saved sentences, filterable by rule. ' + store.where;
     }
   } catch (e) {}
 })();
-if (document.fonts) document.fonts.ready.then(() => registry.forEach(b => b.draw()));
+if (document.fonts) document.fonts.ready.then(drawAll);
 }
 
 /* ---------- map background: one trip down Finland over the whole page ---------- */

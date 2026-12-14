@@ -1,5 +1,7 @@
 import json, sys
-b = json.loads(open('bank.js').read()[len('window.FWW_BANK = '):-2])
+raw = open('bank.js', encoding='utf-8').read()
+m = 'window.FWW_BANK = '
+b = json.loads(raw[raw.index(m) + len(m):raw.rindex(';')])
 pre = sys.argv[1] if len(sys.argv) > 1 else 'y'
 for i in b:
     if not i['unit'].startswith(pre): continue

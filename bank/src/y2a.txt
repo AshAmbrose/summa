@@ -3,7 +3,7 @@
 ## y2a-a | home
 @ Talo on iso. = The house is big. || The house is small. || The houses are big.
 - Talo | talo | house
-- on | is
+- on | olla | is
 - iso | big
 @ Meillä on iso talo. = We have a big house. || We have a small house. || They have a big house.
 - Meillä | me | at us | Me|i:pl::plural|llä:ade::(owner)

@@ -39,7 +39,7 @@ ph 2-3 num two children
 ph 0-1 poss we have
 ph 2-3 num two children
 @ Meillä on kaksi lasta, ja vanhempi on jo koulussa. = We have two children, and the older one is already at school. || We have two children, and the younger one is already at school. || We have two children, and the older one is starting school soon.
-- vanhempi | older
+- vanhempi | vanha | older | vanh|e:st:a → e|mpi:cmp
 ph 0-1 poss we have
 ph 2-3 num two children
 

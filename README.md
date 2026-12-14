@@ -24,7 +24,7 @@ python3 -m http.server
 
 Then open http://localhost:8000. Progress is saved in your browser.
 
-The app also runs as a claude.ai artifact, where it gets a few extras: progress synced to your account, feedback sent straight to me, and "Explain my mistakes". Outside claude.ai those extras switch off and everything else works the same. To move your progress between the two, use **Settings → Move your progress**.
+The app also runs as a claude.ai artifact, where it gets a few extras: progress synced to your account, feedback sent straight to me, breaking down any new sentence you type, "Ask about this sentence", and "Explain my mistakes". Outside claude.ai those extras switch off and everything else works the same. To move your progress between the two, use **Settings → Move your progress**.
 
 ## How the sentences are made
 
@@ -52,7 +52,18 @@ cd bank && python3 build.py
 | `chapters.js`, `curriculum.js`, `data.js` | Units, rules and the path |
 | `bank.js` | Built sentence bank (generated, don't edit by hand) |
 | `lemma_en.js` | Dictionary-form meanings for new words |
-| `bank/` | Sentence sources, build script and reviews |
+| `map.svg` | Procedural Finnish terrain background strip |
+| `bank/` | Sentence sources, build script (`build.py`) and dated reviews |
+| `tools/` | Helper scripts (`untaught.js`, `phrases.py`, and `map.py` which needs `numpy`, `scipy`, `scikit-image`) |
+| `tests/` | Automated build and app logic tests |
+| `ROADMAP.md` | Planned chapters, exercises and improvements |
+
+## Tests
+
+```
+python3 -m unittest discover -s tests
+node --test tests/test_app.js
+```
 
 ## Status
 

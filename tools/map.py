@@ -89,5 +89,6 @@ out.append(f'<path fill="none" stroke="#000" stroke-opacity=".55" stroke-width="
 out.append(f'<path fill="none" stroke="#000" stroke-opacity=".95" stroke-width="1.25" d="{" ".join(major)}"/>')
 out.append(f'<path fill="none" stroke="#000" stroke-opacity=".7" stroke-width=".8" d="{" ".join(p for p in shore if p)}"/>')
 out.append('</svg>')
-open('/home/claude/finnish/map.svg', 'w').write('\n'.join(out))
+from pathlib import Path
+(Path(__file__).resolve().parent.parent / 'map.svg').write_text('\n'.join(out), encoding='utf-8')
 print('h range', h.min().round(), h.max().round(), 'lakes', n, 'water %', round(water.mean() * 100, 1))

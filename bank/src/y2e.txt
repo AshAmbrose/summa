@@ -84,7 +84,7 @@ ph 0-1 neg don't forget
 ! Whole objects in the plural :: The eggs are a known, whole set, so they take plural -t: munat.
 @ Sekoita munat ja maito, lisää jauhot ja anna taikinan levätä puoli tuntia. = Mix the eggs and the milk, add the flour and let the batter rest for half an hour. || Mix the eggs and the milk, add the flour and let the batter rest for an hour. || Mix the eggs and the milk, add the sugar and let the batter rest overnight.
 - jauhot | jauho | the flour | jauho|t:pl
-- anna | antaa | let! | an|n:gr:nt → nn|a
+-! anna | antaa | let! | an|n:gr:nt → nn|a
 - taikinan | taikina | the batter | taikina|n:gen::(doer)
 - levätä | to rest
 - puoli | half
@@ -92,7 +92,7 @@ ph 0-1 neg don't forget
 ! Let it rest :: anna + a word with -n + the dictionary form: anna taikinan levätä, let the batter rest.
 @ Kun taikina on levännyt, paista ohuet letut kuumalla pannulla. = When the batter has rested, fry thin pancakes in a hot pan. || When the batter has rested, bake one thick pancake in the oven. || When the batter is ready, fry thin pancakes in a cold pan.
 - taikina | batter
-- on | has
+- on | olla | has
 - levännyt | levätä | rested | levä|nnyt:part:-nnyt
 - ohuet | ohut | thin | ohu|e:st:t → e|t:pl
 - letut | lettu | thin pancakes | le|t:gr:tt → t|u|t:pl

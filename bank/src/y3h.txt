@@ -8,7 +8,7 @@
 @ Hän työskenteli nuorena opettajana, mutta hänestä tuli myöhemmin kirjailija. = When she was young she worked as a teacher, but later she became a writer. || When she was young she worked as a writer, but later she became a teacher. || She works as a teacher now, but later she wants to become a writer.
 - työskenteli | työskennellä | worked | työske|nt:gr:nn → nt:strengthened|el|i:past
 - hänestä | hän | from her | hän|e:st:n → ne|stä:ela::(becomer)
-- tuli | tulla | became | tul|i:past
+-! tuli | tulla | became | tul|i:past
 - myöhemmin | later
 - kirjailija | writer
 ! Became :: X-sta tuli Y, literally from her came a writer: hänestä tuli kirjailija.

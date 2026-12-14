@@ -19,7 +19,7 @@ särkeä:'to ache', kerta:'time (occasion)', joulukuu:'December', juhlia:'to cel
 juhla:'party, celebration', juhlat:'party', munkki:'doughnut', vanhempi:'parent, older', vanhemmat:'parents', leffa:'film, the movies (spoken)', kylmä:'cold', lämmittää:'to heat', kalastaa:'to fish', poimia:'to pick',
 sama:'same', maa:'country, land', kahvitauko:'coffee break', heittää:'to throw', kiuas:'sauna stove', polttaa:'to burn', kokko:'bonfire', laatikko:'box, casserole', lahja:'present, gift', avata:'to open',
 ylioppilas:'high-school graduate', lakki:'cap', pulla:'sweet bun', kaupunki:'town, city', rakentaa:'to build', julistaa:'to declare', julkaista:'to publish', runo:'poem', laulaja:'singer',
-lisätä:'to add', sulkea:'to close', tie:'road', sentti:'centimetre', liikenne:'traffic', kuu:'month, moon', nimetä:'to name', valita:'to choose', yleinen:'public, common', suunnitella:'to plan',
+lisätä:'to add', sulkea:'to close', tie:'road', sentti:'cent; centimetre', liikenne:'traffic', kuu:'month, moon', nimetä:'to name', valita:'to choose', yleinen:'public, common', suunnitella:'to plan',
 kantaa:'to carry', sairastua:'to fall ill', huomata:'to notice', osata:'to know how', sana:'word', hän:'he / she', ovi:'door', lopettaa:'to stop, to finish', ihminen:'person', kaupunkilainen:'city person',
 kuulla:'to hear', valokuvata:'to photograph', kirjoittaa:'to write', seurata:'to follow', matkustaja:'passenger', väsyä:'to get tired', leipoa:'to bake', korvapuusti:'cinnamon bun', nimi:'name',
 jäätyä:'to freeze', hiihtäjä:'skier', eksyä:'to get lost', vuokra:'rent', remontoida:'to renovate', isoisä:'grandad', eläin:'animal', muuttua:'to change', työtön:'unemployed',
@@ -28,5 +28,5 @@ alkaa:'to begin', saapua:'to arrive', selvitä:'to become clear', muistaa:'to re
 mieli:'mind', kanssa:'with', keskusta:'city centre', työntekijä:'employee', riippua:'to depend', kollega:'colleague', varata:'to book', huskysafari:'husky safari', perua:'to cancel', kova:'hard, strong', paksu:'thick',
 vaate:'item of clothing', tuntua:'to feel, to seem', nousta:'to rise, to get up', eurooppa:'Europe', matka:'trip, journey', kahvikuppi:'coffee cup', rautatieasema:'railway station',
 lapsi:'child', kuusi:'six', lentokenttä:'airport', kolme:'three', ilmainen:'free (no cost)', pakkanen:'frost (below zero)', ystävä:'friend', ne:'they, those', se:'it, that', tämä:'this',
-paljon:'a lot, much', kuulua:'to be heard (Mitä kuuluu? How are you?)', vähän:'a little', laulaa:'to sing', tanssia:'to dance', tuulla:'to blow (of wind)', paistaa:'to shine', sentti:'cent', huomen:'morning (as in Huomenta)', joka:'every; who / which', myös:'also, too',
+paljon:'a lot, much', kuulua:'to be heard (Mitä kuuluu? How are you?)', vähän:'a little', laulaa:'to sing', tanssia:'to dance', tuulla:'to blow (of wind)', paistaa:'to shine', huomen:'morning (as in Huomenta)', joka:'every; who / which', myös:'also, too',
 };

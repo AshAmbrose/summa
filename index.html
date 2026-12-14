@@ -60,17 +60,12 @@ a{color:var(--stem)}
 .top h1{font-family:var(--ff);font-weight:800;letter-spacing:-.02em;font-size:clamp(20px,4vw,28px);line-height:1.05;margin:0}
 .top h1 a.home{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}.wm{font-family:var(--ff);font-weight:800;letter-spacing:-.03em;font-size:clamp(28px,6vw,36px);line-height:1}.wm{position:relative;isolation:isolate}.wm i{font-style:normal;position:relative;margin-left:.02em}.wm i::before{content:"";position:absolute;z-index:-1;left:-.05em;right:-.05em;top:.33em;bottom:.15em;border-radius:.14em;background:rgba(168,50,74,.15)}[data-theme=dark] .wm i::before{background:rgba(232,140,160,.24)}@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .wm i::before{background:rgba(232,140,160,.24)}}.top h1 .tick{font-family:var(--ff-note);font-weight:700;color:var(--chg);font-size:clamp(17px,3.6vw,20px);letter-spacing:0}
 .top p{margin:0 0 12px;color:var(--mute);font-size:14px}
-.tabs{display:flex;gap:4px;overflow-x:auto}
-.tabs a{color:var(--mute);text-decoration:none;padding:10px 12px;min-height:44px;display:flex;align-items:center;font-weight:600;font-size:15px;white-space:nowrap;border-bottom:3px solid transparent}
-.tabs a.on{color:var(--ink);border-bottom-color:var(--pri)}
-@media(max-width:600px){.tabs[hidden]{display:none!important}.tabs{position:fixed;left:0;right:0;bottom:0;z-index:5;background:var(--card);border-top:1px solid var(--line);justify-content:space-around;padding-bottom:env(safe-area-inset-bottom)}.tabs a{flex:1;justify-content:center;font-size:14px;padding:10px 4px;border-bottom:0;border-top:3px solid transparent}.tabs a.on{border-top-color:var(--pri)}}
 </style>
 <div id="map" aria-hidden="true"></div>
 <header class="top"><div class="wrap hrow">
 <div><h1><a href="#practise" class="home" aria-label="Summa, Finnish word by word"><span class="wm">Summ<i>a</i></span><span class="tick">Finnish, word by word</span></a></h1></div>
 <div class="hbtns"><button class="ibtn" id="theme" aria-label="Switch light or dark"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path id="themeicon" fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button><button class="ibtn" id="menubtn" aria-label="Menu" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
 </div>
-<nav class="tabs" id="tabs" hidden><a href="#practise">Path</a><a href="#analyse">Translate</a><a href="#words">My words</a><a href="#rules">Settings</a></nav>
 </header>
 <div class="menu" id="menu" hidden><div class="mpanel" role="dialog" aria-label="Menu">
 <a href="#practise" data-ph="path"><b>Learning path</b><span>Your walk through the year</span></a>
@@ -330,7 +325,6 @@ details.topic summary{cursor:pointer;min-height:52px;display:flex;justify-conten
 
 <style>
 .fbbtn{position:fixed;right:14px;bottom:18px;z-index:6;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-weight:600;font-size:14px;box-shadow:0 2px 10px rgba(20,40,40,.12)}
-@media(max-width:600px){.fbbtn{bottom:76px;right:10px}}
 .sheet{position:fixed;inset:auto 0 0 0;z-index:7;background:var(--card);border-top:1px solid var(--line);border-radius:18px 18px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.18);padding:16px max(4vw,16px) calc(16px + env(safe-area-inset-bottom));max-height:85vh;overflow:auto}
 @media(min-width:601px){.sheet{left:auto;right:18px;bottom:18px;width:400px;border-radius:18px;border:1px solid var(--line)}}
 .sheet h3{margin:0 0 10px;font-size:17px}
@@ -350,12 +344,12 @@ details.topic summary{cursor:pointer;min-height:52px;display:flex;justify-conten
 <p class="small" id="fbnote" hidden style="margin:6px 0 0"><span id="fbnotet">You're not signed in to Claude, so this opens your share sheet. Send it to whoever shared Summa with you.</span></p><div class="err" id="fberr"></div><div id="fbmanual" hidden></div>
 <div class="row" style="margin-top:4px"><button class="btn" id="fbcancel">Cancel</button><button class="btn pri" id="fbsend">Send</button></div>
 </div>
-<script src="config.js?v=20261214"></script>
-<script src="data.js?v=20261214"></script>
-<script src="curriculum.js?v=20261214"></script>
-<script src="chapters.js?v=20261214"></script>
-<script src="bank.js?v=20261214"></script>
-<script src="lemma_en.js?v=20261214"></script>
-<script src="app.js?v=20261214"></script>
+<script src="config.js?v=20261214b"></script>
+<script src="data.js?v=20261214b"></script>
+<script src="curriculum.js?v=20261214b"></script>
+<script src="chapters.js?v=20261214b"></script>
+<script src="bank.js?v=20261214b"></script>
+<script src="lemma_en.js?v=20261214b"></script>
+<script src="app.js?v=20261214b"></script>
 </body>
 </html>

@@ -18,7 +18,7 @@
 ! A clause as an adjective :: Rovaniemelle lähtevä yöjuna, literally the to-Rovaniemi-leaving night train.
 ! Full of :: täynnä + partitive: täynnä matkustajia.
 @ Väsynyt matkailija nukahti junassa heti. = The tired traveller fell asleep on the train straight away. || The tired traveller woke up on the train straight away. || The happy traveller fell asleep on the train straight away.
-- Väsynyt | väsyä | tired | Väsy|nyt:part:-nyt
+-! Väsynyt | väsyä | tired | Väsy|nyt:part:-nyt
 - matkailija | traveller
 - nukahti | nukahtaa | fell asleep | nukaht|i:past
 - junassa | juna | on the train | juna|ssa:ine
