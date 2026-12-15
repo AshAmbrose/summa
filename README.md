@@ -8,11 +8,11 @@ The lessons follow the chapter order of *Suomen mestari 1*, the textbook used in
 
 ## What's in it
 
-- A path of short lessons: new words with pictures, then grammar, then a scenario that brings them together
-- Exercises: pick the meaning, build the sentence, fill the ending, sound pairs, verb tables, numbers
-- A colour-coded breakdown of every word, with notes you can turn down as you learn the rules
-- Listening, using your device's Finnish voice
-- About 880 sentences, each checked by a second reviewer, and most also by a native speaker
+- A path of short lessons: new words with pictures, then grammar, then a scenario that brings them together, plus a quick chapter-by-chapter quiz to find your starting point
+- Exercises: pick the meaning, build the word, fill the ending, fill in the verb, spot the pieces, reply to a prompt, sound pairs, verb tables and numbers
+- A colour-coded breakdown of every word, with notes you can dial back as the rules start to stick
+- Listening, using your device's Finnish voice (with a one-tap switch to turn it off for the day if you're somewhere quiet)
+- Over 940 sentences, checked by a second reviewer and mostly by a native speaker too
 
 ## Running it
 
@@ -36,7 +36,7 @@ The sentences live in `bank/src/*.txt`, written in a small format that spells ou
 - kahvilassa | kahvila | in a café | kahvila|ssa:ine::in
 ```
 
-`bank/build.py` turns these into `bank.js`, checks every breakdown spells its word, and applies the review verdicts in `bank/reviews/`. Sentences that haven't been checked are exported for review. To rebuild:
+`bank/build.py` combines these hand-written sentences with a small set of vocab-gated templates in `bank/patterns.py`, checks that every breakdown spells its word and keeps dictionary forms consistent, applies the review verdicts in `bank/reviews/`, and compiles everything into `bank.js`. Anything still unchecked is exported to `bank/export/` for review. To rebuild:
 
 ```
 cd bank && python3 build.py
@@ -53,9 +53,9 @@ cd bank && python3 build.py
 | `bank.js` | Built sentence bank (generated, don't edit by hand) |
 | `lemma_en.js` | Dictionary-form meanings for new words |
 | `map.svg` | Procedural Finnish terrain background strip |
-| `bank/` | Sentence sources, build script (`build.py`) and dated reviews |
-| `tools/` | Helper scripts (`untaught.js`, `phrases.py`, and `map.py` which needs `numpy`, `scipy`, `scikit-image`) |
-| `tests/` | Automated build and app logic tests |
+| `bank/` | Sentence sources (`src/`), pattern templates (`patterns.py`), build script (`build.py`) and dated reviews (`reviews/`) |
+| `tools/` | Helper scripts: `untaught.js` (word coverage), `candidates.py` (finding reusable sentences for new chapters), `phrases.py`, and `map.py` (needs `numpy`, `scipy`, `scikit-image`) |
+| `tests/` | Build, data-integrity and app logic tests |
 | `ROADMAP.md` | Planned chapters, exercises and improvements |
 
 ## Tests
