@@ -362,7 +362,11 @@ function replyOpts(it){
   return others;
 }
 const spokenOK = (i, tg) => !i.spoken || profile.spoken !== false || !!(tg && tg.unit && (UNITS.find(u => u.id === tg.unit) || {}).rules?.includes('spoken'));
-const targetsOf = it => { const t = []; it.words.forEach((w, wi) => w.parts.forEach((p, pi) => { if (p.note && ['change','gram','role','tone'].includes(p.k)) t.push({wi, pi, w, p}); })); return t; };
+const targetsOf = it => { const t = []; it.words.forEach((w, wi) => w.parts.forEach((p, pi) => {
+  if (!p.note || !['change','gram','role','tone'].includes(p.k)) return;
+  if (p.note.id === 'stem-change' && w.lemma && (p.note.label || '').split('→')[0].trim().toLowerCase() === w.lemma.toLowerCase()) return;
+  t.push({wi, pi, w, p});
+})); return t; };
 const topicWords = id => new Set(catOf(id).words.map(w => normW(w.fi)));
 function matches(it, tg){
   if (!tg) return true;
@@ -594,7 +598,7 @@ function renderPath(v){
 }
 const unitById = id => MERGED.find(x => x.id === id);
 if (typeof location === 'undefined' || ['localhost', '127.0.0.1', ''].includes(location.hostname) || location.search.includes('test=1')) {
-  window.__summaTest = {queue: () => L ? L.queue.map(i => (i.unit || "") + ":" + i.fi.slice(0, 22)) : [], markSeen: () => L.queue.forEach(i => seen.add(keyOf(i.fi))), openStep: (u, k) => openStep(u, k), pool: () => pool, ace: () => { if (!L) return; L.results = L.queue.slice(0, L.n).map(it => ({it, type: 'read', good: true})); L.i = L.n; nextInLesson(); }, prof: () => JSON.parse(JSON.stringify(profile)), merge: (a, b) => mergeProfiles(normProfile(a), normProfile(b)), normProfile: p => normProfile(p), clean, unitState: () => unitState(MERGED), unitWordList: id => unitWordList(unitById(id)), paginateWords, newPlacement, plQuestion, plAnswer, plFinish, vgap: fi => { const it = pool.find(x => x.fi === fi); return it ? verbGap(it) : null; }, newin: () => CH_UNITS.map(u => u.id + ': ' + newInUnit(u.id).map(x => x.fi + '=' + x.en).join('; ')), vcount: () => pool.filter(i => verbGap(i)).length, check: (fi, a) => { const it = pool.find(x => x.fi === fi); return it ? checkTranslation(it, a).good : null; }};
+  window.__summaTest = {queue: () => L ? L.queue.map(i => (i.unit || "") + ":" + i.fi.slice(0, 22)) : [], markSeen: () => L.queue.forEach(i => seen.add(keyOf(i.fi))), openStep: (u, k) => openStep(u, k), pool: () => pool, ace: () => { if (!L) return; L.results = L.queue.slice(0, L.n).map(it => ({it, type: 'read', good: true})); L.i = L.n; nextInLesson(); }, prof: () => JSON.parse(JSON.stringify(profile)), merge: (a, b) => mergeProfiles(normProfile(a), normProfile(b)), normProfile: p => normProfile(p), clean, targetsOf, unitState: () => unitState(MERGED), unitWordList: id => unitWordList(unitById(id)), paginateWords, newPlacement, plQuestion, plAnswer, plFinish, vgap: fi => { const it = pool.find(x => x.fi === fi); return it ? verbGap(it) : null; }, newin: () => CH_UNITS.map(u => u.id + ': ' + newInUnit(u.id).map(x => x.fi + '=' + x.en).join('; ')), vcount: () => pool.filter(i => verbGap(i)).length, check: (fi, a) => { const it = pool.find(x => x.fi === fi); return it ? checkTranslation(it, a).good : null; }};
 }
 function saveScore(uid, k, right, total){ const p = P(); p.scores = p.scores || {}; p.scores[uid] = p.scores[uid] || {}; const old = p.scores[uid][k]; const pct = total ? right / total : 1; if (!old || pct >= old.best) p.scores[uid][k] = {best: pct, r: right, t: total, at: Date.now()}; else p.scores[uid][k] = {...old, at: Date.now()}; saveProfile(); }
 const scoreOf = (uid, k) => profile.path && profile.path.scores && profile.path.scores[uid] && profile.path.scores[uid][k];

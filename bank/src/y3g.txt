@@ -34,7 +34,7 @@
 - Äidin | äiti | mum's | Äi|d:gr:t → d|i|n:gen::(doer)
 - leipomat | leipoa | baked by | leipo|ma:agt:-ma|t:pl
 - korvapuustit | korvapuusti | cinnamon buns | korvapuusti|t:pl
-- ovat | olla | are | ova|t:p6
+- ovat | olla | are | o|vat:p6
 - maailman | maailma | the world's | maailma|n:gen
 - parhaita | paras | the best | par|ha:st:as → ha|i:pl|ta:par::(among)
 ! Made by :: The agent participle -ma: äidin leipomat, baked by mum. The doer takes -n.

@@ -14,7 +14,7 @@ ph 0-1 poss I have
 ph 5-6 num two cats
 @ Minulla ei ole koiraa, mutta siskollani on kaksi kissaa. = I don't have a dog, but my sister has two cats. || I have a dog, and my sister has two cats. || I don't have a dog, but your sister has two cats.
 - ei | not (it)
-- ole | olla | is / have
+- ole | olla | is / have | ol|e:st:la → e
 - koiraa | koira | a dog | koira|a:par::(negative)
 - siskollani | sisko | my sister (at) | sisko|lla:ade::(owner)|ni:px1
 ph 0-2 poss I don't have

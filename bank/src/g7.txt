@@ -69,6 +69,7 @@ ph 0-1 poss do you have
 - Tiedätkö | tietää | do you know | Tie|d:gr:t → d|ä|t:p2|kö:ko
 - missä | mikä | where | mi:st:mikä → mi|ssä:ine::where
 - asema | station
+! mikä :: mikä is irregular: its other forms are built on mi- (mitä, missä, mistä, mihin).
 @ Tiedätkö, missä lähin apteekki on? = Do you know where the nearest pharmacy is? || Do you know where the nearest shop is? || I know where the nearest pharmacy is.
 - lähin | nearest
 - apteekki | pharmacy
@@ -78,3 +79,4 @@ ph 0-1 poss do you have
 - lähtee | lähteä | leaves | lähte|e:p3:-V:it
 - lentokentälle | lentokenttä | to the airport | lentoken|t:gr:tt → t|ä|lle:all::to
 ! Where from :: mistä (from where) matches lähtee (leaves). In questions like this inside a sentence, the verb usually comes last.
+! mikä :: mikä is irregular: its other forms are built on mi- (mitä, missä, mistä, mihin).

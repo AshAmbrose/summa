@@ -35,7 +35,7 @@ ph 3-4 neg we won't go
 ? Milloin te lähdette? = When are you leaving?
 @ Heti kun olemme syöneet aamupalan. = As soon as we've had breakfast. || Before we've had breakfast. || After we had lunch.
 - Heti | right away
-- olemme | olla | we have | ole|mme:p4
+- olemme | olla | we have | ol|e:st:la → e|mme:p4
 - syöneet | syödä | eaten | syö|neet:part:-neet
 - aamupalan | aamupala | breakfast (whole) | aamupala|n:acc
 ph 2-3 perf we have eaten

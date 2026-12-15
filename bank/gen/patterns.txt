@@ -405,7 +405,7 @@
 ## P0063~g1-pat-job | people
 @ Sinä olet sairaanhoitaja. = You're a nurse. || He's a nurse. || You're a doctor.
 - Sinä | sinä | you
-- olet | olla | be | ole|t:p2
+- olet | olla | be | ol|e:st:la → e|t:p2
 - sairaanhoitaja | sairaanhoitaja | nurse
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # y2h | patterns
@@ -425,7 +425,7 @@
 ## P0066~g1-pat-job | people
 @ Sinä olet lääkäri. = You're a doctor. || He's a doctor. || You're a teacher.
 - Sinä | sinä | you
-- olet | olla | be | ole|t:p2
+- olet | olla | be | ol|e:st:la → e|t:p2
 - lääkäri | lääkäri | doctor
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # y2l | patterns
@@ -449,7 +449,7 @@
 # y2h | patterns
 ## P0070~g1-pat-job | people
 @ Olen sairaanhoitaja. = I'm a nurse. || Mikko is a nurse. || I'm a doctor.
-- Olen | olla | be | Ole|n:p1
+- Olen | olla | be | Ol|e:st:la → e|n:p1
 - sairaanhoitaja | sairaanhoitaja | nurse
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # y2f | patterns
@@ -468,7 +468,7 @@
 # y2l | patterns
 ## P0073~g1-pat-job | people
 @ Olen kokki. = I'm a cook. || Mum is a cook. || I'm a teacher.
-- Olen | olla | be | Ole|n:p1
+- Olen | olla | be | Ol|e:st:la → e|n:p1
 - kokki | kokki | cook
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # y2l | patterns
@@ -480,13 +480,13 @@
 # y2h | patterns
 ## P0075~g1-pat-job | people
 @ Olet sairaanhoitaja. = You're a nurse. || Dad is a nurse. || You're a doctor.
-- Olet | olla | be | Ole|t:p2
+- Olet | olla | be | Ol|e:st:la → e|t:p2
 - sairaanhoitaja | sairaanhoitaja | nurse
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # y2f | patterns
 ## P0076~g1-pat-job | people
 @ Olet lääkäri. = You're a doctor. || He's a doctor. || You're a teacher.
-- Olet | olla | be | Ole|t:p2
+- Olet | olla | be | Ol|e:st:la → e|t:p2
 - lääkäri | lääkäri | doctor
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # y2f | patterns
@@ -517,39 +517,39 @@
 ## P0081~g1-pat-job | people
 @ Minä olen kokki. = I'm a cook. || Mikko is a cook. || I'm a nurse.
 - Minä | minä | I
-- olen | olla | be | ole|n:p1
+- olen | olla | be | ol|e:st:la → e|n:p1
 - kokki | kokki | cook
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # y2f | patterns
 ## P0082~g1-pat-job | people
 @ Minä olen lääkäri. = I'm a doctor. || Mikko is a doctor. || I'm a teacher.
 - Minä | minä | I
-- olen | olla | be | ole|n:p1
+- olen | olla | be | ol|e:st:la → e|n:p1
 - lääkäri | lääkäri | doctor
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # y2l | patterns
 ## P0083~g1-pat-job | people
 @ Olet kokki. = You're a cook. || He's a cook. || You're a teacher.
-- Olet | olla | be | Ole|t:p2
+- Olet | olla | be | Ol|e:st:la → e|t:p2
 - kokki | kokki | cook
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # g4 | patterns
 ## P0084~g1-pat-room | home
 @ Olen keittiössä. = I'm in the kitchen. || He's in the kitchen. || I'm in the sauna.
-- Olen | olla | be | Ole|n:p1
+- Olen | olla | be | Ol|e:st:la → e|n:p1
 - keittiössä | keittiö | in the kitchen | keittiö|ssä:ine
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # g4 | patterns
 ## P0085~g1-pat-room | home
 @ Te olette keittiössä. = You're in the kitchen. || We're in the kitchen. || You're in the sauna.
 - Te | te | you (plural)
-- olette | olla | be | ole|tte:p5
+- olette | olla | be | ol|e:st:la → e|tte:p5
 - keittiössä | keittiö | in the kitchen | keittiö|ssä:ine
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # g4 | patterns
 ## P0086~g1-pat-room | home
 @ Olette keittiössä. = You're in the kitchen. || I'm in the kitchen. || You're in the sauna.
-- Olette | olla | be | Ole|tte:p5
+- Olette | olla | be | Ol|e:st:la → e|tte:p5
 - keittiössä | keittiö | in the kitchen | keittiö|ssä:ine
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # y2a | patterns
@@ -562,7 +562,7 @@
 ## P0088~g1-pat-room | home
 @ Minä olen makuuhuoneessa. = I'm in the bedroom. || He's in the bedroom. || I'm in the sauna.
 - Minä | minä | I
-- olen | olla | be | ole|n:p1
+- olen | olla | be | ol|e:st:la → e|n:p1
 - makuuhuoneessa | makuuhuone | in the bedroom | makuuhuone|e:st:e → ee|ssa:ine
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # y2a | patterns
@@ -607,7 +607,7 @@
 ## P0095~g1-pat-room | home
 @ Minä olen kylpyhuoneessa. = I'm in the bathroom. || You're in the bathroom. || I'm in the sauna.
 - Minä | minä | I
-- olen | olla | be | ole|n:p1
+- olen | olla | be | ol|e:st:la → e|n:p1
 - kylpyhuoneessa | kylpyhuone | in the bathroom | kylpyhuone|e:st:e → ee|ssa:ine
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # y2e | patterns
@@ -620,7 +620,7 @@
 ## P0097~g1-pat-room | home
 @ Minä olen keittiössä. = I'm in the kitchen. || We're in the kitchen. || I'm in the sauna.
 - Minä | minä | I
-- olen | olla | be | ole|n:p1
+- olen | olla | be | ol|e:st:la → e|n:p1
 - keittiössä | keittiö | in the kitchen | keittiö|ssä:ine
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # y2e | patterns
@@ -632,13 +632,13 @@
 # y2a | patterns
 ## P0099~g1-pat-room | home
 @ Olen kylpyhuoneessa. = I'm in the bathroom. || We're in the bathroom. || I'm in the living room.
-- Olen | olla | be | Ole|n:p1
+- Olen | olla | be | Ol|e:st:la → e|n:p1
 - kylpyhuoneessa | kylpyhuone | in the bathroom | kylpyhuone|e:st:e → ee|ssa:ine
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # y2a | patterns
 ## P0100~g1-pat-room | home
 @ Olette kylpyhuoneessa. = You're in the bathroom. || He's in the bathroom. || You're in the living room.
-- Olette | olla | be | Ole|tte:p5
+- Olette | olla | be | Ol|e:st:la → e|tte:p5
 - kylpyhuoneessa | kylpyhuone | in the bathroom | kylpyhuone|e:st:e → ee|ssa:ine
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # y2a | patterns
@@ -651,31 +651,31 @@
 ## P0102~g1-pat-room | home
 @ Me olemme makuuhuoneessa. = We're in the bedroom. || You're in the bedroom. || We're in the kitchen.
 - Me | me | we
-- olemme | olla | be | ole|mme:p4
+- olemme | olla | be | ol|e:st:la → e|mme:p4
 - makuuhuoneessa | makuuhuone | in the bedroom | makuuhuone|e:st:e → ee|ssa:ine
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # y2a | patterns
 ## P0103~g1-pat-room | home
 @ Olemme olohuoneessa. = We're in the living room. || You're in the living room. || We're in the sauna.
-- Olemme | olla | be | Ole|mme:p4
+- Olemme | olla | be | Ol|e:st:la → e|mme:p4
 - olohuoneessa | olohuone | in the living room | olohuone|e:st:e → ee|ssa:ine
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # y2a | patterns
 ## P0104~g1-pat-room | home
 @ Olette makuuhuoneessa. = You're in the bedroom. || He's in the bedroom. || You're in the living room.
-- Olette | olla | be | Ole|tte:p5
+- Olette | olla | be | Ol|e:st:la → e|tte:p5
 - makuuhuoneessa | makuuhuone | in the bedroom | makuuhuone|e:st:e → ee|ssa:ine
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # y2a | patterns
 ## P0105~g1-pat-room | home
 @ Olette olohuoneessa. = You're in the living room. || They're in the living room. || You're in the bedroom.
-- Olette | olla | be | Ole|tte:p5
+- Olette | olla | be | Ol|e:st:la → e|tte:p5
 - olohuoneessa | olohuone | in the living room | olohuone|e:st:e → ee|ssa:ine
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # g4 | patterns
 ## P0106~g1-pat-room | home
 @ Olet keittiössä. = You're in the kitchen. || She's in the kitchen. || You're in the sauna.
-- Olet | olla | be | Ole|t:p2
+- Olet | olla | be | Ol|e:st:la → e|t:p2
 - keittiössä | keittiö | in the kitchen | keittiö|ssä:ine
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # y2b | patterns
@@ -688,14 +688,14 @@
 ## P0108~g1-pat-room | home
 @ Sinä olet keittiössä. = You're in the kitchen. || We're in the kitchen. || You're in the sauna.
 - Sinä | sinä | you
-- olet | olla | be | ole|t:p2
+- olet | olla | be | ol|e:st:la → e|t:p2
 - keittiössä | keittiö | in the kitchen | keittiö|ssä:ine
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # y2a | patterns
 ## P0109~g1-pat-room | home
 @ Te olette kylpyhuoneessa. = You're in the bathroom. || I'm in the bathroom. || You're in the living room.
 - Te | te | you (plural)
-- olette | olla | be | ole|tte:p5
+- olette | olla | be | ol|e:st:la → e|tte:p5
 - kylpyhuoneessa | kylpyhuone | in the bathroom | kylpyhuone|e:st:e → ee|ssa:ine
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # y2b | patterns
@@ -714,7 +714,7 @@
 ## P0112~g1-pat-room | home
 @ Me olemme keittiössä. = We're in the kitchen. || She's in the kitchen. || We're in the sauna.
 - Me | me | we
-- olemme | olla | be | ole|mme:p4
+- olemme | olla | be | ol|e:st:la → e|mme:p4
 - keittiössä | keittiö | in the kitchen | keittiö|ssä:ine
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # y2a | patterns
@@ -740,14 +740,14 @@
 ## P0116~g2-pat-at | town
 @ Me olemme koulussa. = We're at school. || The children are at school. || We're at the shop.
 - Me | me | we
-- olemme | olla | be | ole|mme:p4
+- olemme | olla | be | ol|e:st:la → e|mme:p4
 - koulussa | koulu | at school | koulu|ssa:ine
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # g2 | patterns
 ## P0117~g2-pat-at | town
 @ Sinä olet kahvilassa. = You're at the café. || I'm at the café. || You're at the shop.
 - Sinä | sinä | you
-- olet | olla | be | ole|t:p2
+- olet | olla | be | ol|e:st:la → e|t:p2
 - kahvilassa | kahvila | at the café | kahvila|ssa:ine
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # g3 | patterns
@@ -760,13 +760,13 @@
 ## P0119~g2-pat-at | town
 @ Te olette kirjastossa. = You're at the library. || He's at the library. || You're at the café.
 - Te | te | you (plural)
-- olette | olla | be | ole|tte:p5
+- olette | olla | be | ol|e:st:la → e|tte:p5
 - kirjastossa | kirjasto | at the library | kirjasto|ssa:ine
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # g2 | patterns
 ## P0120~g2-pat-at | town
 @ Olemme koulussa. = We're at school. || You're at school. || We're at the shop.
-- Olemme | olla | be | Ole|mme:p4
+- Olemme | olla | be | Ol|e:st:la → e|mme:p4
 - koulussa | koulu | at school | koulu|ssa:ine
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # g2 | patterns
@@ -785,7 +785,7 @@
 # g3 | patterns
 ## P0123~g2-pat-at | town
 @ Olet töissä. = You're at work. || Mikko is at work. || You're at the café.
-- Olet | olla | be | Ole|t:p2
+- Olet | olla | be | Ol|e:st:la → e|t:p2
 - töissä | työ | at work | t|ö:st:yö → ö|i:pl|ssä:ine::at (work)
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # y2b | patterns
@@ -823,7 +823,7 @@
 ## P0129~g2-pat-at | town
 @ Me olemme kirjastossa. = We're at the library. || You're at the library. || We're at the café.
 - Me | me | we
-- olemme | olla | be | ole|mme:p4
+- olemme | olla | be | ol|e:st:la → e|mme:p4
 - kirjastossa | kirjasto | at the library | kirjasto|ssa:ine
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # y2e | patterns
@@ -836,7 +836,7 @@
 ## P0131~g2-pat-at | town
 @ Me olemme kahvilassa. = We're at the café. || You're at the café. || We're at the shop.
 - Me | me | we
-- olemme | olla | be | ole|mme:p4
+- olemme | olla | be | ol|e:st:la → e|mme:p4
 - kahvilassa | kahvila | at the café | kahvila|ssa:ine
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # g3 | patterns
@@ -848,7 +848,7 @@
 # g2 | patterns
 ## P0133~g2-pat-at | town
 @ Olet kahvilassa. = You're at the café. || I'm at the café. || You're at the library.
-- Olet | olla | be | Ole|t:p2
+- Olet | olla | be | Ol|e:st:la → e|t:p2
 - kahvilassa | kahvila | at the café | kahvila|ssa:ine
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # g2 | patterns
@@ -868,7 +868,7 @@
 ## P0136~g2-pat-at | town
 @ Te olette kaupassa. = You're at the shop. || She's at the shop. || You're at the café.
 - Te | te | you (plural)
-- olette | olla | be | ole|tte:p5
+- olette | olla | be | ol|e:st:la → e|tte:p5
 - kaupassa | kauppa | at the shop | kau|p:gr:pp → p|a|ssa:ine
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # y2e | patterns
@@ -898,21 +898,21 @@
 # g3 | patterns
 ## P0141~g2-pat-at | town
 @ Olemme töissä. = We're at work. || They're at work. || We're at the library.
-- Olemme | olla | be | Ole|mme:p4
+- Olemme | olla | be | Ol|e:st:la → e|mme:p4
 - töissä | työ | at work | t|ö:st:yö → ö|i:pl|ssä:ine::at (work)
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # g3 | patterns
 ## P0142~g2-pat-at | town
 @ Te olette töissä. = You're at work. || Mum is at work. || You're at the shop.
 - Te | te | you (plural)
-- olette | olla | be | ole|tte:p5
+- olette | olla | be | ol|e:st:la → e|tte:p5
 - töissä | työ | at work | t|ö:st:yö → ö|i:pl|ssä:ine::at (work)
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # g2 | patterns
 ## P0143~g2-pat-at | town
 @ Minä olen kahvilassa. = I'm at the café. || The children are at the café. || I'm at the shop.
 - Minä | minä | I
-- olen | olla | be | ole|n:p1
+- olen | olla | be | ol|e:st:la → e|n:p1
 - kahvilassa | kahvila | at the café | kahvila|ssa:ine
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # g2 | patterns
@@ -1107,7 +1107,7 @@
 # g2 | patterns
 ## P0174~g2-pat-origin | people
 @ Olemme kotoisin Suomesta. = We're from Finland. || You're from Finland. || We're from England.
-- Olemme | olla | be | Ole|mme:p4
+- Olemme | olla | be | Ol|e:st:la → e|mme:p4
 - kotoisin | kotoisin | originally
 - Suomesta | Suomi | from Finland | Suom|e:st:i → e|sta:ela
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
@@ -1128,7 +1128,7 @@
 # g2 | patterns
 ## P0177~g2-pat-origin | people
 @ Olen kotoisin Englannista. = I'm from England. || She's from England. || I'm from Canada.
-- Olen | olla | be | Ole|n:p1
+- Olen | olla | be | Ol|e:st:la → e|n:p1
 - kotoisin | kotoisin | originally
 - Englannista | Englanti | from England | Engla|nn:gr:nt → nn|i|sta:ela
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
@@ -1136,7 +1136,7 @@
 ## P0178~g2-pat-origin | people
 @ Minä olen kotoisin Englannista. = I'm from England. || You're from England. || I'm from Finland.
 - Minä | minä | I
-- olen | olla | be | ole|n:p1
+- olen | olla | be | ol|e:st:la → e|n:p1
 - kotoisin | kotoisin | originally
 - Englannista | Englanti | from England | Engla|nn:gr:nt → nn|i|sta:ela
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
@@ -1151,7 +1151,7 @@
 # g3 | patterns
 ## P0180~g2-pat-origin | people
 @ Olette kotoisin Italiasta. = You're from Italy. || We're from Italy. || You're from Canada.
-- Olette | olla | be | Ole|tte:p5
+- Olette | olla | be | Ol|e:st:la → e|tte:p5
 - kotoisin | kotoisin | originally
 - Italiasta | Italia | from Italy | Italia|sta:ela
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
@@ -1167,7 +1167,7 @@
 ## P0182~g2-pat-origin | people
 @ Minä olen kotoisin Suomesta. = I'm from Finland. || The children are from Finland. || I'm from Canada.
 - Minä | minä | I
-- olen | olla | be | ole|n:p1
+- olen | olla | be | ol|e:st:la → e|n:p1
 - kotoisin | kotoisin | originally
 - Suomesta | Suomi | from Finland | Suom|e:st:i → e|sta:ela
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
@@ -1182,7 +1182,7 @@
 ## P0184~g2-pat-origin | people
 @ Te olette kotoisin Ruotsista. = You're from Sweden. || The children are from Sweden. || You're from Italy.
 - Te | te | you (plural)
-- olette | olla | be | ole|tte:p5
+- olette | olla | be | ol|e:st:la → e|tte:p5
 - kotoisin | kotoisin | originally
 - Ruotsista | Ruotsi | from Sweden | Ruotsi|sta:ela
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
@@ -1190,7 +1190,7 @@
 ## P0185~g2-pat-origin | people
 @ Sinä olet kotoisin Suomesta. = You're from Finland. || We're from Finland. || You're from England.
 - Sinä | sinä | you
-- olet | olla | be | ole|t:p2
+- olet | olla | be | ol|e:st:la → e|t:p2
 - kotoisin | kotoisin | originally
 - Suomesta | Suomi | from Finland | Suom|e:st:i → e|sta:ela
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
@@ -1227,7 +1227,7 @@
 ## P0190~g2-pat-origin | people
 @ Me olemme kotoisin Suomesta. = We're from Finland. || You're from Finland. || We're from Canada.
 - Me | me | we
-- olemme | olla | be | ole|mme:p4
+- olemme | olla | be | ol|e:st:la → e|mme:p4
 - kotoisin | kotoisin | originally
 - Suomesta | Suomi | from Finland | Suom|e:st:i → e|sta:ela
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
@@ -1235,7 +1235,7 @@
 ## P0191~g2-pat-origin | people
 @ Te olette kotoisin Suomesta. = You're from Finland. || I'm from Finland. || You're from Canada.
 - Te | te | you (plural)
-- olette | olla | be | ole|tte:p5
+- olette | olla | be | ol|e:st:la → e|tte:p5
 - kotoisin | kotoisin | originally
 - Suomesta | Suomi | from Finland | Suom|e:st:i → e|sta:ela
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
@@ -1250,14 +1250,14 @@
 ## P0193~g2-pat-origin | people
 @ Me olemme kotoisin Kanadasta. = We're from Canada. || You're from Canada. || We're from Finland.
 - Me | me | we
-- olemme | olla | be | ole|mme:p4
+- olemme | olla | be | ol|e:st:la → e|mme:p4
 - kotoisin | kotoisin | originally
 - Kanadasta | Kanada | from Canada | Kanada|sta:ela
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # g2 | patterns
 ## P0194~g2-pat-origin | people
 @ Olette kotoisin Suomesta. = You're from Finland. || We're from Finland. || You're from England.
-- Olette | olla | be | Ole|tte:p5
+- Olette | olla | be | Ol|e:st:la → e|tte:p5
 - kotoisin | kotoisin | originally
 - Suomesta | Suomi | from Finland | Suom|e:st:i → e|sta:ela
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
@@ -1271,21 +1271,21 @@
 # g2 | patterns
 ## P0196~g2-pat-origin | people
 @ Olette kotoisin Kanadasta. = You're from Canada. || She's from Canada. || You're from Finland.
-- Olette | olla | be | Ole|tte:p5
+- Olette | olla | be | Ol|e:st:la → e|tte:p5
 - kotoisin | kotoisin | originally
 - Kanadasta | Kanada | from Canada | Kanada|sta:ela
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # g2 | patterns
 ## P0197~g2-pat-origin | people
 @ Olemme kotoisin Kanadasta. = We're from Canada. || The children are from Canada. || We're from Finland.
-- Olemme | olla | be | Ole|mme:p4
+- Olemme | olla | be | Ol|e:st:la → e|mme:p4
 - kotoisin | kotoisin | originally
 - Kanadasta | Kanada | from Canada | Kanada|sta:ela
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # g3 | patterns
 ## P0198~g2-pat-origin | people
 @ Olen kotoisin Italiasta. = I'm from Italy. || The children are from Italy. || I'm from England.
-- Olen | olla | be | Ole|n:p1
+- Olen | olla | be | Ol|e:st:la → e|n:p1
 - kotoisin | kotoisin | originally
 - Italiasta | Italia | from Italy | Italia|sta:ela
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
@@ -1293,14 +1293,14 @@
 ## P0199~g2-pat-origin | people
 @ Te olette kotoisin Italiasta. = You're from Italy. || I'm from Italy. || You're from England.
 - Te | te | you (plural)
-- olette | olla | be | ole|tte:p5
+- olette | olla | be | ol|e:st:la → e|tte:p5
 - kotoisin | kotoisin | originally
 - Italiasta | Italia | from Italy | Italia|sta:ela
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # g2 | patterns
 ## P0200~g2-pat-origin | people
 @ Olet kotoisin Suomesta. = You're from Finland. || She's from Finland. || You're from England.
-- Olet | olla | be | Ole|t:p2
+- Olet | olla | be | Ol|e:st:la → e|t:p2
 - kotoisin | kotoisin | originally
 - Suomesta | Suomi | from Finland | Suom|e:st:i → e|sta:ela
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
@@ -1315,7 +1315,7 @@
 ## P0202~g2-pat-origin | people
 @ Minä olen kotoisin Italiasta. = I'm from Italy. || Mum is from Italy. || I'm from Canada.
 - Minä | minä | I
-- olen | olla | be | ole|n:p1
+- olen | olla | be | ol|e:st:la → e|n:p1
 - kotoisin | kotoisin | originally
 - Italiasta | Italia | from Italy | Italia|sta:ela
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
@@ -1323,54 +1323,54 @@
 ## P0203~g2-pat-origin | people
 @ Sinä olet kotoisin Ruotsista. = You're from Sweden. || Anna is from Sweden. || You're from England.
 - Sinä | sinä | you
-- olet | olla | be | ole|t:p2
+- olet | olla | be | ol|e:st:la → e|t:p2
 - kotoisin | kotoisin | originally
 - Ruotsista | Ruotsi | from Sweden | Ruotsi|sta:ela
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # c1c | patterns
 ## P0204~c1c-pat-olla | home
 @ Olemme kotona. = We're at home. || She's at home. || We're here.
-- Olemme | olla | be | Ole|mme:p4
+- Olemme | olla | be | Ol|e:st:la → e|mme:p4
 - kotona | koti | at home | kot|o:st:i → o|na:ess::at
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # c1c | patterns
 ## P0205~c1c-pat-olla | home
 @ Olemme täällä. = We're here. || He's here. || We're at school.
-- Olemme | olla | be | Ole|mme:p4
+- Olemme | olla | be | Ol|e:st:la → e|mme:p4
 - täällä | täällä | here
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # c1c | patterns
 ## P0206~c1c-pat-olla | home
 @ Me olemme kotona. = We're at home. || You're at home. || We're at school.
 - Me | me | we
-- olemme | olla | be | ole|mme:p4
+- olemme | olla | be | ol|e:st:la → e|mme:p4
 - kotona | koti | at home | kot|o:st:i → o|na:ess::at
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # c1c | patterns
 ## P0207~c1c-pat-olla | home
 @ Sinä olet kotona. = You're at home. || I'm at home. || You're at school.
 - Sinä | sinä | you
-- olet | olla | be | ole|t:p2
+- olet | olla | be | ol|e:st:la → e|t:p2
 - kotona | koti | at home | kot|o:st:i → o|na:ess::at
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # c1c | patterns
 ## P0208~c1c-pat-olla | home
 @ Minä olen täällä. = I'm here. || They're here. || I'm at school.
 - Minä | minä | I
-- olen | olla | be | ole|n:p1
+- olen | olla | be | ol|e:st:la → e|n:p1
 - täällä | täällä | here
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # c1c | patterns
 ## P0209~c1c-pat-olla | home
 @ Minä olen kotona. = I'm at home. || You're at home. || I'm at school.
 - Minä | minä | I
-- olen | olla | be | ole|n:p1
+- olen | olla | be | ol|e:st:la → e|n:p1
 - kotona | koti | at home | kot|o:st:i → o|na:ess::at
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # c1c | patterns
 ## P0210~c1c-pat-olla | home
 @ Olen kotona. = I'm at home. || They're at home. || I'm at work.
-- Olen | olla | be | Ole|n:p1
+- Olen | olla | be | Ol|e:st:la → e|n:p1
 - kotona | koti | at home | kot|o:st:i → o|na:ess::at
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # c1c | patterns
@@ -1390,13 +1390,13 @@
 # c1c | patterns
 ## P0213~c1c-pat-olla | home
 @ Olet täällä. = You're here. || They're here. || You're at school.
-- Olet | olla | be | Ole|t:p2
+- Olet | olla | be | Ol|e:st:la → e|t:p2
 - täällä | täällä | here
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # c2a | patterns
 ## P0214~c2a-pat-origin | people
 @ Olet kotoisin Englannista. = You're from England. || He's from England. || You're from Italy.
-- Olet | olla | be | Ole|t:p2
+- Olet | olla | be | Ol|e:st:la → e|t:p2
 - kotoisin | kotoisin | originally
 - Englannista | Englanti | from England | Engla|nn:gr:nt → nn|i|sta:ela
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
@@ -1404,14 +1404,14 @@
 ## P0215~c2a-pat-origin | people
 @ Me olemme kotoisin Englannista. = We're from England. || I'm from England. || We're from Sweden.
 - Me | me | we
-- olemme | olla | be | ole|mme:p4
+- olemme | olla | be | ol|e:st:la → e|mme:p4
 - kotoisin | kotoisin | originally
 - Englannista | Englanti | from England | Engla|nn:gr:nt → nn|i|sta:ela
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # c2a | patterns
 ## P0216~c2a-pat-origin | people
 @ Olen kotoisin Kanadasta. = I'm from Canada. || You're from Canada. || I'm from Sweden.
-- Olen | olla | be | Ole|n:p1
+- Olen | olla | be | Ol|e:st:la → e|n:p1
 - kotoisin | kotoisin | originally
 - Kanadasta | Kanada | from Canada | Kanada|sta:ela
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
@@ -1419,14 +1419,14 @@
 ## P0217~c2a-pat-origin | people
 @ Sinä olet kotoisin Virosta. = You're from Estonia. || I'm from Estonia. || You're from England.
 - Sinä | sinä | you
-- olet | olla | be | ole|t:p2
+- olet | olla | be | ol|e:st:la → e|t:p2
 - kotoisin | kotoisin | originally
 - Virosta | Viro | from Estonia | Viro|sta:ela
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # c2a | patterns
 ## P0218~c2a-pat-origin | people
 @ Olemme kotoisin Virosta. = We're from Estonia. || You're from Estonia. || We're from England.
-- Olemme | olla | be | Ole|mme:p4
+- Olemme | olla | be | Ol|e:st:la → e|mme:p4
 - kotoisin | kotoisin | originally
 - Virosta | Viro | from Estonia | Viro|sta:ela
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
@@ -1434,14 +1434,14 @@
 ## P0219~c2a-pat-origin | people
 @ Te olette kotoisin Virosta. = You're from Estonia. || He's from Estonia. || You're from Finland.
 - Te | te | you (plural)
-- olette | olla | be | ole|tte:p5
+- olette | olla | be | ol|e:st:la → e|tte:p5
 - kotoisin | kotoisin | originally
 - Virosta | Viro | from Estonia | Viro|sta:ela
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # c2a | patterns
 ## P0220~c2a-pat-origin | people
 @ Olen kotoisin Virosta. = I'm from Estonia. || You're from Estonia. || I'm from Finland.
-- Olen | olla | be | Ole|n:p1
+- Olen | olla | be | Ol|e:st:la → e|n:p1
 - kotoisin | kotoisin | originally
 - Virosta | Viro | from Estonia | Viro|sta:ela
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
@@ -1449,14 +1449,14 @@
 ## P0221~c2a-pat-origin | people
 @ Me olemme kotoisin Italiasta. = We're from Italy. || You're from Italy. || We're from Estonia.
 - Me | me | we
-- olemme | olla | be | ole|mme:p4
+- olemme | olla | be | ol|e:st:la → e|mme:p4
 - kotoisin | kotoisin | originally
 - Italiasta | Italia | from Italy | Italia|sta:ela
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # c2a | patterns
 ## P0222~c2a-pat-origin | people
 @ Olet kotoisin Virosta. = You're from Estonia. || We're from Estonia. || You're from Finland.
-- Olet | olla | be | Ole|t:p2
+- Olet | olla | be | Ol|e:st:la → e|t:p2
 - kotoisin | kotoisin | originally
 - Virosta | Viro | from Estonia | Viro|sta:ela
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
@@ -1464,7 +1464,7 @@
 ## P0223~c2a-pat-origin | people
 @ Sinä olet kotoisin Italiasta. = You're from Italy. || We're from Italy. || You're from England.
 - Sinä | sinä | you
-- olet | olla | be | ole|t:p2
+- olet | olla | be | ol|e:st:la → e|t:p2
 - kotoisin | kotoisin | originally
 - Italiasta | Italia | from Italy | Italia|sta:ela
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).

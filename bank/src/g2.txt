@@ -61,7 +61,7 @@ ph 8-9 num five years
 
 ## g2e | people
 @ Lapset ovat koulussa. = The children are at school. || The child is at school. || The children are going to school.
-- ovat | olla | they are
+- ovat | olla | they are | o|vat:p6
 - koulussa | koulu | at school | koulu|ssa:ine::in / at
 @ Lapset ovat koulussa kello kolmeen asti. = The children are at school until three o'clock. || The children are at school from three o'clock. || The children are at school at three o'clock.
 - kello | o'clock

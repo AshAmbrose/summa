@@ -29,7 +29,7 @@ ph 4-5 neg I don't have time
 ## y2b-b | home
 @ Minulla ei ole autoa. = I don't have a car. || I have a car. || I don't have a bike.
 - ei | ei | doesn't | ei
-- ole | olla | be
+- ole | olla | be | ol|e:st:la → e
 - autoa | auto | car | auto|a:par::(none)
 ph 0-2 poss I don't have
 ! No car, partitive :: Minulla on auto, but minulla ei ole autoa. What you don't have takes the partitive.
@@ -71,7 +71,7 @@ ph 2-3 neg I'm not
 ? Tuletko mukaan elokuviin? = Are you coming to the cinema?
 @ En tänään, olen liian väsynyt. = Not today, I'm too tired. || Yes, today I'm not tired. || Not today, I'm too busy.
 - tänään | today
-- olen | olla | I am | ole|n:p1
+- olen | olla | I am | ol|e:st:la → e|n:p1
 - liian | too
 - väsynyt | tired
 ! A short no :: The negative verb can stand alone: en tänään, not today.

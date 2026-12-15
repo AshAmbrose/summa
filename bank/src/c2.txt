@@ -129,7 +129,7 @@ ph 1-2 neg doesn't live
 ph 1-2 neg doesn't live
 @ Emme ole lauantaina kotona, koska olemme mökillä. = We're not at home on Saturday, because we're at the cottage. || We're at home on Saturday, because we're not at the cottage. || They're not at home on Saturday, because they're at the cottage.
 - Emme | ei | we don't | E|mme:p4
-- ole | olla | be (stem)
+- ole | olla | be (stem) | ol|e:st:la → e
 - koska | because
 - mökillä | mökki | at the cottage | mö|k:gr:kk → k|i|llä:ade::at
 ph 0-1 neg we're not
@@ -184,15 +184,18 @@ ph 1-2 neg don't speak
 @ Mistä sinä olet kotoisin? = Where are you from? || Where do you live? || Where is she from?
 - Mistä | mikä | where from | Mi:st:mikä → mi|stä:ela::from
 ! Question words :: mikä (what), kuka (who), missä (where), mistä (where from), mihin (where to), milloin (when). They go first in the sentence.
+! mikä :: mikä is irregular: its other forms are built on mi- (mitä, missä, mistä, mihin).
 @ Mistä sinä olet kotoisin ja missä asut nyt? = Where are you from, and where do you live now? || Where do you live, and where are you from now? || Where is she from, and where does she live now?
 - missä | mikä | where | mi:st:mikä → mi|ssä:ine::where
 - asut | asua | you live | asu|t:p2
 - nyt | now
+! mikä :: mikä is irregular: its other forms are built on mi- (mitä, missä, mistä, mihin).
 @ Missä Pedro asuu, ja mitä kieltä hän puhuu? = Where does Pedro live, and what language does he speak? || Where is Pedro from, and what language does he speak? || Where does Pedro live, and what does he eat?
 - Missä | mikä | where | Mi:st:mikä → mi|ssä:ine::where
 - mitä | mikä | what | mi:st:mikä → mi|tä:par::(what)
 - Pedro | Pedro | Pedro
 - kieltä | kieli | language | kiel:st:kieli → kiel|tä:par::(partitive)
+! mikä :: mikä is irregular: its other forms are built on mi- (mitä, missä, mistä, mihin).
 
 ## c2d4 | people
 @ Kuka hän on? = Who is she? || Who are you? || What is it?

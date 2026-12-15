@@ -218,6 +218,21 @@ test('chapter-based placement starts at first missed unit and marks earlier unit
   assert.equal(cur2.u.id, 'g1');
 });
 
+test('targetsOf() never returns the mi piece of mitä/missä/mistä', () => {
+  const pool = T.pool();
+  const mita = pool.find(i => i.fi === 'Mitä kuuluu?');
+  assert.ok(mita, 'expected Mitä kuuluu? in pool');
+  const t1 = T.targetsOf(mita);
+  assert.ok(!t1.some(x => x.w.text === 'Mitä' && x.p.t.toLowerCase() === 'mi'), 'mi in Mitä should be skipped');
+  assert.ok(t1.some(x => x.w.text === 'Mitä' && x.p.t === 'tä'), 'case ending -tä should still be a target');
+
+  const missa = pool.find(i => i.fi.includes('Missä Pedro asuu'));
+  assert.ok(missa, 'expected Missä Pedro asuu sentence in pool');
+  const t2 = T.targetsOf(missa);
+  assert.ok(!t2.some(x => x.w.lemma === 'mikä' && x.p.t.toLowerCase() === 'mi'), 'mi in Missä/mitä should be skipped');
+  assert.ok(t2.some(x => x.w.text === 'Missä' && x.p.t === 'ssä'), 'case ending -ssä should still be a target');
+});
+
 test('window.__summaTest is hidden in production hosts and shown on localhost or ?test=1', () => {
   const prod = loadApp('ashambrose.github.io', '');
   assert.equal(prod.__summaTest, undefined);

@@ -38,6 +38,7 @@ ph 0-1 agr good night
 - Mitä | mikä | what | Mi:st:mikä → mi|tä:par::(what)
 - kuuluu | kuulua | is heard | kuulu|u:p3
 ! Mitä kuuluu :: Literally "what is heard?" It's the everyday "how are you?"
+! mikä :: mikä is irregular: its other forms are built on mi- (mitä, missä, mistä, mihin).
 @ Kiitos, hyvää. = Fine, thanks. || No, thanks. || Thanks, goodbye.
 - hyvää | hyvä | good | hyvä|ä:par::(partitive)
 @ Hauska tutustua! = Nice to meet you! || Welcome! || See you tomorrow!

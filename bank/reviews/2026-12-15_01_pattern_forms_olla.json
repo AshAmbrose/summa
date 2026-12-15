@@ -1,0 +1,12 @@
+{
+  "reviewer": "Breakdown-only re-segmentation of previously reviewed olla forms (2026-12-15)",
+  "verdict": "ok",
+  "note": "Re-segmented olen/olet/olemme/olette to ol|e:st:la → e|<ending> and ovat to o|vat:p6; no Finnish text changed.",
+  "forms": [
+    ["olemme", "olla", "ol|e:st:la → e|mme:p4"],
+    ["olen", "olla", "ol|e:st:la → e|n:p1"],
+    ["olet", "olla", "ol|e:st:la → e|t:p2"],
+    ["olette", "olla", "ol|e:st:la → e|tte:p5"],
+    ["ovat", "olla", "o|vat:p6"]
+  ]
+}

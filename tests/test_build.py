@@ -93,6 +93,20 @@ class TestCompiledBank(unittest.TestCase):
         ]
         self.assertEqual(bad, [], f"Sentences with non-'olla' lemma for 'on': {bad[:10]}")
 
+    def test_olla_segmentation_is_consistent(self):
+        bad = []
+        for s in self.bank:
+            for w in s['words']:
+                if (w.get('lemma') or '').lower() != 'olla':
+                    continue
+                parts = w.get('parts', [])
+                if not parts:
+                    continue
+                first = parts[0]['t'].lower()
+                if first == 'ole' or first == 'ova':
+                    bad.append((s['id'], w['text'], [p['t'] for p in parts]))
+        self.assertEqual(bad, [], f"Inconsistent olla segmentation: {bad[:10]}")
+
     def test_written_se_is_not_spoken_han(self):
         bad = [
             s['id']

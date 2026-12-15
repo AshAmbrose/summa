@@ -38,8 +38,8 @@ ASUA = conj('asua', 'live', [('asun', 'asu|n:p1'), ('asut', 'asu|t:p2'), ('asuu'
                             ('asumme', 'asu|mme:p4'), ('asutte', 'asu|tte:p5'), ('asuvat', 'asu|vat:p6')])
 PUHUA = conj('puhua', 'speak', [('puhun', 'puhu|n:p1'), ('puhut', 'puhu|t:p2'), ('puhuu', 'puhu|u:p3:-V:he/she'),
                                ('puhumme', 'puhu|mme:p4'), ('puhutte', 'puhu|tte:p5'), ('puhuvat', 'puhu|vat:p6')])
-OLLA = conj('olla', 'be', [('olen', 'ole|n:p1'), ('olet', 'ole|t:p2'), ('on', None),
-                          ('olemme', 'ole|mme:p4'), ('olette', 'ole|tte:p5'), ('ovat', 'o|vat:p6')])
+OLLA = conj('olla', 'be', [('olen', 'ol|e:st:la → e|n:p1'), ('olet', 'ol|e:st:la → e|t:p2'), ('on', None),
+                          ('olemme', 'ol|e:st:la → e|mme:p4'), ('olette', 'ol|e:st:la → e|tte:p5'), ('ovat', 'o|vat:p6')])
 TULLA = conj('tulla', 'come', [('tulen', 'tul|e:st:la → e|n:p1'), ('tulet', 'tul|e:st:la → e|t:p2'), ('tulee', 'tul|e:st:la → e|e:p3:-V:he/she'),
                               ('tulemme', 'tul|e:st:la → e|mme:p4'), ('tulette', 'tul|e:st:la → e|tte:p5'), ('tulevat', 'tul|e:st:la → e|vat:p6')])
 

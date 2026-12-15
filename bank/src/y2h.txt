@@ -2,13 +2,13 @@
 
 ## y2h-a | travel
 @ Olen käynyt Lapissa. = I've been to Lapland. || I'm going to Lapland. || I've never been to Lapland.
-- Olen | olla | I have | Ole|n:p1
+- Olen | olla | I have | Ol|e:st:la → e|n:p1
 - käynyt | käydä | been | käy|nyt:part:-nyt
 - Lapissa | Lappi | in Lapland | La|p:gr:pp → p|i|ssa:ine
 ph 0-1 perf I've been
 ! Been to :: käydä + -ssa means been somewhere and come back: olen käynyt Lapissa.
 @ Oletko koskaan käynyt Lapissa talvella? = Have you ever been to Lapland in winter? || Have you ever been to Lapland in summer? || Are you going to Lapland in winter?
-- Oletko | olla | have you | Ole|t:p2|ko:ko
+- Oletko | olla | have you | Ol|e:st:la → e|t:p2|ko:ko
 ph 0-2 perf have you ever been
 ? Oletko koskaan käynyt Lapissa? = Have you ever been to Lapland?
 @ En ole koskaan käynyt, mutta haluaisin nähdä revontulet. = I've never been, but I'd like to see the northern lights. || I've been many times, and I've seen the northern lights. || I've never been, and I don't want to see the northern lights.
@@ -39,7 +39,7 @@ ph 3-4 num ten years
 - ollut | olla | been | ol|lut:part:-lut
 - kokouksissa | kokous | in meetings | kokou|ks:st:s → ks|i:pl|ssa:ine
 - enkä | ei | and I don't | e|n:p1|kä:kaan:-kä:and not
-- ole | olla | be
+- ole | olla | be | ol|e:st:la → e
 - vielä | yet
 - syönyt | syödä | eaten | syö|nyt:part:-nyt
 ph 0-1 perf I've been
@@ -48,7 +48,7 @@ ph 5-8 neg I haven't eaten
 
 ## y2h-c | people
 @ Olemme asuneet Vancouverissa viisi vuotta. = We've lived in Vancouver for five years. || We lived in Vancouver five years ago. || We've lived in Vancouver for fifteen years.
-- Olemme | olla | we have | Ole|mme:p4
+- Olemme | olla | we have | Ol|e:st:la → e|mme:p4
 - asuneet | asua | lived | asu|neet:part:-neet:(plural)
 - Vancouverissa | Vancouver | in Vancouver | Vancouver|i:hv:+i|ssa:ine
 ph 0-1 perf we have lived
