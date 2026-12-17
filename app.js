@@ -598,7 +598,7 @@ function renderPath(v){
 }
 const unitById = id => MERGED.find(x => x.id === id);
 if (typeof location === 'undefined' || ['localhost', '127.0.0.1', ''].includes(location.hostname) || location.search.includes('test=1')) {
-  window.__summaTest = {queue: () => L ? L.queue.map(i => (i.unit || "") + ":" + i.fi.slice(0, 22)) : [], markSeen: () => L.queue.forEach(i => seen.add(keyOf(i.fi))), openStep: (u, k) => openStep(u, k), pool: () => pool, ace: () => { if (!L) return; L.results = L.queue.slice(0, L.n).map(it => ({it, type: 'read', good: true})); L.i = L.n; nextInLesson(); }, prof: () => JSON.parse(JSON.stringify(profile)), merge: (a, b) => mergeProfiles(normProfile(a), normProfile(b)), normProfile: p => normProfile(p), clean, targetsOf, unitState: () => unitState(MERGED), unitWordList: id => unitWordList(unitById(id)), paginateWords, newPlacement, plQuestion, plAnswer, plFinish, vgap: fi => { const it = pool.find(x => x.fi === fi); return it ? verbGap(it) : null; }, newin: () => CH_UNITS.map(u => u.id + ': ' + newInUnit(u.id).map(x => x.fi + '=' + x.en).join('; ')), vcount: () => pool.filter(i => verbGap(i)).length, check: (fi, a) => { const it = pool.find(x => x.fi === fi); return it ? checkTranslation(it, a).good : null; }};
+  window.__summaTest = {queue: () => L ? L.queue.map(i => (i.unit || "") + ":" + i.fi.slice(0, 22)) : [], markSeen: () => L.queue.forEach(i => seen.add(keyOf(i.fi))), openStep: (u, k) => openStep(u, k), pool: () => pool, ace: () => { if (!L) return; L.results = L.queue.slice(0, L.n).map(it => ({it, type: 'read', good: true})); L.i = L.n; nextInLesson(); }, prof: () => JSON.parse(JSON.stringify(profile)), merge: (a, b) => mergeProfiles(normProfile(a), normProfile(b)), normProfile: p => normProfile(p), clean, targetsOf, unitState: () => unitState(MERGED), unitWordList: id => unitWordList(unitById(id)), paginateWords, wordFormats, pickWordFormat, newPlacement, plQuestion, plAnswer, plFinish, vgap: fi => { const it = pool.find(x => x.fi === fi); return it ? verbGap(it) : null; }, newin: () => CH_UNITS.map(u => u.id + ': ' + newInUnit(u.id).map(x => x.fi + '=' + x.en).join('; ')), vcount: () => pool.filter(i => verbGap(i)).length, check: (fi, a) => { const it = pool.find(x => x.fi === fi); return it ? checkTranslation(it, a).good : null; }};
 }
 function saveScore(uid, k, right, total){ const p = P(); p.scores = p.scores || {}; p.scores[uid] = p.scores[uid] || {}; const old = p.scores[uid][k]; const pct = total ? right / total : 1; if (!old || pct >= old.best) p.scores[uid][k] = {best: pct, r: right, t: total, at: Date.now()}; else p.scores[uid][k] = {...old, at: Date.now()}; saveProfile(); }
 const scoreOf = (uid, k) => profile.path && profile.path.scores && profile.path.scores[uid] && profile.path.scores[uid][k];
@@ -654,6 +654,7 @@ function lowerUnlessName(w){ const l = w.lemma || w.text; return l[0] !== l[0].t
 // New words are taught in dictionary form (Kanada, not Kanadassa), with the sentence form shown underneath.
 let LEMMA_EN = null, LAST_EX = [];
 let LAST_TYPE = (() => { try { return JSON.parse(localStorage.getItem('fww-lasttype') || '{}'); } catch (e) { return {}; } })();
+let LAST_WFORM = (() => { try { return JSON.parse(localStorage.getItem('fww-lastwform') || '{}'); } catch (e) { return {}; } })();
 function lemmaEn(){
   if (LEMMA_EN) return LEMMA_EN; LEMMA_EN = {};
   pool.forEach(it => (it.words || []).forEach(w => { const l = (w.lemma || '').toLowerCase(); if (l && w.text === w.lemma && !LEMMA_EN[l] && w.gloss) LEMMA_EN[l] = w.gloss.replace(/^(a|an|the) /i, ''); }));
@@ -690,7 +691,7 @@ function newInUnit(id){
 }
 function unitWordList(u){
   if (u.chapter && !u.vocab) { const nw = newInUnit(u.id); if (nw.length) return nw; }
-  if (u.vocab) { const vs = u.vocab.map(w => ({fi: w.fi, en: w.en, pic: w.pic, lemma: w.fi})), extra = u.chapter ? newInUnit(u.id).filter(x => !vs.some(v => v.fi.toLowerCase() === x.fi)) : []; return shuffle(vs.filter(w => (profile.vocab[w.fi] ?? 0) < 1)).concat(shuffle(vs.filter(w => (profile.vocab[w.fi] ?? 0) >= 1))).concat(extra); }
+  if (u.vocab) { const vs = u.vocab.map(w => ({fi: w.fi, en: w.en, pic: w.pic, group: w.group, lemma: w.fi})), extra = u.chapter ? newInUnit(u.id).filter(x => !vs.some(v => v.fi.toLowerCase() === x.fi)) : []; return shuffle(vs.filter(w => (profile.vocab[w.fi] ?? 0) < 1)).concat(shuffle(vs.filter(w => (profile.vocab[w.fi] ?? 0) >= 1))).concat(extra); }
   if (u.topic) { const c = catOf(u.topic); return shuffle(c.words.filter(w => (profile.vocab[w.fi] ?? 0) < 2)).concat(shuffle(c.words)).filter((w, i, a) => a.findIndex(x => x.fi === w.fi) === i).slice(0, 5).map(w => ({fi: w.fi, en: w.en, lemma: w.fi})); }
   const ws = [];
   const exs = LAST_EX.filter(i => i.unit === u.id);
@@ -708,34 +709,252 @@ function paginateWords(ws){
   for (let i = 0; i < ws.length; i += size) out.push(ws.slice(i, i + size));
   return out;
 }
+function wordFormats(u, ws){
+  const fmts = ['quiz'];
+  if (ws.length >= 2) fmts.push('match');
+  if (u && u.groups) {
+    const gs = Object.keys(u.groups);
+    if (gs.length >= 2 && gs.filter(g => ws.some(w => w.group === g)).length >= 2) fmts.push('sort');
+  }
+  const picN = ws.filter(w => w.pic).length;
+  if (picN >= 4 && picN * 2 > ws.length) fmts.push('picdrop');
+  return fmts;
+}
+function pickWordFormat(u, ws, last){
+  const avail = wordFormats(u, ws);
+  const cands = avail.filter(f => f !== last);
+  const pickFrom = cands.length ? cands : avail;
+  return pickFrom[Math.floor(Math.random() * pickFrom.length)];
+}
+function chunksOf(arr, max){
+  const out = [];
+  for (let i = 0; i < arr.length; i += max) out.push(arr.slice(i, i + max));
+  return out;
+}
 function renderUnitWords(v){
   const ep = navEpoch, u = unitById(ph.unit), ws = unitWordList(u);
   if (!ws.length) { finishStep(u.id, 1); ph = {view: 'path', unit: null}; renderPHome(); return; }
-  const pages = paginateWords(ws);
-  let pi = 0, i = 0, phase = 'learn', score = 0;
+  const fmt = pickWordFormat(u, ws, LAST_WFORM[u.id]);
+  LAST_WFORM[u.id] = fmt;
+  try { localStorage.setItem('fww-lastwform', JSON.stringify(LAST_WFORM)); } catch (e) {}
+  // Keep sortable words together when Sort is active so each round has clear group items
+  const ordered = fmt === 'sort' && u.groups
+    ? ws.filter(w => w.group && u.groups[w.group]).concat(ws.filter(w => !w.group || !u.groups[w.group]))
+    : ws;
+  const pages = paginateWords(ordered);
+  let pi = 0, i = 0, phase = 'learn', score = 0, total = 0;
+  const markKnown = w => { if (u.vocab) profile.vocab[w.fi] = Math.max(1, profile.vocab[w.fi] || 0); };
+  const wireBack = () => { const pb = $('pback'); if (pb) pb.onclick = e => { e.preventDefault(); drillNow = ''; ph = {view: 'path', unit: null}; renderPHome(); }; };
+  const nextPage = () => { pi++; if (pi < pages.length) { phase = 'learn'; i = 0; } else phase = 'done'; draw(); };
+
+  const drawMatch = (words, partTag, onDone) => {
+    const rounds = chunksOf(words, 5); let ri = 0;
+    const runRound = () => {
+      if (navEpoch !== ep) return;
+      const rws = rounds[ri], rightOrder = shuffle(rws);
+      const rTag = rounds.length > 1 ? ` · Round ${ri + 1} of ${rounds.length}` : '';
+      let selL = null, selR = null, locked = false, matched = 0;
+      const missed = new Set();
+      v.innerHTML = `<p style="margin-top:0"><a href="#practise" id="pback" class="small">← Learning path</a></p><div class="card1"><div class="prog">Match the pairs${partTag}${rTag}</div><div class="small muted" style="margin-top:6px">Tap a Finnish word and its English meaning.</div>
+        <div class="mpairs"><div class="mcol">${rws.map((w, k) => `<button class="mtile fi" data-side="l" data-k="${k}">${esc(w.fi)}</button>`).join('')}</div>
+        <div class="mcol">${rightOrder.map((w, k) => `<button class="mtile" data-side="r" data-k="${k}">${esc(w.en)}</button>`).join('')}</div></div></div>`;
+      wireBack();
+      const checkPair = () => {
+        if (selL === null || selR === null) return;
+        const lw = rws[selL], rw = rightOrder[selR];
+        const lb = v.querySelector(`[data-side="l"][data-k="${selL}"]`), rb = v.querySelector(`[data-side="r"][data-k="${selR}"]`);
+        lb.classList.remove('on'); rb.classList.remove('on');
+        if (lw.fi === rw.fi) {
+          lb.classList.add('ok', 'done'); rb.classList.add('ok', 'done'); lb.disabled = true; rb.disabled = true;
+          if (!missed.has(lw.fi)) { score++; markKnown(lw); }
+          if (hearFirst()) speak(lw.fi);
+          selL = null; selR = null; matched++;
+          if (matched === rws.length) {
+            total += rws.length;
+            setTimeout(() => { if (navEpoch !== ep) return; ri++; ri < rounds.length ? runRound() : onDone(); }, 450);
+          }
+        } else {
+          locked = true; missed.add(lw.fi); missed.add(rw.fi);
+          lb.classList.add('bad'); rb.classList.add('bad');
+          selL = null; selR = null;
+          setTimeout(() => { if (navEpoch !== ep) return; lb.classList.remove('bad'); rb.classList.remove('bad'); locked = false; }, 450);
+        }
+      };
+      v.querySelector('.mpairs').onclick = e => {
+        if (locked) return;
+        const b = e.target.closest('.mtile'); if (!b || b.disabled) return;
+        const side = b.dataset.side, k = +b.dataset.k;
+        v.querySelectorAll(`[data-side="${side}"].on`).forEach(x => x.classList.remove('on'));
+        if (side === 'l') { selL = selL === k ? null : k; if (selL !== null) b.classList.add('on'); }
+        else { selR = selR === k ? null : k; if (selR !== null) b.classList.add('on'); }
+        checkPair();
+      };
+    };
+    runRound();
+  };
+
+  const drawSort = (words, partTag, onDone) => {
+    const gs = Object.entries(u.groups), rounds = chunksOf(words, 6); let ri = 0;
+    const hintText = u.groupHint || 'Try another group.';
+    const runRound = () => {
+      if (navEpoch !== ep) return;
+      const rws = shuffle(rounds[ri]);
+      const rTag = rounds.length > 1 ? ` · Round ${ri + 1} of ${rounds.length}` : '';
+      let sel = null, doneN = 0;
+      const missed = new Set();
+      v.innerHTML = `<p style="margin-top:0"><a href="#practise" id="pback" class="small">← Learning path</a></p><div class="card1"><div class="prog">Sort into groups${partTag}${rTag}</div><div class="small muted" style="margin-top:6px">Tap a word, then tap its group.</div>
+        <div class="scols">${gs.map(([k, lbl]) => `<div class="scol" role="button" tabindex="0" data-g="${esc(k)}"><b>${esc(lbl)}</b><div class="sitems"></div></div>`).join('')}</div>
+        <div class="shint" id="shint"></div>
+        <div class="stray">${rws.map((w, k) => `<button class="stile fi" draggable="true" data-k="${k}">${esc(w.fi)}</button>`).join('')}</div></div>`;
+      wireBack();
+      const place = (k, g) => {
+        const w = rws[k], tb = v.querySelector(`.stile[data-k="${k}"]`), col = v.querySelector(`.scol[data-g="${g}"]`);
+        if (!tb || tb.hidden || !col) return;
+        tb.classList.remove('on'); sel = null;
+        if (w.group === g) {
+          $('shint').textContent = '';
+          tb.hidden = true;
+          col.querySelector('.sitems').insertAdjacentHTML('beforeend', `<span class="spil">${esc(w.fi)}</span>`);
+          if (!missed.has(w.fi)) { score++; markKnown(w); }
+          if (hearFirst()) speak(w.fi);
+          doneN++;
+          if (doneN === rws.length) {
+            total += rws.length;
+            setTimeout(() => { if (navEpoch !== ep) return; ri++; ri < rounds.length ? runRound() : onDone(); }, 450);
+          }
+        } else {
+          missed.add(w.fi);
+          tb.classList.add('bad');
+          $('shint').textContent = hintText;
+          setTimeout(() => { if (navEpoch !== ep) return; tb.classList.remove('bad'); }, 450);
+        }
+      };
+      v.querySelector('.stray').onclick = e => {
+        const b = e.target.closest('.stile'); if (!b || b.hidden) return;
+        const k = +b.dataset.k;
+        v.querySelectorAll('.stile.on').forEach(x => x.classList.remove('on'));
+        sel = sel === k ? null : k;
+        if (sel !== null) b.classList.add('on');
+      };
+      v.querySelectorAll('.stile').forEach(b => {
+        b.addEventListener('dragstart', e => { sel = +b.dataset.k; e.dataTransfer.setData('text/plain', b.dataset.k); });
+      });
+      v.querySelectorAll('.scol').forEach(col => {
+        col.onclick = () => { if (sel !== null) place(sel, col.dataset.g); };
+        col.onkeydown = e => { if ((e.key === 'Enter' || e.key === ' ') && sel !== null) { e.preventDefault(); place(sel, col.dataset.g); } };
+        col.addEventListener('dragover', e => { e.preventDefault(); col.classList.add('over'); });
+        col.addEventListener('dragleave', () => col.classList.remove('over'));
+        col.addEventListener('drop', e => { e.preventDefault(); col.classList.remove('over'); const k = +(e.dataTransfer.getData('text/plain') || sel); if (Number.isInteger(k)) place(k, col.dataset.g); });
+      });
+    };
+    runRound();
+  };
+
+  const drawPicDrop = (words, partTag, onDone) => {
+    const size = words.length === 6 ? 6 : 5, rounds = chunksOf(words, size); let ri = 0;
+    const runRound = () => {
+      if (navEpoch !== ep) return;
+      const rws = rounds[ri], tileOrder = shuffle(rws);
+      const rTag = rounds.length > 1 ? ` · Round ${ri + 1} of ${rounds.length}` : '';
+      let selW = null, selP = null, locked = false, doneN = 0;
+      const missed = new Set();
+      v.innerHTML = `<p style="margin-top:0"><a href="#practise" id="pback" class="small">← Learning path</a></p><div class="card1"><div class="prog">Match to the picture${partTag}${rTag}</div><div class="small muted" style="margin-top:6px">Tap a word, then tap its picture.</div>
+        <div class="pdrop-grid">${rws.map((w, k) => `<button class="pdrop" data-p="${k}"><span class="pp" aria-hidden="true">${esc(w.pic)}</span><small>${esc(w.en)}</small></button>`).join('')}</div>
+        <div class="stray">${tileOrder.map((w, k) => `<button class="stile fi" draggable="true" data-w="${k}">${esc(w.fi)}</button>`).join('')}</div></div>`;
+      wireBack();
+      const attempt = (wk, pk) => {
+        const w = tileOrder[wk], pw = rws[pk];
+        const wb = v.querySelector(`.stile[data-w="${wk}"]`), pb = v.querySelector(`.pdrop[data-p="${pk}"]`);
+        if (!wb || wb.hidden || !pb || pb.disabled) return;
+        wb.classList.remove('on'); pb.classList.remove('on');
+        selW = null; selP = null;
+        if (w.fi === pw.fi) {
+          wb.hidden = true; pb.disabled = true; pb.classList.add('ok');
+          pb.innerHTML = `<span class="pp" aria-hidden="true">${esc(pw.pic)}</span><span class="pm">${esc(pw.fi)}</span><small>${esc(pw.en)}</small>`;
+          if (!missed.has(w.fi)) { score++; markKnown(w); }
+          if (hearFirst()) speak(w.fi);
+          doneN++;
+          if (doneN === rws.length) {
+            total += rws.length;
+            setTimeout(() => { if (navEpoch !== ep) return; ri++; ri < rounds.length ? runRound() : onDone(); }, 450);
+          }
+        } else {
+          locked = true; missed.add(w.fi); missed.add(pw.fi);
+          wb.classList.add('bad'); pb.classList.add('bad');
+          setTimeout(() => { if (navEpoch !== ep) return; wb.classList.remove('bad'); pb.classList.remove('bad'); locked = false; }, 450);
+        }
+      };
+      v.querySelector('.stray').onclick = e => {
+        if (locked) return;
+        const b = e.target.closest('.stile'); if (!b || b.hidden) return;
+        const k = +b.dataset.w;
+        v.querySelectorAll('.stile.on').forEach(x => x.classList.remove('on'));
+        selW = selW === k ? null : k;
+        if (selW !== null) b.classList.add('on');
+        if (selW !== null && selP !== null) attempt(selW, selP);
+      };
+      v.querySelector('.pdrop-grid').onclick = e => {
+        if (locked) return;
+        const b = e.target.closest('.pdrop'); if (!b || b.disabled) return;
+        const k = +b.dataset.p;
+        v.querySelectorAll('.pdrop.on').forEach(x => x.classList.remove('on'));
+        selP = selP === k ? null : k;
+        if (selP !== null) b.classList.add('on');
+        if (selW !== null && selP !== null) attempt(selW, selP);
+      };
+      v.querySelectorAll('.stile').forEach(b => {
+        b.addEventListener('dragstart', e => { selW = +b.dataset.w; e.dataTransfer.setData('text/plain', b.dataset.w); });
+      });
+      v.querySelectorAll('.pdrop').forEach(pb => {
+        pb.addEventListener('dragover', e => { if (!pb.disabled) { e.preventDefault(); pb.classList.add('over'); } });
+        pb.addEventListener('dragleave', () => pb.classList.remove('over'));
+        pb.addEventListener('drop', e => { e.preventDefault(); pb.classList.remove('over'); const wk = +(e.dataTransfer.getData('text/plain') || selW); if (Number.isInteger(wk)) attempt(wk, +pb.dataset.p); });
+      });
+    };
+    runRound();
+  };
+
   const draw = () => {
     if (navEpoch !== ep) return;
     const page = pages[pi], partTag = pages.length > 1 ? ` · Part ${pi + 1} of ${pages.length}` : '';
     if (phase === 'learn') {
+      drillNow = '';
       const w = page[i];
       v.innerHTML = `<p style="margin-top:0"><a href="#practise" id="pback" class="small">← Learning path</a></p><div class="card1"><div class="prog">Step 2 · ${esc(stepN(u, 1))}${partTag} · ${i + 1} of ${page.length}</div>${w.pic ? `<div class="wpic" aria-hidden="true">${esc(w.pic)}</div>` : ''}<div class="w">${esc(w.fi)}</div>
-        <div class="en" style="margin-top:10px;font-size:20px;color:var(--ink)">${esc(w.en)}</div>${w.seen && w.seen.toLowerCase() !== w.fi.toLowerCase() ? `<div class="small muted" style="margin-top:8px">In this unit you'll see it as <b class="fi">${esc(w.seen)}</b> (${esc(w.seenEn)})</div>` : ''}<div class="row" style="justify-content:center">${tts ? '<button class="btn" id="wsay">▶ Listen</button>' : ''}<button class="btn pri" id="wnext">${i + 1 < page.length ? 'Next word' : 'Quick check'}</button></div></div>`;
+        <div class="en" style="margin-top:10px;font-size:20px;color:var(--ink)">${esc(w.en)}</div>${w.seen && w.seen.toLowerCase() !== w.fi.toLowerCase() ? `<div class="small muted" style="margin-top:8px">In this unit you'll see it as <b class="fi">${esc(w.seen)}</b> (${esc(w.seenEn)})</div>` : ''}<div class="row" style="justify-content:center">${tts ? '<button class="btn" id="wsay">▶ Listen</button>' : ''}<button class="btn pri" id="wnext">${i + 1 < page.length ? 'Next word' : 'Practise these'}</button></div></div>`;
       if ($('wsay')) $('wsay').onclick = () => speak(w.fi);
-      $('wnext').onclick = () => { i++; if (i >= page.length) { phase = 'quiz'; i = 0; } draw(); };
-    } else if (phase === 'quiz' && i < page.length) {
-      // with pictures, every other question goes picture -> Finnish word
-      const w = page[i], byPic = !!(w.pic && i % 2), key = byPic ? 'fi' : 'en', ans = w[key];
-      const dpool = page.length >= 4 ? page : ws;
-      const others = shuffle(dpool.filter(x => x !== w && x[key] !== ans)).slice(0, 3).map(x => x[key]), opts = shuffle([ans, ...others]);
-      v.innerHTML = `<p style="margin-top:0"><a href="#practise" id="pback" class="small">← Learning path</a></p><div class="card1"><div class="prog">Quick check${partTag} · ${i + 1} of ${page.length}</div><div class="small muted" style="margin-top:8px">${byPic ? 'Which word is this?' : 'What does this mean?'}</div>${byPic ? `<div class="wpic" aria-hidden="true">${esc(w.pic)}</div><div class="small muted">${esc(w.en)}</div>` : `${w.pic ? `<div class="wpic sm" aria-hidden="true">${esc(w.pic)}</div>` : ''}<div class="w">${esc(w.fi)}</div>`}<div class="choices" style="margin-top:14px">${opts.map(o => `<button class="choice qopt${byPic ? ' fi' : ''}" data-o="${esc(o)}">${esc(o)}</button>`).join('')}</div></div>`;
-      v.querySelector('.choices').onclick = e => { const b = e.target.closest('.choice'); if (!b || v.querySelector('.choice.ok')) return; const r = b.dataset.o === ans; if (r) { score++; if (u.vocab) profile.vocab[w.fi] = Math.max(1, profile.vocab[w.fi] || 0); } v.querySelectorAll('.choice').forEach(c => { if (c.dataset.o === ans) c.classList.add('ok'); else if (c === b) c.classList.add('no'); }); if (byPic && hearFirst()) speak(w.fi); setTimeout(() => { if (navEpoch !== ep) return; i++; if (i >= page.length) { pi++; if (pi < pages.length) { phase = 'learn'; i = 0; } else phase = 'done'; } draw(); }, r ? 600 : 1300); };
+      $('wnext').onclick = () => { i++; if (i >= page.length) { phase = 'practice'; i = 0; } draw(); };
+      wireBack();
+    } else if (phase === 'practice') {
+      let pageFmt = fmt, rws = page;
+      if (pageFmt === 'sort') {
+        const gw = page.filter(w => w.group && u.groups && u.groups[w.group]);
+        if (gw.length >= 2) rws = gw; else pageFmt = 'match';
+      } else if (pageFmt === 'picdrop') {
+        const pw = page.filter(w => w.pic);
+        if (pw.length >= 2) rws = pw; else pageFmt = 'match';
+      }
+      drillNow = 'words: ' + pageFmt;
+      if (pageFmt === 'match') { drawMatch(rws, partTag, nextPage); return; }
+      if (pageFmt === 'sort') { drawSort(rws, partTag, nextPage); return; }
+      if (pageFmt === 'picdrop') { drawPicDrop(rws, partTag, nextPage); return; }
+      // existing four-choice quiz
+      if (i < rws.length) {
+        const w = rws[i], byPic = !!(w.pic && i % 2), key = byPic ? 'fi' : 'en', ans = w[key];
+        const dpool = rws.length >= 4 ? rws : ws;
+        const others = shuffle(dpool.filter(x => x !== w && x[key] !== ans)).slice(0, 3).map(x => x[key]), opts = shuffle([ans, ...others]);
+        v.innerHTML = `<p style="margin-top:0"><a href="#practise" id="pback" class="small">← Learning path</a></p><div class="card1"><div class="prog">Quick check${partTag} · ${i + 1} of ${rws.length}</div><div class="small muted" style="margin-top:8px">${byPic ? 'Which word is this?' : 'What does this mean?'}</div>${byPic ? `<div class="wpic" aria-hidden="true">${esc(w.pic)}</div><div class="small muted">${esc(w.en)}</div>` : `${w.pic ? `<div class="wpic sm" aria-hidden="true">${esc(w.pic)}</div>` : ''}<div class="w">${esc(w.fi)}</div>`}<div class="choices" style="margin-top:14px">${opts.map(o => `<button class="choice qopt${byPic ? ' fi' : ''}" data-o="${esc(o)}">${esc(o)}</button>`).join('')}</div></div>`;
+        wireBack();
+        v.querySelector('.choices').onclick = e => { const b = e.target.closest('.choice'); if (!b || v.querySelector('.choice.ok')) return; const r = b.dataset.o === ans; total++; if (r) { score++; markKnown(w); } v.querySelectorAll('.choice').forEach(c => { if (c.dataset.o === ans) c.classList.add('ok'); else if (c === b) c.classList.add('no'); }); if (byPic && hearFirst()) speak(w.fi); setTimeout(() => { if (navEpoch !== ep) return; i++; if (i >= rws.length) nextPage(); else draw(); }, r ? 600 : 1300); };
+      } else nextPage();
     } else {
-      finishStep(u.id, 1); saveScore(u.id, 1, score, ws.length);
-      v.innerHTML = `<div class="card1"><div class="prog">New words</div><div class="w">${score} / ${ws.length}</div><p class="muted">${score === ws.length ? 'All of them. Nice.' : 'You\'ll see these again in the practice that follows.'}</p><div class="row" style="justify-content:center"><button class="btn pri" id="wgo">Continue to guided practice</button><button class="btn" id="wpath">Back to the path</button></div></div>`;
+      drillNow = '';
+      const denom = total || ws.length;
+      finishStep(u.id, 1); saveScore(u.id, 1, score, denom);
+      v.innerHTML = `<div class="card1"><div class="prog">New words</div><div class="w">${score} / ${denom}</div><p class="muted">${score === denom ? 'All of them. Nice.' : 'You\'ll see these again in the practice that follows.'}</p><div class="row" style="justify-content:center"><button class="btn pri" id="wgo">Continue to guided practice</button><button class="btn" id="wpath">Back to the path</button></div></div>`;
       $('wgo').onclick = () => openStep(u.id, 2);
       $('wpath').onclick = () => { ph = {view: 'path', unit: null}; renderPHome(); };
     }
-    const pb = $('pback'); if (pb) pb.onclick = e => { e.preventDefault(); ph = {view: 'path', unit: null}; renderPHome(); };
   };
   draw();
 }
@@ -1623,7 +1842,7 @@ function context(){
   const view = (location.hash.slice(1) || 'practise');
   const c = {view, width: window.innerWidth};
   if (view === 'practise' && here) { const u = unitById(here.u); if (u) c.lesson = `${u.title} (${u.id}) · step ${here.k + 1}: ${stepN(u, here.k)}`; }
-  if (view === 'practise' && drillNow) c.exercise = 'drill: ' + drillNow;
+  if (view === 'practise' && drillNow) c.exercise = drillNow.startsWith('words:') ? drillNow : 'drill: ' + drillNow;
   else if (view === 'practise' && cur) { c.exercise = cur.type; c.sentence = cur.it.fi; if (cur.answer) c['my answer'] = cur.answer; }
   if (view === 'analyse' && anCur) c.sentence = anCur.fi;
   if (view === 'setup') c.step = STEPS[su.step];

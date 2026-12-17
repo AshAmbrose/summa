@@ -233,6 +233,59 @@ test('targetsOf() never returns the mi piece of mitä/missä/mistä', () => {
   assert.ok(t2.some(x => x.w.text === 'Missä' && x.p.t === 'ssä'), 'case ending -ssä should still be a target');
 });
 
+test('word format picker never repeats last format and respects unit capabilities', () => {
+  const units = appCtx.FWW_DATA.UNITS;
+  const c2a = units.find(u => u.id === 'c2a');
+  const c1a = units.find(u => u.id === 'c1a');
+  const c2b = units.find(u => u.id === 'c2b');
+  const ws2a = T.unitWordList('c2a');
+  const ws1a = T.unitWordList('c1a');
+  const ws2b = T.unitWordList('c2b');
+
+  // c2a has groups and pictures -> all 4 formats eligible
+  const f2a = Array.from(T.wordFormats(c2a, ws2a));
+  assert.deepEqual(f2a.sort(), ['match', 'picdrop', 'quiz', 'sort']);
+
+  // c1a has pictures, no groups -> never offers sort
+  const f1a = Array.from(T.wordFormats(c1a, ws1a));
+  assert.ok(!f1a.includes('sort'));
+  assert.ok(f1a.includes('picdrop'));
+
+  // c2b has neither groups nor pictures -> never offers sort or picdrop
+  const f2b = Array.from(T.wordFormats(c2b, ws2b));
+  assert.deepEqual(f2b.sort(), ['match', 'quiz']);
+
+  // Never repeats the last format when another fits
+  for (const [u, ws, fmts] of [[c2a, ws2a, f2a], [c1a, ws1a, f1a], [c2b, ws2b, f2b]]) {
+    for (const last of fmts) {
+      for (let k = 0; k < 20; k++) {
+        const next = T.pickWordFormat(u, ws, last);
+        assert.notEqual(next, last, `repeated ${last} for ${u.id}`);
+        assert.ok(fmts.includes(next));
+      }
+    }
+  }
+});
+
+test('c2a vocab words all have groups and countries have language/nationality partners', () => {
+  const c2a = appCtx.FWW_DATA.UNITS.find(u => u.id === 'c2a');
+  assert.ok(c2a && c2a.groups);
+  assert.deepEqual(Object.keys(c2a.groups).sort(), ['country', 'language', 'nationality']);
+  for (const w of c2a.vocab) {
+    assert.ok(typeof w.group === 'string' && w.group.length > 0, `missing group on c2a word ${w.fi}`);
+  }
+  const countries = c2a.vocab.filter(w => w.group === 'country');
+  const langs = new Set(c2a.vocab.filter(w => w.group === 'language').map(w => w.fi));
+  const nats = new Set(c2a.vocab.filter(w => w.group === 'nationality').map(w => w.fi));
+  assert.ok(countries.length >= 10);
+  for (const c of countries) {
+    if (c.fi === 'Kanada') continue; // Canada has no separate "Canadian" language
+    assert.ok(langs.has(c.fi.toLowerCase()), `country ${c.fi} missing language partner ${c.fi.toLowerCase()}`);
+  }
+  // Every nationality in c2a has a matching country in c2a
+  assert.ok(nats.has('suomalainen') && nats.has('ruotsalainen') && nats.has('kanadalainen') && nats.has('englantilainen'));
+});
+
 test('window.__summaTest is hidden in production hosts and shown on localhost or ?test=1', () => {
   const prod = loadApp('ashambrose.github.io', '');
   assert.equal(prod.__summaTest, undefined);

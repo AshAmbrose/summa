@@ -45,6 +45,31 @@ a{color:var(--stem)}
 .sq small,.sa small{opacity:.75;font-size:12px}.sx .fi{cursor:pointer}
 .vtab{display:grid;grid-template-columns:1fr;gap:8px;margin:12px 0}.vtab label{display:grid;grid-template-columns:60px 1fr;align-items:center;gap:10px}.vtab input{font-size:18px;padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}.vtab input.good{border-color:var(--ok)}.vtab input.bad{border-color:var(--bad)}.vtab .fix{grid-column:2;color:var(--bad)}
 .sel{font:inherit;font-size:15px;padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);max-width:60%}
+.mpairs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+.mcol{display:flex;flex-direction:column;gap:8px}
+.mtile,.stile{min-height:48px;padding:8px 10px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font-size:15px;font-weight:500;line-height:1.25;transition:opacity .35s,border-color .15s,background .15s}
+.mtile.fi,.stile.fi{font-family:var(--ff-fi);font-weight:700;font-size:17px}
+.mtile.on,.stile.on,.pdrop.on{border-color:var(--pri);background:var(--soft);box-shadow:inset 0 0 0 1.5px var(--pri)}
+.mtile.ok,.stile.ok,.pdrop.ok{border-color:var(--ok);color:var(--ok);background:light-dark(#e3f5ee,#0f2f25)}
+.mtile.done{opacity:.25;cursor:default}
+.mtile.bad,.stile.bad,.pdrop.bad{border-color:var(--bad);color:var(--bad);background:var(--rolebg);animation:wshake .32s ease}
+@keyframes wshake{25%{transform:translateX(-5px)}50%{transform:translateX(5px)}75%{transform:translateX(-3px)}}
+.scols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,120px),1fr));gap:8px;margin-top:14px}
+.scol{border:2px dashed var(--line);border-radius:14px;padding:10px 8px;min-height:110px;background:var(--bg);text-align:left;display:flex;flex-direction:column;gap:6px;transition:border-color .15s,background .15s}
+.scol.over,.scol:hover{border-color:var(--pri);background:var(--soft)}
+.scol b{font-size:14px;display:block;text-align:center}
+.sitems{display:flex;flex-wrap:wrap;gap:4px}
+.spil{font-size:13px;padding:3px 8px;border-radius:999px;background:light-dark(#e3f5ee,#0f2f25);color:var(--ok);font-family:var(--ff-fi);font-weight:700}
+.stray{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:14px}
+.shint{min-height:22px;margin-top:10px;font-size:14px;color:var(--chg);font-weight:500}
+.pdrop-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:14px}
+@media(min-width:520px){.pdrop-grid{grid-template-columns:repeat(3,1fr)}}
+.pdrop{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:92px;padding:10px 6px;border-radius:14px;border:2px dashed var(--line);background:var(--bg);transition:border-color .15s,background .15s}
+.pdrop.over{border-color:var(--pri);background:var(--soft)}
+.pdrop .pp{font-size:34px;line-height:1.15;font-weight:700}
+.pdrop .pm{font-family:var(--ff-fi);font-weight:700;font-size:15px}
+.pdrop small{font-size:12px;color:var(--mute)}
+@media (prefers-reduced-motion:reduce){.mtile,.stile,.scol,.pdrop{transition:none!important;animation:none!important}.mtile.bad,.stile.bad,.pdrop.bad{animation:none!important}}
 </style>
 </head>
 <body>
@@ -344,12 +369,12 @@ details.topic summary{cursor:pointer;min-height:52px;display:flex;justify-conten
 <p class="small" id="fbnote" hidden style="margin:6px 0 0"><span id="fbnotet">You're not signed in to Claude, so this opens your share sheet. Send it to whoever shared Summa with you.</span></p><div class="err" id="fberr"></div><div id="fbmanual" hidden></div>
 <div class="row" style="margin-top:4px"><button class="btn" id="fbcancel">Cancel</button><button class="btn pri" id="fbsend">Send</button></div>
 </div>
-<script src="config.js?v=20261215"></script>
-<script src="data.js?v=20261215"></script>
-<script src="curriculum.js?v=20261215"></script>
-<script src="chapters.js?v=20261215"></script>
-<script src="bank.js?v=20261215"></script>
-<script src="lemma_en.js?v=20261215"></script>
-<script src="app.js?v=20261215"></script>
+<script src="config.js?v=20261217"></script>
+<script src="data.js?v=20261217"></script>
+<script src="curriculum.js?v=20261217"></script>
+<script src="chapters.js?v=20261217"></script>
+<script src="bank.js?v=20261217"></script>
+<script src="lemma_en.js?v=20261217"></script>
+<script src="app.js?v=20261217"></script>
 </body>
 </html>

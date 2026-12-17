@@ -12,7 +12,7 @@ D.CHAPTERS = {
   8: {fi: 'Tupaantuliaiset', en: 'Housewarming party'},
   9: {fi: 'Ensimmäinen työpäivä', en: 'First day at work'}
 };
-const W = (fi, en, pic) => ({fi, en, pic});
+const W = (fi, en, pic, extra) => Object.assign({fi, en, pic}, extra || {});
 const C = (id, chapter, kind, title, intro, rules, extra) => Object.assign({id, year: 1, chapter, kind, title, intro, rules, theme: '', ex: ''}, extra || {});
 D.UNITS.push(
   C('c1a', 1, 'vocab', 'Hello and thank you', 'Greetings for every time of day, and the small polite words you use all the time.', [], {vocab: [
@@ -31,13 +31,17 @@ D.UNITS.push(
   C('c1c', 1, 'grammar', 'I am, you are', 'olla (to be) in all six persons, and the pronouns minä, sinä, hän, me, te, he.', ['verb-person', 'stem-change'], {drills: ['verbtable'], verbs: ['olla']}),
   C('c1d', 1, 'grammar', 'Long and short sounds', 'Double letters are long sounds and change the meaning. Vowels come in two families that don\'t mix.', ['vowel-harmony'], {drills: ['harmony', 'sounds']}),
   C('c1e', 1, 'scenario', 'Meeting the class', 'First day on the course: say who you are, ask how people are, and say goodbye.', [], {drills: []}),
-  C('c2a', 2, 'vocab', 'Countries and languages', 'Countries take a capital letter, nationalities and languages don\'t: Suomi, suomalainen, suomi.', [], {vocab: [
-    W('Suomi', 'Finland', '🇫🇮'), W('Ruotsi', 'Sweden', '🇸🇪'), W('Norja', 'Norway', '🇳🇴'), W('Viro', 'Estonia', '🇪🇪'), W('Saksa', 'Germany', '🇩🇪'), W('Ranska', 'France', '🇫🇷'),
-    W('Espanja', 'Spain', '🇪🇸'), W('Italia', 'Italy', '🇮🇹'), W('Englanti', 'England', '🏴󠁧󠁢󠁥󠁮󠁧󠁿'), W('Kanada', 'Canada', '🇨🇦'), W('Kiina', 'China', '🇨🇳'), W('Japani', 'Japan', '🇯🇵'),
-    W('suomalainen', 'Finnish, a Finn', '🧑🇫🇮'), W('ruotsalainen', 'Swedish (person)', '🧑🇸🇪'), W('kanadalainen', 'Canadian', '🧑🇨🇦'), W('englantilainen', 'English (person)', '🧑🏴󠁧󠁢󠁥󠁮󠁧󠁿'),
-    W('suomi', 'Finnish (language)', '💬🇫🇮'), W('ruotsi', 'Swedish (language)', '💬🇸🇪'), W('englanti', 'English (language)', '💬🏴󠁧󠁢󠁥󠁮󠁧󠁿'), W('ranska', 'French (language)', '💬🇫🇷'),
-    W('pohjoinen', 'north', '⬆️'), W('etelä', 'south', '⬇️'), W('itä', 'east', '➡️'), W('länsi', 'west', '⬅️'), W('maa', 'country', '🌍'), W('kieli', 'language', '🗣️')
-  ], drills: ['harmony']}),
+  C('c2a', 2, 'vocab', 'Countries and languages', 'Countries take a capital letter, nationalities and languages don\'t: Suomi, suomalainen, suomi.', [], {
+    groups: {country: 'Country', language: 'Language', nationality: 'Nationality'},
+    groupHint: 'Capital letter = country, -lainen = person, small letter = language.',
+    vocab: [
+      W('Suomi', 'Finland', '🇫🇮', {group: 'country'}), W('Ruotsi', 'Sweden', '🇸🇪', {group: 'country'}), W('Norja', 'Norway', '🇳🇴', {group: 'country'}), W('Viro', 'Estonia', '🇪🇪', {group: 'country'}), W('Saksa', 'Germany', '🇩🇪', {group: 'country'}), W('Ranska', 'France', '🇫🇷', {group: 'country'}),
+      W('Espanja', 'Spain', '🇪🇸', {group: 'country'}), W('Italia', 'Italy', '🇮🇹', {group: 'country'}), W('Englanti', 'England', '🏴󠁧󠁢󠁥󠁮󠁧󠁿', {group: 'country'}), W('Kanada', 'Canada', '🇨🇦', {group: 'country'}), W('Kiina', 'China', '🇨🇳', {group: 'country'}), W('Japani', 'Japan', '🇯🇵', {group: 'country'}),
+      W('suomalainen', 'Finnish, a Finn', '🧑🇫🇮', {group: 'nationality'}), W('ruotsalainen', 'Swedish (person)', '🧑🇸🇪', {group: 'nationality'}), W('kanadalainen', 'Canadian', '🧑🇨🇦', {group: 'nationality'}), W('englantilainen', 'English (person)', '🧑🏴󠁧󠁢󠁥󠁮󠁧󠁿', {group: 'nationality'}),
+      W('suomi', 'Finnish (language)', '💬🇫🇮', {group: 'language'}), W('ruotsi', 'Swedish (language)', '💬🇸🇪', {group: 'language'}), W('norja', 'Norwegian (language)', '💬🇳🇴', {group: 'language'}), W('viro', 'Estonian (language)', '💬🇪🇪', {group: 'language'}), W('saksa', 'German (language)', '💬🇩🇪', {group: 'language'}), W('ranska', 'French (language)', '💬🇫🇷', {group: 'language'}),
+      W('espanja', 'Spanish (language)', '💬🇪🇸', {group: 'language'}), W('italia', 'Italian (language)', '💬🇮🇹', {group: 'language'}), W('englanti', 'English (language)', '💬🏴󠁧󠁢󠁥󠁮󠁧󠁿', {group: 'language'}), W('kiina', 'Chinese (language)', '💬🇨🇳', {group: 'language'}), W('japani', 'Japanese (language)', '💬🇯🇵', {group: 'language'}),
+      W('pohjoinen', 'north', '⬆️', {group: 'other'}), W('etelä', 'south', '⬇️', {group: 'other'}), W('itä', 'east', '➡️', {group: 'other'}), W('länsi', 'west', '⬅️', {group: 'other'}), W('maa', 'country', '🌍', {group: 'other'}), W('kieli', 'language', '🗣️', {group: 'other'})
+    ], drills: ['harmony']}),
   C('c2b', 2, 'grammar', 'Verbs: I speak, you speak', 'Type 1 verbs (puhua, asua, ostaa) in all six persons.', ['verb-person'], {drills: ['verbtable'], verbs: ['puhua', 'asua']}),
   C('c2c', 2, 'grammar', 'Saying no', 'en, et, ei, emme, ette, eivät + the verb without its ending.', ['negative'], {drills: []}),
   C('c2d', 2, 'grammar', 'Asking questions', 'Yes/no questions with -ko/-kö, and question words like missä, mistä and kuka.', ['question-ko'], {drills: ['harmony']}),
