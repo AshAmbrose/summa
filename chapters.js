@@ -89,7 +89,7 @@ D.UNITS.push(
       W('musta', 'black', '⬛', {group: 'colour'}), W('valkoinen', 'white', '⬜', {group: 'colour'}), W('punainen', 'red', '🟥', {group: 'colour'}), W('sininen', 'blue', '🟦', {group: 'colour'}),
       W('keltainen', 'yellow', '🟨', {group: 'colour'}), W('vihreä', 'green', '🟩', {group: 'colour'}), W('ruskea', 'brown', '🟫', {group: 'colour'}), W('harmaa', 'grey', '🩶', {group: 'colour'}),
       W('oranssi', 'orange', '🟧', {group: 'colour'}), W('pinkki', 'pink', '🩷', {group: 'colour'}), W('liila', 'purple, lilac', '🟪', {group: 'colour'}),
-      W('paita', 'shirt', '👔', {group: 'clothes'}), W('t-paita', 'T-shirt', '👕', {group: 'clothes'}), W('villapusero', 'jumper', '🧶', {group: 'clothes'}), W('takki', 'coat', '🧥', {group: 'clothes'}),
+      W('paita', 'shirt', '👔', {group: 'clothes'}), W('t-paita', 'T-shirt', '👕', {group: 'clothes'}), W('villapusero', 'jumper', '🧶', {group: 'clothes'}), W('takki', 'coat, jacket', '🧥', {group: 'clothes'}),
       W('housut', 'trousers', '👖', {group: 'clothes'}), W('farkut', 'jeans', '👖💙', {group: 'clothes'}), W('hame', 'skirt', '🎀', {group: 'clothes'}), W('mekko', 'dress', '👗', {group: 'clothes'}),
       W('shortsit', 'shorts', '🩳', {group: 'clothes'}), W('kenkä', 'shoe', '👞', {group: 'clothes'}), W('saappaat', 'boots', '👢', {group: 'clothes'}), W('lenkkarit', 'trainers', '👟', {group: 'clothes'}),
       W('sukka', 'sock', '🧦', {group: 'clothes'}), W('pipo', 'woolly hat', '🧢', {group: 'clothes'}), W('huivi', 'headscarf, scarf', '🧕', {group: 'clothes'}), W('kaulaliina', 'scarf', '🧣', {group: 'clothes'}),

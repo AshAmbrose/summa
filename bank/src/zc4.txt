@@ -275,8 +275,10 @@ ph 0-1 poss Mum has
 - Isällä | isä | Dad has | Isä|llä:ade::(owner)
 ph 0-1 poss Dad has
 @ Minulla on kylmä. = I'm cold. || I'm hot. || It's cold.
+- Minulla | minä | I (am) / I have | Min|u:st:ä → u|lla:ade::(owner)
+- on | olla | am / is / have
 - kylmä | cold
-ph 0-1 poss I have
+ph 0-2 poss I'm cold / I am cold / I feel cold
 ! Minulla on kylmä :: Feeling cold or hot also uses minulla on: minulla on kylmä, I'm cold; minulla on kuuma, I'm hot.
 
 ## c4d3 | possession
@@ -413,7 +415,7 @@ ph 0-1 poss does he have
 
 ## c4f1 | clothes | flat
 @ Takki on musta. = The coat is black. || The coat is white. || The hat is black.
-- Takki | takki | coat
+- Takki | takki | coat / jacket
 - musta | black
 @ Paita on valkoinen ja housut ovat siniset. = The shirt is white and the trousers are blue. || The shirt is blue and the trousers are white. || The shirt is white and the skirt is blue.
 - Paita | paita | shirt
@@ -438,17 +440,19 @@ ph 0-1 poss she has
 
 ## c4f2 | clothes
 @ Talvella minulla on pipo, kaulaliina ja käsineet. = In winter I wear a hat, a scarf and gloves. || In summer I wear a hat, a scarf and gloves. || In winter I wear a hat, a coat and gloves.
+- minulla | minä | I wear / I have | min|u:st:ä → u|lla:ade::(owner)
 - Talvella | talvi | in winter | Talv|e:st:i → e|lla:ade::in (season)
 - pipo | woolly hat
 - kaulaliina | scarf
 - käsineet | gloves
-ph 1-2 poss I have
+ph 1-2 poss I wear / I have
 ! Minulla on pipo :: Finnish often says what you have on with minulla on: minulla on pipo, I'm wearing a hat.
 @ Kesällä minulla on shortsit ja t-paita. = In summer I wear shorts and a T-shirt. || In winter I wear shorts and a T-shirt. || In summer I wear jeans and a T-shirt.
+- minulla | minä | I wear / I have | min|u:st:ä → u|lla:ade::(owner)
 - Kesällä | kesä | in summer | Kesä|llä:ade::in (season)
 - shortsit | shorts
 - t-paita | T-shirt
-ph 1-2 poss I have
+ph 1-2 poss I wear / I have
 @ Kenkäni ovat ruskeat. = My shoes are brown. || My shoes are black. || My boots are brown.
 - Kenkäni | kenkä | my shoes | Kenkä|ni:px1
 - ruskeat | ruskea | brown | ruskea|t:pl
@@ -462,9 +466,10 @@ ph 1-2 poss I have
 
 ## c4f3 | clothes
 @ Kun sataa, minulla on saappaat ja sateenvarjo. = When it rains, I wear boots and carry an umbrella. || When it snows, I wear boots and carry an umbrella. || When it rains, I wear trainers and carry an umbrella.
+- minulla | minä | I wear / I have | min|u:st:ä → u|lla:ade::(owner)
 - saappaat | boots
 - sateenvarjo | umbrella
-ph 2-3 poss I have
+ph 2-3 poss I wear / I have
 @ Lenkkarit ovat valkoiset. = The trainers are white. || The trainers are black. || The socks are white.
 - Lenkkarit | lenkkarit | trainers
 - valkoiset | valkoinen | white | valkoi|se:st:nen → se|t:pl
@@ -476,12 +481,13 @@ ph 2-3 poss I have
 - sininen | blue
 ph 0-1 poss Mum has
 @ Hänellä on aina musta pipo. = He always wears a black hat. || He never wears a black hat. || He always wears a white hat.
-ph 0-1 poss he has
+- Hänellä | hän | he wears / he has | Häne|llä:ade::(owner)
+ph 0-1 poss he wears / he has
 
 ## c4f4 | clothes
 ? Minkä värinen takkisi on? = What colour is your coat?
 @ Takkini on sininen. = My coat is blue. || My coat is green. || Your coat is blue.
-- Takkini | takki | my coat | Takki|ni:px1
+- Takkini | takki | my coat / my jacket | Takki|ni:px1
 ! Minkä värinen? :: The question for colours is minkä värinen, literally of what colour.
 @ Lempivärini on vihreä. = My favourite colour is green. || My favourite colour is red. || Your favourite colour is green.
 - Lempivärini | lempiväri | my favourite colour | Lempiväri|ni:px1
@@ -554,16 +560,16 @@ ph 0-1 poss he has
 
 ## c4g4 | looking
 @ Etsin takkia. = I'm looking for a coat. || I'm buying a coat. || I'm looking for a hat.
-- Etsin | etsiä | I'm looking for | Etsi|n:p1
-- takkia | takki | a coat | takki|a:par::(object of etsiä)
+- Etsin | etsiä | I'm looking for / I am looking for / I look for | Etsi|n:p1
+- takkia | takki | a coat / a jacket | takki|a:par::(object of etsiä)
 ! Etsin takkia :: etsiä (to look for) also takes the partitive: etsin takkia, I'm looking for a coat.
 @ Mitä sinä etsit? = What are you looking for? || What are you buying? || Where are you looking?
-- etsit | etsiä | you're looking for | etsi|t:p2
+- etsit | etsiä | you're looking for / you are looking for / you look for | etsi|t:p2
 @ Hän etsii avainta. = She's looking for the key. || She's looking for the phone. || She has the key.
-- etsii | etsiä | is looking for | etsi|i:p3
+- etsii | etsiä | is looking for / looks for | etsi|i:p3
 - avainta | avain | the key | avain|ta:par::(object of etsiä)
 @ Etsimme uutta asuntoa. = We're looking for a new flat. || We're looking for an old flat. || We're buying a new flat.
-- Etsimme | etsiä | we're looking for | Etsi|mme:p4
+- Etsimme | etsiä | we're looking for / we are looking for / we look for | Etsi|mme:p4
 - uutta | uusi | new | uu|t:st:si → t|ta:par::(matching)
 - asuntoa | asunto | flat | asunto|a:par::(object of etsiä)
 ph 1-2 agr a new flat
@@ -576,7 +582,7 @@ ph 1-2 agr a new flat
 ## c4h1 | shopping
 ? Voinko auttaa? = Can I help you?
 @ Kiitos, etsin talvitakkia. = Thanks, I'm looking for a winter coat. || Thanks, I'm buying a winter coat. || Thanks, I'm looking for a summer coat.
-- etsin | etsiä | I'm looking for | etsi|n:p1
+- etsin | etsiä | I'm looking for / I am looking for / I look for | etsi|n:p1
 - talvitakkia | talvitakki | a winter coat | talvitakki|a:par::(object of etsiä)
 ? Mikä koko? = What size?
 @ Koko M, kiitos. = Size M, please. || Size L, please. || Size M is too small.
@@ -585,7 +591,7 @@ ph 1-2 agr a new flat
 @ Onko teillä mustaa takkia? = Do you have a black coat? || Do you have a black hat? || Is this a black coat?
 - teillä | te | you have | tei:st:te → tei|llä:ade::(owner)
 - mustaa | musta | black | musta|a:par::(matching)
-- takkia | takki | coat | takki|a:par::(in a question)
+- takkia | takki | coat / jacket | takki|a:par::(in a question)
 ph 1-1 poss do you have
 ? Sopiiko tämä? = Does this fit?
 @ Ei sovi. Se on liian pieni. = No, it doesn't. It's too small. || Yes, it does. It's too big. || No, it doesn't. It's too big.
