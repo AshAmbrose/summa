@@ -69,4 +69,4 @@ node --test tests/test_app.js
 
 See [ROADMAP.md](ROADMAP.md) for what's planned next.
 
-A personal project, built with Claude. Chapters 1 to 3 of the course are done; more follow as my class works through the book.
+A personal project, built with Claude. Chapters 1 to 4 of the course are done (chapter 4 is waiting for its native-speaker check); more follow as my class works through the book.

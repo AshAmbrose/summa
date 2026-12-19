@@ -974,7 +974,7 @@ const HARM_WORDS = ['talo', 'kylä', 'koulu', 'päivä', 'ilta', 'yö', 'sauna',
 const HARM_VERBS = ['asut', 'olet', 'puhut', 'menet', 'syöt', 'tiedät', 'haluat', 'tulet', 'nukut', 'käyt'];
 const HARM_END = [['ssa', 'ssä', 'in'], ['sta', 'stä', 'from'], ['lla', 'llä', 'at / on'], ['lta', 'ltä', 'from (off)']];
 const SOUND_PAIRS = [['tuli', 'fire', 'tuuli', 'wind'], ['sika', 'pig', 'siika', 'whitefish'], ['muta', 'mud', 'muuta', 'other'], ['vapa', 'fishing rod', 'vapaa', 'free'], ['mato', 'worm', 'matto', 'rug'], ['kuka', 'who', 'kukka', 'flower'], ['tuki', 'support', 'tukki', 'log'], ['kansa', 'people, nation', 'kanssa', 'with']];
-const VERB_TABLES = {olla: ['olen', 'olet', 'on', 'olemme', 'olette', 'ovat'], asua: ['asun', 'asut', 'asuu', 'asumme', 'asutte', 'asuvat'], puhua: ['puhun', 'puhut', 'puhuu', 'puhumme', 'puhutte', 'puhuvat']};
+const VERB_TABLES = {olla: ['olen', 'olet', 'on', 'olemme', 'olette', 'ovat'], asua: ['asun', 'asut', 'asuu', 'asumme', 'asutte', 'asuvat'], puhua: ['puhun', 'puhut', 'puhuu', 'puhumme', 'puhutte', 'puhuvat'], pitää: ['pidän', 'pidät', 'pitää', 'pidämme', 'pidätte', 'pitävät'], rakastaa: ['rakastan', 'rakastat', 'rakastaa', 'rakastamme', 'rakastatte', 'rakastavat'], etsiä: ['etsin', 'etsit', 'etsii', 'etsimme', 'etsitte', 'etsivät']};
 const PERSONS = ['minä', 'sinä', 'hän', 'me', 'te', 'he'];
 const DRILL_NAME = {numbers: 'Numbers', harmony: 'Which ending?', sounds: 'Long or short?', verbtable: 'Verb table', wordend: 'Word + ending'};
 function drillItems(u, o){

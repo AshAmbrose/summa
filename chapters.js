@@ -62,10 +62,59 @@ D.UNITS.push(
   C('c3d', 3, 'grammar', 'Whose: the genitive -n', "-n works like 's: Hannan kissa, Suomen pääkaupunki.", ['genitive', 'possessive'], {drills: ['wordend']}),
   C('c3e', 3, 'grammar', 'Plurals and k, p, t in verbs', 'Plural -t, and the k, p, t change in type 1 verbs: ottaa → otan.', ['plural', 'gradation'], {drills: ['wordend']}),
   C('c3f', 3, 'grammar', 'Opposites', 'Adjectives in pairs: iso and pieni, uusi and vanha, helppo and vaikea.', [], {drills: []}),
-  C('c3g', 3, 'scenario', 'Signing up for a course', 'Giving your name, address, where you are from and which languages you speak.', [], {drills: []})
+  C('c3g', 3, 'scenario', 'Signing up for a course', 'Giving your name, address, where you are from and which languages you speak.', [], {drills: []}),
+  C('c4a', 4, 'vocab', 'My family', 'Family words: parents, children, brothers and sisters, grandparents, aunts, uncles and cousins.', [], {vocab: [
+    W('perhe', 'family', '👨‍👩‍👧‍👦'), W('äiti', 'mother, mum', '👩'), W('isä', 'father, dad', '👨'), W('vanhemmat', 'parents', '👫'), W('lapsi', 'child', '🧒'), W('vauva', 'baby', '👶'),
+    W('poika', 'son, boy', '👦'), W('tytär', 'daughter', '👧'), W('veli', 'brother', '🧑'), W('sisko', 'sister', '👩‍🦱'), W('isoveli', 'big brother', '🧔'), W('pikkusisko', 'little sister', '🎀'),
+    W('isoäiti', 'grandmother', '👵'), W('isoisä', 'grandfather', '👴'), W('mummi', 'grandma', '🧶'), W('ukki', 'grandpa', '🎣'), W('täti', 'aunt', '👩‍🦰'), W('setä', "uncle (dad's brother)", '🧔‍♂️'),
+    W('eno', "uncle (mum's brother)", '👨‍🦱'), W('serkku', 'cousin', '🧑‍🤝‍🧑'), W('mies', 'man, husband', '🤵'), W('vaimo', 'wife', '👰'), W('tyttöystävä', 'girlfriend', '💑'), W('poikaystävä', 'boyfriend', '💏'), W('lääkäri', 'doctor', '🩺')
+  ], drills: []}),
+  C('c4b', 4, 'vocab', 'Married, single, working, retired', 'Saying whether someone is married or single, and whether they work, study or are retired.', [], {vocab: [
+    W('naimisissa', 'married', '💍'), W('sinkku', 'single', '🙋'), W('kihloissa', 'engaged', '💞'), W('eronnut', 'divorced', '💔'), W('leski', 'widow, widower', '🖤'), W('yksinhuoltaja', 'single parent', '👩‍👧'),
+    W('eläkkeellä', 'retired', '🧓'), W('työtön', 'unemployed', '📄'), W('töissä', 'at work, working', '💼'), W('opiskelija', 'student', '🎓'), W('opiskella', 'to study', '📚'), W('kanssa', 'with', '🤝')
+  ], drills: []}),
+  C('c4c', 4, 'grammar', 'The partitive', 'The "some / of" form: after numbers, for things you can\'t count, and its endings -a, -ta and -tta.', ['partitive', 'number-partitive'], {drills: ['harmony', 'wordend']}),
+  C('c4d', 4, 'grammar', 'Minulla on: I have', 'Finnish has no verb "to have": minulla on, sinulla on… and minulla ei ole + partitive.', ['possession', 'adessive', 'partitive'], {drills: ['wordend']}),
+  C('c4e', 4, 'vocab', 'What people are like', 'Describing people: tall or short, dark or fair, and whether they are shy, talkative, calm or cheerful.', [], {vocab: [
+    W('pitkä', 'tall', '🦒'), W('lyhyt', 'short', '🐭'), W('hoikka', 'slim', '🧍'), W('nuori', 'young', '🌱'), W('vanha', 'old', '🧓'), W('kalju', 'bald', '👨‍🦲'),
+    W('parta', 'beard', '🧔'), W('viikset', 'moustache', '🥸'), W('silmälasit', 'glasses', '👓'), W('tukka', 'hair', '💇'), W('silmä', 'eye', '👀'), W('vaalea', 'fair, blonde', '👱'),
+    W('tumma', 'dark', '⚫'), W('kihara', 'curly', '🌀'), W('suora', 'straight', '➖'), W('komea', 'handsome', '😎'), W('nätti', 'pretty', '🌸'), W('söpö', 'cute', '🥰'),
+    W('iloinen', 'cheerful, happy', '😄'), W('surullinen', 'sad', '😢'), W('vihainen', 'angry', '😠'), W('ujo', 'shy', '🙈'), W('puhelias', 'talkative', '🗣️'), W('hiljainen', 'quiet', '🤫'),
+    W('ystävällinen', 'friendly', '🤗'), W('rauhallinen', 'calm', '😌'), W('ystävä', 'friend', '🫂')
+  ], drills: []}),
+  C('c4f', 4, 'vocab', 'Colours and clothes', 'Colours, and the clothes you wear in summer and in winter.', [], {
+    groups: {colour: 'Colour', clothes: 'Clothes'},
+    groupHint: 'Colours describe a thing (punainen, sininen). Clothes are things you wear (paita, takki).',
+    vocab: [
+      W('musta', 'black', '⬛', {group: 'colour'}), W('valkoinen', 'white', '⬜', {group: 'colour'}), W('punainen', 'red', '🟥', {group: 'colour'}), W('sininen', 'blue', '🟦', {group: 'colour'}),
+      W('keltainen', 'yellow', '🟨', {group: 'colour'}), W('vihreä', 'green', '🟩', {group: 'colour'}), W('ruskea', 'brown', '🟫', {group: 'colour'}), W('harmaa', 'grey', '🩶', {group: 'colour'}),
+      W('oranssi', 'orange', '🟧', {group: 'colour'}), W('pinkki', 'pink', '🩷', {group: 'colour'}), W('liila', 'purple, lilac', '🟪', {group: 'colour'}),
+      W('paita', 'shirt', '👔', {group: 'clothes'}), W('t-paita', 'T-shirt', '👕', {group: 'clothes'}), W('villapusero', 'jumper', '🧶', {group: 'clothes'}), W('takki', 'coat', '🧥', {group: 'clothes'}),
+      W('housut', 'trousers', '👖', {group: 'clothes'}), W('farkut', 'jeans', '👖💙', {group: 'clothes'}), W('hame', 'skirt', '🎀', {group: 'clothes'}), W('mekko', 'dress', '👗', {group: 'clothes'}),
+      W('shortsit', 'shorts', '🩳', {group: 'clothes'}), W('kenkä', 'shoe', '👞', {group: 'clothes'}), W('saappaat', 'boots', '👢', {group: 'clothes'}), W('lenkkarit', 'trainers', '👟', {group: 'clothes'}),
+      W('sukka', 'sock', '🧦', {group: 'clothes'}), W('pipo', 'woolly hat', '🧢', {group: 'clothes'}), W('huivi', 'headscarf, scarf', '🧕', {group: 'clothes'}), W('kaulaliina', 'scarf', '🧣', {group: 'clothes'}),
+      W('käsineet', 'gloves', '🧤', {group: 'clothes'}), W('vyö', 'belt', '➰', {group: 'clothes'})
+    ], drills: []}),
+  C('c4g', 4, 'grammar', 'Liking and loving', 'pitää (to like) + -sta, and rakastaa (to love) and etsiä (to look for) + the partitive.', ['elative', 'partitive', 'gradation'], {drills: ['verbtable', 'wordend'], verbs: ['pitää', 'rakastaa', 'etsiä']}),
+  C('c4h', 4, 'scenario', 'In the clothes shop', 'Looking for clothes, asking about sizes and colours, trying things on and paying.', [], {drills: []})
 );
 const L = (what, head, rows, when, trap) => ({what, head, rows, when, trap});
 Object.assign(D.LESSONS, {
+  c4c: L('The partitive is the "some / of" form. In this chapter it comes after numbers, for things you can\'t count, and after ei ole. Its ending depends on how the word ends.',
+    ['Word ends in', 'Ending', 'Example', 'Partitive'],
+    [['one short vowel', '-a / -ä', 'sisko, täti', 'siskoa, tätiä'], ['two vowels', '-ta / -tä', 'tee, maa', 'teetä, maata'], ['a consonant', '-ta / -tä', 'mies', 'miestä'], ['-e', '-tta / -ttä', 'huone, perhe', 'huonetta, perhettä'], ['-nen', '-sta / -stä', 'nainen, suomalainen', 'naista, suomalaista'], ['some old -i words', 'short forms', 'lapsi, veli, kieli', 'lasta, veljeä, kieltä']],
+    ['After numbers from two up: kaksi poikaa, kolme siskoa. One stays basic: yksi poika.', 'For things you can\'t count: ostan maitoa ja leipää.', 'Adjectives copy it: kaksi uutta opiskelijaa.'],
+    'k, p and t usually stay strong in the partitive: kauppa → kauppaa, mökki → mökkiä.'),
+  c4d: L('Finnish has no verb "to have". The owner takes -lla or -llä, and the verb is always on.',
+    ['Who', 'Has', 'Doesn\'t have'],
+    [['minä', 'minulla on', 'minulla ei ole'], ['sinä', 'sinulla on', 'sinulla ei ole'], ['hän', 'hänellä on', 'hänellä ei ole'], ['me', 'meillä on', 'meillä ei ole'], ['te', 'teillä on', 'teillä ei ole'], ['he', 'heillä on', 'heillä ei ole'], ['Anna', 'Annalla on', 'Annalla ei ole']],
+    ['The verb stays on, even with several owners: meillä on kaksi lasta.', 'After ei ole, the thing takes the partitive: minulla on auto, but minulla ei ole autoa.', 'Ask with onko: Onko sinulla autoa? Answer On (yes) or Ei ole (no).', 'Feeling cold or hot works the same way: minulla on kylmä.'],
+    'minä olen auto means I am a car. I have a car is minulla on auto.'),
+  c4g: L('Some verbs decide the ending of the thing they are about. pitää (to like) takes -sta or -stä. rakastaa (to love) and etsiä (to look for) take the partitive.',
+    ['Verb', 'Takes', 'Example', 'Meaning'],
+    [['pitää', '-sta / -stä', 'pidän kahvista', 'I like coffee'], ['pitää', '-sta / -stä', 'pidän sinusta', 'I like you'], ['rakastaa', 'partitive', 'rakastan sinua', 'I love you'], ['etsiä', 'partitive', 'etsin takkia', 'I\'m looking for a coat']],
+    ['pitää softens t to d where the ending closes the syllable: pidän, pidät, pidämme, pidätte. But hän pitää, he pitävät.', 'The negative keeps the soft form: en pidä, ei pidä.', 'Ask what someone likes with mistä: Mistä sinä pidät?'],
+    'pidän kahvi is wrong: the -sta is needed. Say pidän kahvista.'),
   c3c: L('Finnish says when with an ending on the time word itself. Which ending depends on the kind of time.',
     ['Kind of time', 'Ending', 'Example', 'Meaning'],
     [['day of the week', '-na', 'maanantaina', 'on Monday'], ['month', '-ssa / -ssä', 'tammikuussa', 'in January'], ['season', '-lla / -llä', 'talvella', 'in winter'], ['time of day', '-lla / -llä', 'aamulla', 'in the morning'], ['clock time', '-lta / -ltä', 'kahdelta', 'at two (chapter 5)']],

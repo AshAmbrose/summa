@@ -1,0 +1,646 @@
+// Chapter 4 · Me and my family. (File named zc4 so it is read after the older g/y files: its word
+// definitions then never change the glosses of older, already-checked sentences.)
+// Our own sentences following the book's chapter 4 topics and grammar:
+// family, married or single, what people are like and look like, colours and clothes,
+// the partitive, minulla on / minulla ei ole, pitää + -sta, rakastaa and etsiä + partitive.
+
+# c4a | Family
+
+## c4a1 | family | flat
+@ Tämä on minun perheeni. = This is my family. || This is your family. || This is my house.
+- perheeni | perhe | my family | perh|ee:st:e → ee|ni:px1
+! perheeni :: With minun the noun takes -ni as well: minun perheeni, my family. In speech people often drop minun and just say perheeni.
+@ Tässä ovat äiti ja isä. = Here are Mum and Dad. || Here are Grandma and Grandpa. || Here is Mum, not Dad.
+- Tässä | tämä | here | Tä:st:tämä → tä|ssä:ine
+- isä | dad
+@ Äiti on opettaja ja isä on lääkäri. = Mum is a teacher and Dad is a doctor. || Dad is a teacher and Mum is a doctor. || Mum is a doctor and Dad is a teacher.
+- lääkäri | doctor
+@ Veljeni nimi on Mikko ja siskoni nimi on Liisa. = My brother's name is Mikko and my sister's name is Liisa. || My sister's name is Mikko and my brother's name is Liisa. || My brother is Mikko and my cousin is Liisa.
+- Veljeni | veli | my brother's | Velje:st:veli → velje|ni:px1
+- siskoni | sisko | my sister's | sisko|ni:px1
+! veli :: veli is one of the old -i words. Its stem is velje-: veljeni (my brother), veljeä (a brother, after a number).
+@ Pikkusiskoni on vielä vauva. = My little sister is still a baby. || My big sister is still a baby. || My little brother is still a baby.
+- Pikkusiskoni | pikkusisko | my little sister | Pikkusisko|ni:px1
+- vauva | baby
+! pikku- and iso- :: pikkusisko is a little sister and isoveli a big brother. In the same way isoäiti is grandmother, literally big mother.
+
+## c4a2 | family
+@ Isoäiti ja isoisä asuvat Turussa. = Grandma and Grandpa live in Turku. || Grandma and Grandpa live in Tampere. || My aunt and uncle live in Turku.
+- Isoäiti | isoäiti | grandmother
+- isoisä | grandfather
+- asuvat | asua | live | asu|vat:p6
+- Turussa | Turku | in Turku | Tu|r:gr:rk → r|u|ssa:ine
+@ Mummi ja ukki asuvat maalla. = Grandma and Grandpa live in the countryside. || Grandma and Grandpa live in the city. || Mum and Dad live in the countryside.
+- Mummi | mummi | grandma
+- ukki | grandpa
+- maalla | maa | in the countryside | maa|lla:ade::in (the country)
+! Mummi and ukki :: Everyday words for grandparents. isoäiti and isoisä are a little more formal. Asua maalla means to live in the countryside.
+@ Setäni asuu Ruotsissa. = My uncle lives in Sweden. || My aunt lives in Sweden. || My uncle lives in Norway.
+- Setäni | setä | my uncle | Setä|ni:px1
+! setä and eno :: Finnish has two words for uncle: setä is your father's brother, eno your mother's brother. täti is any aunt.
+@ Enoni puhuu ruotsia ja norjaa. = My uncle speaks Swedish and Norwegian. || My uncle speaks Swedish and German. || My aunt speaks Swedish and Norwegian.
+- Enoni | eno | my uncle | Eno|ni:px1
+- puhuu | puhua | speaks | puhu|u:p3
+- norjaa | norja | Norwegian | norja|a:par::(language)
+@ Tätini on tosi hauska. = My aunt is really fun. || My aunt is very quiet. || My uncle is really fun.
+- Tätini | täti | my aunt | Täti|ni:px1
+- tosi | really
+@ Serkkuni asuvat Kanadassa. = My cousins live in Canada. || My cousins live in Finland. || My cousin lives in Canada.
+- Serkkuni | serkku | my cousins | Serkku|ni:px1
+! Serkkuni :: -ni hides the plural: serkkuni is both my cousin and my cousins. Here asuvat (they live) shows there are several.
+
+## c4a3 | family
+@ Kuka tuo mies on? = Who's that man? || Who's that woman? || Where is that man?
+- mies | man
+@ Tuo on isoveljeni. = That's my big brother. || That's my little brother. || That's my uncle.
+- Tuo | tuo | that
+- isoveljeni | isoveli | my big brother | isovelje:st:isoveli → isovelje|ni:px1
+@ Onko tuo sinun poikasi? = Is that your son? || Is that your daughter? || Is that my son?
+- poikasi | poika | your son | poika|si:px2
+! sinun …-si :: Your works like my: sinun poikasi, your son. You can also just say poikasi.
+@ Tyttäreni on yhdeksän ja poikani on kuusi. = My daughter is nine and my son is six. || My daughter is six and my son is nine. || My son is nine and my daughter is six.
+- Tyttäreni | tytär | my daughter | Tyttäre:st:tytär → tyttäre|ni:px1
+- yhdeksän | nine
+- poikani | poika | my son | poika|ni:px1
+- kuusi | six
+! tytär :: tytär (daughter) changes before endings: tyttären, tyttäreni. You'll meet more words like this later.
+@ Perheemme on iso. = Our family is big. || Our family is small. || Their family is big.
+- Perheemme | perhe | our family | Perh|ee:st:e → ee|mme:px4
+@ Hänen perheensä on pieni. = His family is small. || His family is big. || My family is small.
+- Hänen | hän | his / her | Hän|en:gen
+- perheensä | perhe | his / her family | perh|ee:st:e → ee|nsä:px3
+
+## c4a4 | family
+@ Vaimoni on suomalainen. = My wife is Finnish. || My wife is Swedish. || My husband is Finnish.
+- Vaimoni | vaimo | my wife | Vaimo|ni:px1
+@ Mieheni on kanadalainen. = My husband is Canadian. || My husband is English. || My wife is Canadian.
+- Mieheni | mies | my husband | Mie|he:st:s → he|ni:px1
+- kanadalainen | Canadian
+! mies :: mies means man, but with -ni it is my husband: mieheni. Its stem is miehe-.
+@ Tyttöystäväni on opiskelija. = My girlfriend is a student. || My boyfriend is a student. || My girlfriend is a teacher.
+- Tyttöystäväni | tyttöystävä | my girlfriend | Tyttöystävä|ni:px1
+@ Poikaystäväni on kotoisin Virosta. = My boyfriend is from Estonia. || My boyfriend lives in Estonia. || My girlfriend is from Estonia.
+- Poikaystäväni | poikaystävä | my boyfriend | Poikaystävä|ni:px1
+- Virosta | Viro | from Estonia | Viro|sta:ela
+@ Vauva on kuusi kuukautta vanha. = The baby is six months old. || The baby is six years old. || The baby is nine months old.
+- Vauva | vauva | baby
+- kuukautta | kuukausi | months | kuukau|t:st:si → t|ta:par::(after a number)
+@ Isä ja äiti ovat minun vanhempani. = Dad and Mum are my parents. || Grandpa and Grandma are my parents. || Dad and Mum are my grandparents.
+- Isä | dad
+- vanhempani | vanhemmat | my parents | vanhempa|ni:px1
+! vanhemmat :: Parents is a plural word, vanhemmat. With -ni the stem is vanhempa-: vanhempani, my parents.
+
+# c4b | Married, single, working, retired
+
+## c4b1 | family | flat
+@ Olen naimisissa. = I'm married. || I'm single. || I'm engaged.
+- Olen | olla | I am | Ol|e:st:la → e|n:p1
+- naimisissa | married
+! naimisissa :: Literally "in marriages". Finns say olla naimisissa, to be married, and olla kihloissa, to be engaged.
+@ Hän on sinkku. = She's single. || She's married. || She's divorced.
+- sinkku | single
+@ Olemme kihloissa. = We're engaged. || We're married. || We're divorced.
+- Olemme | olla | we are | Ol|e:st:la → e|mme:p4
+- kihloissa | engaged
+@ Isä on eronnut. = Dad is divorced. || Dad is married. || Dad is a widower.
+- eronnut | divorced
+@ Isoäiti on leski. = Grandma is a widow. || Grandma is single. || Grandma is divorced.
+- leski | widow, widower
+
+## c4b2 | work
+@ Ukki on eläkkeellä. = Grandpa is retired. || Grandpa is at work. || Grandpa is unemployed.
+- Ukki | ukki | grandpa
+- eläkkeellä | retired
+! eläkkeellä :: Literally "on a pension". Olla eläkkeellä means to be retired.
+@ Äiti on töissä ja isä on eläkkeellä. = Mum is at work and Dad is retired. || Dad is at work and Mum is retired. || Mum is retired and Dad is at work.
+@ Veljeni on työtön. = My brother is unemployed. || My brother is retired. || My brother is a student.
+- työtön | työtön | unemployed | työ|tön:car
+@ Siskoni on yksinhuoltaja. = My sister is a single parent. || My sister is single. || My sister is a widow.
+- Siskoni | sisko | my sister | Sisko|ni:px1
+- yksinhuoltaja | single parent
+! yksinhuoltaja :: yksin (alone) + huoltaja (carer): a parent who brings up children alone.
+@ Serkkuni on opiskelija. = My cousin is a student. || My cousin is a teacher. || My cousins are students.
+- Serkkuni | serkku | my cousin | Serkku|ni:px1
+
+## c4b3 | work
+@ Olen opiskelija ja opiskelen suomea. = I'm a student and I study Finnish. || I'm a teacher and I teach Finnish. || I'm a student and I study Swedish.
+- opiskelen | opiskella | I study | opiskel|e:st:la → e|n:p1
+@ Hän ei ole naimisissa. = He isn't married. || He is married. || He isn't engaged.
+- ole | olla | be | ol|e:st:la → e
+@ Ovatko he naimisissa? = Are they married? || Are you married? || Are they engaged?
+- Ovatko | olla | are they | O|vat:p6|ko:ko
+@ Mieheni on eläkkeellä, mutta minä olen vielä töissä. = My husband is retired, but I'm still working. || My husband is still working, but I'm retired. || My wife is retired, but I'm still working.
+@ Isoisä on leski ja asuu yksin. = Grandpa is a widower and lives alone. || Grandpa is married and lives alone. || Grandpa is a widower and lives with us.
+
+## c4b4 | work
+@ Siskoni on kihloissa kanadalaisen kanssa. = My sister is engaged to a Canadian. || My sister is married to a Canadian. || My sister is engaged to a Finn.
+- kanadalaisen | kanadalainen | a Canadian | kanadalai|se:st:nen → se|n:gen
+- kanssa | with
+! kanssa :: kanssa (with) comes after the word, and that word takes the genitive -n: kanadalaisen kanssa, with a Canadian.
+? Onko äitisi töissä? = Is your mum working?
+@ Ei, hän on eläkkeellä. = No, she's retired. || Yes, she's at work. || No, she's at school.
+- Ei | no
+@ Veljeni ei ole työtön. Hän on töissä kaupassa. = My brother isn't unemployed. He works in a shop. || My brother is unemployed. He works in a shop. || My brother isn't retired. He works in a shop.
+- Hän | hän | he / she
+- kaupassa | kauppa | in a shop | kau|p:gr:pp → p|a|ssa:ine
+? Oletko naimisissa? = Are you married?
+@ En ole. Olen sinkku. = No, I'm not. I'm single. || Yes, I am. I'm married. || No, I'm not. I'm engaged.
+- En | ei | I'm not | E|n:p1
+- Olen | olla | I am | Ol|e:st:la → e|n:p1
+@ Opettaja on naimisissa ja hänellä on kaksi lasta. = The teacher is married and has two children. || The teacher is single and has two children. || The teacher is married and has two cats.
+- hänellä | hän | he / she has | häne|llä:ade::(owner)
+- lasta | lapsi | children | las:st:lapsi → las|ta:par::(after a number)
+ph 4-5 poss has
+
+# c4c | The partitive
+
+## c4c1 | partitive
+@ Perheessä on kaksi poikaa. = There are two boys in the family. || There are two girls in the family. || There are three boys in the family.
+- Perheessä | perhe | in the family | Perh|ee:st:e → ee|ssä:ine
+- poikaa | poika | boys | poika|a:par::(after a number)
+ph 2-3 num two boys
+! The partitive :: After a number the noun takes the partitive. For a word ending in one short vowel, the ending is just -a or -ä: poika → poikaa, sisko → siskoa, täti → tätiä.
+@ Tässä on kolme siskoa. = Here are three sisters. || Here are three brothers. || Here are two sisters.
+- siskoa | sisko | sisters | sisko|a:par::(after a number)
+ph 2-3 num three sisters
+@ Kahvilassa on neljä opiskelijaa. = There are four students in the café. || There are four teachers in the café. || There are five students in the café.
+- Kahvilassa | kahvila | in the café | Kahvila|ssa:ine
+- neljä | four
+- opiskelijaa | opiskelija | students | opiskelija|a:par::(after a number)
+ph 2-3 num four students
+@ Talossa on kaksi kissaa ja yksi koira. = There are two cats and one dog in the house. || There is one cat and two dogs in the house. || There are two cats and two dogs in the house.
+- Talossa | talo | in the house | Talo|ssa:ine
+- kissaa | kissa | cats | kissa|a:par::(after a number)
+- yksi | one
+! yksi :: Only from two up does the noun take the partitive. One stays in the basic form: yksi koira, kaksi koiraa.
+@ Ostan maitoa ja leipää. = I'm buying milk and bread. || I'm buying coffee and bread. || I'm buying milk and cheese.
+- maitoa | maito | (some) milk | maito|a:par::some
+- leipää | leipä | (some) bread | leipä|ä:par::some
+! Some milk, some bread :: The partitive is also for things you can't count, like milk, bread or coffee: ostan maitoa, I'm buying (some) milk.
+
+## c4c2 | partitive
+@ Ostan teetä ja kahvia. = I'm buying tea and coffee. || I'm buying tea and milk. || I'm drinking tea and coffee.
+- teetä | tee | (some) tea | tee|tä:par::some
+- kahvia | kahvi | (some) coffee | kahvi|a:par::some
+! -ta / -tä :: Words that end in two vowels take -ta or -tä: tee → teetä, maa → maata, työ → työtä.
+@ Huoneessa on kaksi miestä. = There are two men in the room. || There are two women in the room. || There are three men in the room.
+- Huoneessa | huone | in the room | Huon|ee:st:e → ee|ssa:ine
+- miestä | mies | men | mies|tä:par::(after a number)
+ph 2-3 num two men
+! Consonants :: Words that end in a consonant also take -ta or -tä: mies → miestä, kaunis → kaunista.
+@ Kurssilla on kolme naista ja neljä miestä. = There are three women and four men on the course. || There are four women and three men on the course. || There are three women and four children on the course.
+- naista | nainen | women | nai|s:st:nen → s|ta:par::(after a number)
+! -nen words :: Words ending in -nen change -nen to -s- and add -ta or -tä: nainen → naista, suomalainen → suomalaista.
+@ Viikossa on seitsemän päivää. = There are seven days in a week. || There are seven days in a month. || There are six days in a week.
+- Viikossa | viikko | in a week | Vii|k:gr:kk → k|o|ssa:ine
+- seitsemän | seven
+- päivää | päivä | days | päivä|ä:par::(after a number)
+@ Vuodessa on kaksitoista kuukautta. = There are twelve months in a year. || There are twelve weeks in a year. || There are ten months in a year.
+- Vuodessa | vuosi | in a year | Vuo|de:st:si → de|ssa:ine
+
+## c4c3 | partitive
+@ Talossa on viisi huonetta. = There are five rooms in the house. || There are four rooms in the house. || There are five rooms in the flat.
+- huonetta | huone | rooms | huone|tta:par::(after a number)
+ph 2-3 num five rooms
+! -tta / -ttä :: Words ending in -e take -tta or -ttä: huone → huonetta, perhe → perhettä.
+@ Talossa asuu kolme perhettä. = Three families live in the house. || Three families live in the flat. || Two families live in the house.
+- perhettä | perhe | families | perhe|ttä:par::(after a number)
+! asuu :: With a number of people the verb stays singular: kolme perhettä asuu, three families live.
+@ Kurssilla on kaksi suomalaista ja kolme kanadalaista. = There are two Finns and three Canadians on the course. || There are three Finns and two Canadians on the course. || There are two Swedes and three Canadians on the course.
+- suomalaista | suomalainen | Finns | suomalai|s:st:nen → s|ta:par::(after a number)
+- kanadalaista | kanadalainen | Canadians | kanadalai|s:st:nen → s|ta:par::(after a number)
+@ Meitä on neljä. = There are four of us. || There are three of us. || There are four of them.
+- Meitä | me | us | Mei|tä:par
+! Meitä on neljä :: To say how many people are in a group, Finns put the pronoun in the partitive: meitä on neljä, there are four of us.
+@ Perheessä on kaksi lasta. = There are two children in the family. || There are three children in the family. || There are two adults in the family.
+! lapsi → lasta :: Some old -i words have a short partitive: lapsi → lasta, uusi → uutta, kieli → kieltä.
+
+## c4c4 | partitive
+@ Hän puhuu kolmea kieltä. = She speaks three languages. || She speaks two languages. || She understands three languages.
+- Hän | hän | he / she
+- kolmea | kolme | three | kolme|a:par::(object)
+- kieltä | kieli | languages | kiel:st:kieli → kiel|tä:par::(after a number)
+! kolmea kieltä :: puhua takes a partitive object, so here even the number goes into the partitive: kolmea kieltä.
+@ Kurssilla on kaksi uutta opiskelijaa. = There are two new students on the course. || There are two old students on the course. || There are three new students on the course.
+- uutta | uusi | new | uu|t:st:si → t|ta:par::(after a number)
+ph 2-4 num two new students
+! uutta opiskelijaa :: An adjective takes the same ending as its noun: kaksi uutta opiskelijaa.
+@ Ostan kaksi isoa jäätelöä. = I'm buying two big ice creams. || I'm buying two small ice creams. || I'm buying three big ice creams.
+- isoa | iso | big | iso|a:par::(after a number)
+- jäätelöä | jäätelö | ice creams | jäätelö|ä:par::(after a number)
+ph 1-3 num two big ice creams
+@ Kaksi kahvia ja yksi tee, kiitos. = Two coffees and one tea, please. || One coffee and two teas, please. || Two teas and one coffee, please.
+- Kaksi | two
+- kahvia | kahvi | coffees | kahvi|a:par::(after a number)
+@ Kurssilla on kymmenen ihmistä. = There are ten people on the course. || There are ten students in the café. || There are twelve people on the course.
+- ihmistä | ihminen | people | ihmi|s:st:nen → s|tä:par::(after a number)
+
+# c4d | Minulla on: I have
+
+## c4d1 | possession | flat
+@ Minulla on veli. = I have a brother. || I have a sister. || You have a brother.
+- Minulla | minä | I have | Min|u:st:ä → u|lla:ade::(owner)
+- on | olla | is
+- veli | brother
+ph 0-1 poss I have
+! Minulla on :: Finnish has no verb to have. The owner takes -lla or -llä and the verb is on: minulla on, literally "at me is".
+@ Sinulla on kaunis koti. = You have a beautiful home. || You have a big home. || I have a beautiful home.
+- Sinulla | sinä | you have | Sin|u:st:ä → u|lla:ade::(owner)
+- koti | home
+ph 0-1 poss you have
+@ Meillä on kissa ja koira. = We have a cat and a dog. || We have two cats. || They have a cat and a dog.
+- Meillä | me | we have | Mei|llä:ade::(owner)
+ph 0-1 poss we have
+@ Teillä on iso perhe. = You have a big family. || You have a small family. || We have a big family.
+- Teillä | te | you (all) have | Tei:st:te → tei|llä:ade::(owner)
+- perhe | family
+ph 0-1 poss you have
+@ Heillä on uusi auto. = They have a new car. || They have an old car. || We have a new car.
+- Heillä | he | they have | Hei|llä:ade::(owner)
+ph 0-1 poss they have
+
+## c4d2 | possession
+@ Annalla on kolme siskoa. = Anna has three sisters. || Anna has three brothers. || Anna has three daughters.
+- Annalla | Anna | Anna has | Anna|lla:ade::(owner)
+ph 0-1 poss Anna has
+! Annalla on :: Names and nouns work the same way: Annalla on, äidillä on, opettajalla on.
+@ Mikolla on tyttöystävä. = Mikko has a girlfriend. || Mikko has a boyfriend. || Mikko has a wife.
+- Mikolla | Mikko | Mikko has | Mi|k:gr:kk → k|o|lla:ade::(owner)
+- tyttöystävä | girlfriend
+ph 0-1 poss Mikko has
+@ Äidillä on uusi puhelin. = Mum has a new phone. || Mum has an old phone. || Dad has a new phone.
+- Äidillä | äiti | Mum has | Äi|d:gr:t → d|i|llä:ade::(owner)
+ph 0-1 poss Mum has
+@ Isällä on vanha auto. = Dad has an old car. || Dad has a new car. || Grandpa has an old car.
+- Isällä | isä | Dad has | Isä|llä:ade::(owner)
+ph 0-1 poss Dad has
+@ Minulla on kylmä. = I'm cold. || I'm hot. || It's cold.
+- kylmä | cold
+ph 0-1 poss I have
+! Minulla on kylmä :: Feeling cold or hot also uses minulla on: minulla on kylmä, I'm cold; minulla on kuuma, I'm hot.
+
+## c4d3 | possession
+@ Minulla ei ole autoa, mutta minulla on pyörä. = I don't have a car, but I have a bike. || I have a car, but I don't have a bike. || I don't have a car or a bike.
+- ei | not
+- ole | olla | have | ol|e:st:la → e
+- autoa | auto | a car | auto|a:par::(after ei ole)
+- minulla | minä | I have | min|u:st:ä → u|lla:ade::(owner)
+- pyörä | bike
+ph 0-2 poss I don't have
+ph 5-6 poss I have
+! Minulla ei ole :: In the negative the thing you don't have takes the partitive: minulla on auto, but minulla ei ole autoa.
+@ Hänellä ei ole lapsia. = He doesn't have children. || He has children. || He doesn't have a child.
+- Hänellä | hän | he / she has | Häne|llä:ade::(owner)
+- lapsia | lapsi | children | laps|i:pl|a:par::(after ei ole)
+ph 0-2 poss he doesn't have
+! lapsia :: lapsia is the plural partitive, any children. -i- marks the plural and -a the partitive.
+@ Meillä ei ole kissaa. = We don't have a cat. || We have a cat. || We don't have a dog.
+- kissaa | kissa | a cat | kissa|a:par::(after ei ole)
+ph 0-2 poss we don't have
+@ Siskollani ei ole poikaystävää. = My sister doesn't have a boyfriend. || My sister has a boyfriend. || My sister doesn't have a girlfriend.
+- Siskollani | sisko | my sister has | Sisko|lla:ade::(owner)|ni:px1
+- poikaystävää | poikaystävä | a boyfriend | poikaystävä|ä:par::(after ei ole)
+ph 0-2 poss my sister doesn't have
+! Siskollani :: -ni comes after the case ending: sisko + lla + ni, my sister has.
+@ Heillä ei ole mökkiä. = They don't have a cottage. || They have a cottage. || We don't have a cottage.
+- mökkiä | mökki | a cottage | mökki|ä:par::(after ei ole)
+ph 0-2 poss they don't have
+
+## c4d4 | possession
+? Onko sinulla sisaruksia? = Do you have any brothers or sisters?
+@ On, minulla on yksi veli. = Yes, I have one brother. || No, I don't have a brother. || Yes, I have one sister.
+- On | olla | yes (there is) | On
+- minulla | minä | I have | min|u:st:ä → u|lla:ade::(owner)
+ph 1-2 poss I have
+! Answering yes :: To answer an onko question, repeat the verb: Onko sinulla…? On. Ei ole means no.
+? Onko teillä lapsia? = Do you have children?
+@ Ei ole. Meillä on koira. = No, we don't. We have a dog. || Yes, we do. We have a dog. || No, we don't. We have a cat.
+- Ei | ei | no | Ei
+ph 2-3 poss we have
+@ Onko sinulla autoa? = Do you have a car? || Is that your car? || Do you have a bike?
+- Onko | olla | is there | On|ko:ko
+- sinulla | sinä | you have | sin|u:st:ä → u|lla:ade::(owner)
+- autoa | auto | a car | auto|a:par::(in a question)
+ph 0-1 poss do you have
+! Onko sinulla autoa? :: When you don't know if something exists, the question often takes the partitive: onko sinulla autoa?
+@ Minulla on yksi sisko, mutta ei veljeä. = I have one sister but no brother. || I have one brother but no sister. || I have two sisters but no brother.
+- sisko | sister
+- veljeä | veli | a brother | velje:st:veli → velje|ä:par::(after ei)
+ph 0-1 poss I have
+@ Meillä on aina kahvia kotona. = We always have coffee at home. || We never have coffee at home. || We always have tea at home.
+- kahvia | kahvi | (some) coffee | kahvi|a:par::some
+ph 0-1 poss we have
+
+# c4e | What people are like
+
+## c4e1 | people | flat
+@ Isoveljeni on pitkä ja hoikka. = My big brother is tall and slim. || My big brother is short and slim. || My little brother is tall and slim.
+- Isoveljeni | isoveli | my big brother | Isovelje:st:isoveli → isovelje|ni:px1
+- pitkä | tall
+- hoikka | slim
+@ Isällä on parta ja silmälasit. = Dad has a beard and glasses. || Dad has a moustache and glasses. || Dad has a beard but no glasses.
+ph 0-1 poss Dad has
+- parta | beard
+- silmälasit | silmälasit | glasses
+! silmälasit :: Glasses are plural in Finnish too: silmälasit. Literally eye glasses.
+@ Isoisä on kalju. = Grandpa is bald. || Grandpa is tall. || Grandpa is blond.
+- Isoisä | isoisä | grandpa
+- kalju | bald
+@ Vauva on tosi söpö. = The baby is really cute. || The baby is really small. || The dog is really cute.
+- söpö | cute
+@ Mieheni on komea. = My husband is handsome. || My husband is tall. || My husband is funny.
+- komea | handsome
+
+## c4e2 | people
+@ Siskollani on vaalea tukka. = My sister has blonde hair. || My sister has dark hair. || My sister has long hair.
+- Siskollani | sisko | my sister has | Sisko|lla:ade::(owner)|ni:px1
+- vaalea | fair, blonde
+- tukka | hair
+ph 0-1 poss my sister has
+! tukka :: tukka (or hiukset) means the hair on your head. Note it is singular: vaalea tukka, blonde hair.
+@ Äidillä on tummat silmät. = Mum has dark eyes. || Mum has blue eyes. || Mum has dark hair.
+- tummat | tumma | dark | tumma|t:pl
+- silmät | silmä | eyes | silmä|t:pl
+ph 0-1 poss Mum has
+! tummat silmät :: The adjective goes plural with its noun: tumma silmä, tummat silmät.
+@ Hänellä on kihara tukka. = She has curly hair. || She has straight hair. || She has short hair.
+- kihara | curly
+ph 0-1 poss she has
+@ Minulla on suora tukka. = I have straight hair. || I have curly hair. || I have long hair.
+- suora | straight
+ph 0-1 poss I have
+@ Vauvalla ei ole tukkaa. = The baby doesn't have any hair. || The baby has a lot of hair. || The baby doesn't have any teeth.
+- Vauvalla | vauva | the baby has | Vauva|lla:ade::(owner)
+- tukkaa | tukka | (any) hair | tukka|a:par::(after ei ole)
+ph 0-2 poss the baby doesn't have
+
+## c4e3 | people
+@ Setä on puhelias, mutta täti on hiljainen. = My uncle is talkative, but my aunt is quiet. || My uncle is quiet, but my aunt is talkative. || My uncle is shy, but my aunt is quiet.
+- Setä | setä | uncle
+- puhelias | talkative
+- täti | aunt
+- hiljainen | quiet
+@ Serkkuni on vähän ujo. = My cousin is a little shy. || My cousin is very shy. || My cousin is a little sad.
+- Serkkuni | serkku | my cousin | Serkku|ni:px1
+- ujo | shy
+@ Opettaja on ystävällinen ja rauhallinen. = The teacher is friendly and calm. || The teacher is unfriendly and calm. || The teacher is friendly and talkative.
+- ystävällinen | friendly
+- rauhallinen | calm
+@ Miksi olet surullinen? = Why are you sad? || Why are you angry? || Why is she sad?
+- Miksi | why
+- olet | olla | you are | ol|e:st:la → e|t:p2
+- surullinen | sad
+@ Isä ei ole vihainen. Hän on väsynyt. = Dad isn't angry. He's tired. || Dad is angry. He's tired. || Dad isn't tired. He's angry.
+- vihainen | angry
+
+## c4e4 | people
+? Millainen veljesi on? = What's your brother like?
+@ Hän on pitkä, tumma ja vähän ujo. = He's tall, dark and a little shy. || He's short, blond and a little shy. || He's tall, dark and very talkative.
+- tumma | dark
+@ Isoäiti on vanha, mutta hän on aina pirteä. = Grandma is old, but she's always full of energy. || Grandma is young and always full of energy. || Grandma is old and always tired.
+- Isoäiti | isoäiti | grandma
+@ Onko hänellä viikset? = Does he have a moustache? || Does he have a beard? || Does he have glasses?
+- viikset | moustache
+ph 0-1 poss does he have
+! viikset :: A moustache is plural in Finnish: viikset. That's why there is no partitive here.
+@ Ystäväni on nuori ja hauska. = My friend is young and fun. || My friend is old and fun. || My friend is young and quiet.
+- Ystäväni | ystävä | my friend | Ystävä|ni:px1
+- nuori | young
+@ Tyttöystäväni on nätti ja iloinen. = My girlfriend is pretty and cheerful. || My girlfriend is pretty and sad. || My girlfriend is tall and cheerful.
+- nätti | pretty
+
+# c4f | Colours and clothes
+
+## c4f1 | clothes | flat
+@ Takki on musta. = The coat is black. || The coat is white. || The hat is black.
+- Takki | takki | coat
+- musta | black
+@ Paita on valkoinen ja housut ovat siniset. = The shirt is white and the trousers are blue. || The shirt is blue and the trousers are white. || The shirt is white and the skirt is blue.
+- Paita | paita | shirt
+- valkoinen | white
+- housut | trousers
+- siniset | sininen | blue | sini|se:st:nen → se|t:pl
+! siniset housut :: housut (trousers) is plural, so the colour goes plural too: sininen → siniset.
+@ Minulla on punainen mekko. = I have a red dress. || I have a red skirt. || I have a blue dress.
+- punainen | red
+- mekko | dress
+ph 0-1 poss I have
+@ Hänellä on vihreä hame ja keltainen paita. = She has a green skirt and a yellow shirt. || She has a yellow skirt and a green shirt. || She has a green dress and a yellow shirt.
+- vihreä | green
+- hame | skirt
+- keltainen | yellow
+- paita | shirt
+ph 0-1 poss she has
+@ Farkut ovat vanhat ja harmaat. = The jeans are old and grey. || The jeans are new and grey. || The jeans are old and black.
+- Farkut | farkut | jeans
+- vanhat | vanha | old | vanha|t:pl
+- harmaat | harmaa | grey | harmaa|t:pl
+
+## c4f2 | clothes
+@ Talvella minulla on pipo, kaulaliina ja käsineet. = In winter I wear a hat, a scarf and gloves. || In summer I wear a hat, a scarf and gloves. || In winter I wear a hat, a coat and gloves.
+- Talvella | talvi | in winter | Talv|e:st:i → e|lla:ade::in (season)
+- pipo | woolly hat
+- kaulaliina | scarf
+- käsineet | gloves
+ph 1-2 poss I have
+! Minulla on pipo :: Finnish often says what you have on with minulla on: minulla on pipo, I'm wearing a hat.
+@ Kesällä minulla on shortsit ja t-paita. = In summer I wear shorts and a T-shirt. || In winter I wear shorts and a T-shirt. || In summer I wear jeans and a T-shirt.
+- Kesällä | kesä | in summer | Kesä|llä:ade::in (season)
+- shortsit | shorts
+- t-paita | T-shirt
+ph 1-2 poss I have
+@ Kenkäni ovat ruskeat. = My shoes are brown. || My shoes are black. || My boots are brown.
+- Kenkäni | kenkä | my shoes | Kenkä|ni:px1
+- ruskeat | ruskea | brown | ruskea|t:pl
+! Kenkäni :: kenkä (shoe) has nk, which softens to ng before many endings (kengät), but not before -ni: kenkäni.
+@ Sukat ovat pinkit. = The socks are pink. || The socks are white. || The shoes are pink.
+- Sukat | sukka | socks | Su|k:gr:kk → k|a|t:pl
+- pinkit | pinkki | pink | pin|k:gr:kk → k|i|t:pl
+@ Hänen villapuseronsa on harmaa. = His jumper is grey. || His jumper is green. || His coat is grey.
+- villapuseronsa | villapusero | his / her jumper | villapusero|nsa:px3
+- harmaa | grey
+
+## c4f3 | clothes
+@ Kun sataa, minulla on saappaat ja sateenvarjo. = When it rains, I wear boots and carry an umbrella. || When it snows, I wear boots and carry an umbrella. || When it rains, I wear trainers and carry an umbrella.
+- saappaat | boots
+- sateenvarjo | umbrella
+ph 2-3 poss I have
+@ Lenkkarit ovat valkoiset. = The trainers are white. || The trainers are black. || The socks are white.
+- Lenkkarit | lenkkarit | trainers
+- valkoiset | valkoinen | white | valkoi|se:st:nen → se|t:pl
+@ Vyö on musta ja huivi on liila. = The belt is black and the scarf is purple. || The belt is purple and the scarf is black. || The bag is black and the scarf is purple.
+- Vyö | vyö | belt
+- huivi | scarf, headscarf
+- liila | purple, lilac
+@ Äidillä on kaunis sininen mekko. = Mum has a beautiful blue dress. || Mum has a beautiful red dress. || Mum has an ugly blue dress.
+- sininen | blue
+ph 0-1 poss Mum has
+@ Hänellä on aina musta pipo. = He always wears a black hat. || He never wears a black hat. || He always wears a white hat.
+ph 0-1 poss he has
+
+## c4f4 | clothes
+? Minkä värinen takkisi on? = What colour is your coat?
+@ Takkini on sininen. = My coat is blue. || My coat is green. || Your coat is blue.
+- Takkini | takki | my coat | Takki|ni:px1
+! Minkä värinen? :: The question for colours is minkä värinen, literally of what colour.
+@ Lempivärini on vihreä. = My favourite colour is green. || My favourite colour is red. || Your favourite colour is green.
+- Lempivärini | lempiväri | my favourite colour | Lempiväri|ni:px1
+! lempi- :: lempi- in front of a word means favourite: lempiväri (favourite colour), lempiruoka (favourite food).
+@ Takki on kallis, mutta kengät ovat halvat. = The coat is expensive, but the shoes are cheap. || The coat is cheap, but the shoes are expensive. || The coat is expensive and so are the shoes.
+- kengät | kenkä | shoes | ke|ng:gr:nk → ng|ä|t:pl
+- halvat | halpa | cheap | hal|v:gr:p → v|a|t:pl
+@ Tämä paita on liian iso. = This shirt is too big. || This shirt is too small. || This skirt is too big.
+- liian | too
+@ Nämä housut ovat liian pitkät. = These trousers are too long. || These trousers are too short. || These jeans are too long.
+- Nämä | tämä | these
+- pitkät | pitkä | long | pitkä|t:pl
+
+# c4g | Liking and loving
+
+## c4g1 | likes | flat
+@ Pidän kahvista paljon. = I like coffee a lot. || I like tea a lot. || I don't like coffee.
+- paljon | a lot
+- Pidän | pitää | I like | Pi|d:gr:t → d|ä|n:p1
+- kahvista | kahvi | coffee | kahvi|sta:ela::(after pitää)
+! Pitää + -sta :: pitää (to like) takes -sta or -stä on the thing you like: pidän kahvista, I like coffee. Literally "I hold from coffee".
+@ Pidätkö teestä? = Do you like tea? || Do you like coffee? || Does she like tea?
+- Pidätkö | pitää | do you like | Pi|d:gr:t → d|ä|t:p2|kö:ko
+- teestä | tee | tea | tee|stä:ela::(after pitää)
+@ Isä pitää jäätelöstä. = Dad likes ice cream. || Mum likes ice cream. || Dad doesn't like ice cream.
+- pitää | pitää | likes | pitä|ä:p3
+- jäätelöstä | jäätelö | ice cream | jäätelö|stä:ela::(after pitää)
+! pidän, pitää :: pitää softens t to d where the ending closes the syllable: pidän, pidät, pidämme, pidätte. Hän pitää and he pitävät keep the t.
+@ Pidämme kesästä. = We like summer. || We like winter. || We like summer more.
+- Pidämme | pitää | we like | Pi|d:gr:t → d|ä|mme:p4
+- kesästä | kesä | summer | kesä|stä:ela::(after pitää)
+@ He eivät pidä talvesta. = They don't like winter. || They like winter. || We don't like winter.
+- eivät | ei | don't | ei|vät:p6
+- pidä | pitää | like | pi|d:gr:t → d|ä
+- talvesta | talvi | winter | talv|e:st:i → e|sta:ela::(after pitää)
+
+## c4g2 | likes
+@ Pidän tästä paidasta. = I like this shirt. || I like that shirt. || I don't like this shirt.
+- tästä | tämä | this | tä|stä:ela::(matching)
+- paidasta | paita | shirt | pai|d:gr:t → d|a|sta:ela::(after pitää)
+! tästä paidasta :: tämä (this) takes the same ending as its noun: tästä paidasta, from this shirt.
+@ Hän ei pidä punaisesta. = She doesn't like red. || She likes red. || She doesn't like blue.
+- punaisesta | punainen | red | punai|se:st:nen → se|sta:ela::(after pitää)
+? Mistä sinä pidät? = What do you like?
+@ Pidän kahvista ja musiikista. = I like coffee and music. || I like tea and music. || I like coffee and books.
+- musiikista | musiikki | music | musii|k:gr:kk → k|i|sta:ela::(after pitää)
+@ En pidä kylmästä. = I don't like the cold. || I like the cold. || I don't like the heat.
+- En | ei | I don't | E|n:p1
+- kylmästä | kylmä | the cold | kylmä|stä:ela::(after pitää)
+@ Pidättekö Helsingistä? = Do you like Helsinki? || Do you live in Helsinki? || Do you like Finland?
+- Pidättekö | pitää | do you (all) like | Pi|d:gr:t → d|ä|tte:p5|kö:ko
+- Helsingistä | Helsinki | Helsinki | Helsi|ng:gr:nk → ng|i|stä:ela::(after pitää)
+
+## c4g3 | love
+@ Minä rakastan sinua. = I love you. || I like you. || You love me.
+- Minä | minä | I
+- rakastan | rakastaa | I love | rakasta|n:p1
+- sinua | sinä | you | sin|u:st:ä → u|a:par::(object of rakastaa)
+! Rakastan sinua :: rakastaa (to love) takes the partitive: rakastan sinua. Compare pitää, which takes -sta: pidän sinusta, I like you.
+@ Pidän sinusta. = I like you. || I love you. || You like me.
+- sinusta | sinä | you | sin|u:st:ä → u|sta:ela::(after pitää)
+@ Äiti rakastaa vauvaa. = Mum loves the baby. || The baby loves Mum. || Mum likes the baby.
+- rakastaa | rakastaa | loves | rakasta|a:p3
+- vauvaa | vauva | the baby | vauva|a:par::(object of rakastaa)
+@ Rakastamme Suomea. = We love Finland. || We like Finland. || We love Sweden.
+- Rakastamme | rakastaa | we love | Rakasta|mme:p4
+- Suomea | Suomi | Finland | Suom|e:st:i → e|a:par::(object of rakastaa)
+@ Mummi rakastaa kissaa. = Grandma loves the cat. || Grandma loves the dog. || The cat loves Grandma.
+- kissaa | kissa | the cat | kissa|a:par::(object of rakastaa)
+
+## c4g4 | looking
+@ Etsin takkia. = I'm looking for a coat. || I'm buying a coat. || I'm looking for a hat.
+- Etsin | etsiä | I'm looking for | Etsi|n:p1
+- takkia | takki | a coat | takki|a:par::(object of etsiä)
+! Etsin takkia :: etsiä (to look for) also takes the partitive: etsin takkia, I'm looking for a coat.
+@ Mitä sinä etsit? = What are you looking for? || What are you buying? || Where are you looking?
+- etsit | etsiä | you're looking for | etsi|t:p2
+@ Hän etsii avainta. = She's looking for the key. || She's looking for the phone. || She has the key.
+- etsii | etsiä | is looking for | etsi|i:p3
+- avainta | avain | the key | avain|ta:par::(object of etsiä)
+@ Etsimme uutta asuntoa. = We're looking for a new flat. || We're looking for an old flat. || We're buying a new flat.
+- Etsimme | etsiä | we're looking for | Etsi|mme:p4
+- uutta | uusi | new | uu|t:st:si → t|ta:par::(matching)
+- asuntoa | asunto | flat | asunto|a:par::(object of etsiä)
+ph 1-2 agr a new flat
+@ Lapset pitävät koirasta. = The children like the dog. || The children like the cat. || The children don't like the dog.
+- pitävät | pitää | like | pitä|vät:p6
+- koirasta | koira | the dog | koira|sta:ela::(after pitää)
+
+# c4h | In the clothes shop
+
+## c4h1 | shopping
+? Voinko auttaa? = Can I help you?
+@ Kiitos, etsin talvitakkia. = Thanks, I'm looking for a winter coat. || Thanks, I'm buying a winter coat. || Thanks, I'm looking for a summer coat.
+- etsin | etsiä | I'm looking for | etsi|n:p1
+- talvitakkia | talvitakki | a winter coat | talvitakki|a:par::(object of etsiä)
+? Mikä koko? = What size?
+@ Koko M, kiitos. = Size M, please. || Size L, please. || Size M is too small.
+- Koko | koko | size
+- M | M (size)
+@ Onko teillä mustaa takkia? = Do you have a black coat? || Do you have a black hat? || Is this a black coat?
+- teillä | te | you have | tei:st:te → tei|llä:ade::(owner)
+- mustaa | musta | black | musta|a:par::(matching)
+- takkia | takki | coat | takki|a:par::(in a question)
+ph 1-1 poss do you have
+? Sopiiko tämä? = Does this fit?
+@ Ei sovi. Se on liian pieni. = No, it doesn't. It's too small. || Yes, it does. It's too big. || No, it doesn't. It's too big.
+- sovi | sopia | fit | so|v:gr:p → v|i
+- Se | se | it
+! Ei sovi :: A short no repeats the verb without its ending: Sopiiko? Ei sovi. p softens to v here: sopia → sovi.
+@ Saanko sovittaa tätä mekkoa? = Can I try on this dress? || Can I buy this dress? || Can I try on this skirt?
+- Saanko | saada | may I | Saa|n:p1|ko:ko
+- sovittaa | try on
+- tätä | tämä | this | tä|tä:par::(matching)
+- mekkoa | mekko | dress | mekko|a:par::(object)
+
+## c4h2 | shopping
+? Missä sovituskoppi on? = Where is the fitting room?
+@ Sovituskoppi on tuolla. = The fitting room is over there. || The fitting room is here. || The till is over there.
+- Sovituskoppi | sovituskoppi | fitting room
+@ Tämä mekko on liian lyhyt. = This dress is too short. || This dress is too long. || This skirt is too short.
+- lyhyt | short
+@ Nämä kengät ovat hyvät. = These shoes are good. || These shoes are too small. || These boots are good.
+- hyvät | hyvä | good | hyvä|t:pl
+@ Paljonko nämä farkut maksavat? = How much are these jeans? || How much are these trousers? || How much is this coat?
+- nämä | tämä | these
+- farkut | jeans
+- maksavat | maksaa | cost | maksa|vat:p6
+@ Ne maksavat kuusikymmentä euroa. = They cost sixty euros. || They cost sixteen euros. || They cost seventy euros.
+- Ne | ne | they
+- kuusikymmentä | sixty
+
+## c4h3 | shopping
+@ Se on vähän kallis. = It's a bit expensive. || It's very cheap. || It's a bit cheap.
+- kallis | expensive
+@ Onko tämä alennuksessa? = Is this on sale? || Is this new? || Is this too expensive?
+- alennuksessa | alennus | on sale | alennu|kse:st:s → kse|ssa:ine::on (sale)
+@ Otan nämä. = I'll take these. || I'll try these on. || I'll take this one.
+- Otan | ottaa | I'll take | O|t:gr:tt → t|a|n:p1
+? Maksatteko kortilla vai käteisellä? = Will you pay by card or cash?
+@ Maksan kortilla, kiitos. = I'll pay by card, thanks. || I'll pay in cash. || You'll pay by card.
+- Maksan | maksaa | I'll pay | Maksa|n:p1
+- kortilla | kortti | by card | kor|t:gr:tt → t|i|lla:ade::by
+@ Etsin lahjaa äidille. = I'm looking for a present for Mum. || I'm buying a present for Mum. || I'm looking for a present for Dad.
+- lahjaa | lahja | a present | lahja|a:par::(object of etsiä)
+- äidille | äiti | for Mum | äi|d:gr:t → d|i|lle:all::for
+
+## c4h4 | shopping
+@ Äiti pitää sinisestä. = Mum likes blue. || Mum likes red. || Mum doesn't like blue.
+- sinisestä | sininen | blue | sini|se:st:nen → se|stä:ela::(after pitää)
+@ Tämä sininen huivi on kaunis. = This blue scarf is beautiful. || This red scarf is beautiful. || This blue hat is beautiful.
+? Tarvitsetko kassin? = Do you need a bag?
+@ Ei kiitos, minulla on oma kassi. = No thanks, I have my own bag. || Yes please, I need a bag. || No thanks, I have a bag at home.
+- oma | own
+- kassi | bag
+ph 2-3 poss I have
+@ Kiitos avusta! = Thanks for your help! || Thanks for the bag! || Thanks, goodbye!
+- avusta | apu | help | a|v:gr:p → v|u|sta:ela::(thanks for)
+! Kiitos avusta :: Kiitos + -sta says what you are thanking for: kiitos avusta, thanks for the help.
+? Hyvää päivänjatkoa! = Have a nice day!
+@ Kiitos, samoin! Näkemiin! = Thanks, you too! Goodbye! || Thanks, see you tomorrow! || No thanks, goodbye!
+- Kiitos | kiitos | thank you
