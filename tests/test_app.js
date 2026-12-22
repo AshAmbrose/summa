@@ -286,6 +286,47 @@ test('c2a vocab words all have groups and countries have language/nationality pa
   assert.ok(nats.has('suomalainen') && nats.has('ruotsalainen') && nats.has('kanadalainen') && nats.has('englantilainen'));
 });
 
+test('checkTranslation treats contractions and full forms the same, enforces negation, and preserves possessives', () => {
+  const pool = T.pool();
+  const find = fi => pool.find(i => i.fi === fi);
+
+  // c2c: "Et ole yksin." (and synthetic "Sinä et ole yksin." with explicit pronoun)
+  const yksin = find('Et ole yksin.');
+  assert.ok(yksin, 'expected Et ole yksin. in pool');
+  for (const ans of ['You are not alone', "You're not alone", "You aren't alone", 'you\u2019re not alone']) {
+    assert.equal(T.checkTranslation(yksin, ans).good, true, `expected "${ans}" to pass for Et ole yksin.`);
+  }
+  assert.equal(T.checkTranslation(yksin, 'You are alone').good, false, 'missing negation must fail');
+
+  // Minulla on kylmä.
+  const kylma = find('Minulla on kylmä.');
+  assert.ok(kylma, 'expected Minulla on kylmä. in pool');
+  assert.equal(T.checkTranslation(kylma, 'I am cold').good, true);
+  assert.equal(T.checkTranslation(kylma, "I'm cold").good, true);
+
+  // Etsin takkia.
+  const takki = find('Etsin takkia.');
+  assert.ok(takki, 'expected Etsin takkia. in pool');
+  assert.equal(T.checkTranslation(takki, 'I am looking for a coat').good, true);
+  assert.equal(T.checkTranslation(takki, "I'm looking for a coat").good, true);
+
+  // Possessives aren't expanded to "is"
+  assert.equal(T.expandContractions("Anna's book and Dad's car"), "anna's book and dad's car");
+  const poss = pool.find(i => /'s\b/.test(i.en) && !/\b(he|she|it|that|there|what|who|where|let)'s\b/i.test(i.en));
+  assert.ok(poss, 'expected a possessive sentence in pool');
+  assert.equal(T.checkTranslation(poss, poss.en).good, true, `possessive sentence ${poss.fi} should pass with "${poss.en}"`);
+});
+
+test('every reference translation in the bank passes checkTranslation', () => {
+  const pool = T.pool();
+  const failed = [];
+  for (const it of pool) {
+    if (!it.words || !it.words.length || !it.en) continue;
+    if (!T.checkTranslation(it, it.en).good) failed.push(`${it.fi} -> ${it.en}`);
+  }
+  assert.deepEqual(failed, [], `Reference translations failed checkTranslation: ${failed.slice(0, 10).join('; ')}`);
+});
+
 test('window.__summaTest is hidden in production hosts and shown on localhost or ?test=1', () => {
   const prod = loadApp('ashambrose.github.io', '');
   assert.equal(prod.__summaTest, undefined);

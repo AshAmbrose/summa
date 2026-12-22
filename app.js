@@ -598,7 +598,7 @@ function renderPath(v){
 }
 const unitById = id => MERGED.find(x => x.id === id);
 if (typeof location === 'undefined' || ['localhost', '127.0.0.1', ''].includes(location.hostname) || location.search.includes('test=1')) {
-  window.__summaTest = {queue: () => L ? L.queue.map(i => (i.unit || "") + ":" + i.fi.slice(0, 22)) : [], markSeen: () => L.queue.forEach(i => seen.add(keyOf(i.fi))), openStep: (u, k) => openStep(u, k), pool: () => pool, ace: () => { if (!L) return; L.results = L.queue.slice(0, L.n).map(it => ({it, type: 'read', good: true})); L.i = L.n; nextInLesson(); }, prof: () => JSON.parse(JSON.stringify(profile)), merge: (a, b) => mergeProfiles(normProfile(a), normProfile(b)), normProfile: p => normProfile(p), clean, targetsOf, unitState: () => unitState(MERGED), unitWordList: id => unitWordList(unitById(id)), paginateWords, wordFormats, pickWordFormat, newPlacement, plQuestion, plAnswer, plFinish, vgap: fi => { const it = pool.find(x => x.fi === fi); return it ? verbGap(it) : null; }, newin: () => CH_UNITS.map(u => u.id + ': ' + newInUnit(u.id).map(x => x.fi + '=' + x.en).join('; ')), vcount: () => pool.filter(i => verbGap(i)).length, check: (fi, a) => { const it = pool.find(x => x.fi === fi); return it ? checkTranslation(it, a).good : null; }};
+  window.__summaTest = {queue: () => L ? L.queue.map(i => (i.unit || "") + ":" + i.fi.slice(0, 22)) : [], markSeen: () => L.queue.forEach(i => seen.add(keyOf(i.fi))), openStep: (u, k) => openStep(u, k), pool: () => pool, ace: () => { if (!L) return; L.results = L.queue.slice(0, L.n).map(it => ({it, type: 'read', good: true})); L.i = L.n; nextInLesson(); }, prof: () => JSON.parse(JSON.stringify(profile)), merge: (a, b) => mergeProfiles(normProfile(a), normProfile(b)), normProfile: p => normProfile(p), clean, targetsOf, expandContractions, checkTranslation, unitState: () => unitState(MERGED), unitWordList: id => unitWordList(unitById(id)), paginateWords, wordFormats, pickWordFormat, newPlacement, plQuestion, plAnswer, plFinish, vgap: fi => { const it = pool.find(x => x.fi === fi); return it ? verbGap(it) : null; }, newin: () => CH_UNITS.map(u => u.id + ': ' + newInUnit(u.id).map(x => x.fi + '=' + x.en).join('; ')), vcount: () => pool.filter(i => verbGap(i)).length, check: (fi, a) => { const it = pool.find(x => x.fi === fi); return it ? checkTranslation(it, a).good : null; }};
 }
 function saveScore(uid, k, right, total){ const p = P(); p.scores = p.scores || {}; p.scores[uid] = p.scores[uid] || {}; const old = p.scores[uid][k]; const pct = total ? right / total : 1; if (!old || pct >= old.best) p.scores[uid][k] = {best: pct, r: right, t: total, at: Date.now()}; else p.scores[uid][k] = {...old, at: Date.now()}; saveProfile(); }
 const scoreOf = (uid, k) => profile.path && profile.path.scores && profile.path.scores[uid] && profile.path.scores[uid][k];
@@ -1204,12 +1204,32 @@ async function sendAuto(item){
 }
 function withTimeout(pr, ms){ return Promise.race([pr, new Promise((_, rej) => setTimeout(() => rej({timeout: true}), ms))]); }
 const SYN = {all:['whole','entire'], whole:['all','entire'], entire:['all','whole'], flat:['apartment'], apartment:['flat'], film:['movie'], movie:['film'], shop:['store'], store:['shop'], holiday:['vacation'], vacation:['holiday'], autumn:['fall'], fall:['autumn'], mum:['mom','mother'], mom:['mum','mother'], mother:['mum','mom'], dad:['father'], father:['dad'], big:['large'], large:['big'], small:['little'], little:['small'], children:['kids'], kids:['children'], child:['kid'], kid:['child'], car:['automobile'], home:['house'], house:['home'], nice:['lovely','pleasant'], buy:['get'], get:['buy'], often:['frequently'], quick:['fast'], fast:['quick'], begin:['start'], start:['begin'], also:['too'], too:['also'], toilet:['bathroom','loo'], rubbish:['trash','garbage'], trash:['rubbish','garbage'], queue:['line'], line:['queue'], cinema:['movies'], movies:['cinema'], biscuit:['cookie'], cookie:['biscuit'], sweets:['candy'], candy:['sweets'], pavement:['sidewalk'], sidewalk:['pavement'], weekend:['weekends']};
+const CONTRACTIONS = [
+  [/\bi'm\b/g, 'i am'],
+  [/\b(you|we|they)'re\b/g, '$1 are'],
+  [/\b(he|she|it|that|there|what|who|where)'s\b/g, '$1 is'],
+  [/\b(i|you|we|they)'ve\b/g, '$1 have'],
+  [/\b(i|you|he|she|it|we|they)'ll\b/g, '$1 will'],
+  [/\b(i|you|he|she|it|we|they)'d\b/g, '$1 would'],
+  [/\bcan't\b/g, 'can not'],
+  [/\bcannot\b/g, 'can not'],
+  [/\bwon't\b/g, 'will not'],
+  [/\b(is|are|was|were|do|does|did|have|has|had|could|should|would)n't\b/g, '$1 not']
+];
+function expandContractions(text){
+  let s = String(text || '').toLowerCase().replace(/[\u2018\u2019]/g, "'");
+  for (const [r, t] of CONTRACTIONS) s = s.replace(r, t);
+  return s;
+}
+const NEG_FI = new Set(['ei', 'en', 'et', 'emme', 'ette', 'eivät']);
+const NEG_EN = new Set(['not', 'no', 'never', 'nobody', 'nothing', 'neither', 'nor', 'none']);
 function checkTranslation(it, mine){
-  const toks0 = (mine.toLowerCase().match(/[a-z0-9']+/g) || []).map(t => NUM[t] || t);
+  const mineExp = expandContractions(mine);
+  const toks0 = (mineExp.match(/[a-z0-9']+/g) || []).map(t => NUM[t] || t);
   const han = (it.words || []).some(w => (w.lemma || '').toLowerCase() === 'hän');
   const toks = [...toks0, ...toks0.flatMap(t => SYN[t] || []), ...(han ? toks0.flatMap(t => ({he: ['she'], she: ['he'], him: ['her'], her: ['him', 'his'], his: ['her']})[t] || []) : [])];
   const near = k => toks.some(t => t === k || (t.startsWith(k) && t.length <= k.length + 4) || (k.length > 3 && t.startsWith(k.slice(0, Math.max(3, k.length - 2)))) || (t.length > 3 && k.startsWith(t.slice(0, Math.max(3, t.length - 2)))));
-  const isQ = /\?\s*$/.test(mine) || /^(do|does|did|are|is|am|can|will|have|has|were|was|would|could|should)\b/i.test(mine.trim());
+  const isQ = /\?\s*$/.test(mine) || /^(do|does|did|are|is|am|can|will|have|has|were|was|would|could|should)\b/i.test(mineExp.trim());
   const gov = (it.words || []).some(w => (w.parts || []).some(p => p.note && /^\(after /.test(p.note.sub || '')));
   const units = [], inPh = new Set();
   (it.phrases || []).forEach(f => { for (let i = f.from; i <= f.to; i++) inPh.add(i); });
@@ -1217,7 +1237,7 @@ function checkTranslation(it, mine){
   it.words.forEach((w, i) => { if (!inPh.has(i)) units.push(w); });
   const rows = units.map(w => {
     // a gloss like "sorry / excuse me" offers alternatives: either one on its own is a full answer
-    const alts = w.gloss.toLowerCase().split(/\s*\/\s*/).map(a => a.match(/[a-z']+/g) || []);
+    const alts = expandContractions(w.gloss).split(/\s*\/\s*/).map(a => a.match(/[a-z']+/g) || []);
     const gl = alts.reduce((best, a) => { const k = a.filter(x => !STOP.has(x) && !DIR[x]); const sc = k.length ? k.filter(near).length / k.length : 0; return sc > best.sc ? {a, sc} : best; }, {a: alts[0], sc: -1}).a;
     // a case ending that a verb demands (pidän + -sta) isn't a direction in English, so don't ask for "from"
     const dirs = gov ? [] : gl.filter(x => DIR[x]), keys = gl.filter(x => !STOP.has(x) && !DIR[x]);
@@ -1231,6 +1251,14 @@ function checkTranslation(it, mine){
     else if (st === 'part') why = `means "${w.gloss}"`;
     return {w, st, why};
   });
+  // negation check: if the Finnish has a negative verb, the answer must include negation
+  const negW = (it.words || []).find(w => NEG_FI.has(w.text.toLowerCase()));
+  const hasNeg = toks0.some(t => NEG_EN.has(t));
+  if (negW && !hasNeg) {
+    const row = rows.find(r => r.w === negW || (r.w.text && r.w.text.toLowerCase().split(/\s+/).includes(negW.text.toLowerCase())));
+    if (row) { row.st = 'miss'; row.why = `missing "not" or "no" (${negW.text})`; }
+    else rows.push({w: negW, st: 'miss', why: `missing "not" or "no" (${negW.text})`});
+  }
   // person check: the verb ending decides which subject pronoun is right
   let vp = null;
   for (const w of it.words) { const p = w.parts.find(p => p.note && p.note.id === 'verb-person'); if (p) { vp = {w, n: p.note, t: p.t}; break; } }
@@ -1248,7 +1276,7 @@ function checkTranslation(it, mine){
   }
   const counted = rows.filter(r => r.st !== 'skip'), good = counted.filter(r => r.st === 'ok').length;
   // an answer that matches the reference English (or one side of a "sorry / excuse me" style reference) is right, whatever the word-by-word check says
-  const norm = x => String(x || '').toLowerCase().replace(/\(.*?\)/g, ' ').replace(/[^a-z0-9' ]+/g, ' ').replace(/\s+/g, ' ').trim();
+  const norm = x => expandContractions(x).replace(/\(.*?\)/g, ' ').replace(/[^a-z0-9' ]+/g, ' ').replace(/\s+/g, ' ').trim();
   const refs = [it.en, ...String(it.en || '').split(/\s*\/\s*/)].map(norm).filter(Boolean), mineN = norm(mine);
   if (mineN && refs.includes(mineN)) { rows.forEach(r => { if (r.st !== 'skip') { r.st = 'ok'; r.why = ''; } }); return {rows, good: true, score: `${counted.length} of ${counted.length}`}; }
   return {rows, good: counted.length ? good / counted.length >= .75 && !counted.some(r => r.st === 'miss') : true, score: `${good} of ${counted.length}`};
