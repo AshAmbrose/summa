@@ -88,12 +88,12 @@ D.UNITS.push(
     vocab: [
       W('musta', 'black', '⬛', {group: 'colour'}), W('valkoinen', 'white', '⬜', {group: 'colour'}), W('punainen', 'red', '🟥', {group: 'colour'}), W('sininen', 'blue', '🟦', {group: 'colour'}),
       W('keltainen', 'yellow', '🟨', {group: 'colour'}), W('vihreä', 'green', '🟩', {group: 'colour'}), W('ruskea', 'brown', '🟫', {group: 'colour'}), W('harmaa', 'grey', '🩶', {group: 'colour'}),
-      W('oranssi', 'orange', '🟧', {group: 'colour'}), W('pinkki', 'pink', '🩷', {group: 'colour'}), W('liila', 'purple, lilac', '🟪', {group: 'colour'}),
+      W('oranssi', 'orange', '🟧', {group: 'colour'}), W('pinkki', 'pink', '🩷', {group: 'colour'}), W('liila', 'lilac', '🟪', {group: 'colour'}),
       W('paita', 'shirt', '👔', {group: 'clothes'}), W('t-paita', 'T-shirt', '👕', {group: 'clothes'}), W('villapusero', 'jumper', '🧶', {group: 'clothes'}), W('takki', 'coat, jacket', '🧥', {group: 'clothes'}),
       W('housut', 'trousers', '👖', {group: 'clothes'}), W('farkut', 'jeans', '👖💙', {group: 'clothes'}), W('hame', 'skirt', '🎀', {group: 'clothes'}), W('mekko', 'dress', '👗', {group: 'clothes'}),
-      W('shortsit', 'shorts', '🩳', {group: 'clothes'}), W('kenkä', 'shoe', '👞', {group: 'clothes'}), W('saappaat', 'boots', '👢', {group: 'clothes'}), W('lenkkarit', 'trainers', '👟', {group: 'clothes'}),
+      W('shortsit', 'shorts', '🩳', {group: 'clothes'}), W('kenkä', 'shoe', '👞', {group: 'clothes'}), W('saapas', 'boot', '👢', {group: 'clothes'}), W('lenkkari', 'trainer', '👟', {group: 'clothes'}),
       W('sukka', 'sock', '🧦', {group: 'clothes'}), W('pipo', 'woolly hat', '🧢', {group: 'clothes'}), W('huivi', 'headscarf, scarf', '🧕', {group: 'clothes'}), W('kaulaliina', 'scarf', '🧣', {group: 'clothes'}),
-      W('käsineet', 'gloves', '🧤', {group: 'clothes'}), W('vyö', 'belt', '➰', {group: 'clothes'})
+      W('käsine', 'glove', '🧤', {group: 'clothes'}), W('vyö', 'belt', '➰', {group: 'clothes'})
     ], drills: []}),
   C('c4g', 4, 'grammar', 'Liking and loving', 'pitää (to like) + -sta, and rakastaa (to love) and etsiä (to look for) + the partitive.', ['elative', 'partitive', 'gradation'], {drills: ['verbtable', 'wordend'], verbs: ['pitää', 'rakastaa', 'etsiä']}),
   C('c4h', 4, 'scenario', 'In the clothes shop', 'Looking for clothes, asking about sizes and colours, trying things on and paying.', [], {drills: []})

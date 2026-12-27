@@ -9,16 +9,16 @@
 ## c4a1 | family | flat
 @ Tämä on minun perheeni. = This is my family. || This is your family. || This is my house.
 - perheeni | perhe | my family | perh|ee:st:e → ee|ni:px1
-! perheeni :: With minun the noun takes -ni as well: minun perheeni, my family. In speech people often drop minun and just say perheeni.
+! perheeni :: With minun the noun takes -ni as well: minun perheeni, my family. In writing minun is often left out (perheeni), while in everyday speech people keep the pronoun and drop -ni: mun perhe.
 @ Tässä ovat äiti ja isä. = Here are Mum and Dad. || Here are Grandma and Grandpa. || Here is Mum, not Dad.
 - Tässä | tämä | here | Tä:st:tämä → tä|ssä:ine
 - isä | dad
-@ Äiti on opettaja ja isä on lääkäri. = Mum is a teacher and Dad is a doctor. || Dad is a teacher and Mum is a doctor. || Mum is a doctor and Dad is a teacher.
+@ Äiti on opettaja ja isä on lääkäri. = Mum is a teacher and Dad is a doctor. || Dad is a teacher and Mum is a doctor. || Mum is a teacher and Dad is a cook.
 - lääkäri | doctor
 @ Veljeni nimi on Mikko ja siskoni nimi on Liisa. = My brother's name is Mikko and my sister's name is Liisa. || My sister's name is Mikko and my brother's name is Liisa. || My brother is Mikko and my cousin is Liisa.
 - Veljeni | veli | my brother's | Velje:st:veli → velje|ni:px1
 - siskoni | sisko | my sister's | sisko|ni:px1
-! veli :: veli is one of the old -i words. Its stem is velje-: veljeni (my brother), veljeä (a brother, after a number).
+! veli :: veli is one of the old -i words. Its stem is velje-: veljeni (my brother), kaksi veljeä (two brothers).
 @ Pikkusiskoni on vielä vauva. = My little sister is still a baby. || My big sister is still a baby. || My little brother is still a baby.
 - Pikkusiskoni | pikkusisko | my little sister | Pikkusisko|ni:px1
 - vauva | baby
@@ -56,9 +56,10 @@
 - Tuo | tuo | that
 - isoveljeni | isoveli | my big brother | isovelje:st:isoveli → isovelje|ni:px1
 @ Onko tuo sinun poikasi? = Is that your son? || Is that your daughter? || Is that my son?
+- Onko | olla | is | On|ko:ko
 - poikasi | poika | your son | poika|si:px2
 ! sinun …-si :: Your works like my: sinun poikasi, your son. You can also just say poikasi.
-@ Tyttäreni on yhdeksän ja poikani on kuusi. = My daughter is nine and my son is six. || My daughter is six and my son is nine. || My son is nine and my daughter is six.
+@ Tyttäreni on yhdeksän ja poikani on kuusi. = My daughter is nine and my son is six. || My daughter is six and my son is nine. || My daughter is nine and my son is seven.
 - Tyttäreni | tytär | my daughter | Tyttäre:st:tytär → tyttäre|ni:px1
 - yhdeksän | nine
 - poikani | poika | my son | poika|ni:px1
@@ -67,7 +68,7 @@
 @ Perheemme on iso. = Our family is big. || Our family is small. || Their family is big.
 - Perheemme | perhe | our family | Perh|ee:st:e → ee|mme:px4
 @ Hänen perheensä on pieni. = His family is small. || His family is big. || My family is small.
-- Hänen | hän | his / her | Hän|en:gen
+- Hänen | hän | his / her | Häne:st:hän → häne|n:gen
 - perheensä | perhe | his / her family | perh|ee:st:e → ee|nsä:px3
 
 ## c4a4 | family
@@ -87,7 +88,7 @@
 - kuukautta | kuukausi | months | kuukau|t:st:si → t|ta:par::(after a number)
 @ Isä ja äiti ovat minun vanhempani. = Dad and Mum are my parents. || Grandpa and Grandma are my parents. || Dad and Mum are my grandparents.
 - Isä | dad
-- vanhempani | vanhemmat | my parents | vanhempa|ni:px1
+- vanhempani | vanhemmat | my parents | vanhe|mp:gr:mm → mp:strengthened|a|ni:px1
 ! vanhemmat :: Parents is a plural word, vanhemmat. With -ni the stem is vanhempa-: vanhempani, my parents.
 
 # c4b | Married, single, working, retired
@@ -110,10 +111,11 @@
 ## c4b2 | work
 @ Ukki on eläkkeellä. = Grandpa is retired. || Grandpa is at work. || Grandpa is unemployed.
 - Ukki | ukki | grandpa
-- eläkkeellä | retired
+- eläkkeellä | eläke | retired | elä|kk:gr:k → kk:strengthened|ee:st:e → ee|llä:ade::on (a pension)
 ! eläkkeellä :: Literally "on a pension". Olla eläkkeellä means to be retired.
-@ Äiti on töissä ja isä on eläkkeellä. = Mum is at work and Dad is retired. || Dad is at work and Mum is retired. || Mum is retired and Dad is at work.
+@ Äiti on töissä ja isä on eläkkeellä. = Mum is at work and Dad is retired. || Dad is at work and Mum is retired. || Mum is at work and Dad is unemployed.
 @ Veljeni on työtön. = My brother is unemployed. || My brother is retired. || My brother is a student.
+- Veljeni | veli | my brother | Velje:st:veli → velje|ni:px1
 - työtön | työtön | unemployed | työ|tön:car
 @ Siskoni on yksinhuoltaja. = My sister is a single parent. || My sister is single. || My sister is a widow.
 - Siskoni | sisko | my sister | Sisko|ni:px1
@@ -141,6 +143,7 @@
 @ Ei, hän on eläkkeellä. = No, she's retired. || Yes, she's at work. || No, she's at school.
 - Ei | no
 @ Veljeni ei ole työtön. Hän on töissä kaupassa. = My brother isn't unemployed. He works in a shop. || My brother is unemployed. He works in a shop. || My brother isn't retired. He works in a shop.
+- Veljeni | veli | my brother | Velje:st:veli → velje|ni:px1
 - Hän | hän | he / she
 - kaupassa | kauppa | in a shop | kau|p:gr:pp → p|a|ssa:ine
 ? Oletko naimisissa? = Are you married?
@@ -148,7 +151,7 @@
 - En | ei | I'm not | E|n:p1
 - Olen | olla | I am | Ol|e:st:la → e|n:p1
 @ Opettaja on naimisissa ja hänellä on kaksi lasta. = The teacher is married and has two children. || The teacher is single and has two children. || The teacher is married and has two cats.
-- hänellä | hän | he / she has | häne|llä:ade::(owner)
+- hänellä | hän | he / she has | häne:st:hän → häne|llä:ade::(owner)
 - lasta | lapsi | children | las:st:lapsi → las|ta:par::(after a number)
 ph 4-5 poss has
 
@@ -159,7 +162,7 @@ ph 4-5 poss has
 - Perheessä | perhe | in the family | Perh|ee:st:e → ee|ssä:ine
 - poikaa | poika | boys | poika|a:par::(after a number)
 ph 2-3 num two boys
-! The partitive :: After a number the noun takes the partitive. For a word ending in one short vowel, the ending is just -a or -ä: poika → poikaa, sisko → siskoa, täti → tätiä.
+! The partitive :: After a number from two up the noun takes the partitive (yksi stays basic: yksi poika). Most words ending in a short -a, -ä, -o, -ö, -u, -y or a new -i just add -a or -ä: poika → poikaa, sisko → siskoa, täti → tätiä.
 @ Tässä on kolme siskoa. = Here are three sisters. || Here are three brothers. || Here are two sisters.
 - siskoa | sisko | sisters | sisko|a:par::(after a number)
 ph 2-3 num three sisters
@@ -182,7 +185,7 @@ ph 2-3 num four students
 @ Ostan teetä ja kahvia. = I'm buying tea and coffee. || I'm buying tea and milk. || I'm drinking tea and coffee.
 - teetä | tee | (some) tea | tee|tä:par::some
 - kahvia | kahvi | (some) coffee | kahvi|a:par::some
-! -ta / -tä :: Words that end in two vowels take -ta or -tä: tee → teetä, maa → maata, työ → työtä.
+! -ta / -tä :: Words that end in a long vowel or a diphthong take -ta or -tä: tee → teetä, maa → maata, työ → työtä. (Words like vaalea or komea, where the last two vowels are in different syllables, just add -a: vaaleaa.)
 @ Huoneessa on kaksi miestä. = There are two men in the room. || There are two women in the room. || There are three men in the room.
 - Huoneessa | huone | in the room | Huon|ee:st:e → ee|ssa:ine
 - miestä | mies | men | mies|tä:par::(after a number)
@@ -202,7 +205,7 @@ ph 2-3 num two men
 @ Talossa on viisi huonetta. = There are five rooms in the house. || There are four rooms in the house. || There are five rooms in the flat.
 - huonetta | huone | rooms | huone|tta:par::(after a number)
 ph 2-3 num five rooms
-! -tta / -ttä :: Words ending in -e take -tta or -ttä: huone → huonetta, perhe → perhettä.
+! -tta / -ttä :: Most words ending in -e take -tta or -ttä: huone → huonetta, perhe → perhettä. A few, like kolme, just add -a: kolmea.
 @ Talossa asuu kolme perhettä. = Three families live in the house. || Three families live in the flat. || Two families live in the house.
 - perhettä | perhe | families | perhe|ttä:par::(after a number)
 ! asuu :: With a number of people the verb stays singular: kolme perhettä asuu, three families live.
@@ -210,9 +213,10 @@ ph 2-3 num five rooms
 - suomalaista | suomalainen | Finns | suomalai|s:st:nen → s|ta:par::(after a number)
 - kanadalaista | kanadalainen | Canadians | kanadalai|s:st:nen → s|ta:par::(after a number)
 @ Meitä on neljä. = There are four of us. || There are three of us. || There are four of them.
-- Meitä | me | us | Mei|tä:par
+- Meitä | me | us | Mei:st:me → mei|tä:par::(how many of us)
 ! Meitä on neljä :: To say how many people are in a group, Finns put the pronoun in the partitive: meitä on neljä, there are four of us.
 @ Perheessä on kaksi lasta. = There are two children in the family. || There are three children in the family. || There are two adults in the family.
+- lasta | lapsi | children | las:st:lapsi → las|ta:par::(after a number)
 ! lapsi → lasta :: Some old -i words have a short partitive: lapsi → lasta, uusi → uutta, kieli → kieltä.
 
 ## c4c4 | partitive
@@ -249,14 +253,14 @@ ph 0-1 poss I have
 - koti | home
 ph 0-1 poss you have
 @ Meillä on kissa ja koira. = We have a cat and a dog. || We have two cats. || They have a cat and a dog.
-- Meillä | me | we have | Mei|llä:ade::(owner)
+- Meillä | me | we have | Mei:st:me → mei|llä:ade::(owner)
 ph 0-1 poss we have
 @ Teillä on iso perhe. = You have a big family. || You have a small family. || We have a big family.
 - Teillä | te | you (all) have | Tei:st:te → tei|llä:ade::(owner)
 - perhe | family
 ph 0-1 poss you have
 @ Heillä on uusi auto. = They have a new car. || They have an old car. || We have a new car.
-- Heillä | he | they have | Hei|llä:ade::(owner)
+- Heillä | he | they have | Hei:st:he → hei|llä:ade::(owner)
 ph 0-1 poss they have
 
 ## c4d2 | possession
@@ -291,8 +295,8 @@ ph 0-2 poss I'm cold / I am cold / I feel cold
 ph 0-2 poss I don't have
 ph 5-6 poss I have
 ! Minulla ei ole :: In the negative the thing you don't have takes the partitive: minulla on auto, but minulla ei ole autoa.
-@ Hänellä ei ole lapsia. = He doesn't have children. || He has children. || He doesn't have a child.
-- Hänellä | hän | he / she has | Häne|llä:ade::(owner)
+@ Hänellä ei ole lapsia. = He doesn't have children. || He has children. || They don't have children.
+- Hänellä | hän | he / she has | Häne:st:hän → häne|llä:ade::(owner)
 - lapsia | lapsi | children | laps|i:pl|a:par::(after ei ole)
 ph 0-2 poss he doesn't have
 ! lapsia :: lapsia is the plural partitive, any children. -i- marks the plural and -a the partitive.
@@ -310,14 +314,14 @@ ph 0-2 poss they don't have
 
 ## c4d4 | possession
 ? Onko sinulla sisaruksia? = Do you have any brothers or sisters?
-@ On, minulla on yksi veli. = Yes, I have one brother. || No, I don't have a brother. || Yes, I have one sister.
-- On | olla | yes (there is) | On
+@ Joo, minulla on yksi veli. = Yes, I have one brother. || No, I don't have a brother. || Yes, I have one sister.
+- Joo | joo | yeah, yes
 - minulla | minä | I have | min|u:st:ä → u|lla:ade::(owner)
 ph 1-2 poss I have
-! Answering yes :: To answer an onko question, repeat the verb: Onko sinulla…? On. Ei ole means no.
+! Answering yes :: Joo is the everyday yes. You can also answer an onko question by repeating the verb: Onko sinulla…? On. Ei ole means no.
 ? Onko teillä lapsia? = Do you have children?
 @ Ei ole. Meillä on koira. = No, we don't. We have a dog. || Yes, we do. We have a dog. || No, we don't. We have a cat.
-- Ei | ei | no | Ei
+- Ei | ei | no
 ph 2-3 poss we have
 @ Onko sinulla autoa? = Do you have a car? || Is that your car? || Do you have a bike?
 - Onko | olla | is there | On|ko:ko
@@ -327,6 +331,7 @@ ph 0-1 poss do you have
 ! Onko sinulla autoa? :: When you don't know if something exists, the question often takes the partitive: onko sinulla autoa?
 @ Minulla on yksi sisko, mutta ei veljeä. = I have one sister but no brother. || I have one brother but no sister. || I have two sisters but no brother.
 - sisko | sister
+- ei | ei | not / no
 - veljeä | veli | a brother | velje:st:veli → velje|ä:par::(after ei)
 ph 0-1 poss I have
 @ Meillä on aina kahvia kotona. = We always have coffee at home. || We never have coffee at home. || We always have tea at home.
@@ -359,7 +364,7 @@ ph 0-1 poss Dad has
 - vaalea | fair, blonde
 - tukka | hair
 ph 0-1 poss my sister has
-! tukka :: tukka (or hiukset) means the hair on your head. Note it is singular: vaalea tukka, blonde hair.
+! tukka :: tukka means the hair on your head, and it is singular: vaalea tukka, blonde hair. The word hiukset means the same but is plural: vaaleat hiukset.
 @ Äidillä on tummat silmät. = Mum has dark eyes. || Mum has blue eyes. || Mum has dark hair.
 - tummat | tumma | dark | tumma|t:pl
 - silmät | silmä | eyes | silmä|t:pl
@@ -398,13 +403,14 @@ ph 0-2 poss the baby doesn't have
 ## c4e4 | people
 ? Millainen veljesi on? = What's your brother like?
 @ Hän on pitkä, tumma ja vähän ujo. = He's tall, dark and a little shy. || He's short, blond and a little shy. || He's tall, dark and very talkative.
+- pitkä | tall
 - tumma | dark
 @ Isoäiti on vanha, mutta hän on aina pirteä. = Grandma is old, but she's always full of energy. || Grandma is young and always full of energy. || Grandma is old and always tired.
 - Isoäiti | isoäiti | grandma
 @ Onko hänellä viikset? = Does he have a moustache? || Does he have a beard? || Does he have glasses?
 - viikset | moustache
 ph 0-1 poss does he have
-! viikset :: A moustache is plural in Finnish: viikset. That's why there is no partitive here.
+! viikset :: A moustache is a plural word in Finnish, viikset, but it means one thing, like silmälasit (glasses). In a question about one moustache it stays in the basic plural form: onko hänellä viikset?
 @ Ystäväni on nuori ja hauska. = My friend is young and fun. || My friend is old and fun. || My friend is young and quiet.
 - Ystäväni | ystävä | my friend | Ystävä|ni:px1
 - nuori | young
@@ -439,19 +445,21 @@ ph 0-1 poss she has
 - harmaat | harmaa | grey | harmaa|t:pl
 
 ## c4f2 | clothes
-@ Talvella minulla on pipo, kaulaliina ja käsineet. = In winter I wear a hat, a scarf and gloves. || In summer I wear a hat, a scarf and gloves. || In winter I wear a hat, a coat and gloves.
+@ Talvella minulla on päällä pipo, kaulaliina ja käsineet. = In winter I wear a hat, a scarf and gloves. || In summer I wear a hat, a scarf and gloves. || In winter I wear a hat, a coat and gloves.
 - minulla | minä | I wear / I have | min|u:st:ä → u|lla:ade::(owner)
 - Talvella | talvi | in winter | Talv|e:st:i → e|lla:ade::in (season)
 - pipo | woolly hat
 - kaulaliina | scarf
-- käsineet | gloves
+- päällä | pää | on (me) | pää|llä:ade::on (top)
+- käsineet | käsine | gloves | käsin|ee:st:e → ee|t:pl
 ph 1-2 poss I wear / I have
-! Minulla on pipo :: Finnish often says what you have on with minulla on: minulla on pipo, I'm wearing a hat.
-@ Kesällä minulla on shortsit ja t-paita. = In summer I wear shorts and a T-shirt. || In winter I wear shorts and a T-shirt. || In summer I wear jeans and a T-shirt.
+! Minulla on päällä :: To say what you're wearing, Finns use minulla on + päällä (literally "on top"): minulla on päällä pipo, I'm wearing a hat. For shoes it's jalassa (on the feet), for a hat also päässä (on the head).
+@ Kesällä minulla on päällä shortsit ja T-paita. = In summer I wear shorts and a T-shirt. || In winter I wear shorts and a T-shirt. || In summer I wear jeans and a T-shirt.
 - minulla | minä | I wear / I have | min|u:st:ä → u|lla:ade::(owner)
 - Kesällä | kesä | in summer | Kesä|llä:ade::in (season)
 - shortsit | shorts
-- t-paita | T-shirt
+- päällä | pää | on (me) | pää|llä:ade::on (top)
+- T-paita | T-shirt
 ph 1-2 poss I wear / I have
 @ Kenkäni ovat ruskeat. = My shoes are brown. || My shoes are black. || My boots are brown.
 - Kenkäni | kenkä | my shoes | Kenkä|ni:px1
@@ -465,23 +473,26 @@ ph 1-2 poss I wear / I have
 - harmaa | grey
 
 ## c4f3 | clothes
-@ Kun sataa, minulla on saappaat ja sateenvarjo. = When it rains, I wear boots and carry an umbrella. || When it snows, I wear boots and carry an umbrella. || When it rains, I wear trainers and carry an umbrella.
+@ Kun sataa, minulla on saappaat jalassa ja sateenvarjo mukana. = When it rains, I wear boots and carry an umbrella. || When it snows, I wear boots and carry an umbrella. || When it rains, I wear trainers and carry an umbrella.
 - minulla | minä | I wear / I have | min|u:st:ä → u|lla:ade::(owner)
-- saappaat | boots
+- saappaat | saapas | boots | saa|pp:gr:p → pp:strengthened|aa:st:as → aa|t:pl
+- jalassa | jalka | on (my) feet / wear / on | ja|l:gr:lk → l|a|ssa:ine::on (the feet)
+- mukana | mukana | with (me) / carry
 - sateenvarjo | umbrella
 ph 2-3 poss I wear / I have
 @ Lenkkarit ovat valkoiset. = The trainers are white. || The trainers are black. || The socks are white.
-- Lenkkarit | lenkkarit | trainers
+- Lenkkarit | lenkkari | trainers | Lenkkari|t:pl
 - valkoiset | valkoinen | white | valkoi|se:st:nen → se|t:pl
-@ Vyö on musta ja huivi on liila. = The belt is black and the scarf is purple. || The belt is purple and the scarf is black. || The bag is black and the scarf is purple.
+@ Vyö on musta ja huivi on liila. = The belt is black and the scarf is lilac. || The belt is lilac and the scarf is black. || The bag is black and the scarf is lilac.
 - Vyö | vyö | belt
 - huivi | scarf, headscarf
-- liila | purple, lilac
+- liila | lilac, light purple
 @ Äidillä on kaunis sininen mekko. = Mum has a beautiful blue dress. || Mum has a beautiful red dress. || Mum has an ugly blue dress.
 - sininen | blue
 ph 0-1 poss Mum has
-@ Hänellä on aina musta pipo. = He always wears a black hat. || He never wears a black hat. || He always wears a white hat.
-- Hänellä | hän | he wears / he has | Häne|llä:ade::(owner)
+@ Hänellä on aina musta pipo päässä. = He always wears a black hat. || He never wears a black hat. || He always wears a white hat.
+- Hänellä | hän | he wears / he has | Häne:st:hän → häne|llä:ade::(owner)
+- päässä | pää | on (his) head | pää|ssä:ine::on (the head)
 ph 0-1 poss he wears / he has
 
 ## c4f4 | clothes
@@ -526,7 +537,7 @@ ph 0-1 poss he wears / he has
 
 ## c4g2 | likes
 @ Pidän tästä paidasta. = I like this shirt. || I like that shirt. || I don't like this shirt.
-- tästä | tämä | this | tä|stä:ela::(matching)
+- tästä | tämä | this | tä:st:tämä → tä|stä:ela::(matching)
 - paidasta | paita | shirt | pai|d:gr:t → d|a|sta:ela::(after pitää)
 ! tästä paidasta :: tämä (this) takes the same ending as its noun: tästä paidasta, from this shirt.
 @ Hän ei pidä punaisesta. = She doesn't like red. || She likes red. || She doesn't like blue.
@@ -587,12 +598,12 @@ ph 1-2 agr a new flat
 ? Mikä koko? = What size?
 @ Koko M, kiitos. = Size M, please. || Size L, please. || Size M is too small.
 - Koko | koko | size
-- M | M (size)
+- M | M | M (size)
 @ Onko teillä mustaa takkia? = Do you have a black coat? || Do you have a black hat? || Is this a black coat?
 - teillä | te | you have | tei:st:te → tei|llä:ade::(owner)
 - mustaa | musta | black | musta|a:par::(matching)
 - takkia | takki | coat / jacket | takki|a:par::(in a question)
-ph 1-1 poss do you have
+ph 0-1 poss do you have
 ? Sopiiko tämä? = Does this fit?
 @ Ei sovi. Se on liian pieni. = No, it doesn't. It's too small. || Yes, it does. It's too big. || No, it doesn't. It's too big.
 - sovi | sopia | fit | so|v:gr:p → v|i
@@ -601,7 +612,7 @@ ph 1-1 poss do you have
 @ Saanko sovittaa tätä mekkoa? = Can I try on this dress? || Can I buy this dress? || Can I try on this skirt?
 - Saanko | saada | may I | Saa|n:p1|ko:ko
 - sovittaa | try on
-- tätä | tämä | this | tä|tä:par::(matching)
+- tätä | tämä | this | tä:st:tämä → tä|tä:par::(matching)
 - mekkoa | mekko | dress | mekko|a:par::(object)
 
 ## c4h2 | shopping
@@ -624,6 +635,7 @@ ph 1-1 poss do you have
 @ Se on vähän kallis. = It's a bit expensive. || It's very cheap. || It's a bit cheap.
 - kallis | expensive
 @ Onko tämä alennuksessa? = Is this on sale? || Is this new? || Is this too expensive?
+- Onko | olla | is | On|ko:ko
 - alennuksessa | alennus | on sale | alennu|kse:st:s → kse|ssa:ine::on (sale)
 @ Otan nämä. = I'll take these. || I'll try these on. || I'll take this one.
 - Otan | ottaa | I'll take | O|t:gr:tt → t|a|n:p1
@@ -637,10 +649,12 @@ ph 1-1 poss do you have
 
 ## c4h4 | shopping
 @ Äiti pitää sinisestä. = Mum likes blue. || Mum likes red. || Mum doesn't like blue.
+- pitää | pitää | likes | pitä|ä:p3
 - sinisestä | sininen | blue | sini|se:st:nen → se|stä:ela::(after pitää)
 @ Tämä sininen huivi on kaunis. = This blue scarf is beautiful. || This red scarf is beautiful. || This blue hat is beautiful.
 ? Tarvitsetko kassin? = Do you need a bag?
 @ Ei kiitos, minulla on oma kassi. = No thanks, I have my own bag. || Yes please, I need a bag. || No thanks, I have a bag at home.
+- Ei | ei | no
 - oma | own
 - kassi | bag
 ph 2-3 poss I have
@@ -648,5 +662,5 @@ ph 2-3 poss I have
 - avusta | apu | help | a|v:gr:p → v|u|sta:ela::(thanks for)
 ! Kiitos avusta :: Kiitos + -sta says what you are thanking for: kiitos avusta, thanks for the help.
 ? Hyvää päivänjatkoa! = Have a nice day!
-@ Kiitos, samoin! Näkemiin! = Thanks, you too! Goodbye! || Thanks, see you tomorrow! || No thanks, goodbye!
+@ Kiitos samoin! Näkemiin! = Thanks, you too! Goodbye! || Thanks, see you tomorrow! || No thanks, goodbye!
 - Kiitos | kiitos | thank you
