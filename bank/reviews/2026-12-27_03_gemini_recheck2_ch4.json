@@ -1,0 +1,47 @@
+[
+ {
+  "id": "c4d3-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4d4-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4d4-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4f2-2",
+  "verdict": "ok",
+  "naturalness": 4,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4f2-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4f2-1",
+  "verdict": "fix",
+  "naturalness": 3,
+  "reviewer": "Gemini, 2026-12-27",
+  "issues": [
+   "Unnatural collocation with päällä: gloves take kädessä (or käsissä) and a scarf takes kaulassa. Use body garments (e.g. 'Talvella minulla on päällä lämmin takki ja villapusero.') or käyttää + partitive."
+  ],
+  "corrected_finnish": "Talvella käytän takkia, kaulaliinaa ja käsineitä."
+ }
+]

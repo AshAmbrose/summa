@@ -448,14 +448,15 @@ ph 0-1 poss she has
 - harmaat | harmaa | grey | harmaa|t:pl
 
 ## c4f2 | clothes
-@ Talvella minulla on päällä takki, kaulaliina ja käsineet. = In winter I wear a coat, a scarf and gloves. || In summer I wear a coat, a scarf and gloves. || In winter I wear a coat, a hat and gloves.
+@ Talvella minulla on päällä lämmin takki ja villapusero. = In winter I wear a warm coat and a jumper. || In summer I wear a warm coat and a jumper. || In winter I wear a warm coat and a hat.
 - minulla | minä | I wear / I have | min|u:st:ä → u|lla:ade::(owner)
 - Talvella | talvi | in winter | Talv|e:st:i → e|lla:ade::in (season)
-- kaulaliina | scarf
 - päällä | pää | on (me) | pää|llä:ade::on (top)
-- käsineet | käsine | gloves | käsin|ee:st:e → ee|t:pl
+- lämmin | warm
+- takki | coat / jacket
+- villapusero | jumper
 ph 1-3 poss I wear / I'm wearing
-! Minulla on päällä :: To say what you're wearing, Finns use minulla on + päällä (literally "on top"): minulla on päällä takki, I'm wearing a coat. It's for clothes on the body. Shoes are jalassa (on the feet) and a hat is päässä (on the head).
+! Minulla on päällä :: To say what you're wearing, Finns use minulla on + päällä (literally "on top"): minulla on päällä takki, I'm wearing a coat. It's for clothes on the body. Other things name the body part: shoes are jalassa (foot), a hat is päässä (head), a scarf is kaulassa (neck) and gloves are kädessä (hand).
 @ Kesällä minulla on päällä shortsit ja T-paita. = In summer I wear shorts and a T-shirt. || In winter I wear shorts and a T-shirt. || In summer I wear jeans and a T-shirt.
 - minulla | minä | I wear / I have | min|u:st:ä → u|lla:ade::(owner)
 - Kesällä | kesä | in summer | Kesä|llä:ade::in (season)
