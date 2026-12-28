@@ -301,6 +301,7 @@ ph 5-6 poss I have
 ph 0-2 poss he doesn't have
 ! lapsia :: lapsia is the plural partitive, any children. -i- marks the plural and -a the partitive.
 @ Meillä ei ole kissaa. = We don't have a cat. || We have a cat. || We don't have a dog.
+- Meillä | me | we have | Mei:st:me → mei|llä:ade::(owner)
 - kissaa | kissa | a cat | kissa|a:par::(after ei ole)
 ph 0-2 poss we don't have
 @ Siskollani ei ole poikaystävää. = My sister doesn't have a boyfriend. || My sister has a boyfriend. || My sister doesn't have a girlfriend.
@@ -321,6 +322,7 @@ ph 1-2 poss I have
 ! Answering yes :: Joo is the everyday yes. You can also answer an onko question by repeating the verb: Onko sinulla…? On. Ei ole means no.
 ? Onko teillä lapsia? = Do you have children?
 @ Ei ole. Meillä on koira. = No, we don't. We have a dog. || Yes, we do. We have a dog. || No, we don't. We have a cat.
+- Meillä | me | we have | Mei:st:me → mei|llä:ade::(owner)
 - Ei | ei | no
 ph 2-3 poss we have
 @ Onko sinulla autoa? = Do you have a car? || Is that your car? || Do you have a bike?
@@ -335,6 +337,7 @@ ph 0-1 poss do you have
 - veljeä | veli | a brother | velje:st:veli → velje|ä:par::(after ei)
 ph 0-1 poss I have
 @ Meillä on aina kahvia kotona. = We always have coffee at home. || We never have coffee at home. || We always have tea at home.
+- Meillä | me | we have | Mei:st:me → mei|llä:ade::(owner)
 - kahvia | kahvi | (some) coffee | kahvi|a:par::some
 ph 0-1 poss we have
 
@@ -445,22 +448,21 @@ ph 0-1 poss she has
 - harmaat | harmaa | grey | harmaa|t:pl
 
 ## c4f2 | clothes
-@ Talvella minulla on päällä pipo, kaulaliina ja käsineet. = In winter I wear a hat, a scarf and gloves. || In summer I wear a hat, a scarf and gloves. || In winter I wear a hat, a coat and gloves.
+@ Talvella minulla on päällä takki, kaulaliina ja käsineet. = In winter I wear a coat, a scarf and gloves. || In summer I wear a coat, a scarf and gloves. || In winter I wear a coat, a hat and gloves.
 - minulla | minä | I wear / I have | min|u:st:ä → u|lla:ade::(owner)
 - Talvella | talvi | in winter | Talv|e:st:i → e|lla:ade::in (season)
-- pipo | woolly hat
 - kaulaliina | scarf
 - päällä | pää | on (me) | pää|llä:ade::on (top)
 - käsineet | käsine | gloves | käsin|ee:st:e → ee|t:pl
-ph 1-2 poss I wear / I have
-! Minulla on päällä :: To say what you're wearing, Finns use minulla on + päällä (literally "on top"): minulla on päällä pipo, I'm wearing a hat. For shoes it's jalassa (on the feet), for a hat also päässä (on the head).
+ph 1-3 poss I wear / I'm wearing
+! Minulla on päällä :: To say what you're wearing, Finns use minulla on + päällä (literally "on top"): minulla on päällä takki, I'm wearing a coat. It's for clothes on the body. Shoes are jalassa (on the feet) and a hat is päässä (on the head).
 @ Kesällä minulla on päällä shortsit ja T-paita. = In summer I wear shorts and a T-shirt. || In winter I wear shorts and a T-shirt. || In summer I wear jeans and a T-shirt.
 - minulla | minä | I wear / I have | min|u:st:ä → u|lla:ade::(owner)
 - Kesällä | kesä | in summer | Kesä|llä:ade::in (season)
 - shortsit | shorts
 - päällä | pää | on (me) | pää|llä:ade::on (top)
-- T-paita | T-shirt
-ph 1-2 poss I wear / I have
+- T-paita | T-paita | T-shirt
+ph 1-3 poss I wear / I'm wearing
 @ Kenkäni ovat ruskeat. = My shoes are brown. || My shoes are black. || My boots are brown.
 - Kenkäni | kenkä | my shoes | Kenkä|ni:px1
 - ruskeat | ruskea | brown | ruskea|t:pl
@@ -469,6 +471,7 @@ ph 1-2 poss I wear / I have
 - Sukat | sukka | socks | Su|k:gr:kk → k|a|t:pl
 - pinkit | pinkki | pink | pin|k:gr:kk → k|i|t:pl
 @ Hänen villapuseronsa on harmaa. = His jumper is grey. || His jumper is green. || His coat is grey.
+- Hänen | hän | his / her | Häne:st:hän → häne|n:gen
 - villapuseronsa | villapusero | his / her jumper | villapusero|nsa:px3
 - harmaa | grey
 
@@ -491,6 +494,7 @@ ph 2-3 poss I wear / I have
 - sininen | blue
 ph 0-1 poss Mum has
 @ Hänellä on aina musta pipo päässä. = He always wears a black hat. || He never wears a black hat. || He always wears a white hat.
+- pipo | woolly hat
 - Hänellä | hän | he wears / he has | Häne:st:hän → häne|llä:ade::(owner)
 - päässä | pää | on (his) head | pää|ssä:ine::on (the head)
 ph 0-1 poss he wears / he has

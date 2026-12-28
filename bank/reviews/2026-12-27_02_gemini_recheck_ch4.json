@@ -1,0 +1,365 @@
+[
+ {
+  "id": "c4a1-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4a1-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4a1-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4a3-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4a3-4",
+  "verdict": "ok",
+  "naturalness": 4,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4a3-6",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4a4-6",
+  "verdict": "ok",
+  "naturalness": 4,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4b2-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4b2-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4b2-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4b3-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4b4-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4b4-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4b4-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4c1-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4c2-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4c3-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4c3-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4c3-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4d1-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4d1-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4d3-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4d3-3",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "Missed fix on Meillä (lemma me): still marks Mei as plain stem (label null) instead of change 'me → mei', inconsistent with Meillä in c4d1-3 and Meitä in c4c3-4."
+  ],
+  "corrected_pieces": "Meillä: Mei (change, me → mei, stem) + llä (role, -llä, (owner))",
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4d3-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4d4-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4d4-2",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "Missed fix on Meillä (lemma me): still marks Mei as plain stem (label null) instead of change 'me → mei', inconsistent with Meillä in c4d1-3 and Meitä in c4c3-4."
+  ],
+  "corrected_pieces": "Meillä: Mei (change, me → mei, stem) + llä (role, -llä, (owner))",
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4d4-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4d4-5",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "Missed fix on Meillä (lemma me): still marks Mei as plain stem (label null) instead of change 'me → mei', inconsistent with Meillä in c4d1-3 and Meitä in c4c3-4."
+  ],
+  "corrected_pieces": "Meillä: Mei (change, me → mei, stem) + llä (role, -llä, (owner))",
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4e2-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4e2-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4e4-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4e4-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4f1-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4f1-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4f2-1",
+  "verdict": "fix",
+  "naturalness": 3,
+  "issues": [
+   "Unnatural usage of päällä and inaccurate teaching note: päällä is used for body garments (coat, shirt, trousers), not for head/neck/hand accessories alone. The note's example 'minulla on päällä pipo' is unidiomatic Finnish (a hat takes päässä: minulla on pipo päässä; a scarf takes kaulassa; gloves take kädessä). With only pipo, kaulaliina and käsineet, use käyttää + partitive ('Talvella käytän pipoa, kaulaliinaa ja käsineitä.') or include a body garment like takki ('Talvella minulla on päällä takki...'), and change the note's päällä example to a body garment such as takki.",
+   "Phrase span: phrases still lists 'minulla on' ('I wear / I have') instead of 'minulla on päällä' ('I wear / I'm wearing') now that päällä immediately follows."
+  ],
+  "corrected_finnish": "Talvella käytän pipoa, kaulaliinaa ja käsineitä.",
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4f2-2",
+  "verdict": "fix",
+  "naturalness": 4,
+  "issues": [
+   "Lemma capitalization error on T-paita: word was capitalized to 'T-paita', but dictionary_form is still lowercase 't-paita' instead of 'T-paita' (Kielitoimiston sanakirja).",
+   "Phrase span: phrases still lists 'minulla on' ('I wear / I have') instead of 'minulla on päällä' ('I wear / I'm wearing') now that päällä immediately follows."
+  ],
+  "corrected_pieces": "T-paita (dictionary_form 'T-paita'): T-paita (plain)",
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4f2-5",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "Missed fix on Hänen (lemma hän): still splits as Hän (stem) + en (role -en, means '(for)') instead of Häne (change, hän → häne, stem) + n (role, -n, 's / of), inconsistent with c4a3-6."
+  ],
+  "corrected_pieces": "Hänen: Häne (change, hän → häne, stem) + n (role, -n, 's / of')",
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4f3-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4f3-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4f3-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4f3-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4g2-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4h1-2",
+  "verdict": "ok",
+  "naturalness": 4,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4h1-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4h1-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4h3-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4h4-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4h4-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ },
+ {
+  "id": "c4h4-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2026-12-27"
+ }
+]
