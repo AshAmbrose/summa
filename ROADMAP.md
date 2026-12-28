@@ -5,7 +5,6 @@ What's planned for Summa, roughly in order. Feedback from real learners turns in
 ## Next
 - **Stricter translation check.** The word-by-word check still lets through some wrong answers that add or change meaning, for example *"You sing well but dance badly"* for *Te laulatte ja tanssitte hyvin*. Penalise extra content words and contrasting words (*but*, *not*, *badly*) that aren't in the Finnish.
 - **Chapter 5 onwards of *Suomen mestari 1*** (vocab with pictures, grammar, and a scenario), folding in clean sentences from the older Year 1 units as each chapter is built.
-- **Confirm the last 4 revised Chapter 1–3 sentences** (*c1e2-5*, *c1e2-6*, *c2g2-6*, *c3g2-7*) in a quick re-check pass.
 
 ## Exercises
 - Write the question (given the answer, write the question that fits)

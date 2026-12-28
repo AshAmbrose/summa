@@ -1,0 +1,12 @@
+{
+ "reviewer": "Karoliina (native speaker), 2026-12-27",
+ "verdict": "ok",
+ "note": "Karoliina: all seven c2f-pat-price sentences are fine. The only form still missing was euroa, whose label had been corrected in the 2026-12-14 review; its breakdown matches the Gemini-checked sentences with euroa.",
+ "forms": [
+  [
+   "euroa",
+   "euro",
+   "euro|a:par::(after a number)"
+  ]
+ ]
+}
