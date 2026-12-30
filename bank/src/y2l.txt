@@ -65,7 +65,7 @@ ph 1-2 neg I don't know
 ~ Minulla on kaksi koiraa.
 - Mul | minä | at me | Mu:sp:minu → mu|l:ade:-l(la):(owner)
 - kaks | kaksi | two | kaks:sp:kaksi → kaks
-- koiraa | koira | dogs | koira|a:par::(after number)
+- koiraa | koira | dogs | koira|a:par::(after a number, not 1)
 ph 0-1 poss I've got
 ph 2-3 num two dogs
 ! Even shorter :: mulla can shrink to mul, and kaksi to kaks.

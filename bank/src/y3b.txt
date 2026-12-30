@@ -62,7 +62,7 @@ ph 4-5 agr of intangible heritage
 - satoi | sataa | fell | sat|o:st:a → o|i:past
 - yli | over
 - kolmekymmentä | thirty
-- senttiä | sentti | centimetres | sentti|ä:par::(after number)
+- senttiä | sentti | centimetres | sentti|ä:par::(after a number, not 1)
 ph 2-3 agr many roads
 ph 9-10 num thirty centimetres
 ! Snow falls :: Finnish says it rains snow: sataa lunta.
@@ -97,5 +97,5 @@ ph 8-10 agr the best public library
 - Oodi | Oodi
 - suunniteltiin | suunnitella | was planned | suunnitel|tiin:ppas
 - monta | many
-- vuotta | vuosi | years | vuo|t:st:si → t|ta:par::(after number)
+- vuotta | vuosi | years | vuo|t:st:si → t|ta:par::(after a number, not 1)
 ph 8-9 num many years

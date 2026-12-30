@@ -20,14 +20,14 @@
 ## c2a2 | travel | flat
 @ Puhun englantia ja vähän suomea. = I speak English and a little Finnish. || I speak Finnish and a little English. || You speak English and a little Finnish.
 - Puhun | puhua | I speak | Puhu|n:p1
-- englantia | englanti | English | englanti|a:par::(language)
+- englantia | englanti | English | englanti|a:par::(partitive object)
 - vähän | vähän | a little
-- suomea | suomi | Finnish | suom|e:st:i → e|a:par::(language)
+- suomea | suomi | Finnish | suom|e:st:i → e|a:par::(partitive object)
 ! Languages :: Countries take a capital (Suomi), languages don't (suomi). After puhua the language takes the partitive: puhun suomea.
 @ Hän on kotoisin Japanista ja puhuu japania. = She's from Japan and speaks Japanese. || She lives in Japan and speaks Japanese. || She's from China and speaks Chinese.
 - Japanista | Japani | from Japan | Japani|sta:ela::from
 - puhuu | puhua | speaks | puhu|u:p3
-- japania | japani | Japanese | japani|a:par::(language)
+- japania | japani | Japanese | japani|a:par::(partitive object)
 @ Tukholma on Ruotsissa. = Stockholm is in Sweden. || Stockholm is in Finland. || Oslo is in Sweden.
 - Tukholma | Tukholma | Stockholm
 - Ruotsissa | Ruotsi | in Sweden | Ruotsi|ssa:ine::in
@@ -61,7 +61,7 @@
 
 ## c2b2 | people
 @ Maija puhuu ruotsia. = Maija speaks Swedish. || I speak Swedish. || Maija speaks Finnish.
-- ruotsia | ruotsi | Swedish | ruotsi|a:par::(language)
+- ruotsia | ruotsi | Swedish | ruotsi|a:par::(partitive object)
 @ Maija puhuu ruotsia ja vähän suomea. = Maija speaks Swedish and a little Finnish. || Maija speaks Finnish and a little Swedish. || They speak Swedish and a little Finnish.
 @ He puhuvat kotona ruotsia, mutta töissä he puhuvat suomea. = They speak Swedish at home, but at work they speak Finnish. || They speak Finnish at home, but at work they speak Swedish. || We speak Swedish at home, but at work we speak Finnish.
 - puhuvat | puhua | they speak | puhu|vat:p6
@@ -78,7 +78,7 @@
 - kaksi | two
 - maksamme | maksaa | we pay | maksa|mme:p4
 - kortilla | kortti | by card | kor|t:gr:tt → t|i|lla:ade::by
-- jäätelöä | jäätelö | ice creams | jäätelö|ä:par::(after a number)
+- jäätelöä | jäätelö | ice creams | jäätelö|ä:par::(after a number, not 1)
 ph 1-2 num two ice creams
 
 ## c2b4 | people
@@ -151,7 +151,7 @@ ph 7-8 agr every day
 - eivät | ei | they don't | ei|vät:p6
 ph 1-2 neg don't speak
 @ He eivät puhu englantia, mutta he puhuvat ranskaa. = They don't speak English, but they speak French. || They speak English, but they don't speak French. || We don't speak English, but we speak French.
-- ranskaa | ranska | French | ranska|a:par::(language)
+- ranskaa | ranska | French | ranska|a:par::(partitive object)
 ph 1-2 neg don't speak
 @ Te ette puhu ranskaa, mutta lapset puhuvat sitä koulussa. = You don't speak French, but the children speak it at school. || You speak French, but the children don't speak it at school. || We don't speak French, but the children speak it at school.
 - ette | ei | you (all) don't | e|tte:p5
@@ -264,7 +264,7 @@ ph 0-1 poss do you have
 ## c2f1 | numbers | flat
 @ Kahvi maksaa kaksi euroa. = The coffee costs two euros. || The tea costs two euros. || The coffee costs three euros.
 - Kahvi | kahvi | coffee
-- euroa | euro | euros | euro|a:par::(after a number)
+- euroa | euro | euros | euro|a:par::(after a number, not 1)
 ph 2-3 num two euros
 ! Numbers and the partitive :: After any number except yksi, the noun takes the partitive singular: kaksi euroa, kymmenen euroa.
 @ Lippu maksaa kaksikymmentä euroa. = The ticket costs twenty euros. || The ticket costs twelve euros. || The book costs twenty euros.
@@ -273,7 +273,7 @@ ph 2-3 num twenty euros
 @ Se maksaa viisikymmentä senttiä. = It costs fifty cents. || It costs fifteen cents. || It costs fifty euros.
 - Se | se | it
 - viisikymmentä | fifty
-- senttiä | sentti | cents | sentti|ä:par::(after a number)
+- senttiä | sentti | cents | sentti|ä:par::(after a number, not 1)
 ph 2-3 num fifty cents
 @ Kirja maksaa kaksitoista euroa. = The book costs twelve euros. || The book costs twenty euros. || The ticket costs twelve euros.
 - Kirja | kirja | book
@@ -294,7 +294,7 @@ ph 2-3 num ninety years
 @ Kurssilla on neljäkymmentäkaksi opiskelijaa. = There are forty-two students on the course. || There are twenty-four students on the course. || There are forty-two teachers on the course.
 - Kurssilla | kurssi | on the course | Kurssi|lla:ade::on
 - neljäkymmentäkaksi | forty-two
-- opiskelijaa | opiskelija | students | opiskelija|a:par::(after a number)
+- opiskelijaa | opiskelija | students | opiskelija|a:par::(after a number, not 1)
 ph 2-3 num forty-two students
 
 # c2g | At the ice-cream kiosk

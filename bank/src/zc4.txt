@@ -41,7 +41,7 @@
 @ Enoni puhuu ruotsia ja norjaa. = My uncle speaks Swedish and Norwegian. || My uncle speaks Swedish and German. || My aunt speaks Swedish and Norwegian.
 - Enoni | eno | my uncle | Eno|ni:px1
 - puhuu | puhua | speaks | puhu|u:p3
-- norjaa | norja | Norwegian | norja|a:par::(language)
+- norjaa | norja | Norwegian | norja|a:par::(partitive object)
 @ Tätini on tosi hauska. = My aunt is really fun. || My aunt is very quiet. || My uncle is really fun.
 - Tätini | täti | my aunt | Täti|ni:px1
 - tosi | really
@@ -85,7 +85,7 @@
 - Virosta | Viro | from Estonia | Viro|sta:ela
 @ Vauva on kuusi kuukautta vanha. = The baby is six months old. || The baby is six years old. || The baby is nine months old.
 - Vauva | vauva | baby
-- kuukautta | kuukausi | months | kuukau|t:st:si → t|ta:par::(after a number)
+- kuukautta | kuukausi | months | kuukau|t:st:si → t|ta:par::(after a number, not 1)
 @ Isä ja äiti ovat minun vanhempani. = Dad and Mum are my parents. || Grandpa and Grandma are my parents. || Dad and Mum are my grandparents.
 - Isä | dad
 - vanhempani | vanhemmat | my parents | vanhe|mp:gr:mm → mp:strengthened|a|ni:px1
@@ -152,7 +152,7 @@
 - Olen | olla | I am | Ol|e:st:la → e|n:p1
 @ Opettaja on naimisissa ja hänellä on kaksi lasta. = The teacher is married and has two children. || The teacher is single and has two children. || The teacher is married and has two cats.
 - hänellä | hän | he / she has | häne:st:hän → häne|llä:ade::(owner)
-- lasta | lapsi | children | las:st:lapsi → las|ta:par::(after a number)
+- lasta | lapsi | children | las:st:lapsi → las|ta:par::(after a number, not 1)
 ph 4-5 poss has
 
 # c4c | The partitive
@@ -160,20 +160,20 @@ ph 4-5 poss has
 ## c4c1 | partitive
 @ Perheessä on kaksi poikaa. = There are two boys in the family. || There are two girls in the family. || There are three boys in the family.
 - Perheessä | perhe | in the family | Perh|ee:st:e → ee|ssä:ine
-- poikaa | poika | boys | poika|a:par::(after a number)
+- poikaa | poika | boys | poika|a:par::(after a number, not 1)
 ph 2-3 num two boys
 ! The partitive :: After a number from two up the noun takes the partitive (yksi stays basic: yksi poika). Most words ending in a short -a, -ä, -o, -ö, -u, -y or a new -i just add -a or -ä: poika → poikaa, sisko → siskoa, täti → tätiä.
 @ Tässä on kolme siskoa. = Here are three sisters. || Here are three brothers. || Here are two sisters.
-- siskoa | sisko | sisters | sisko|a:par::(after a number)
+- siskoa | sisko | sisters | sisko|a:par::(after a number, not 1)
 ph 2-3 num three sisters
 @ Kahvilassa on neljä opiskelijaa. = There are four students in the café. || There are four teachers in the café. || There are five students in the café.
 - Kahvilassa | kahvila | in the café | Kahvila|ssa:ine
 - neljä | four
-- opiskelijaa | opiskelija | students | opiskelija|a:par::(after a number)
+- opiskelijaa | opiskelija | students | opiskelija|a:par::(after a number, not 1)
 ph 2-3 num four students
 @ Talossa on kaksi kissaa ja yksi koira. = There are two cats and one dog in the house. || There is one cat and two dogs in the house. || There are two cats and two dogs in the house.
 - Talossa | talo | in the house | Talo|ssa:ine
-- kissaa | kissa | cats | kissa|a:par::(after a number)
+- kissaa | kissa | cats | kissa|a:par::(after a number, not 1)
 - yksi | one
 ! yksi :: Only from two up does the noun take the partitive. One stays in the basic form: yksi koira, kaksi koiraa.
 @ Ostan maitoa ja leipää. = I'm buying milk and bread. || I'm buying coffee and bread. || I'm buying milk and cheese.
@@ -188,56 +188,56 @@ ph 2-3 num four students
 ! -ta / -tä :: Words that end in a long vowel or a diphthong take -ta or -tä: tee → teetä, maa → maata, työ → työtä. (Words like vaalea or komea, where the last two vowels are in different syllables, just add -a: vaaleaa.)
 @ Huoneessa on kaksi miestä. = There are two men in the room. || There are two women in the room. || There are three men in the room.
 - Huoneessa | huone | in the room | Huon|ee:st:e → ee|ssa:ine
-- miestä | mies | men | mies|tä:par::(after a number)
+- miestä | mies | men | mies|tä:par::(after a number, not 1)
 ph 2-3 num two men
 ! Consonants :: Words that end in a consonant also take -ta or -tä: mies → miestä, kaunis → kaunista.
 @ Kurssilla on kolme naista ja neljä miestä. = There are three women and four men on the course. || There are four women and three men on the course. || There are three women and four children on the course.
-- naista | nainen | women | nai|s:st:nen → s|ta:par::(after a number)
+- naista | nainen | women | nai|s:st:nen → s|ta:par::(after a number, not 1)
 ! -nen words :: Words ending in -nen change -nen to -s- and add -ta or -tä: nainen → naista, suomalainen → suomalaista.
 @ Viikossa on seitsemän päivää. = There are seven days in a week. || There are seven days in a month. || There are six days in a week.
 - Viikossa | viikko | in a week | Vii|k:gr:kk → k|o|ssa:ine
 - seitsemän | seven
-- päivää | päivä | days | päivä|ä:par::(after a number)
+- päivää | päivä | days | päivä|ä:par::(after a number, not 1)
 @ Vuodessa on kaksitoista kuukautta. = There are twelve months in a year. || There are twelve weeks in a year. || There are ten months in a year.
 - Vuodessa | vuosi | in a year | Vuo|de:st:si → de|ssa:ine
 
 ## c4c3 | partitive
 @ Talossa on viisi huonetta. = There are five rooms in the house. || There are four rooms in the house. || There are five rooms in the flat.
-- huonetta | huone | rooms | huone|tta:par::(after a number)
+- huonetta | huone | rooms | huone|tta:par::(after a number, not 1)
 ph 2-3 num five rooms
 ! -tta / -ttä :: Most words ending in -e take -tta or -ttä: huone → huonetta, perhe → perhettä. A few, like kolme, just add -a: kolmea.
 @ Talossa asuu kolme perhettä. = Three families live in the house. || Three families live in the flat. || Two families live in the house.
-- perhettä | perhe | families | perhe|ttä:par::(after a number)
+- perhettä | perhe | families | perhe|ttä:par::(after a number, not 1)
 ! asuu :: With a number of people the verb stays singular: kolme perhettä asuu, three families live.
 @ Kurssilla on kaksi suomalaista ja kolme kanadalaista. = There are two Finns and three Canadians on the course. || There are three Finns and two Canadians on the course. || There are two Swedes and three Canadians on the course.
-- suomalaista | suomalainen | Finns | suomalai|s:st:nen → s|ta:par::(after a number)
-- kanadalaista | kanadalainen | Canadians | kanadalai|s:st:nen → s|ta:par::(after a number)
+- suomalaista | suomalainen | Finns | suomalai|s:st:nen → s|ta:par::(after a number, not 1)
+- kanadalaista | kanadalainen | Canadians | kanadalai|s:st:nen → s|ta:par::(after a number, not 1)
 @ Meitä on neljä. = There are four of us. || There are three of us. || There are four of them.
 - Meitä | me | us | Mei:st:me → mei|tä:par::(how many of us)
 ! Meitä on neljä :: To say how many people are in a group, Finns put the pronoun in the partitive: meitä on neljä, there are four of us.
 @ Perheessä on kaksi lasta. = There are two children in the family. || There are three children in the family. || There are two adults in the family.
-- lasta | lapsi | children | las:st:lapsi → las|ta:par::(after a number)
+- lasta | lapsi | children | las:st:lapsi → las|ta:par::(after a number, not 1)
 ! lapsi → lasta :: Some old -i words have a short partitive: lapsi → lasta, uusi → uutta, kieli → kieltä.
 
 ## c4c4 | partitive
 @ Hän puhuu kolmea kieltä. = She speaks three languages. || She speaks two languages. || She understands three languages.
 - Hän | hän | he / she
 - kolmea | kolme | three | kolme|a:par::(object)
-- kieltä | kieli | languages | kiel:st:kieli → kiel|tä:par::(after a number)
+- kieltä | kieli | languages | kiel:st:kieli → kiel|tä:par::(after a number, not 1)
 ! kolmea kieltä :: puhua takes a partitive object, so here even the number goes into the partitive: kolmea kieltä.
 @ Kurssilla on kaksi uutta opiskelijaa. = There are two new students on the course. || There are two old students on the course. || There are three new students on the course.
-- uutta | uusi | new | uu|t:st:si → t|ta:par::(after a number)
+- uutta | uusi | new | uu|t:st:si → t|ta:par::(after a number, not 1)
 ph 2-4 num two new students
 ! uutta opiskelijaa :: An adjective takes the same ending as its noun: kaksi uutta opiskelijaa.
 @ Ostan kaksi isoa jäätelöä. = I'm buying two big ice creams. || I'm buying two small ice creams. || I'm buying three big ice creams.
-- isoa | iso | big | iso|a:par::(after a number)
-- jäätelöä | jäätelö | ice creams | jäätelö|ä:par::(after a number)
+- isoa | iso | big | iso|a:par::(after a number, not 1)
+- jäätelöä | jäätelö | ice creams | jäätelö|ä:par::(after a number, not 1)
 ph 1-3 num two big ice creams
 @ Kaksi kahvia ja yksi tee, kiitos. = Two coffees and one tea, please. || One coffee and two teas, please. || Two teas and one coffee, please.
 - Kaksi | two
-- kahvia | kahvi | coffees | kahvi|a:par::(after a number)
+- kahvia | kahvi | coffees | kahvi|a:par::(after a number, not 1)
 @ Kurssilla on kymmenen ihmistä. = There are ten people on the course. || There are ten students in the café. || There are twelve people on the course.
-- ihmistä | ihminen | people | ihmi|s:st:nen → s|tä:par::(after a number)
+- ihmistä | ihminen | people | ihmi|s:st:nen → s|tä:par::(after a number, not 1)
 
 # c4d | Minulla on: I have
 

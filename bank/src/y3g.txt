@@ -98,6 +98,6 @@ ph 6-9 neg don't eat
 - sauna | sauna
 - yli | over
 - sata | a hundred
-- vuotta | vuosi | years | vuo|t:st:si → t|ta:par::(after number)
+- vuotta | vuosi | years | vuo|t:st:si → t|ta:par::(after a number, not 1)
 - vanha | old
 ph 5-6 num a hundred years

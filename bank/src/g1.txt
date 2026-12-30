@@ -31,7 +31,7 @@
 ## g1c | people
 @ Puhun suomea. = I speak Finnish. || You speak Finnish. || I'm learning Finnish.
 - Puhun | puhua | I speak | Puhu|n:p1
-- suomea | suomi | Finnish | suom|e:st:i → e|a:par::(language)
+- suomea | suomi | Finnish | suom|e:st:i → e|a:par::(partitive object)
 ! Languages take the partitive :: After puhua (speak), the language takes the partitive: puhun suomea, englantia, ruotsia.
 @ Puhun vähän suomea ja paljon englantia. = I speak a little Finnish and a lot of English. || I speak a lot of Finnish and a little English. || You speak a little Finnish and a lot of English.
 - vähän | a little
@@ -82,7 +82,7 @@
 ## g1f | home
 @ Olemme kotona. = We're at home. || You're at home. || We're going home.
 - Olemme | olla | we are | Ol|e:st:la → e|mme:p4
-- kotona | koti | at home
+- kotona | at home
 @ Olemme kotona koko viikonlopun. = We're at home all weekend. || We're at home at the weekend. || We were at home all weekend.
 - koko | whole / all
 - viikonlopun | viikonloppu | the weekend | viikonlo|p:gr:pp → p|u|n:dur

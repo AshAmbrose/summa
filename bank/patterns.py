@@ -69,12 +69,12 @@ JOBS = [  # singular subjects only
     (w('insinööri', 'insinööri', 'engineer'), 'an engineer'), (w('kokki', 'kokki', 'cook'), 'a cook'),
 ]
 LANGS = [
-    (w('suomea', 'suomi', 'Finnish', 'suom|e:st:i → e|a:par::(language)'), 'Finnish'),
-    (w('englantia', 'englanti', 'English', 'englanti|a:par::(language)'), 'English'),
-    (w('ruotsia', 'ruotsi', 'Swedish', 'ruotsi|a:par::(language)'), 'Swedish'),
-    (w('ranskaa', 'ranska', 'French', 'ranska|a:par::(language)'), 'French'),
-    (w('saksaa', 'saksa', 'German', 'saksa|a:par::(language)'), 'German'),
-    (w('espanjaa', 'espanja', 'Spanish', 'espanja|a:par::(language)'), 'Spanish'),
+    (w('suomea', 'suomi', 'Finnish', 'suom|e:st:i → e|a:par::(partitive object)'), 'Finnish'),
+    (w('englantia', 'englanti', 'English', 'englanti|a:par::(partitive object)'), 'English'),
+    (w('ruotsia', 'ruotsi', 'Swedish', 'ruotsi|a:par::(partitive object)'), 'Swedish'),
+    (w('ranskaa', 'ranska', 'French', 'ranska|a:par::(partitive object)'), 'French'),
+    (w('saksaa', 'saksa', 'German', 'saksa|a:par::(partitive object)'), 'German'),
+    (w('espanjaa', 'espanja', 'Spanish', 'espanja|a:par::(partitive object)'), 'Spanish'),
 ]
 AT = [
     (w('kahvilassa', 'kahvila', 'at the café', 'kahvila|ssa:ine'), 'at the café'),
@@ -186,11 +186,11 @@ NEG_VERBS = {
 }
 PUHU_STEM = w('puhu', 'puhua', 'speak')
 MAKSAA_3 = w('maksaa', 'maksaa', 'costs', 'maksa|a:p3:-V:it')
-EUROA = w('euroa', 'euro', 'euros', 'euro|a:par::(after a number)')
+EUROA = w('euroa', 'euro', 'euros', 'euro|a:par::(after a number, not 1)')
 
 C1C_PLACES = [
     (w('täällä', 'täällä', 'here'), 'here'),
-    (w('kotona', 'koti', 'at home', 'kot|o:st:i → o|na:ess::at'), 'at home'),
+    (w('kotona', 'kotona', 'at home'), 'at home'),
     (w('koulussa', 'koulu', 'at school', 'koulu|ssa:ine'), 'at school'),
     (w('töissä', 'työ', 'at work', 't|ö:st:yö → ö|i:pl|ssä:ine::at (work)'), 'at work'),
 ]

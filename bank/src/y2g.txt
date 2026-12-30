@@ -69,9 +69,9 @@ ph 0-1 exist there are
 ! Reindeer :: poro is one reindeer; poroja is some reindeer.
 ? Onko teillä lemmikkejä? = Do you have any pets?
 @ Meillä on kaksi kissaa ja kolme kanaa. = We have two cats and three hens. || We have three cats and two hens. || We have two dogs and three hens.
-- kissaa | kissa | cats | kissa|a:par::(after number)
+- kissaa | kissa | cats | kissa|a:par::(after a number, not 1)
 - kolme | three
-- kanaa | kana | hens | kana|a:par::(after number)
+- kanaa | kana | hens | kana|a:par::(after a number, not 1)
 ph 0-1 poss we have
 ph 2-3 num two cats
 ph 5-6 num three hens

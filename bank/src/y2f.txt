@@ -13,7 +13,7 @@
 - takaisin | back
 - kirjastoon | kirjasto | to the library | kirjasto|on:ill
 - lainasin | lainata | I borrowed | laina|si:past:-si|n:p1
-- uutta | uusi | new (ones) | uu|t:st:si → t|ta:par::(after number)
+- uutta | uusi | new (ones) | uu|t:st:si → t|ta:par::(after a number, not 1)
 ph 6-7 num two new ones
 @ Odotin bussia puoli tuntia, joten myöhästyin lääkäristä. = I waited for the bus for half an hour, so I was late for the doctor. || I waited for the train for half an hour, so I was late for work. || I waited for the bus for an hour, but I was on time for the doctor.
 - Odotin | odottaa | I waited | Odo|t:gr:tt → t|i:past|n:p1
@@ -50,7 +50,7 @@ ph 0-1 must do I need to
 ! Some :: Food in an amount you don't say is partitive: leipää, maitoa.
 @ Ostin leivän ja kaksi litraa maitoa. = I bought a loaf of bread and two litres of milk. || I bought some bread and two litres of milk. || I bought a loaf of bread and two litres of juice.
 - leivän | leipä | a loaf (whole) | lei|v:gr:p → v|ä|n:acc
-- litraa | litra | litres | litra|a:par::(after number)
+- litraa | litra | litres | litra|a:par::(after a number, not 1)
 ph 3-4 num two litres
 ! A whole loaf :: leivän is one whole loaf. leipää is some bread.
 @ Söimme koko kakun, joten ostin huomiseksi uuden. = We ate the whole cake, so I bought a new one for tomorrow. || We ate some of the cake, so I bought a new one for tomorrow. || We ate the whole cake, so I'm baking a new one tomorrow.

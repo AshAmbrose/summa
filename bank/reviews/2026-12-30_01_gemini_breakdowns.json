@@ -1,0 +1,326 @@
+{
+ "reviewer": "Gemini, 2026-12-30",
+ "sentence_reviews": [
+  {
+   "id": "c1c-pat-olla-1",
+   "verdict": "ok",
+   "issues": []
+  },
+  {
+   "id": "c1c-pat-olla-2",
+   "verdict": "fix",
+   "issues": [
+    "kotona: dictionary_form is given as \"koti\" with a stem change \"i → o\" and \"-na\" glossed as \"at\". This is linguistically inaccurate and misleads learners: kotona is a lexicalized adverb (frozen essive of the archaic stem koto-), whereas the regular essive of koti is kotina (\"as a home\") and koti does not undergo an i → o stem change (cf. kodissa, kotiin, kotia). Furthermore, glossing -na as \"at\" encourages overgeneralization to other locations. Treat kotona as a plain adverb with dictionary_form \"kotona\" (consistent with täällä and kotoisin)."
+   ],
+   "corrected_pieces": "kotona (plain, dictionary_form: \"kotona\")"
+  },
+  {
+   "id": "c1c-pat-olla-3",
+   "verdict": "fix",
+   "issues": [
+    "kotona: dictionary_form \"koti\" with \"i → o\" and \"-na\" meaning \"at\" is inaccurate (kotona is a lexicalized adverb from archaic koto-, not an i → o stem change of koti; regular essive of koti is kotina). Treat kotona as plain with dictionary_form \"kotona\"."
+   ],
+   "corrected_pieces": "kotona (plain, dictionary_form: \"kotona\")"
+  },
+  {
+   "id": "c1c-pat-olla-4",
+   "verdict": "ok",
+   "issues": []
+  },
+  {
+   "id": "c1c-pat-olla-5",
+   "verdict": "fix",
+   "issues": [
+    "kotona: dictionary_form \"koti\" with \"i → o\" and \"-na\" meaning \"at\" is inaccurate (kotona is a lexicalized adverb from archaic koto-, not an i → o stem change of koti; regular essive of koti is kotina). Treat kotona as plain with dictionary_form \"kotona\"."
+   ],
+   "corrected_pieces": "kotona (plain, dictionary_form: \"kotona\")"
+  },
+  {
+   "id": "c1c-pat-olla-6",
+   "verdict": "fix",
+   "issues": [
+    "kotona: dictionary_form \"koti\" with \"i → o\" and \"-na\" meaning \"at\" is inaccurate (kotona is a lexicalized adverb from archaic koto-, not an i → o stem change of koti; regular essive of koti is kotina). Treat kotona as plain with dictionary_form \"kotona\"."
+   ],
+   "corrected_pieces": "kotona (plain, dictionary_form: \"kotona\")"
+  },
+  {
+   "id": "c1c-pat-olla-7",
+   "verdict": "fix",
+   "issues": [
+    "kotona: dictionary_form \"koti\" with \"i → o\" and \"-na\" meaning \"at\" is inaccurate (kotona is a lexicalized adverb from archaic koto-, not an i → o stem change of koti; regular essive of koti is kotina). Treat kotona as plain with dictionary_form \"kotona\"."
+   ],
+   "corrected_pieces": "kotona (plain, dictionary_form: \"kotona\")"
+  },
+  {
+   "id": "c1c-pat-olla-8",
+   "verdict": "ok",
+   "issues": []
+  },
+  {
+   "id": "c1c-pat-olla-9",
+   "verdict": "ok",
+   "issues": []
+  },
+  {
+   "id": "c2a-pat-origin-1",
+   "verdict": "ok",
+   "issues": []
+  },
+  {
+   "id": "c2a-pat-origin-2",
+   "verdict": "ok",
+   "issues": []
+  },
+  {
+   "id": "c2a-pat-origin-3",
+   "verdict": "ok",
+   "issues": []
+  },
+  {
+   "id": "c2a-pat-origin-4",
+   "verdict": "ok",
+   "issues": []
+  },
+  {
+   "id": "c2a-pat-origin-5",
+   "verdict": "ok",
+   "issues": []
+  },
+  {
+   "id": "c2a-pat-origin-6",
+   "verdict": "ok",
+   "issues": []
+  },
+  {
+   "id": "c2a-pat-origin-7",
+   "verdict": "ok",
+   "issues": []
+  },
+  {
+   "id": "c2a-pat-origin-8",
+   "verdict": "ok",
+   "issues": []
+  },
+  {
+   "id": "c2a-pat-origin-9",
+   "verdict": "ok",
+   "issues": []
+  },
+  {
+   "id": "c2b-pat-speak-1",
+   "verdict": "fix",
+   "issues": [
+    "ranskaa: the piece \"a\" (label \"-a\") has means \"(language)\", which is misleading. The stem ranska already means the French language; -a is the partitive case ending required by the verb puhua. Glossing it as \"(language)\" teaches a false meaning and obscures the partitive case."
+   ],
+   "corrected_pieces": "ranska (stem) + a (role, label: \"-a\", means: \"partitive object\")"
+  },
+  {
+   "id": "c2b-pat-speak-2",
+   "verdict": "fix",
+   "issues": [
+    "ranskaa: the piece \"a\" (label \"-a\") has means \"(language)\", which is misleading; -a is the partitive case ending required by puhua, not a language marker."
+   ],
+   "corrected_pieces": "ranska (stem) + a (role, label: \"-a\", means: \"partitive object\")"
+  },
+  {
+   "id": "c2b-pat-speak-3",
+   "verdict": "fix",
+   "issues": [
+    "ruotsia: the piece \"a\" (label \"-a\") has means \"(language)\", which is misleading; -a is the partitive case ending required by puhua, not a language marker."
+   ],
+   "corrected_pieces": "ruotsi (stem) + a (role, label: \"-a\", means: \"partitive object\")"
+  },
+  {
+   "id": "c2b-pat-speak-4",
+   "verdict": "fix",
+   "issues": [
+    "englantia: the piece \"a\" (label \"-a\") has means \"(language)\", which is misleading; -a is the partitive case ending required by puhua, not a language marker."
+   ],
+   "corrected_pieces": "englanti (stem) + a (role, label: \"-a\", means: \"partitive object\")"
+  },
+  {
+   "id": "c2b-pat-speak-5",
+   "verdict": "fix",
+   "issues": [
+    "ranskaa: the piece \"a\" (label \"-a\") has means \"(language)\", which is misleading; -a is the partitive case ending required by puhua, not a language marker."
+   ],
+   "corrected_pieces": "ranska (stem) + a (role, label: \"-a\", means: \"partitive object\")"
+  },
+  {
+   "id": "c2b-pat-speak-6",
+   "verdict": "fix",
+   "issues": [
+    "ranskaa: the piece \"a\" (label \"-a\") has means \"(language)\", which is misleading; -a is the partitive case ending required by puhua, not a language marker."
+   ],
+   "corrected_pieces": "ranska (stem) + a (role, label: \"-a\", means: \"partitive object\")"
+  },
+  {
+   "id": "c2b-pat-speak-7",
+   "verdict": "fix",
+   "issues": [
+    "ranskaa: the piece \"a\" (label \"-a\") has means \"(language)\", which is misleading; -a is the partitive case ending required by puhua, not a language marker."
+   ],
+   "corrected_pieces": "ranska (stem) + a (role, label: \"-a\", means: \"partitive object\")"
+  },
+  {
+   "id": "c2b-pat-speak-8",
+   "verdict": "fix",
+   "issues": [
+    "suomea: the piece \"a\" (label \"-a\") has means \"(language)\", which is misleading; -a is the partitive case ending required by puhua, not a language marker. (The i → e stem change is correct.)"
+   ],
+   "corrected_pieces": "suom (stem) + e (change, label: \"i → e\", means: \"stem\") + a (role, label: \"-a\", means: \"partitive object\")"
+  },
+  {
+   "id": "c2b-pat-speak-9",
+   "verdict": "fix",
+   "issues": [
+    "ruotsia: the piece \"a\" (label \"-a\") has means \"(language)\", which is misleading; -a is the partitive case ending required by puhua, not a language marker."
+   ],
+   "corrected_pieces": "ruotsi (stem) + a (role, label: \"-a\", means: \"partitive object\")"
+  },
+  {
+   "id": "c2b-pat-speak-10",
+   "verdict": "fix",
+   "issues": [
+    "englantia: the piece \"a\" (label \"-a\") has means \"(language)\", which is misleading; -a is the partitive case ending required by puhua, not a language marker."
+   ],
+   "corrected_pieces": "englanti (stem) + a (role, label: \"-a\", means: \"partitive object\")"
+  },
+  {
+   "id": "c2c-pat-neg-1",
+   "verdict": "fix",
+   "issues": [
+    "ranskaa: the piece \"a\" (label \"-a\") has means \"(language)\", which is misleading; -a is the partitive object ending (required by both puhua and negation), not a language marker."
+   ],
+   "corrected_pieces": "ranska (stem) + a (role, label: \"-a\", means: \"partitive object\")"
+  },
+  {
+   "id": "c2c-pat-neg-2",
+   "verdict": "fix",
+   "issues": [
+    "ranskaa: the piece \"a\" (label \"-a\") has means \"(language)\", which is misleading; -a is the partitive object ending (required by both puhua and negation), not a language marker."
+   ],
+   "corrected_pieces": "ranska (stem) + a (role, label: \"-a\", means: \"partitive object\")"
+  },
+  {
+   "id": "c2c-pat-neg-3",
+   "verdict": "fix",
+   "issues": [
+    "ruotsia: the piece \"a\" (label \"-a\") has means \"(language)\", which is misleading; -a is the partitive object ending (required by both puhua and negation), not a language marker."
+   ],
+   "corrected_pieces": "ruotsi (stem) + a (role, label: \"-a\", means: \"partitive object\")"
+  },
+  {
+   "id": "c2c-pat-neg-4",
+   "verdict": "fix",
+   "issues": [
+    "englantia: the piece \"a\" (label \"-a\") has means \"(language)\", which is misleading; -a is the partitive object ending (required by both puhua and negation), not a language marker."
+   ],
+   "corrected_pieces": "englanti (stem) + a (role, label: \"-a\", means: \"partitive object\")"
+  },
+  {
+   "id": "c2c-pat-neg-5",
+   "verdict": "fix",
+   "issues": [
+    "englantia: the piece \"a\" (label \"-a\") has means \"(language)\", which is misleading; -a is the partitive object ending (required by both puhua and negation), not a language marker."
+   ],
+   "corrected_pieces": "englanti (stem) + a (role, label: \"-a\", means: \"partitive object\")"
+  },
+  {
+   "id": "c2c-pat-neg-6",
+   "verdict": "fix",
+   "issues": [
+    "ruotsia: the piece \"a\" (label \"-a\") has means \"(language)\", which is misleading; -a is the partitive object ending (required by both puhua and negation), not a language marker."
+   ],
+   "corrected_pieces": "ruotsi (stem) + a (role, label: \"-a\", means: \"partitive object\")"
+  },
+  {
+   "id": "c2c-pat-neg-7",
+   "verdict": "fix",
+   "issues": [
+    "englantia: the piece \"a\" (label \"-a\") has means \"(language)\", which is misleading; -a is the partitive object ending (required by both puhua and negation), not a language marker."
+   ],
+   "corrected_pieces": "englanti (stem) + a (role, label: \"-a\", means: \"partitive object\")"
+  },
+  {
+   "id": "c2c-pat-neg-8",
+   "verdict": "fix",
+   "issues": [
+    "suomea: the piece \"a\" (label \"-a\") has means \"(language)\", which is misleading; -a is the partitive object ending (required by both puhua and negation), not a language marker. (The i → e stem change is correct.)"
+   ],
+   "corrected_pieces": "suom (stem) + e (change, label: \"i → e\", means: \"stem\") + a (role, label: \"-a\", means: \"partitive object\")"
+  },
+  {
+   "id": "c2c-pat-neg-9",
+   "verdict": "fix",
+   "issues": [
+    "ruotsia: the piece \"a\" (label \"-a\") has means \"(language)\", which is misleading; -a is the partitive object ending (required by both puhua and negation), not a language marker."
+   ],
+   "corrected_pieces": "ruotsi (stem) + a (role, label: \"-a\", means: \"partitive object\")"
+  },
+  {
+   "id": "c2c-pat-neg-10",
+   "verdict": "fix",
+   "issues": [
+    "ranskaa: the piece \"a\" (label \"-a\") has means \"(language)\", which is misleading; -a is the partitive object ending (required by both puhua and negation), not a language marker."
+   ],
+   "corrected_pieces": "ranska (stem) + a (role, label: \"-a\", means: \"partitive object\")"
+  },
+  {
+   "id": "c2f-pat-price-1",
+   "verdict": "fix",
+   "issues": [
+    "euroa: the piece \"a\" (label \"-a\") has means \"(after a number)\", which is overbroad and can lead beginners to produce *yksi euroa (1 takes nominative singular: yksi euro). Specify that it is the partitive singular used after numbers other than 1 (2+)."
+   ],
+   "corrected_pieces": "euro (stem) + a (role, label: \"-a\", means: \"partitive (after 2+)\")"
+  },
+  {
+   "id": "c2f-pat-price-2",
+   "verdict": "fix",
+   "issues": [
+    "euroa: the piece \"a\" (label \"-a\") has means \"(after a number)\", which is overbroad since 1 takes nominative (yksi euro). Specify partitive after numbers 2+."
+   ],
+   "corrected_pieces": "euro (stem) + a (role, label: \"-a\", means: \"partitive (after 2+)\")"
+  },
+  {
+   "id": "c2f-pat-price-3",
+   "verdict": "fix",
+   "issues": [
+    "euroa: the piece \"a\" (label \"-a\") has means \"(after a number)\", which is overbroad since 1 takes nominative (yksi euro). Specify partitive after numbers 2+."
+   ],
+   "corrected_pieces": "euro (stem) + a (role, label: \"-a\", means: \"partitive (after 2+)\")"
+  },
+  {
+   "id": "c2f-pat-price-4",
+   "verdict": "fix",
+   "issues": [
+    "euroa: the piece \"a\" (label \"-a\") has means \"(after a number)\", which is overbroad since 1 takes nominative (yksi euro). Specify partitive after numbers 2+."
+   ],
+   "corrected_pieces": "euro (stem) + a (role, label: \"-a\", means: \"partitive (after 2+)\")"
+  },
+  {
+   "id": "c2f-pat-price-5",
+   "verdict": "fix",
+   "issues": [
+    "euroa: the piece \"a\" (label \"-a\") has means \"(after a number)\", which is overbroad since 1 takes nominative (yksi euro). Specify partitive after numbers 2+."
+   ],
+   "corrected_pieces": "euro (stem) + a (role, label: \"-a\", means: \"partitive (after 2+)\")"
+  },
+  {
+   "id": "c2f-pat-price-6",
+   "verdict": "fix",
+   "issues": [
+    "euroa: the piece \"a\" (label \"-a\") has means \"(after a number)\", which is overbroad since 1 takes nominative (yksi euro). Specify partitive after numbers 2+."
+   ],
+   "corrected_pieces": "euro (stem) + a (role, label: \"-a\", means: \"partitive (after 2+)\")"
+  },
+  {
+   "id": "c2f-pat-price-7",
+   "verdict": "fix",
+   "issues": [
+    "euroa: the piece \"a\" (label \"-a\") has means \"(after a number)\", which is overbroad since 1 takes nominative (yksi euro). Specify partitive after numbers 2+."
+   ],
+   "corrected_pieces": "euro (stem) + a (role, label: \"-a\", means: \"partitive (after 2+)\")"
+  }
+ ]
+}

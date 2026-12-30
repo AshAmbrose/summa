@@ -83,7 +83,7 @@ ph 0-1 agr good night
 @ Torstaina olen kotona. = On Thursday I'm at home. || On Tuesday I'm at home. || On Thursday I'm at work.
 - Torstaina | torstai | on Thursday | Torstai|na:ess::on (day)
 - olen | olla | I am | ol|e:st:la → e|n:p1
-- kotona | koti | at home | kot|o:st:i → o|na:ess::at
+- kotona | at home
 ! On a weekday :: Add -na for "on" a day: maanantaina, tiistaina, torstaina.
 @ Perjantaina olen töissä. = On Friday I'm at work. || On Friday I'm at home. || On Saturday I'm at work.
 - Perjantaina | perjantai | on Friday | Perjantai|na:ess::on (day)
@@ -108,7 +108,7 @@ ph 0-1 agr good night
 @ Olen kaksikymmentä vuotta vanha. = I'm twenty years old. || I'm twelve years old. || You're twenty years old.
 - Olen | olla | I am | Ol|e:st:la → e|n:p1
 - kaksikymmentä | twenty
-- vuotta | vuosi | years | vuo|t:st:si → t|ta:par::(after a number)
+- vuotta | vuosi | years | vuo|t:st:si → t|ta:par::(after a number, not 1)
 - vanha | old
 ph 1-2 num twenty years
 ! Saying your age :: Olen + number + vuotta vanha. After any number except yksi, the noun takes the partitive: kaksi vuotta, kymmenen vuotta (but yksi vuosi).

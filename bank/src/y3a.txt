@@ -15,7 +15,7 @@ ph 5-7 agr in most other countries
 @ Töissä pidetään yleensä kaksi kahvitaukoa päivässä. = At work there are usually two coffee breaks a day. || At work there's usually one coffee break a day. || At school there are usually two coffee breaks a day.
 - pidetään | pitää | are held | pi|d:gr:t → d|e:st:ä → e|tään:pass
 - yleensä | usually
-- kahvitaukoa | kahvitauko | coffee breaks | kahvitauko|a:par::(after number)
+- kahvitaukoa | kahvitauko | coffee breaks | kahvitauko|a:par::(after a number, not 1)
 ph 3-4 num two coffee breaks
 ! Having a break :: pitää taukoa, to have a break. Many Finnish workplaces have two coffee breaks a day.
 

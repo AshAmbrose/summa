@@ -47,7 +47,7 @@ ph 2-3 num two children
 @ Lippu maksaa viisi euroa. = The ticket costs five euros. || The tickets cost five euros. || The ticket cost five euros.
 - Lippu | ticket
 - maksaa | maksaa | costs | maksa|a:p3:-V:it
-- euroa | euro | euros | euro|a:par::of
+- euroa | euro | euros | euro|a:par::(after a number, not 1)
 ph 2-3 num five euros
 @ Lippu maksaa viisi euroa, mutta lapset pääsevät ilmaiseksi. = The ticket costs five euros, but children get in free. || The ticket costs five euros, and children pay half. || The ticket is free, but children pay five euros.
 - lapset | lapsi | children | laps|e:st:i → e|t:pl

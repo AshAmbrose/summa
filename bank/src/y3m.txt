@@ -11,7 +11,7 @@
 - kestää | kestää | takes (time) | kestä|ä:p3:-V:it
 - jopa | up to
 - kaksitoista | twelve
-- tuntia | tunti | hours | tunti|a:par::(after number)
+- tuntia | tunti | hours | tunti|a:par::(after a number, not 1)
 - yöjunassa | yöjuna | on the night train | yöjuna|ssa:ine
 - ehtii | ehtiä | one has time | ehti|i:p3:-V:one
 ph 5-6 num twelve hours

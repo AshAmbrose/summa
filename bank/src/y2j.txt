@@ -10,7 +10,7 @@ ph 0-1 poss I have
 ! Some fever :: A temperature is an amount, so it's partitive: kuumetta.
 @ Olen ollut kipeänä kaksi päivää, ja minulla on vieläkin kuumetta. = I've been ill for two days, and I still have a temperature. || I've been ill for three days, and I still have a temperature. || I was ill two days ago, but I don't have a temperature any more.
 - kipeänä | kipeä | ill | kipeä|nä:ess::(state)
-- päivää | päivä | days | päivä|ä:par::(after number)
+- päivää | päivä | days | päivä|ä:par::(after a number, not 1)
 - vieläkin | vielä | still | vielä|kin:kin
 ph 0-1 perf I've been
 ph 3-4 num two days
@@ -24,7 +24,7 @@ ph 6-7 poss I have
 ! Hurting into :: sattua takes the into-ending: päähäni sattuu, literally it hurts into my head.
 @ Juoksin eilen kymmenen kilometriä, ja nyt jalkoihini sattuu. = I ran ten kilometres yesterday, and now my legs hurt. || I ran ten kilometres yesterday, and now my arms hurt. || I walked ten kilometres yesterday, and now my legs hurt.
 - Juoksin | juosta | I ran | Juo|ks:st:s → ks|i:past|n:p1
-- kilometriä | kilometri | kilometres | kilometri|ä:par::(after number)
+- kilometriä | kilometri | kilometres | kilometri|ä:par::(after a number, not 1)
 - jalkoihini | jalka | into my legs | jalk|o:st:a → o|i:pl|hi:ill:-hi(n):into|ni:px1
 ph 2-3 num ten kilometres
 ? Mikä sinua vaivaa? = What's the matter?
@@ -53,7 +53,7 @@ ph 4-5 poss I have
 - pitää | pitää | has to
 - tätä | tämä | this | tä|tä:par::(matching)
 - lääkettä | lääke | medicine | lääke|ttä:par::some
-- kertaa | kerta | times | kerta|a:par::(after number)
+- kertaa | kerta | times | kerta|a:par::(after a number, not 1)
 - päivässä | päivä | a day | päivä|ssä:ine::per
 ph 3-4 must I have to
 ph 6-7 agr this medicine

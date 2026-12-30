@@ -193,194 +193,194 @@
 @ Te puhutte ruotsia. = You speak Swedish. || Mum speaks Swedish. || You speak Finnish.
 - Te | te | you (plural)
 - puhutte | puhua | speak | puhu|tte:p5
-- ruotsia | ruotsi | Swedish | ruotsi|a:par::(language)
+- ruotsia | ruotsi | Swedish | ruotsi|a:par::(partitive object)
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # g1 | patterns
 ## P0031~g1-pat-speak | people
 @ Te puhutte englantia. = You speak English. || They speak English. || You speak Finnish.
 - Te | te | you (plural)
 - puhutte | puhua | speak | puhu|tte:p5
-- englantia | englanti | English | englanti|a:par::(language)
+- englantia | englanti | English | englanti|a:par::(partitive object)
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # y3h | patterns
 ## P0032~g1-pat-speak | people
 @ Puhun ruotsia. = I speak Swedish. || He speaks Swedish. || I speak German.
 - Puhun | puhua | speak | Puhu|n:p1
-- ruotsia | ruotsi | Swedish | ruotsi|a:par::(language)
+- ruotsia | ruotsi | Swedish | ruotsi|a:par::(partitive object)
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # g7 | patterns
 ## P0033~g1-pat-speak | people
 @ Äiti puhuu saksaa. = Mum speaks German. || They speak German. || Mum speaks English.
 - Äiti | äiti | Mum
 - puhuu | puhua | speak | puhu|u:p3:-V:he/she
-- saksaa | saksa | German | saksa|a:par::(language)
+- saksaa | saksa | German | saksa|a:par::(partitive object)
 # y3h | patterns
 ## P0034~g1-pat-speak | people
 @ He puhuvat ruotsia. = They speak Swedish. || He speaks Swedish. || They speak German.
 - He | he | they
 - puhuvat | puhua | speak | puhu|vat:p6
-- ruotsia | ruotsi | Swedish | ruotsi|a:par::(language)
+- ruotsia | ruotsi | Swedish | ruotsi|a:par::(partitive object)
 # g7 | patterns
 ## P0035~g1-pat-speak | people
 @ Sinä puhut saksaa. = You speak German. || The children speak German. || You speak English.
 - Sinä | sinä | you
 - puhut | puhua | speak | puhu|t:p2
-- saksaa | saksa | German | saksa|a:par::(language)
+- saksaa | saksa | German | saksa|a:par::(partitive object)
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # g1 | patterns
 ## P0036~g1-pat-speak | people
 @ Sinä puhut englantia. = You speak English. || I speak English. || You speak Finnish.
 - Sinä | sinä | you
 - puhut | puhua | speak | puhu|t:p2
-- englantia | englanti | English | englanti|a:par::(language)
+- englantia | englanti | English | englanti|a:par::(partitive object)
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # y3h | patterns
 ## P0037~g1-pat-speak | people
 @ Äiti puhuu ruotsia. = Mum speaks Swedish. || The children speak Swedish. || Mum speaks Finnish.
 - Äiti | äiti | Mum
 - puhuu | puhua | speak | puhu|u:p3:-V:he/she
-- ruotsia | ruotsi | Swedish | ruotsi|a:par::(language)
+- ruotsia | ruotsi | Swedish | ruotsi|a:par::(partitive object)
 # g7 | patterns
 ## P0038~g1-pat-speak | people
 @ Te puhutte saksaa. = You speak German. || I speak German. || You speak Finnish.
 - Te | te | you (plural)
 - puhutte | puhua | speak | puhu|tte:p5
-- saksaa | saksa | German | saksa|a:par::(language)
+- saksaa | saksa | German | saksa|a:par::(partitive object)
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # y3h | patterns
 ## P0039~g1-pat-speak | people
 @ Hän puhuu ruotsia. = She speaks Swedish. || They speak Swedish. || She speaks English.
 - Hän | hän | he / she
 - puhuu | puhua | speak | puhu|u:p3:-V:he/she
-- ruotsia | ruotsi | Swedish | ruotsi|a:par::(language)
+- ruotsia | ruotsi | Swedish | ruotsi|a:par::(partitive object)
 ! hän is he or she :: Finnish has one word for he and she: hän. Context tells you which.
 # g1 | patterns
 ## P0040~g1-pat-speak | people
 @ Me puhumme suomea. = We speak Finnish. || They speak Finnish. || We speak English.
 - Me | me | we
 - puhumme | puhua | speak | puhu|mme:p4
-- suomea | suomi | Finnish | suom|e:st:i → e|a:par::(language)
+- suomea | suomi | Finnish | suom|e:st:i → e|a:par::(partitive object)
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # g7 | patterns
 ## P0041~g1-pat-speak | people
 @ Me puhumme saksaa. = We speak German. || You speak German. || We speak Finnish.
 - Me | me | we
 - puhumme | puhua | speak | puhu|mme:p4
-- saksaa | saksa | German | saksa|a:par::(language)
+- saksaa | saksa | German | saksa|a:par::(partitive object)
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # g1 | patterns
 ## P0042~g1-pat-speak | people
 @ Puhun suomea. = I speak Finnish. || You speak Finnish. || I speak English.
 - Puhun | puhua | speak | Puhu|n:p1
-- suomea | suomi | Finnish | suom|e:st:i → e|a:par::(language)
+- suomea | suomi | Finnish | suom|e:st:i → e|a:par::(partitive object)
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # g1 | patterns
 ## P0043~g1-pat-speak | people
 @ He puhuvat englantia. = They speak English. || He speaks English. || They speak Finnish.
 - He | he | they
 - puhuvat | puhua | speak | puhu|vat:p6
-- englantia | englanti | English | englanti|a:par::(language)
+- englantia | englanti | English | englanti|a:par::(partitive object)
 # g1 | patterns
 ## P0044~g1-pat-speak | people
 @ Hän puhuu suomea. = He speaks Finnish. || We speak Finnish. || He speaks English.
 - Hän | hän | he / she
 - puhuu | puhua | speak | puhu|u:p3:-V:he/she
-- suomea | suomi | Finnish | suom|e:st:i → e|a:par::(language)
+- suomea | suomi | Finnish | suom|e:st:i → e|a:par::(partitive object)
 ! hän is he or she :: Finnish has one word for he and she: hän. Context tells you which.
 # g1 | patterns
 ## P0045~g1-pat-speak | people
 @ Me puhumme englantia. = We speak English. || He speaks English. || We speak Finnish.
 - Me | me | we
 - puhumme | puhua | speak | puhu|mme:p4
-- englantia | englanti | English | englanti|a:par::(language)
+- englantia | englanti | English | englanti|a:par::(partitive object)
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # g7 | patterns
 ## P0046~g1-pat-speak | people
 @ Hän puhuu saksaa. = He speaks German. || You speak German. || He speaks Finnish.
 - Hän | hän | he / she
 - puhuu | puhua | speak | puhu|u:p3:-V:he/she
-- saksaa | saksa | German | saksa|a:par::(language)
+- saksaa | saksa | German | saksa|a:par::(partitive object)
 ! hän is he or she :: Finnish has one word for he and she: hän. Context tells you which.
 # g1 | patterns
 ## P0047~g1-pat-speak | people
 @ Puhumme suomea. = We speak Finnish. || You speak Finnish. || We speak English.
 - Puhumme | puhua | speak | Puhu|mme:p4
-- suomea | suomi | Finnish | suom|e:st:i → e|a:par::(language)
+- suomea | suomi | Finnish | suom|e:st:i → e|a:par::(partitive object)
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # g1 | patterns
 ## P0048~g1-pat-speak | people
 @ Puhutte suomea. = You speak Finnish. || I speak Finnish. || You speak English.
 - Puhutte | puhua | speak | Puhu|tte:p5
-- suomea | suomi | Finnish | suom|e:st:i → e|a:par::(language)
+- suomea | suomi | Finnish | suom|e:st:i → e|a:par::(partitive object)
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # g1 | patterns
 ## P0049~g1-pat-speak | people
 @ Puhutte englantia. = You speak English. || I speak English. || You speak Finnish.
 - Puhutte | puhua | speak | Puhu|tte:p5
-- englantia | englanti | English | englanti|a:par::(language)
+- englantia | englanti | English | englanti|a:par::(partitive object)
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # g1 | patterns
 ## P0050~g1-pat-speak | people
 @ Puhut suomea. = You speak Finnish. || The children speak Finnish. || You speak English.
 - Puhut | puhua | speak | Puhu|t:p2
-- suomea | suomi | Finnish | suom|e:st:i → e|a:par::(language)
+- suomea | suomi | Finnish | suom|e:st:i → e|a:par::(partitive object)
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # y2e | patterns
 ## P0051~g1-pat-speak | people
 @ Anna puhuu saksaa. = Anna speaks German. || You speak German. || Anna speaks English.
 - Anna | Anna | Anna
 - puhuu | puhua | speak | puhu|u:p3:-V:he/she
-- saksaa | saksa | German | saksa|a:par::(language)
+- saksaa | saksa | German | saksa|a:par::(partitive object)
 # y3h | patterns
 ## P0052~g1-pat-speak | people
 @ Lapset puhuvat ruotsia. = The children speak Swedish. || Mum speaks Swedish. || The children speak German.
 - Lapset | lapsi | children | Lap|se:st:si → se|t:pl
 - puhuvat | puhua | speak | puhu|vat:p6
-- ruotsia | ruotsi | Swedish | ruotsi|a:par::(language)
+- ruotsia | ruotsi | Swedish | ruotsi|a:par::(partitive object)
 # y3h | patterns
 ## P0053~g1-pat-speak | people
 @ Sinä puhut ruotsia. = You speak Swedish. || I speak Swedish. || You speak Finnish.
 - Sinä | sinä | you
 - puhut | puhua | speak | puhu|t:p2
-- ruotsia | ruotsi | Swedish | ruotsi|a:par::(language)
+- ruotsia | ruotsi | Swedish | ruotsi|a:par::(partitive object)
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # g1 | patterns
 ## P0054~g1-pat-speak | people
 @ He puhuvat suomea. = They speak Finnish. || She speaks Finnish. || They speak English.
 - He | he | they
 - puhuvat | puhua | speak | puhu|vat:p6
-- suomea | suomi | Finnish | suom|e:st:i → e|a:par::(language)
+- suomea | suomi | Finnish | suom|e:st:i → e|a:par::(partitive object)
 # g7 | patterns
 ## P0055~g1-pat-speak | people
 @ Puhumme saksaa. = We speak German. || The children speak German. || We speak Finnish.
 - Puhumme | puhua | speak | Puhu|mme:p4
-- saksaa | saksa | German | saksa|a:par::(language)
+- saksaa | saksa | German | saksa|a:par::(partitive object)
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # g7 | patterns
 ## P0056~g1-pat-speak | people
 @ Puhutte saksaa. = You speak German. || I speak German. || You speak English.
 - Puhutte | puhua | speak | Puhu|tte:p5
-- saksaa | saksa | German | saksa|a:par::(language)
+- saksaa | saksa | German | saksa|a:par::(partitive object)
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # g3 | patterns
 ## P0057~g1-pat-speak | people
 @ Äiti puhuu englantia. = Mum speaks English. || You speak English. || Mum speaks Finnish.
 - Äiti | äiti | Mum
 - puhuu | puhua | speak | puhu|u:p3:-V:he/she
-- englantia | englanti | English | englanti|a:par::(language)
+- englantia | englanti | English | englanti|a:par::(partitive object)
 # y3h | patterns
 ## P0058~g1-pat-speak | people
 @ Me puhumme ruotsia. = We speak Swedish. || They speak Swedish. || We speak English.
 - Me | me | we
 - puhumme | puhua | speak | puhu|mme:p4
-- ruotsia | ruotsi | Swedish | ruotsi|a:par::(language)
+- ruotsia | ruotsi | Swedish | ruotsi|a:par::(partitive object)
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # y3h | patterns
 ## P0059~g1-pat-speak | people
 @ Minä puhun ruotsia. = I speak Swedish. || We speak Swedish. || I speak German.
 - Minä | minä | I
 - puhun | puhua | speak | puhu|n:p1
-- ruotsia | ruotsi | Swedish | ruotsi|a:par::(language)
+- ruotsia | ruotsi | Swedish | ruotsi|a:par::(partitive object)
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # y2l | patterns
 ## P0060~g1-pat-job | people
@@ -1331,7 +1331,7 @@
 ## P0204~c1c-pat-olla | home
 @ Olemme kotona. = We're at home. || She's at home. || We're here.
 - Olemme | olla | be | Ol|e:st:la → e|mme:p4
-- kotona | koti | at home | kot|o:st:i → o|na:ess::at
+- kotona | kotona | at home
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # c1c | patterns
 ## P0205~c1c-pat-olla | home
@@ -1344,14 +1344,14 @@
 @ Me olemme kotona. = We're at home. || You're at home. || We're at school.
 - Me | me | we
 - olemme | olla | be | ol|e:st:la → e|mme:p4
-- kotona | koti | at home | kot|o:st:i → o|na:ess::at
+- kotona | kotona | at home
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # c1c | patterns
 ## P0207~c1c-pat-olla | home
 @ Sinä olet kotona. = You're at home. || I'm at home. || You're at school.
 - Sinä | sinä | you
 - olet | olla | be | ol|e:st:la → e|t:p2
-- kotona | koti | at home | kot|o:st:i → o|na:ess::at
+- kotona | kotona | at home
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # c1c | patterns
 ## P0208~c1c-pat-olla | home
@@ -1365,20 +1365,20 @@
 @ Minä olen kotona. = I'm at home. || You're at home. || I'm at school.
 - Minä | minä | I
 - olen | olla | be | ol|e:st:la → e|n:p1
-- kotona | koti | at home | kot|o:st:i → o|na:ess::at
+- kotona | kotona | at home
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # c1c | patterns
 ## P0210~c1c-pat-olla | home
 @ Olen kotona. = I'm at home. || They're at home. || I'm at work.
 - Olen | olla | be | Ol|e:st:la → e|n:p1
-- kotona | koti | at home | kot|o:st:i → o|na:ess::at
+- kotona | kotona | at home
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # c1c | patterns
 ## P0211~c1c-pat-olla | home
 @ Hän on kotona. = She's at home. || You're at home. || She's at school.
 - Hän | hän | he / she
 - on | olla | be
-- kotona | koti | at home | kot|o:st:i → o|na:ess::at
+- kotona | kotona | at home
 ! hän is he or she :: Finnish has one word for he and she: hän. Context tells you which.
 # c1c | patterns
 ## P0212~c1c-pat-olla | home
@@ -1472,63 +1472,63 @@
 ## P0224~c2b-pat-speak | people
 @ Puhumme ranskaa. = We speak French. || I speak French. || We speak Finnish.
 - Puhumme | puhua | speak | Puhu|mme:p4
-- ranskaa | ranska | French | ranska|a:par::(language)
+- ranskaa | ranska | French | ranska|a:par::(partitive object)
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # c2b | patterns
 ## P0225~c2b-pat-speak | people
 @ Puhut ranskaa. = You speak French. || We speak French. || You speak English.
 - Puhut | puhua | speak | Puhu|t:p2
-- ranskaa | ranska | French | ranska|a:par::(language)
+- ranskaa | ranska | French | ranska|a:par::(partitive object)
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # c2b | patterns
 ## P0226~c2b-pat-speak | people
 @ Puhut ruotsia. = You speak Swedish. || She speaks Swedish. || You speak French.
 - Puhut | puhua | speak | Puhu|t:p2
-- ruotsia | ruotsi | Swedish | ruotsi|a:par::(language)
+- ruotsia | ruotsi | Swedish | ruotsi|a:par::(partitive object)
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # c2b | patterns
 ## P0227~c2b-pat-speak | people
 @ Puhun englantia. = I speak English. || We speak English. || I speak Swedish.
 - Puhun | puhua | speak | Puhu|n:p1
-- englantia | englanti | English | englanti|a:par::(language)
+- englantia | englanti | English | englanti|a:par::(partitive object)
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # c2b | patterns
 ## P0228~c2b-pat-speak | people
 @ Puhutte ranskaa. = You speak French. || She speaks French. || You speak Finnish.
 - Puhutte | puhua | speak | Puhu|tte:p5
-- ranskaa | ranska | French | ranska|a:par::(language)
+- ranskaa | ranska | French | ranska|a:par::(partitive object)
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # c2b | patterns
 ## P0229~c2b-pat-speak | people
 @ Puhun ranskaa. = I speak French. || You speak French. || I speak English.
 - Puhun | puhua | speak | Puhu|n:p1
-- ranskaa | ranska | French | ranska|a:par::(language)
+- ranskaa | ranska | French | ranska|a:par::(partitive object)
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # c2b | patterns
 ## P0230~c2b-pat-speak | people
 @ Hän puhuu ranskaa. = He speaks French. || You speak French. || He speaks Finnish.
 - Hän | hän | he / she
 - puhuu | puhua | speak | puhu|u:p3:-V:he/she
-- ranskaa | ranska | French | ranska|a:par::(language)
+- ranskaa | ranska | French | ranska|a:par::(partitive object)
 ! hän is he or she :: Finnish has one word for he and she: hän. Context tells you which.
 # c2b | patterns
 ## P0231~c2b-pat-speak | people
 @ Sinä puhut suomea. = You speak Finnish. || We speak Finnish. || You speak French.
 - Sinä | sinä | you
 - puhut | puhua | speak | puhu|t:p2
-- suomea | suomi | Finnish | suom|e:st:i → e|a:par::(language)
+- suomea | suomi | Finnish | suom|e:st:i → e|a:par::(partitive object)
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # c2b | patterns
 ## P0232~c2b-pat-speak | people
 @ Puhumme ruotsia. = We speak Swedish. || You speak Swedish. || We speak English.
 - Puhumme | puhua | speak | Puhu|mme:p4
-- ruotsia | ruotsi | Swedish | ruotsi|a:par::(language)
+- ruotsia | ruotsi | Swedish | ruotsi|a:par::(partitive object)
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # c2b | patterns
 ## P0233~c2b-pat-speak | people
 @ Puhumme englantia. = We speak English. || He speaks English. || We speak Swedish.
 - Puhumme | puhua | speak | Puhu|mme:p4
-- englantia | englanti | English | englanti|a:par::(language)
+- englantia | englanti | English | englanti|a:par::(partitive object)
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # c2c | patterns
 ## P0234~c2c-pat-neg | people
@@ -1536,14 +1536,14 @@
 - Minä | minä | I
 - en | ei | don't | e|n:p1
 - puhu | puhua | speak
-- ranskaa | ranska | French | ranska|a:par::(language)
+- ranskaa | ranska | French | ranska|a:par::(partitive object)
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # c2c | patterns
 ## P0235~c2c-pat-neg | people
 @ Emme puhu ranskaa. = We don't speak French. || You don't speak French. || We don't speak English.
 - Emme | ei | don't | E|mme:p4
 - puhu | puhua | speak
-- ranskaa | ranska | French | ranska|a:par::(language)
+- ranskaa | ranska | French | ranska|a:par::(partitive object)
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # c2c | patterns
 ## P0236~c2c-pat-neg | people
@@ -1551,21 +1551,21 @@
 - He | he | they
 - eivät | ei | don't | ei|vät:p6
 - puhu | puhua | speak
-- ruotsia | ruotsi | Swedish | ruotsi|a:par::(language)
+- ruotsia | ruotsi | Swedish | ruotsi|a:par::(partitive object)
 # c2c | patterns
 ## P0237~c2c-pat-neg | people
 @ Hän ei puhu englantia. = She doesn't speak English. || They don't speak English. || She doesn't speak Swedish.
 - Hän | hän | he / she
 - ei | ei | doesn't
 - puhu | puhua | speak
-- englantia | englanti | English | englanti|a:par::(language)
+- englantia | englanti | English | englanti|a:par::(partitive object)
 ! hän is he or she :: Finnish has one word for he and she: hän. Context tells you which.
 # c2c | patterns
 ## P0238~c2c-pat-neg | people
 @ Et puhu englantia. = You don't speak English. || They don't speak English. || You don't speak Finnish.
 - Et | ei | don't | E|t:p2
 - puhu | puhua | speak
-- englantia | englanti | English | englanti|a:par::(language)
+- englantia | englanti | English | englanti|a:par::(partitive object)
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # c2c | patterns
 ## P0239~c2c-pat-neg | people
@@ -1573,14 +1573,14 @@
 - Hän | hän | he / she
 - ei | ei | doesn't
 - puhu | puhua | speak
-- ruotsia | ruotsi | Swedish | ruotsi|a:par::(language)
+- ruotsia | ruotsi | Swedish | ruotsi|a:par::(partitive object)
 ! hän is he or she :: Finnish has one word for he and she: hän. Context tells you which.
 # c2c | patterns
 ## P0240~c2c-pat-neg | people
 @ Ette puhu englantia. = You don't speak English. || I don't speak English. || You don't speak Finnish.
 - Ette | ei | don't | E|tte:p5
 - puhu | puhua | speak
-- englantia | englanti | English | englanti|a:par::(language)
+- englantia | englanti | English | englanti|a:par::(partitive object)
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # c2c | patterns
 ## P0241~c2c-pat-neg | people
@@ -1588,14 +1588,14 @@
 - Te | te | you (plural)
 - ette | ei | don't | e|tte:p5
 - puhu | puhua | speak
-- suomea | suomi | Finnish | suom|e:st:i → e|a:par::(language)
+- suomea | suomi | Finnish | suom|e:st:i → e|a:par::(partitive object)
 ! Pronoun kept :: Saying minä, sinä, me or te as well is fine, and adds a little emphasis: minä asun, I live (not someone else).
 # c2c | patterns
 ## P0242~c2c-pat-neg | people
 @ Et puhu ruotsia. = You don't speak Swedish. || She doesn't speak Swedish. || You don't speak English.
 - Et | ei | don't | E|t:p2
 - puhu | puhua | speak
-- ruotsia | ruotsi | Swedish | ruotsi|a:par::(language)
+- ruotsia | ruotsi | Swedish | ruotsi|a:par::(partitive object)
 ! No minä needed :: The verb ending already says who: asun can only mean I live. Finnish usually leaves out minä, sinä, me and te.
 # c2c | patterns
 ## P0243~c2c-pat-neg | people
@@ -1603,7 +1603,7 @@
 - Hän | hän | he / she
 - ei | ei | doesn't
 - puhu | puhua | speak
-- ranskaa | ranska | French | ranska|a:par::(language)
+- ranskaa | ranska | French | ranska|a:par::(partitive object)
 ! hän is he or she :: Finnish has one word for he and she: hän. Context tells you which.
 # c2f | patterns
 ## P0244~c2f-pat-price | numbers
@@ -1611,53 +1611,53 @@
 - Kirja | kirja | the book
 - maksaa | maksaa | costs | maksa|a:p3:-V:it
 - viisi | viisi | five
-- euroa | euro | euros | euro|a:par::(after a number)
+- euroa | euro | euros | euro|a:par::(after a number, not 1)
 # c2f | patterns
 ## P0245~c2f-pat-price | numbers
 @ Tee maksaa kahdeksan euroa. = Tea costs eight euros. || Tea costs five euros. || Coffee costs eight euros.
 - Tee | tee | tea
 - maksaa | maksaa | costs | maksa|a:p3:-V:it
 - kahdeksan | kahdeksan | eight
-- euroa | euro | euros | euro|a:par::(after a number)
+- euroa | euro | euros | euro|a:par::(after a number, not 1)
 # c2f | patterns
 ## P0246~c2f-pat-price | numbers
 @ Tee maksaa viisi euroa. = Tea costs five euros. || Tea costs seven euros. || Coffee costs five euros.
 - Tee | tee | tea
 - maksaa | maksaa | costs | maksa|a:p3:-V:it
 - viisi | viisi | five
-- euroa | euro | euros | euro|a:par::(after a number)
+- euroa | euro | euros | euro|a:par::(after a number, not 1)
 # c2f | patterns
 ## P0247~c2f-pat-price | numbers
 @ Jäätelö maksaa seitsemän euroa. = Ice cream costs seven euros. || Ice cream costs three euros. || The ticket costs seven euros.
 - Jäätelö | jäätelö | ice cream
 - maksaa | maksaa | costs | maksa|a:p3:-V:it
 - seitsemän | seitsemän | seven
-- euroa | euro | euros | euro|a:par::(after a number)
+- euroa | euro | euros | euro|a:par::(after a number, not 1)
 # c2f | patterns
 ## P0248~c2f-pat-price | numbers
 @ Lippu maksaa neljä euroa. = The ticket costs four euros. || The ticket costs eight euros. || The book costs four euros.
 - Lippu | lippu | the ticket
 - maksaa | maksaa | costs | maksa|a:p3:-V:it
 - neljä | neljä | four
-- euroa | euro | euros | euro|a:par::(after a number)
+- euroa | euro | euros | euro|a:par::(after a number, not 1)
 # c2f | patterns
 ## P0249~c2f-pat-price | numbers
 @ Kahvi maksaa kahdeksan euroa. = Coffee costs eight euros. || Coffee costs two euros. || The book costs eight euros.
 - Kahvi | kahvi | coffee
 - maksaa | maksaa | costs | maksa|a:p3:-V:it
 - kahdeksan | kahdeksan | eight
-- euroa | euro | euros | euro|a:par::(after a number)
+- euroa | euro | euros | euro|a:par::(after a number, not 1)
 # c2f | patterns
 ## P0250~c2f-pat-price | numbers
 @ Kahvi maksaa kaksi euroa. = Coffee costs two euros. || Coffee costs eight euros. || Ice cream costs two euros.
 - Kahvi | kahvi | coffee
 - maksaa | maksaa | costs | maksa|a:p3:-V:it
 - kaksi | kaksi | two
-- euroa | euro | euros | euro|a:par::(after a number)
+- euroa | euro | euros | euro|a:par::(after a number, not 1)
 # c2f | patterns
 ## P0251~c2f-pat-price | numbers
 @ Jäätelö maksaa kymmenen euroa. = Ice cream costs ten euros. || Ice cream costs nine euros. || The book costs ten euros.
 - Jäätelö | jäätelö | ice cream
 - maksaa | maksaa | costs | maksa|a:p3:-V:it
 - kymmenen | kymmenen | ten
-- euroa | euro | euros | euro|a:par::(after a number)
+- euroa | euro | euros | euro|a:par::(after a number, not 1)

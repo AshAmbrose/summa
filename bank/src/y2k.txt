@@ -21,7 +21,7 @@ ph 1-2 agr on the sixth day
 - monet | moni | many people | mon|e:st:i → e|t:pl
 - sytyttävät | sytyttää | they light | sytyttä|vät:p6
 - ikkunoille | ikkuna | onto the windows | ikkun|o:st:a → o|i:pl|lle:all
-- kynttilää | kynttilä | candles | kynttilä|ä:par::(after number)
+- kynttilää | kynttilä | candles | kynttilä|ä:par::(after a number, not 1)
 ph 4-5 num two candles
 ! A tradition :: Lighting two candles in the window on 6 December is an old Finnish tradition.
 

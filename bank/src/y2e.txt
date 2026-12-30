@@ -14,7 +14,7 @@
 - keitä | keittää | boil! | kei|t:gr:tt → t|ä
 - pastaa | pasta | pasta | pasta|a:par::some
 - kymmenen | ten
-- minuuttia | minuutti | minutes | minuutti|a:par::(after number)
+- minuuttia | minuutti | minutes | minuutti|a:par::(after a number, not 1)
 ph 8-9 num ten minutes
 @ Leikkaa sipuli pieniksi paloiksi ja paista sitä voissa viisi minuuttia. = Cut the onion into small pieces and fry it in butter for five minutes. || Cut the onion into big pieces and fry it in butter for five minutes. || Cut the onion into small pieces and boil it in water for five minutes.
 - Leikkaa | leikata | cut! | Lei|kk:gr:k → kk:strengthened|aa

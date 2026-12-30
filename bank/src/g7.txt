@@ -4,7 +4,7 @@
 @ Puhutko englantia? = Do you speak English? || I speak English. || Do you speak Finnish?
 - Puhutko | puhua | do you speak | Puhu|t:p2|ko:ko
 @ Puhutko englantia vai saksaa? = Do you speak English or German? || Do you speak English and German? || I speak English or German.
-- saksaa | saksa | German | saksa|a:par::(language)
+- saksaa | saksa | German | saksa|a:par::(partitive object)
 @ Anteeksi, puhutko englantia? En ymmärrä suomea kovin hyvin. = Excuse me, do you speak English? I don't understand Finnish very well. || Excuse me, do you speak Finnish? I don't understand English very well. || Excuse me, I speak English. I understand Finnish very well.
 - puhutko | puhua | do you speak | puhu|t:p2|ko:ko
 - En | ei | I don't | E|n:p1

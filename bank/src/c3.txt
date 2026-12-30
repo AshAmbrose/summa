@@ -26,7 +26,7 @@ ph 1-2 agr it's snowing
 - pilvinen | cloudy
 @ Ulkona on kymmenen astetta pakkasta. = It's minus ten outside. || It's plus ten outside. || It's minus twenty outside.
 - kymmenen | ten
-- astetta | aste | degrees | aste|tta:par::(after a number)
+- astetta | aste | degrees | aste|tta:par::(after a number, not 1)
 - pakkasta | pakkanen | (of) frost | pakka|s:st:nen → s|ta:par::(of)
 ph 2-3 num ten degrees
 ! Pakkanen :: Finns give temperatures below zero as degrees of frost: kymmenen astetta pakkasta is minus ten.

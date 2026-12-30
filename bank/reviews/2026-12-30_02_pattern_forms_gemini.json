@@ -1,0 +1,237 @@
+{
+ "reviewer": "Gemini, 2026-12-30, with its corrections applied",
+ "verdict": "ok",
+ "note": "Word forms from the 45 sentences in 2026-12-30_01_gemini_breakdowns.json. Corrected as Gemini asked: kotona is a whole word; -a on languages is (partitive object), not (language); euroa is (after a number, not 1). saksaa and espanjaa get the same language label.",
+ "forms": [
+  [
+   "ei",
+   "ei",
+   "(whole word)"
+  ],
+  [
+   "eivät",
+   "ei",
+   "ei|vät:p6"
+  ],
+  [
+   "emme",
+   "ei",
+   "e|mme:p4"
+  ],
+  [
+   "en",
+   "ei",
+   "e|n:p1"
+  ],
+  [
+   "englannista",
+   "englanti",
+   "engla|nn:gr:nt → nn|i|sta:ela"
+  ],
+  [
+   "englantia",
+   "englanti",
+   "englanti|a:par::(partitive object)"
+  ],
+  [
+   "et",
+   "ei",
+   "e|t:p2"
+  ],
+  [
+   "ette",
+   "ei",
+   "e|tte:p5"
+  ],
+  [
+   "euroa",
+   "euro",
+   "euro|a:par::(after a number, not 1)"
+  ],
+  [
+   "he",
+   "he",
+   "(whole word)"
+  ],
+  [
+   "hän",
+   "hän",
+   "(whole word)"
+  ],
+  [
+   "italiasta",
+   "italia",
+   "italia|sta:ela"
+  ],
+  [
+   "jäätelö",
+   "jäätelö",
+   "(whole word)"
+  ],
+  [
+   "kahdeksan",
+   "kahdeksan",
+   "(whole word)"
+  ],
+  [
+   "kahvi",
+   "kahvi",
+   "(whole word)"
+  ],
+  [
+   "kirja",
+   "kirja",
+   "(whole word)"
+  ],
+  [
+   "kotoisin",
+   "kotoisin",
+   "(whole word)"
+  ],
+  [
+   "kotona",
+   "kotona",
+   "(whole word)"
+  ],
+  [
+   "kymmenen",
+   "kymmenen",
+   "(whole word)"
+  ],
+  [
+   "lippu",
+   "lippu",
+   "(whole word)"
+  ],
+  [
+   "maksaa",
+   "maksaa",
+   "maksa|a:p3:-v:it"
+  ],
+  [
+   "me",
+   "me",
+   "(whole word)"
+  ],
+  [
+   "minä",
+   "minä",
+   "(whole word)"
+  ],
+  [
+   "neljä",
+   "neljä",
+   "(whole word)"
+  ],
+  [
+   "olemme",
+   "olla",
+   "ol|e:st:la → e|mme:p4"
+  ],
+  [
+   "olen",
+   "olla",
+   "ol|e:st:la → e|n:p1"
+  ],
+  [
+   "olet",
+   "olla",
+   "ol|e:st:la → e|t:p2"
+  ],
+  [
+   "olette",
+   "olla",
+   "ol|e:st:la → e|tte:p5"
+  ],
+  [
+   "on",
+   "olla",
+   "(whole word)"
+  ],
+  [
+   "puhu",
+   "puhua",
+   "(whole word)"
+  ],
+  [
+   "puhumme",
+   "puhua",
+   "puhu|mme:p4"
+  ],
+  [
+   "puhun",
+   "puhua",
+   "puhu|n:p1"
+  ],
+  [
+   "puhut",
+   "puhua",
+   "puhu|t:p2"
+  ],
+  [
+   "puhutte",
+   "puhua",
+   "puhu|tte:p5"
+  ],
+  [
+   "puhuu",
+   "puhua",
+   "puhu|u:p3:-v:he/she"
+  ],
+  [
+   "ranskaa",
+   "ranska",
+   "ranska|a:par::(partitive object)"
+  ],
+  [
+   "ruotsia",
+   "ruotsi",
+   "ruotsi|a:par::(partitive object)"
+  ],
+  [
+   "saksaa",
+   "saksa",
+   "saksa|a:par::(partitive object)"
+  ],
+  [
+   "seitsemän",
+   "seitsemän",
+   "(whole word)"
+  ],
+  [
+   "sinä",
+   "sinä",
+   "(whole word)"
+  ],
+  [
+   "suomea",
+   "suomi",
+   "suom|e:st:i → e|a:par::(partitive object)"
+  ],
+  [
+   "te",
+   "te",
+   "(whole word)"
+  ],
+  [
+   "tee",
+   "tee",
+   "(whole word)"
+  ],
+  [
+   "täällä",
+   "täällä",
+   "(whole word)"
+  ],
+  [
+   "viisi",
+   "viisi",
+   "(whole word)"
+  ],
+  [
+   "virosta",
+   "viro",
+   "viro|sta:ela"
+  ]
+ ]
+}

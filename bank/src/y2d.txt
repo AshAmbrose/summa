@@ -45,7 +45,7 @@ ph 1-2 agr of these phones
 - puhelin | phone
 - maksaa | maksaa | costs | maksa|a:p3:-V:he/she/it
 - sata | a hundred
-- euroa | euro | euros | euro|a:par::(after number)
+- euroa | euro | euros | euro|a:par::(after a number, not 1)
 - melkein | almost
 - tuhat | a thousand
 ph 4-5 num a hundred euros
@@ -87,7 +87,7 @@ ph 2-3 comp older than me
 ! Than, with the partitive :: Instead of kuin, the thing compared can take the partitive in front: minua vanhempi, older than me.
 @ Siskoni on kaksi vuotta minua vanhempi, mutta minä olen pidempi. = My sister is two years older than me, but I'm taller. || My sister is two years younger than me, but I'm taller. || My sister is two years older than me, but she's taller.
 - kaksi | two
-- vuotta | vuosi | years | vuo|t:st:si → t|ta:par::(after number)
+- vuotta | vuosi | years | vuo|t:st:si → t|ta:par::(after a number, not 1)
 - minä | I
 - pidempi | pitkä | taller
 ph 2-3 num two years
