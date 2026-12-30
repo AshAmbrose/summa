@@ -1000,7 +1000,7 @@ function showDrill(it){
   };
   const head = `<div class="exhead"><h3>${esc(DRILL_NAME[it.drill])}</h3><span class="small muted">${it.drill === 'verbtable' ? '' : `${q + 1} of ${N}`}</span></div>`;
   const choose = (prompt, opts, ans, after, say) => {
-    const one = opts.some(o => String(o).length > 14);
+    const one = opts.some(o => String(o).length > 12);
     ex.innerHTML = `<div class="exhead"><h3>${esc(DRILL_NAME[it.drill])}</h3><span class="small muted">${q + 1} of ${N}</span></div>${prompt}<div class="choices${one ? ' one' : ''}" style="margin-top:12px">${opts.map(o => `<button class="choice qopt" data-o="${esc(o)}">${esc(o)}</button>`).join('')}</div><div id="dnote" class="small muted" style="margin-top:8px"></div>`;
     if (say) ex.querySelectorAll('[data-hear]').forEach(b => b.onclick = () => speak(say, +b.dataset.hear)); wireNoListen();
     ex.querySelector('.choices').onclick = e => { const b = e.target.closest('.choice'); if (!b || ex.querySelector('.choice.ok')) return; const r = b.dataset.o === ans; if (r) right++;
