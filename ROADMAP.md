@@ -3,7 +3,7 @@
 What's planned for Summa, roughly in order. Feedback from real learners turns into work here.
 
 ## Next
-- **Stricter translation check.** The word-by-word check still lets through some wrong answers that add or change meaning, for example *"You sing well but dance badly"* for *Te laulatte ja tanssitte hyvin*. Penalise extra content words and contrasting words (*but*, *not*, *badly*) that aren't in the Finnish.
+- **Penalise extra content words in translation check.** Extra words that aren't in the Finnish (beyond the wrong-person and wrong-option checks now in place) can still slip past word-by-word matching.
 - **Chapter 5 onwards of *Suomen mestari 1*** (vocab with pictures, grammar, and a scenario), folding in clean sentences from the older Year 1 units as each chapter is built.
 
 ## Exercises
@@ -23,6 +23,8 @@ What's planned for Summa, roughly in order. Feedback from real learners turns in
 - Progress that syncs between devices
 
 ## Recently finished
+- Translation check fixes: never accept a sentence's own wrong options (`it.alts`), catch wrong pronouns/possessives/persons across the whole sentence, and accept fair answers like *"have boots on"* and gender-swapped *hän* translations
+- Mobile layout fix: stack long Numbers drill answer buttons one per row with `overflow-wrap: anywhere` so long Finnish numbers never overflow
 - Chapter 4, Me and my family: 8 units and 163 sentences, all checked by Gemini or Karoliina, with partitive, minulla on and pitää rule cards, a colours-and-clothes sort, and verb tables for pitää, rakastaa and etsiä
 - Chapter-ordered placement quiz that starts you at the first unit where you make a mistake
 - Expanded Chapters 1–3 so every unit has at least 10 sentences with no untaught words

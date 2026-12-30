@@ -1000,7 +1000,8 @@ function showDrill(it){
   };
   const head = `<div class="exhead"><h3>${esc(DRILL_NAME[it.drill])}</h3><span class="small muted">${it.drill === 'verbtable' ? '' : `${q + 1} of ${N}`}</span></div>`;
   const choose = (prompt, opts, ans, after, say) => {
-    ex.innerHTML = `<div class="exhead"><h3>${esc(DRILL_NAME[it.drill])}</h3><span class="small muted">${q + 1} of ${N}</span></div>${prompt}<div class="choices" style="margin-top:12px">${opts.map(o => `<button class="choice qopt" data-o="${esc(o)}">${esc(o)}</button>`).join('')}</div><div id="dnote" class="small muted" style="margin-top:8px"></div>`;
+    const one = opts.some(o => String(o).length > 14);
+    ex.innerHTML = `<div class="exhead"><h3>${esc(DRILL_NAME[it.drill])}</h3><span class="small muted">${q + 1} of ${N}</span></div>${prompt}<div class="choices${one ? ' one' : ''}" style="margin-top:12px">${opts.map(o => `<button class="choice qopt" data-o="${esc(o)}">${esc(o)}</button>`).join('')}</div><div id="dnote" class="small muted" style="margin-top:8px"></div>`;
     if (say) ex.querySelectorAll('[data-hear]').forEach(b => b.onclick = () => speak(say, +b.dataset.hear)); wireNoListen();
     ex.querySelector('.choices').onclick = e => { const b = e.target.closest('.choice'); if (!b || ex.querySelector('.choice.ok')) return; const r = b.dataset.o === ans; if (r) right++;
       ex.querySelectorAll('.choice').forEach(c => { if (c.dataset.o === ans) c.classList.add('ok'); else if (c === b) c.classList.add('no'); }); $('dnote').textContent = after || '';
@@ -1223,6 +1224,18 @@ function expandContractions(text){
 }
 const NEG_FI = new Set(['ei', 'en', 'et', 'emme', 'ette', 'eivät']);
 const NEG_EN = new Set(['not', 'no', 'never', 'nobody', 'nothing', 'neither', 'nor', 'none']);
+const EN_PERSON = {i:1, me:1, my:1, mine:1, you:2, your:2, yours:2, he:3, him:3, his:3, she:3, her:3, hers:3, we:4, us:4, our:4, ours:4, they:6, them:6, their:6, theirs:6};
+const FI_PRON_P = {minä:1, mä:1, sinä:2, sä:2, hän:3, me:4, te:2, he:6};
+const PERSON_LABEL = {1:'I / my', 2:'you / your', 3:'he / she', 4:'we / our', 6:'they / their'};
+const WEAR_LOC = new Set(['päässä', 'päällä', 'jalassa']);
+function swapGenderEn(s){
+  return s.replace(/\b(he|she|him|her|his|hers|himself|herself)\b/gi, m => ({he:'she', she:'he', him:'her', her:'him', his:'her', hers:'his', himself:'herself', herself:'himself'})[m.toLowerCase()] || m);
+}
+function personsInEn(str){
+  const out = new Set();
+  for (const t of (expandContractions(str).match(/[a-z']+/g) || [])) { if (EN_PERSON[t]) out.add(EN_PERSON[t]); }
+  return out;
+}
 function checkTranslation(it, mine){
   const mineExp = expandContractions(mine);
   const toks0 = (mineExp.match(/[a-z0-9']+/g) || []).map(t => NUM[t] || t);
@@ -1231,14 +1244,32 @@ function checkTranslation(it, mine){
   const near = k => toks.some(t => t === k || (t.startsWith(k) && t.length <= k.length + 4) || (k.length > 3 && t.startsWith(k.slice(0, Math.max(3, k.length - 2)))) || (t.length > 3 && k.startsWith(t.slice(0, Math.max(3, t.length - 2)))));
   const isQ = /\?\s*$/.test(mine) || /^(do|does|did|are|is|am|can|will|have|has|were|was|would|could|should)\b/i.test(mineExp.trim());
   const gov = (it.words || []).some(w => (w.parts || []).some(p => p.note && /^\(after /.test(p.note.sub || '')));
+  const hasWearPhrase = (it.phrases || []).some(f => /\bwear/i.test(f.label || '')) || (it.words || []).some(w => /\bwear/i.test(w.gloss || ''));
+  const mineWears = toks0.some(t => /^wear(s|ing)?$|^wore$/.test(t)) || (toks0.some(t => /^(have|has|had|got)$/.test(t)) && toks0.includes('on'));
   const units = [], inPh = new Set();
   (it.phrases || []).forEach(f => { for (let i = f.from; i <= f.to; i++) inPh.add(i); });
-  (it.phrases || []).forEach(f => { const ws = it.words.slice(f.from, f.to + 1); units.push({text: ws.map(w => w.text).join(' '), gloss: f.label, parts: ws.flatMap(w => w.parts)}); });
+  (it.phrases || []).forEach(f => { const ws = it.words.slice(f.from, f.to + 1); units.push({text: ws.map(w => w.text).join(' '), gloss: f.label, parts: ws.flatMap(w => w.parts), ws}); });
   it.words.forEach((w, i) => { if (!inPh.has(i)) units.push(w); });
   const rows = units.map(w => {
+    if (hasWearPhrase && mineWears && WEAR_LOC.has((w.text || '').toLowerCase())) return {w, st: 'skip'};
     // a gloss like "sorry / excuse me" offers alternatives: either one on its own is a full answer
-    const alts = expandContractions(w.gloss).split(/\s*\/\s*/).map(a => a.match(/[a-z']+/g) || []);
-    const gl = alts.reduce((best, a) => { const k = a.filter(x => !STOP.has(x) && !DIR[x]); const sc = k.length ? k.filter(near).length / k.length : 0; return sc > best.sc ? {a, sc} : best; }, {a: alts[0], sc: -1}).a;
+    const rawAlts = expandContractions(w.gloss).split(/\s*\/\s*/);
+    const alts = rawAlts.map(raw => {
+      const req = (raw.replace(/\(.*?\)/g, ' ').match(/[a-z']+/g) || []);
+      const all = (raw.match(/[a-z']+/g) || []);
+      return {req, all};
+    });
+    const bestAlt = alts.reduce((best, a) => {
+      const k = a.all.filter(x => !STOP.has(x) && !DIR[x]);
+      let sc = 0;
+      if (k.length) sc = k.filter(near).length / k.length;
+      else {
+        const chk = a.req.length ? a.req : a.all;
+        if (chk.length && chk.every(x => DIR[x] ? DIR[x].some(d => toks.includes(d)) : toks.includes(x))) sc = 1;
+      }
+      return sc > best.sc ? {a, sc} : best;
+    }, {a: alts[0], sc: -1});
+    const gl = bestAlt.a.all;
     // a case ending that a verb demands (pidän + -sta) isn't a direction in English, so don't ask for "from"
     const dirs = gov ? [] : gl.filter(x => DIR[x]), keys = gl.filter(x => !STOP.has(x) && !DIR[x]);
     const q = w.parts.some(p => p.note && p.note.id === 'question-ko');
@@ -1259,7 +1290,7 @@ function checkTranslation(it, mine){
     if (row) { row.st = 'miss'; row.why = `missing "not" or "no" (${negW.text})`; }
     else rows.push({w: negW, st: 'miss', why: `missing "not" or "no" (${negW.text})`});
   }
-  // person check: the verb ending decides which subject pronoun is right
+  // person check: verb ending check first (for specific verb-ending message)
   let vp = null;
   for (const w of it.words) { const p = w.parts.find(p => p.note && p.note.id === 'verb-person'); if (p) { vp = {w, n: p.note, t: p.t}; break; } }
   if (vp) {
@@ -1274,11 +1305,53 @@ function checkTranslation(it, mine){
       if (row) { row.st = 'part'; row.why = `the ${vp.n.label === '-V' ? '-' + vp.t : vp.n.label} ending means ${person === 3 && han ? 'he or she' : vp.n.sub}`; }
     }
   }
-  const counted = rows.filter(r => r.st !== 'skip'), good = counted.filter(r => r.st === 'ok').length;
-  // an answer that matches the reference English (or one side of a "sorry / excuse me" style reference) is right, whatever the word-by-word check says
+  // full person check across pronouns, possessives, verb-person notes, and it.en
+  const allowedP = new Set(), personSources = [];
+  for (const w of (it.words || [])) {
+    const lm = (w.lemma || '').toLowerCase();
+    if (FI_PRON_P[lm]) { const p = FI_PRON_P[lm]; allowedP.add(p); if (p === 3) allowedP.add(6); personSources.push({w, p}); }
+    for (const part of (w.parts || [])) {
+      if (!part.note) continue;
+      const id = part.note.id, sub = (part.note.sub || '').toLowerCase();
+      if (id === 'verb-person') {
+        const p = sub === 'i' ? 1 : (sub === 'you' || sub === 'you all') ? 2 : sub === 'we' ? 4 : sub === 'they' ? 6 : /\b(he|she)\b/.test(sub) ? 3 : 0;
+        if (p) { allowedP.add(p); if (p === 3 && han) allowedP.add(6); personSources.push({w, p}); }
+      } else if (id === 'possessive') {
+        const p = sub === 'my' ? 1 : sub === 'your' ? 2 : sub === 'our' ? 4 : sub === 'their' ? 6 : /\b(his|her)\b/.test(sub) ? 3 : 0;
+        if (p) { allowedP.add(p); if (p === 3) allowedP.add(6); personSources.push({w, p}); }
+      }
+    }
+  }
+  personsInEn(it.en).forEach(p => { allowedP.add(p); if (p === 3 && han) allowedP.add(6); });
+  const mineP = personsInEn(mine);
+  const badP = [...mineP].find(p => allowedP.size > 0 && !allowedP.has(p));
+  if (badP) {
+    const src = personSources[0];
+    const row = src ? rows.find(r => r.w === src.w || (r.w.ws && r.w.ws.includes(src.w))) : null;
+    const why = src ? `${src.w.text} means "${src.w.gloss}", not "${PERSON_LABEL[badP]}"` : `wrong person ("${PERSON_LABEL[badP]}")`;
+    if (row) { row.st = 'miss'; row.why = why; }
+    else rows.push({w: src ? src.w : {text: it.fi, gloss: it.en}, st: 'miss', why});
+  }
   const norm = x => expandContractions(x).replace(/\(.*?\)/g, ' ').replace(/[^a-z0-9' ]+/g, ' ').replace(/\s+/g, ' ').trim();
-  const refs = [it.en, ...String(it.en || '').split(/\s*\/\s*/)].map(norm).filter(Boolean), mineN = norm(mine);
-  if (mineN && refs.includes(mineN)) { rows.forEach(r => { if (r.st !== 'skip') { r.st = 'ok'; r.why = ''; } }); return {rows, good: true, score: `${counted.length} of ${counted.length}`}; }
+  const baseRefs = [it.en, ...String(it.en || '').split(/\s*\/\s*/)];
+  const allRefs = han ? [...baseRefs, ...baseRefs.map(swapGenderEn)] : baseRefs;
+  const refs = allRefs.map(norm).filter(Boolean), mineN = norm(mine);
+  // an answer that matches the reference English (or gender-swapped reference for hän) is right, whatever the word-by-word check says
+  if (mineN && refs.includes(mineN)) {
+    const counted0 = rows.filter(r => r.st !== 'skip');
+    rows.forEach(r => { if (r.st !== 'skip') { r.st = 'ok'; r.why = ''; } });
+    return {rows, good: true, score: `${counted0.length} of ${counted0.length}`};
+  }
+  // never accept one of the sentence's own wrong options (it.alts)
+  const altNorms = (it.alts || []).map(norm).filter(Boolean);
+  if (mineN && altNorms.includes(mineN)) {
+    if (!rows.some(r => r.st === 'miss' || r.st === 'part')) {
+      rows.push({w: {text: 'Meaning', gloss: it.en}, st: 'miss', why: 'The words are close, but the meaning is different. Compare it with the translation.'});
+    }
+    const counted1 = rows.filter(r => r.st !== 'skip'), good1 = counted1.filter(r => r.st === 'ok').length;
+    return {rows, good: false, score: `${good1} of ${counted1.length}`};
+  }
+  const counted = rows.filter(r => r.st !== 'skip'), good = counted.filter(r => r.st === 'ok').length;
   return {rows, good: counted.length ? good / counted.length >= .75 && !counted.some(r => r.st === 'miss') : true, score: `${good} of ${counted.length}`};
 }
 

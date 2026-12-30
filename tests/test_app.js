@@ -327,6 +327,57 @@ test('every reference translation in the bank passes checkTranslation', () => {
   assert.deepEqual(failed, [], `Reference translations failed checkTranslation: ${failed.slice(0, 10).join('; ')}`);
 });
 
+test('checkTranslation never accepts any sentence wrong option (it.alts)', () => {
+  const pool = T.pool();
+  const accepted = [];
+  for (const it of pool) {
+    for (const alt of (it.alts || [])) {
+      const res = T.checkTranslation(it, alt);
+      if (res.good) accepted.push(`${it.fi} accepted alt "${alt}"`);
+      else assert.ok(res.rows.some(r => r.st === 'miss' || r.st === 'part'), `rejected alt "${alt}" for ${it.fi} had all-ok rows`);
+    }
+  }
+  assert.deepEqual(accepted, [], `Wrong options accepted (${accepted.length}): ${accepted.slice(0, 10).join('; ')}`);
+});
+
+test('checkTranslation catches wrong person across pronouns, possessives, and verb endings', () => {
+  const pool = T.pool();
+  const find = fi => pool.find(i => i.fi === fi);
+
+  const shouldFail = [
+    ['Minulla on veli.', 'You have a brother'],
+    ['Meillä on kissa ja koira.', 'They have a cat and a dog'],
+    ['Veljeni on työtön.', 'Your brother is unemployed'],
+    ['Hänen perheensä on pieni.', 'My family is small'],
+    ['Hän on kahvilassa.', "You're at the café"],
+    ['Aamulla olen väsynyt, mutta illalla olen pirteä.', "In the morning I'm lively, but in the evening I'm tired."],
+    ['Kun sataa, minulla on saappaat jalassa ja sateenvarjo mukana.', 'When it rains I have an umbrella with me'],
+    ['Hänellä on aina musta pipo päässä.', 'I always wear a black hat'],
+    ['Te laulatte ja tanssitte hyvin.', 'You sing well but dance badly'],
+  ];
+  for (const [fi, ans] of shouldFail) {
+    const it = find(fi);
+    assert.ok(it, `expected "${fi}" in pool`);
+    assert.equal(T.checkTranslation(it, ans).good, false, `expected "${ans}" to FAIL for "${fi}"`);
+  }
+
+  const shouldPass = [
+    ['Kun sataa, minulla on saappaat jalassa ja sateenvarjo mukana.', 'When it rains I have boots on and an umbrella with me'],
+    ['Hänellä on aina musta pipo päässä.', 'She always wears a black hat'],
+    ['Minulla on veli.', "I've got a brother"],
+    ['Hänen perheensä on pieni.', 'Her family is small'],
+    ['Hän on kahvilassa.', "She's at the café"],
+    ['Meitä on neljä.', 'There are four of us'],
+    ['Minulla on kylmä.', "I'm cold"],
+    ['Te laulatte ja tanssitte hyvin.', 'You sing and dance well'],
+  ];
+  for (const [fi, ans] of shouldPass) {
+    const it = find(fi);
+    assert.ok(it, `expected "${fi}" in pool`);
+    assert.equal(T.checkTranslation(it, ans).good, true, `expected "${ans}" to PASS for "${fi}"`);
+  }
+});
+
 test('window.__summaTest is hidden in production hosts and shown on localhost or ?test=1', () => {
   const prod = loadApp('ashambrose.github.io', '');
   assert.equal(prod.__summaTest, undefined);
