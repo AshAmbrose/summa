@@ -384,3 +384,17 @@ test('window.__summaTest is hidden in production hosts and shown on localhost or
   const optIn = loadApp('ashambrose.github.io', '?test=1');
   assert.equal(typeof optIn.__summaTest, 'object');
 });
+
+test('everyday thanks and greetings count as the same phrase', () => {
+  const find = fi => T.pool().find(i => i.fi === fi);
+  const ok = (fi, ans, want) => { const it = find(fi); assert.ok(it, `expected ${fi} in pool`); assert.equal(T.checkTranslation(it, ans).good, want, `${fi} -> ${ans}`); };
+  ok('Kiitos paljon, näkemiin!', 'Thanks very much, goodbye', true);
+  ok('Kiitos paljon, näkemiin!', 'Many thanks, bye!', true);
+  ok('Kiitos paljon, näkemiin!', 'Thanks a lot, goodbye', true);
+  ok('Maksan kortilla, kiitos.', "I'll pay by card, thank you", true);
+  ok('Näkemiin!', 'Bye!', true);
+  ok('Pidän kahvista paljon.', 'I like coffee very much', true);
+  ok('Kiitos paljon, näkemiin!', 'Sorry, goodbye', false);
+  ok('Kiitos paljon, näkemiin!', 'Thank you very much, good morning', false);
+  ok('Maksan kortilla, kiitos.', 'You pay by card, thank you', false);
+});

@@ -357,7 +357,7 @@ function verbGap(it){
 }
 const ok = (it, type) => (type === 'verb' ? !!verbGap(it) : false) || (type === 'reply' ? !!(it.prompt && replyOpts(it)) : false) || type === 'translate' || (type === 'read' && it.alts && it.alts.length >= 2) || (type === 'pick' && it.pick) || (type === 'build' && it.build) || (type === 'spot' && targetsOf(it).length >= 1);
 function replyOpts(it){
-  const others = pool.filter(x => x.prompt && x !== it && x.unit === it.unit && normS(x.fi) !== normS(it.fi) && normS(x.prompt.fi) !== normS(it.prompt.fi));
+  const others = pool.filter(x => x.prompt && x !== it && x.unit === it.unit && normS(x.fi) !== normS(it.fi) && normS(x.prompt.fi) !== normS(it.prompt.fi) && normS(plainEn(x.en)) !== normS(plainEn(it.en)));
   if (others.length < 2) return null;
   return others;
 }
@@ -1222,6 +1222,20 @@ function expandContractions(text){
   for (const [r, t] of CONTRACTIONS) s = s.replace(r, t);
   return s;
 }
+// everyday phrases that mean the same thing, so "thanks very much" counts for "thank you very much" and "bye" for "goodbye"
+const SAME_PHRASE = [
+  [/\b(?:good bye|bye[ -]bye|bye)\b/g, 'goodbye'],
+  [/\b(?:hello|hey)\b/g, 'hi'],
+  [/\bthank you\b/g, 'thanks'],
+  [/\bvery much\b/g, 'a lot'],
+  [/\bthanks so much\b|\bmany thanks\b/g, 'thanks a lot'],
+  [/(^|[,.!?]\s*|\bthanks )(?:and )?(?:you too|(?:the )?same to you)\b/g, '$1likewise']
+];
+function plainEn(text){
+  let s = expandContractions(text);
+  for (const [r, t] of SAME_PHRASE) s = s.replace(r, t);
+  return s;
+}
 const NEG_FI = new Set(['ei', 'en', 'et', 'emme', 'ette', 'eivät']);
 const NEG_EN = new Set(['not', 'no', 'never', 'nobody', 'nothing', 'neither', 'nor', 'none']);
 const EN_PERSON = {i:1, me:1, my:1, mine:1, you:2, your:2, yours:2, he:3, him:3, his:3, she:3, her:3, hers:3, we:4, us:4, our:4, ours:4, they:6, them:6, their:6, theirs:6};
@@ -1233,11 +1247,11 @@ function swapGenderEn(s){
 }
 function personsInEn(str){
   const out = new Set();
-  for (const t of (expandContractions(str).match(/[a-z']+/g) || [])) { if (EN_PERSON[t]) out.add(EN_PERSON[t]); }
+  for (const t of (plainEn(str).match(/[a-z']+/g) || [])) { if (EN_PERSON[t]) out.add(EN_PERSON[t]); }
   return out;
 }
 function checkTranslation(it, mine){
-  const mineExp = expandContractions(mine);
+  const mineExp = plainEn(mine);
   const toks0 = (mineExp.match(/[a-z0-9']+/g) || []).map(t => NUM[t] || t);
   const han = (it.words || []).some(w => (w.lemma || '').toLowerCase() === 'hän');
   const toks = [...toks0, ...toks0.flatMap(t => SYN[t] || []), ...(han ? toks0.flatMap(t => ({he: ['she'], she: ['he'], him: ['her'], her: ['him', 'his'], his: ['her']})[t] || []) : [])];
@@ -1253,7 +1267,7 @@ function checkTranslation(it, mine){
   const rows = units.map(w => {
     if (hasWearPhrase && mineWears && WEAR_LOC.has((w.text || '').toLowerCase())) return {w, st: 'skip'};
     // a gloss like "sorry / excuse me" offers alternatives: either one on its own is a full answer
-    const rawAlts = expandContractions(w.gloss).split(/\s*\/\s*/);
+    const rawAlts = plainEn(w.gloss).split(/\s*\/\s*/);
     const alts = rawAlts.map(raw => {
       const req = (raw.replace(/\(.*?\)/g, ' ').match(/[a-z']+/g) || []);
       const all = (raw.match(/[a-z']+/g) || []);
@@ -1332,7 +1346,7 @@ function checkTranslation(it, mine){
     if (row) { row.st = 'miss'; row.why = why; }
     else rows.push({w: src ? src.w : {text: it.fi, gloss: it.en}, st: 'miss', why});
   }
-  const norm = x => expandContractions(x).replace(/\(.*?\)/g, ' ').replace(/[^a-z0-9' ]+/g, ' ').replace(/\s+/g, ' ').trim();
+  const norm = x => plainEn(x).replace(/\(.*?\)/g, ' ').replace(/[^a-z0-9' ]+/g, ' ').replace(/\s+/g, ' ').trim();
   const baseRefs = [it.en, ...String(it.en || '').split(/\s*\/\s*/)];
   const allRefs = han ? [...baseRefs, ...baseRefs.map(swapGenderEn)] : baseRefs;
   const refs = allRefs.map(norm).filter(Boolean), mineN = norm(mine);
@@ -1417,7 +1431,7 @@ function show(it, type){
     body = `<p class="ask">Build the word meaning <b>${esc(want)}</b></p><p class="small muted">From <span class="fi">${esc(w.lemma)}</span> · ${esc(w.pos)}</p><div class="big${blur}" id="sent">${sentencePlain(it, it.build.word)}</div><div class="slots" id="slots" aria-label="Your word"></div><div class="tiles" id="tiles">${tiles.map((t, i) => `<button class="tile" data-i="${i}">${esc(t)}</button>`).join('')}</div><div class="row"><button class="btn" id="clear">Clear</button><button class="btn pri" id="check">Check</button>${listen}</div>`;
   } else if (type === 'reply') {
     const others = shuffle(replyOpts(it)).slice(0, 2), opts = shuffle([it, ...others]);
-    body = `<p class="ask">Someone says this to you. Which reply fits?</p><div class="bubble"><span class="fi" lang="fi">${esc(it.prompt.fi)}</span><small>${esc(enV(it.prompt.en))}</small></div><div class="choices one">${opts.map(x => `<button class="choice qopt fi" lang="fi" data-o="${esc(x.fi)}">${esc(x.fi)}</button>`).join('')}</div><div class="row">${tts ? '<button class="btn" id="psay">▶ Listen</button>' : ''}</div><div id="sent" hidden></div>`;
+    body = `<p class="ask">Someone says this to you:</p><div class="bubble"><span class="fi" lang="fi">${esc(it.prompt.fi)}</span><small>${esc(enV(it.prompt.en))}</small></div><p class="ask">You want to say: <b>${esc(enV(it.en))}</b> Which reply is it?</p><div class="choices one">${opts.map(x => `<button class="choice qopt fi" lang="fi" data-o="${esc(x.fi)}">${esc(x.fi)}</button>`).join('')}</div><div class="row">${tts ? '<button class="btn" id="psay">▶ Listen</button>' : ''}</div><div id="sent" hidden></div>`;
   } else {
     body = `<p class="ask">Write what this means <b>in English</b>.</p><div class="big${blur}" id="sent">${sentencePlain(it)}</div>
       <label class="small muted" for="mine">Your translation</label><textarea class="in" id="mine" lang="en" placeholder="Type your English here…"></textarea><div class="err small" id="merr" style="color:var(--bad);min-height:18px"></div>
@@ -1447,7 +1461,7 @@ function show(it, type){
       const b = e.target.closest('.choice'); if (!b || ex.querySelector('.choice.ok')) return;
       const right = b.dataset.o === it.fi;
       ex.querySelectorAll('.choice').forEach(c => { if (c.dataset.o === it.fi) c.classList.add('ok'); else if (c === b) c.classList.add('no'); });
-      done(right, right ? `Right. It means: ${enV(it.en)}` : `Not quite. A good reply is: ${it.fi} (${enV(it.en)})`);
+      done(right, right ? `Right. It means: ${enV(it.en)}` : `Not quite. The reply you wanted is: ${it.fi} (${enV(it.en)})`);
     });
   }
   if (type === 'verb') ex.querySelector('.choices').addEventListener('click', e => {
