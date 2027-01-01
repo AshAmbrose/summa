@@ -1,0 +1,93 @@
+[
+ {
+  "id": "c5a1-5",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its breakdown correction applied",
+  "note": "Gemini passed the sentence (naturalness 5) and gave the exact breakdown fix, which was applied as written."
+ },
+ {
+  "id": "c5c3-4",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its breakdown correction applied",
+  "note": "Gemini passed the sentence (naturalness 5) and gave the exact breakdown fix, which was applied as written."
+ },
+ {
+  "id": "c5d1-4",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its breakdown correction applied",
+  "note": "Gemini passed the sentence (naturalness 5) and gave the exact breakdown fix, which was applied as written."
+ },
+ {
+  "id": "c5d2-3",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its breakdown correction applied",
+  "note": "Gemini passed the sentence (naturalness 5) and gave the exact breakdown fix, which was applied as written."
+ },
+ {
+  "id": "c5d3-5",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its breakdown correction applied",
+  "note": "Gemini passed the sentence (naturalness 5) and gave the exact breakdown fix, which was applied as written."
+ },
+ {
+  "id": "c5d3-6",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its breakdown correction applied",
+  "note": "Gemini passed the sentence (naturalness 5) and gave the exact breakdown fix, which was applied as written."
+ },
+ {
+  "id": "c5e1-3",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its breakdown correction applied",
+  "note": "Gemini passed the sentence (naturalness 5) and gave the exact breakdown fix, which was applied as written."
+ },
+ {
+  "id": "c5e2-3",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its breakdown correction applied",
+  "note": "Gemini passed the sentence (naturalness 5) and gave the exact breakdown fix, which was applied as written."
+ },
+ {
+  "id": "c5e3-1",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its breakdown correction applied",
+  "note": "Gemini passed the sentence (naturalness 5) and gave the exact breakdown fix, which was applied as written."
+ },
+ {
+  "id": "c5f2-2",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its breakdown correction applied",
+  "note": "Gemini passed the sentence (naturalness 5) and gave the exact breakdown fix, which was applied as written."
+ },
+ {
+  "id": "c5f3-5",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its breakdown correction applied",
+  "note": "Gemini passed the sentence (naturalness 5) and gave the exact breakdown fix, which was applied as written."
+ },
+ {
+  "id": "c5f4-2",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its breakdown correction applied",
+  "note": "Gemini passed the sentence (naturalness 5) and gave the exact breakdown fix, which was applied as written."
+ },
+ {
+  "id": "c5f4-3",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its breakdown correction applied",
+  "note": "Gemini passed the sentence (naturalness 5) and gave the exact breakdown fix, which was applied as written."
+ }
+]

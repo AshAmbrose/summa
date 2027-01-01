@@ -24,6 +24,7 @@ ph 0-1 neg I don't want
 - Osaan | osata | I can (know how) | Osa|a:st:ta → a|n:p1
 ! osata :: Osata is for a skill you have learned: osaan uida, I can swim.
 @ Mikko osaa laittaa hyvää ruokaa. = Mikko knows how to cook good food. || Mikko wants to cook good food. || Mikko doesn't know how to cook good food.
+- hyvää | hyvä | good | hyvä|ä:par::some
 - osaa | osata | knows how to | osa|a:st:ta → a
 - laittaa | to make / to cook
 ? Osaatko puhua suomea? = Can you speak Finnish?
@@ -57,6 +58,7 @@ ph 0-1 neg I can't
 ph 0-1 neg I don't like
 ? Tykkäätkö leipoa? = Do you like baking?
 @ Tykkään, mutta minulla on harvoin aikaa. = I do, but I rarely have time. || I do, and I often have time. || I don't, and I rarely have time.
+- aikaa | aika | time | aika|a:par::some
 - Tykkäätkö | tykätä | do you like | Ty|kk:gr:k → kk:strengthened|ää:st:ätä → ää|t:p2|kö:ko
 - leipoa | to bake
 - harvoin | rarely
@@ -70,10 +72,12 @@ ph 2-3 poss I have
 ph 0-1 must I have to
 ! täytyy :: In minun täytyy (I have to), the person takes -n and täytyy stays the same for everyone.
 @ Tänään minun täytyy siivota. = Today I have to clean. || Today I have to cook. || Tomorrow I have to clean.
+-! täytyy | täytyä | have to / must
 - minun | minä | I | min|u:st:ä → u|n:gen::(must)
 - siivota | to clean
 ph 1-2 must I have to
 @ Pekan täytyy vielä tiskata. = Pekka still has to do the washing-up. || Pekka still wants to do the washing-up. || Pekka still has to do the laundry.
+-! täytyy | täytyä | has to / must
 - Pekan | Pekka | Pekka | Pe|k:gr:kk → k:softened|a|n:gen::(must)
 -! vielä | vielä | still
 - tiskata | to wash up

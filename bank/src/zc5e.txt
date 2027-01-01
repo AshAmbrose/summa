@@ -8,6 +8,7 @@
 @ Kurssi alkaa kuudelta. = The course starts at six. || The course finishes at six. || The course starts at nine.
 - alkaa | alkaa | starts | alka|a:p3
 @ Juna lähtee kahdeksalta. = The train leaves at eight. || The train arrives at eight. || The bus leaves at eight.
+- lähtee | lähteä | leaves | lähte|e:p3
 @ Lapset menevät nukkumaan yhdeksältä. = The children go to bed at nine. || The children get up at nine. || The child goes to bed at nine.
 - menevät | mennä | go | men|e:st:nä → e|vät:p6
 @ Elokuva loppuu kymmeneltä. = The film finishes at ten. || The film starts at ten. || The film finishes at nine.
@@ -28,7 +29,7 @@
 - kuudelta | kuusi | six | kuu|de:st:si → de|lta:abl::at (time)
 ! puoli kuudelta :: Puoli kuudelta means at half past five, counting towards six. Only the hour takes the ending, and puoli stays as it is.
 @ Monelta syötte lounasta? = What time do you all have lunch? || What time do they have lunch? || What time do you all have breakfast?
-- Monelta | moni | at what time | Mon|e:st:i → e|lta:abl::at (time)
+-! Monelta | monelta | at what time
 - syötte | syödä | do you all eat | syö|tte:p5
 ! Monelta? :: Monelta is the everyday way to ask at what time. It has the same ending as the answer, as in kuudelta.
 @ Syömme yleensä puoli yhdeltä. = We usually eat at half past twelve. || We usually eat at half past one. || We usually eat at twelve o'clock.
@@ -43,6 +44,7 @@
 
 ## c5e3 | after something
 @ Koulun jälkeen Anna menee uimahalliin. = After school Anna goes to the swimming pool. || Before school Anna goes to the swimming pool. || After school Anna goes to the library.
+- menee | mennä | goes | men|e:st:nä → e|e:p3
 - Koulun | koulu | school | Koulu|n:gen::(after)
 ! jälkeen :: Jälkeen means after and comes after its word, which takes -n: koulun jälkeen, after school.
 @ Työpäivän jälkeen olen aika väsynyt. = After the working day I'm quite tired. || Before the working day I'm quite tired. || After the working day I'm quite hungry.

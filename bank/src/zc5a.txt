@@ -15,6 +15,7 @@
 @ Käyn suihkussa. = I have a shower. || I go to the sauna. || She has a shower.
 ! käydä suihkussa :: Finnish says you visit the shower: käydä suihkussa, to have a shower. The place takes -ssa.
 @ Puen vaatteet päälle. = I get dressed. || I get undressed. || I wash my clothes.
+- vaatteet | vaate | clothes | vaa|tt:gr:t → tt:strengthened|ee:st:e → ee|t:pl
 - Puen | pukea | I put on | Pue:gr:puke → pue:softened|n:p1
 - päälle | päälle | on
 

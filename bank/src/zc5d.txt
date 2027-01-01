@@ -14,7 +14,7 @@
 - Kello | kello | the time
 - tasan | exactly
 @ Kauppa aukeaa kello kymmenen. = The shop opens at ten. || The shop closes at ten. || The shop opens at nine.
-- aukeaa | aueta | opens
+- aukeaa | aueta | opens | au|k:gr:– → k:strengthened|e|a:st:ta → a|a:p3
 ! kello kymmenen :: Kello and a number can also say when something happens: kello kymmenen, at ten o'clock.
 @ Kello on puoli kaksitoista ja minulla on nälkä. = It's half past eleven and I'm hungry. || It's half past twelve and I'm hungry. || It's half past eleven and I'm tired.
 - Kello | kello | the time
@@ -34,6 +34,7 @@ ph 5-7 poss I'm hungry
 - vaille | to
 ! varttia and vaille :: Varttia is a quarter of an hour and vaille means to: varttia vaille yhdeksän, a quarter to nine.
 @ Bussi lähtee kello kaksikymmentä yli seitsemän. = The bus leaves at twenty past seven. || The bus leaves at twenty to seven. || The bus leaves at twenty past six.
+- lähtee | lähteä | leaves | lähte|e:p3
 - yli | past
 @ Kello on viisitoista yli kaksi. = It's fifteen minutes past two. || It's fifteen minutes to two. || It's five minutes past two.
 - Kello | kello | the time
@@ -59,6 +60,7 @@ ph 5-7 poss I'm hungry
 @ Olen aina väsynyt kello kuusi aamulla. = I'm always tired at six in the morning. || I'm always tired at six in the evening. || I'm always tired at seven in the morning.
 @ Iltapäivällä juomme kahvia kello kolme. = We drink coffee at three in the afternoon. || We drink tea at three in the afternoon. || We drink coffee at two in the afternoon.
 @ Onko sinulla aikaa aamupäivällä? = Do you have time in the morning? || Do you have time in the afternoon? || Do I have time in the morning?
+- aikaa | aika | time | aika|a:par::some
 - sinulla | sinä | you have | sin|u:st:ä → u|lla:ade::(owner)
 ph 0-1 poss do you have
 ! aamupäivä :: Aamupäivä is the later part of the morning, from about nine to noon. Iltapäivä is the afternoon.
@@ -67,7 +69,7 @@ ph 0-1 poss do you have
 -! en | ei | I'm not | e|n:p1
 - nuku | nukkua | asleep
 - vielä | vielä | yet
-ph 5-6 neg I'm not asleep
+ph 6-7 neg I'm not asleep
 @ Kauppa ei ole auki yöllä. = The shop isn't open at night. || The shop is open at night. || The shop isn't open in the evening.
 - ei | ei | isn't
 - ole | olla | is | ol|e:st:la → e

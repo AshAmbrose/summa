@@ -49,6 +49,7 @@
 - Valitsemme | valita | we're choosing | Vali|tse:st:ta → tse|mme:p4
 - elokuvaa | elokuva | a film | elokuva|a:par::(object)
 @ Tarvitsetteko lisää aikaa? = Do you all need more time? || Do you all need more money? || Do they need more time?
+- aikaa | aika | time | aika|a:par::some
 - Tarvitsetteko | tarvita | do you all need | Tarvi|tse:st:ta → tse|tte:p5|ko:ko
 -! lisää | lisää | more
 ? Häiritsenkö sinua? = Am I disturbing you?
