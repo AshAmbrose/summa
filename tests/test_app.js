@@ -421,6 +421,14 @@ test('a small addition to the reference passes, and the same addition to a wrong
   }
   console.log(`small additions: ${refs.length} references rejected, ${alts.length} wrong options accepted`);
   assert.ok(refs.length === 0, refs.join('\n'));
-  // baseline 46 on 2026-12-31 (this or that, they or she, tenses): lower this as the check improves
-  assert.ok(alts.length <= 46, alts.slice(0, 46).join('\n'));
+  // baseline 41 on 2027-01-01 (this or that, they or she, tenses): lower this as the check improves
+  assert.ok(alts.length <= 41, alts.slice(0, 41).join('\n'));
+});
+
+test('everyday wordings in tests/answers.json pass, and wrong answers fail', () => {
+  const sets = JSON.parse(fs.readFileSync(path.join(__dirname, 'answers.json'), 'utf8'));
+  const find = fi => { const it = T.pool().find(i => i.fi === fi); assert.ok(it, `expected ${fi} in pool`); return it; };
+  const refused = sets.fair.filter(([fi, a]) => !T.checkTranslation(find(fi), a).good), passed = sets.wrong.filter(([fi, a]) => T.checkTranslation(find(fi), a).good);
+  assert.deepEqual(refused, [], 'fair answers refused');
+  assert.deepEqual(passed, [], 'wrong answers accepted');
 });

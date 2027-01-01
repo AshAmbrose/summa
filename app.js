@@ -1210,7 +1210,7 @@ const noListen = () => { try { return localStorage.getItem('fww-nolisten') === t
 const setNoListen = on => { try { on ? localStorage.setItem('fww-nolisten', today0()) : localStorage.removeItem('fww-nolisten'); } catch (e) {} };
 const canListen = () => !!tts && !noListen();
 const hearFirst = () => $('hear').checked && canListen();
-const STOP = new Set(['i','you','he','she','it','we','they','me','him','her','us','them','the','a','an','of','is','am','are','was','be','do','does','some','my','your','his','its','our','their','this','that','very','with','and','degree','degrees']);
+const STOP = new Set(['i','you','he','she','it','we','they','me','him','her','us','them','the','a','an','of','is','am','are','was','be','do','does','some','my','your','his','its','our','their','this','that','very','with','and','degree','degrees','any','will','shall']);
 const DIR = {to:['to','into','for','towards'], into:['to','into','for'], in:['in','inside','at'], from:['from','out','off'], at:['at','on','in'], on:['on','at','onto'], onto:['on','onto','to'], off:['off','from'], out:['out','from']};
 const NUM_ONES = ['zero','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve','thirteen','fourteen','fifteen','sixteen','seventeen','eighteen','nineteen'], NUM_TENS = ['','','twenty','thirty','forty','fifty','sixty','seventy','eighty','ninety'];
 // "20" counts as "twenty", and "25" as "twenty five"
@@ -1222,7 +1222,21 @@ async function sendAuto(item){
   try { const q = JSON.parse(localStorage.getItem('fww-feedback') || '[]'); q.push(item); localStorage.setItem('fww-feedback', JSON.stringify(q)); } catch (e) {}
 }
 function withTimeout(pr, ms){ return Promise.race([pr, new Promise((_, rej) => setTimeout(() => rej({timeout: true}), ms))]); }
-const SYN = {all:['whole','entire'], whole:['all','entire'], entire:['all','whole'], flat:['apartment'], apartment:['flat'], film:['movie'], movie:['film'], shop:['store'], store:['shop'], holiday:['vacation'], vacation:['holiday'], autumn:['fall'], fall:['autumn'], mum:['mom','mother'], mom:['mum','mother'], mother:['mum','mom'], dad:['father'], father:['dad'], big:['large'], large:['big'], small:['little'], little:['small'], children:['kids'], kids:['children'], child:['kid'], kid:['child'], car:['automobile'], home:['house'], house:['home'], nice:['lovely','pleasant'], buy:['get'], get:['buy'], often:['frequently'], quick:['fast'], fast:['quick'], begin:['start'], start:['begin'], also:['too'], too:['also'], toilet:['bathroom','loo'], rubbish:['trash','garbage'], trash:['rubbish','garbage'], queue:['line'], line:['queue'], cinema:['movies'], movies:['cinema'], biscuit:['cookie'], cookie:['biscuit'], sweets:['candy'], candy:['sweets'], pavement:['sidewalk'], sidewalk:['pavement'], weekend:['weekends']};
+// words that mean the same in everyday English. Each line is a group; any of them counts for any other.
+const SAME_WORDS = `all whole entire|flat apartment|film movie|shop store|holiday vacation|autumn fall|mum mom mother|dad father|grandma grandmother granny|grandpa grandfather grandad
+big large|small little|child kid|children kids|car automobile|home house|buy purchase|often frequently|quick fast|begin start|also too|toilet bathroom loo|rubbish trash garbage|queue line|cinema movies|biscuit cookie|sweets candy|pavement sidewalk|weekend weekends
+speak talk|class course|because since as|finish end stop|finishes ends stops|yes yeah yep yup|sorry excuse pardon|tv television telly|football soccer|bike bicycle|ill sick|trousers pants|jumper sweater pullover|hoover vacuum|beautiful pretty|expensive pricey dear
+immediately straight|everyone everybody|someone somebody|nobody none|happy glad cheerful|quite pretty rather fairly|paper newspaper|centre center|colour color|grey gray|favourite favorite|theatre theater|noise sound|reply answer|clean tidy|talkative chatty|journey trip|town city|yard garden|email mail|study learn|maybe perhaps|nearly almost|film films|phone telephone|photo picture|tea teas|nice lovely pleasant|fix repair mend|leave depart|bother disturb annoy|until till|like enjoy|only just|make prepare|may can could|ring buzz|outdoors outside|indoors inside|shut closed|native mother first|tongue language|cabin cottage|thin slim slender|search look|bright light|lively energetic|great wonderful|big older elder|little younger|cool chilly|oatmeal porridge|normally usually|cycle bike|what which`;
+const SYN = {};
+SAME_WORDS.split(/[|\n]/).forEach(g => { const ws = g.trim().split(' '); ws.forEach(a => { SYN[a] = [...new Set([...(SYN[a] || []), ...ws.filter(b => b !== a)])]; }); });
+// these only work one way: "lovely" or "so" is fine where the Finnish says nice or really, but not the other way round
+const ALSO = {very: ['really'], so: ['really'], good: ['nice', 'well', 'fine'], nothing: ['anything'], outside: ['yard'], when: ['what', 'time'], magazine: ['paper'], have: ['take', 'eat', 'drink'], having: ['taking', 'eating', 'drinking'], biking: ['cycling', 'cycle'], leaving: ['going'], heading: ['going', 'leaving', 'leave'], off: ['leave'], country: ['nationality'], blowing: ['windy'], beanie: ['hat'], nice: ['good'], works: ['suits'], work: ['suit'], fine: ['suits', 'well', 'good'], with: ['has', 'have'], a: ['one'], an: ['one'], really: ['lot'], place: ['flat', 'home'], great: ['nice', 'good'], get: ['buy'], go: ['leave', 'travel'], goes: ['leaves'], going: ['leaving', 'leave'], many: ['lot'], much: ['lot'], cook: ['make', 'food'], cooks: ['makes', 'food'], cooking: ['making', 'make', 'food'], lovely: ['beautiful'], tasty: ['good'], use: ['take']};
+const synsOf = t => {
+  const b = t.replace(/'s$/, ''), out = [...(SYN[b] || []), ...(ALSO[b] || [])];
+  // begins → begin → start, and talking → talk → speak
+  for (const st of [b.replace(/(?:es|s)$/, ''), b.replace(/s$/, ''), b.replace(/ing$/, ''), b.replace(/ing$/, 'e'), b.replace(/(.)\1ing$/, '$1'), b.replace(/ed$/, '')]) if (st !== b && SYN[st]) out.push(...SYN[st]);
+  return out;
+};
 const CONTRACTIONS = [
   [/\bi'm\b/g, 'i am'],
   [/\b(you|we|they)'re\b/g, '$1 are'],
@@ -1241,11 +1255,66 @@ function expandContractions(text){
   return s;
 }
 // everyday phrases that mean the same thing, so "thanks very much" counts for "thank you very much" and "bye" for "goodbye"
+const HOURS = ['twelve','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve'];
+// 4:30, 4.30 and "four thirty" become "half past four"; 8:45 becomes "quarter to nine"
+function clockWords(h, m){
+  h = +h; m = +m; if (h > 12) h -= 12; if (h > 12 || m > 59) return null;
+  const at = HOURS[h], next = HOURS[h === 12 ? 1 : h + 1], w = n => n === 15 ? 'quarter' : numWords(String(n)).join(' ');
+  return m === 0 ? at : m === 30 ? `half past ${at}` : m < 30 ? `${w(m)} past ${at}` : `${w(60 - m)} to ${next}`;
+}
 const SAME_PHRASE = [
+  [/\b(\d{1,2})[:.](\d\d)\b(?!\s*(?:euro|€|cent|degree|km|kg))/g, (all, h, m) => clockWords(h, m) || all],
+  [/\b(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve) (thirty|fifteen|forty[ -]five)\b(?= *(?:$|[.,?!]|in |at |on |today|tomorrow|and |but |because))/g, (all, h, m) => clockWords(HOURS.indexOf(h) || 12, {thirty: 30, fifteen: 15}[m] || 45)],
+  [/\bhalf (?=(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)\b)/g, 'half past '],
+  [/\b(?:fifteen|15)(?: minutes)? (past|to) (?=(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|\d))/g, 'quarter $1 '],
+  [/\bicecream\b/g, 'ice cream'],
+  [/\bgoodnight\b/g, 'good night'],
+  [/€ ?(\d+)/g, '$1 euros'],
+  [/\b(?:is|are) (?=(?:about |only |\w+[- ])?\w+ (?:euros?|cents?)\b)/g, 'costs '],
+  [/\b(i am|he is|she is) (\d{2,3})\b(?! years)/g, '$1 $2 years old'],
+  [/\b(?:have|has|had)(?: got)? no\b/g, 'does not have'],
+  [/\banother\b/g, 'one more'],
+  [/\byou all\b|\by'all\b/g, 'you'],
+  [/\bthis evening\b|\btonight\b/g, 'in the evening'],
+  [/\b(?:goes|go|going|went) off\b(?= at| in|[.?!]|$)/g, 'rings'],
+  [/\b(?:in )?downtown\b|\bin the cent(?:re|er)\b/g, 'in the city centre'],
+  [/\b(?:town|city) (?:centre|center)\b/g, 'city centre'],
+  [/\b(?:lounge|sitting room)\b/g, 'living room'],
+  [/(?<!\b(?:go|goes|going|went) to )\bsleep(s|ing)? (?:in(?! (?:the|a|an|my|your|his|her|our|their|bed|hotels?)\b)|long|for a long time)/g, 'sleep$1 late'],
+  [/\bgood (?=morning\b)/g, ''],
+  [/\b(?:up|in the|down) (north|south|east|west)\b/g, 'in the $1'],
+  [/\b(?:with|by|using) (?:a |my |the )?card\b|\bcard(?=,? (?:please|thanks))/g, 'by card'],
+  [/\bout of work\b|\bjobless\b/g, 'unemployed'],
+  [/\bgood[ -]looking\b/g, 'handsome'],
+  [/\bknows? how to\b/g, 'can'],
+  [/\b(?:would|'d) like to\b/g, 'want to'],
+  [/\bneedn't\b|\bneed not\b/g, 'not obliged to'],
+  [/\bin the (?=(?:bus|train|tram|metro|plane)\b)/g, 'on the '],
+  [/\bby the time\b/g, 'when'],
+  [/\bmake it(?= (?:today|tomorrow|on|this)\b)/g, 'come'],
+  [/\b(?:go|goes|going) to (\w+) on foot\b/g, 'walk to $1'],
+  [/\b(?:no need|not necessary) to\b/g, 'not obliged to'],
+  [/\bcan (not )?(see|hear)\b/g, '$1$2'],
+  [/\bsee(?:s|ing)? each other\b/g, 'meet'],
+  [/\b(am|is|are|be|was|were)( i| you| he| she| we| they)? home\b/g, '$1$2 at home'],
+  [/\b(?:take|takes|taking) (?:the|a) (bus|train|tram|metro)\b/g, 'go by $1'],
+  [/\b(?:works?|suits?|is (?:good|fine|ok|okay)) (?:for |with |by )?(me|you|him|her|us|them)\b/g, 'suits for $1'],
   [/\b(?:good bye|bye[ -]bye|bye)\b/g, 'goodbye'],
   [/\b(?:hello|hey)\b/g, 'hi'],
   [/\bthank you\b/g, 'thanks'],
   [/\bvery much\b/g, 'a lot'],
+  [/\b(?:lots|plenty) of\b/g, 'a lot of'],
+  [/\ba bit\b(?: of)?/g, 'a little'],
+  [/\b(not) (?:have|need) to\b/g, '$1 obliged to'],
+  [/\b(?:have|has|need|needs) got to\b|\b(?:have|has|need|needs) to\b/g, 'must to'],
+  [/\bmust\b(?! to)/g, 'must to'],
+  [/\b(?:right|straight) away\b|\bat once\b/g, 'immediately'],
+  [/\b(?:do|does|doing|wash|washes|washing) the (?:dishes|washing[ -]up)\b/g, 'wash up'],
+  [/\bwashing up\b|\bwashes up\b/g, 'wash up'],
+  [/\b(?:have|has|having|eat|eats|eating) (breakfast|lunch|dinner|supper)\b/g, 'eat $1'],
+  [/\b(?:clean|cleans|cleaning|wash|washes|washing) (my|your|his|her|their|our) teeth\b/g, 'brush $1 teeth'],
+  [/\b(get|gets|getting|arrive|arrives|arriving|come|comes|coming)(?: back)? home\b/g, 'come home'],
+  [/\boff to\b/g, 'going to'],
   [/\bthanks so much\b|\bmany thanks\b/g, 'thanks a lot'],
   [/(^|\s)-(?=\d)/g, '$1minus '],
   [/\b(?:degrees )?below (?:zero|freezing)\b/g, 'minus'],
@@ -1271,14 +1340,16 @@ function personsInEn(str){
   for (const t of (plainEn(str).match(/[a-z']+/g) || [])) { if (EN_PERSON[t]) out.add(EN_PERSON[t]); }
   return out;
 }
+// go, goes and going, or sit and sitting, count as the same word
+const stemEn = x => x.length < 3 ? x : x.replace(/ing$/, m => x.length > 4 ? '' : m).replace(/([bdgmnprt])\1$/, '$1').replace(/(?:oes)$/, 'o').replace(/ies$/, 'y').replace(/(?<=[a-z]{2})(?:es|e|s)$/, '');
 // compare one English text with the meaning of each Finnish word
 function glossRows(it, mine){
   const mineExp = plainEn(mine);
   const toks0 = (mineExp.match(/[a-z0-9']+/g) || []).flatMap(numWords);
   const han = (it.words || []).some(w => (w.lemma || '').toLowerCase() === 'hän');
-  const toks = [...toks0, ...toks0.flatMap(t => SYN[t] || []), ...(han ? toks0.flatMap(t => ({he: ['she'], she: ['he'], him: ['her'], her: ['him', 'his'], his: ['her']})[t] || []) : [])];
-  const near = k => toks.some(t => t === k || (t.startsWith(k) && t.length <= k.length + 4) || (k.length > 3 && t.startsWith(k.slice(0, Math.max(3, k.length - 2)))) || (t.length > 3 && k.startsWith(t.slice(0, Math.max(3, t.length - 2)))));
-  const isQ = /\?\s*$/.test(mine) || /^(do|does|did|are|is|am|can|will|have|has|were|was|would|could|should)\b/i.test(mineExp.trim());
+  const toks = [...toks0, ...toks0.flatMap(synsOf), ...(han ? toks0.flatMap(t => ({he: ['she'], she: ['he'], him: ['her'], her: ['him', 'his'], his: ['her']})[t] || []) : [])];
+  const near = k => toks.some(t => t === k || stemEn(t) === stemEn(k) || (t.startsWith(k) && t.length <= k.length + 4) || (k.length > 3 && t.startsWith(k.slice(0, Math.max(3, k.length - 2)))) || (t.length > 3 && k.startsWith(t.slice(0, Math.max(3, t.length - 2)))));
+  const isQ = /\?\s*$/.test(mine) || /^(may|shall|do|does|did|are|is|am|can|will|have|has|were|was|would|could|should)\b/i.test(mineExp.trim());
   const gov = (it.words || []).some(w => (w.parts || []).some(p => p.note && /^\(after /.test(p.note.sub || '')));
   const hasWearPhrase = (it.phrases || []).some(f => /\bwear/i.test(f.label || '')) || (it.words || []).some(w => /\bwear/i.test(w.gloss || ''));
   const mineWears = toks0.some(t => /^wear(s|ing)?$|^wore$/.test(t)) || (toks0.some(t => /^(have|has|had|got)$/.test(t)) && toks0.includes('on'));
@@ -1289,7 +1360,9 @@ function glossRows(it, mine){
   const rows = units.map(w => {
     if (hasWearPhrase && mineWears && WEAR_LOC.has((w.text || '').toLowerCase())) return {w, st: 'skip'};
     // a gloss like "sorry / excuse me" offers alternatives: either one on its own is a full answer
-    const rawAlts = plainEn(w.gloss).split(/\s*\/\s*/);
+    // a verb in its dictionary form: "to swim" is also right as "swim" or "swimming"
+    const isInf = w.lemma && w.text && w.lemma.toLowerCase() === w.text.toLowerCase();
+    const rawAlts = plainEn(w.gloss).split(/\s*\/\s*/).map(g => isInf ? g.replace(/^to (?=[a-z])/, '') : g);
     const alts = rawAlts.map(raw => {
       const req = (raw.replace(/\(.*?\)/g, ' ').match(/[a-z']+/g) || []);
       const all = (raw.match(/[a-z']+/g) || []);
@@ -1327,7 +1400,7 @@ const nearWord = (a, b) => a === b || (Math.min(a.length, b.length) > 3 && (a.st
 // Some words have a literal meaning that the app's own translation doesn't use ("frost" for "minus ten").
 // Then the answer doesn't need the literal meaning either, only the words the translation uses in its place.
 function excuseLiteral(it, rows, near, mine){
-  const ref = glossRows(it, it.en).rows, bad = r => r.st === 'miss' || r.st === 'part';
+  const {rows: ref, near: nearRef} = glossRows(it, it.en), bad = r => r.st === 'miss' || r.st === 'part';
   if (!rows.some((r, i) => bad(r) && ref[i] && bad(ref[i]))) return;
   const glossed = ref.flatMap(r => contentWords(r.w.gloss || ''));
   const used = contentWords(it.en), instead = [...new Set(used.filter(t => !glossed.some(g => nearWord(g, t))))];
@@ -1337,7 +1410,10 @@ function excuseLiteral(it, rows, near, mine){
   const slip = contentWords(mine).find(t => wrong.has(t));
   rows.forEach((r, i) => {
     if (!bad(r) || !ref[i] || !bad(ref[i])) return;
-    if (slip) { r.st = 'miss'; r.why = `"${slip}" changes the meaning here`; }
+    // the part of the meaning that the translation does use still has to be there
+    const shared = contentWords(r.w.gloss || '').filter(nearRef), kept = /[\/,]/.test(r.w.gloss || '') ? !shared.length || shared.some(near) : shared.every(near);
+    if (!kept) { if (ref[i].st === 'part') r.st = 'miss'; r.why = r.why || `means "${r.w.gloss}"`; }
+    else if (slip) { r.st = 'miss'; r.why = `"${slip}" changes the meaning here`; }
     else if (lacking.length > literal) { r.st = 'miss'; r.why = `the English here needs "${lacking.join(' ')}"`; }
     else { r.st = 'ok'; r.why = ''; }
   });
@@ -1345,11 +1421,25 @@ function excuseLiteral(it, rows, near, mine){
 // true when the answer follows a wrong option word for word, in the same order, and doesn't follow the real translation:
 // "I live in England, but I'm from Canada" for "I live in Canada, but I'm from England"
 function followsWrongOption(it, mine){
-  const seq = text => (plainEn(text).match(/[a-z0-9']+/g) || []).flatMap(numWords).filter(x => x === 'and' || !STOP.has(x));
+  const seq = text => (plainEn(text).match(/[a-z0-9']+/g) || []).flatMap(numWords).filter(x => x === 'and' || (x !== 'for' && !STOP.has(x)));
   const inside = (a, b) => { let i = 0; for (const t of b) if (i < a.length && a[i] === t) i++; return i === a.length; };
   const m = seq(mine), ref = seq(it.en);
   if (inside(ref, m)) return false;
   return (it.alts || []).some(a => { const s = seq(a); return s.length > 1 && !inside(s, ref) && inside(s, m); });
+}
+const NUMBER_WORDS = new Set([...NUM_ONES.slice(2), ...NUM_TENS.slice(2), 'hundred', 'thousand']);
+// a number that isn't in the real translation: "three ice creams" for "two ice creams"
+function wrongNumber(it, mine){
+  const nums = t => (plainEn(t).match(/[a-z0-9']+/g) || []).flatMap(numWords).filter(x => NUMBER_WORDS.has(x));
+  const ref = nums(it.en); return ref.length ? nums(mine).find(x => !ref.includes(x)) : undefined;
+}
+// halves that have been mixed up: "the evening is warm but the day is cool" for "the day is warm but the evening is cool"
+function mixedHalves(it, mine){
+  const halves = t => plainEn(t).split(/\bbut\b/).map(h => new Set(contentWords(h).map(stemEn)));
+  const a = halves(it.en), b = halves(mine);
+  if (a.length !== 2 || b.length !== 2) return false;
+  const only = [[...a[0]].filter(x => !a[1].has(x)), [...a[1]].filter(x => !a[0].has(x))];
+  return b.every(h => only[0].some(x => h.has(x)) && only[1].some(x => h.has(x)));
 }
 function checkTranslation(it, mine){
   const {rows, toks0, near, han} = glossRows(it, mine);
@@ -1381,7 +1471,7 @@ function checkTranslation(it, mine){
     const subj = subjOf(base), refSubj = subjOf((plainEn(it.en).match(/[a-z0-9']+/g) || []).map(t => t.replace(/'(m|re|s|ve|ll|d)$/, '')));
     if (acc && subj && subj !== refSubj && !acc.includes(subj)) {
       const row = rows.find(r => r.w === vp.w || (r.w.parts && r.w.parts.includes(vp.w.parts.find(p => p.note === vp.n))));
-      if (row) { row.st = 'part'; row.why = `the ${vp.n.label === '-V' ? '-' + vp.t : vp.n.label} ending means ${person === 3 && han ? 'he or she' : vp.n.sub}`; }
+      if (row) { row.st = 'miss'; row.why = `the ${vp.n.label === '-V' ? '-' + vp.t : vp.n.label} ending means ${person === 3 && han ? 'he or she' : vp.n.sub}`; }
     }
   }
   // full person check across pronouns, possessives, verb-person notes, and it.en
@@ -1423,7 +1513,10 @@ function checkTranslation(it, mine){
   }
   // never accept one of the sentence's own wrong options (it.alts)
   const altNorms = (it.alts || []).map(norm).filter(Boolean);
-  if (mineN && (altNorms.includes(mineN) || followsWrongOption(it, mine))) {
+  const badNum = wrongNumber(it, mine);
+  if (badNum) rows.push({w: {text: 'Number', gloss: it.en}, st: 'miss', why: `"${badNum}" isn't the number in the Finnish`});
+  const obliged = x => /\bnot obliged to\b/.test(plainEn(x)), swapMust = obliged(it.en) && !obliged(mine) && /\bmust to\b|\bmust not\b/.test(plainEn(mine));
+  if (mineN && (altNorms.includes(mineN) || followsWrongOption(it, mine) || mixedHalves(it, mine) || swapMust)) {
     if (!rows.some(r => r.st === 'miss' || r.st === 'part')) {
       rows.push({w: {text: 'Meaning', gloss: it.en}, st: 'miss', why: 'The words are close, but the meaning is different. Compare it with the translation.'});
     }
