@@ -72,7 +72,7 @@ ph 1-2 neg isn't coming
 ## c6c4 | all three together
 @ Liisa menee töistä kauppaan. = Liisa is going from work to the shop. || Liisa is going from the shop to work. || Liisa is going from school to the shop.
 - menee | mennä | is going | men|e:st:nä → e|e:p3
-- töistä | työ | from work | tö|i:pl|stä:ela::from
+- töistä | työ | from work | t|ö:st:yö → ö|i:pl|stä:ela::from
 ! töistä :: Being at work uses a plural form of työ: töihin (to work), töissä (at work), töistä (from work).
 @ Menemme saunasta suoraan järveen. = We go from the sauna straight into the lake. || We go from the lake straight into the sauna. || We go from the sauna straight into the shower.
 - saunasta | sauna | from the sauna | sauna|sta:ela::from

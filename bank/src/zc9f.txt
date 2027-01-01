@@ -1,0 +1,106 @@
+// Chapter 9, unit c9f: verbs whose k, p, t is stronger in the person forms than in the dictionary form. Our own sentences.
+# c9f | Verbs that get stronger
+
+## c9f1 | meeting and jumping | flat
+@ Tapaan Liisan huomenna. = I'm meeting Liisa tomorrow. || I'm meeting Liisa today. || I'm meeting Mikko tomorrow.
+-! Tapaan | tavata | I'm meeting | Ta|p:gr:v → p:strengthened|a|a:st:ta → a|n:p1
+-! Liisan | Liisa | Liisa | Liisa|n:acc::(object)
+! tavata, tapaan :: Some verbs are weak in the dictionary form and strong when a person does them: tavata, but tapaan, with v turning into p.
+@ Tapaamme aina torilla. = We always meet at the market square. || We sometimes meet at the market square. || We always meet at the station.
+- Tapaamme | tavata | we meet | Ta|p:gr:v → p:strengthened|a|a:st:ta → a|mme:p4
+- torilla | tori | at the market square | tori|lla:ade::at
+@ Koira hyppää järveen. = The dog jumps into the lake. || The cat jumps into the lake. || The dog jumps into the sea.
+- Koira | dog
+-! hyppää | hypätä | jumps | hy|pp:gr:p → pp:strengthened|ä:st:tä → ä|ä:p3
+-! järveen | järvi | into the lake | järv|e:st:i → e|en:ill::into
+! hypätä, hyppää :: Here one p becomes two: hypätä, but hyppään, hyppäät, hän hyppää.
+@ Hyppään bussiin, koska olen myöhässä. = I'm hopping on the bus because I'm late. || I'm hopping on the train because I'm late. || I'm hopping on the bus because I'm tired.
+- Hyppään | hypätä | I'm hopping | Hy|pp:gr:p → pp:strengthened|ä|ä:st:tä → ä|n:p1
+- bussiin | bussi | onto the bus | bussi|in:ill::into
+- olen | olla | I am | ol|e:st:la → e|n:p1
+@ En tapaa Mikkoa tänään. = I'm not meeting Mikko today. || I'm not meeting Mikko tomorrow. || I'm not meeting Liisa today.
+-! En | ei | I'm not | E|n:p1
+- tapaa | tavata | meeting | ta|p:gr:v → p:strengthened|a|a:st:ta → a
+-! Mikkoa | Mikko | Mikko | Mikko|a:par::(object)
+ph 0-1 neg I'm not meeting
+! en tapaa :: The strong form stays after en, et and ei: en tapaa, et tapaa, hän ei tapaa.
+
+## c9f2 | resting and packing
+@ Lepään sohvalla. = I'm resting on the sofa. || I'm resting on the bed. || She's resting on the sofa.
+- Lepään | levätä | I'm resting | Le|p:gr:v → p:strengthened|ä|ä:st:tä → ä|n:p1
+- sohvalla | sohva | on the sofa | sohva|lla:ade::on
+@ Isä lepää, koska hän on väsynyt. = Dad is resting because he's tired. || Dad is resting because he's ill. || Mum is resting because she's tired.
+- lepää | levätä | is resting | le|p:gr:v → p:strengthened|ä:st:tä → ä|ä:p3
+- hän | he / she
+-! on | olla | is
+! hän lepää :: Verbs like levätä and tavata already end in a long vowel in the hän form, so nothing more is added: hän lepää, hän tapaa.
+@ Pakkaan laukkua, koska lähden huomenna. = I'm packing my bag because I'm leaving tomorrow. || I'm packing my bag because I'm leaving today. || I'm packing my bag because you're leaving tomorrow.
+- Pakkaan | pakata | I'm packing | Pa|kk:gr:k → kk:strengthened|a|a:st:ta → a|n:p1
+- laukkua | laukku | my bag | laukku|a:par::(object)
+? Pakkaatko jo? = Are you packing already?
+@ En vielä, lepään ensin. = Not yet, I'm going to rest first. || Not yet, I'm going to eat first. || Yes, but I'm going to rest first.
+- Pakkaatko | pakata | are you packing | Pa|kk:gr:k → kk:strengthened|a|a:st:ta → a|t:p2|ko:ko
+-! jo | jo | already
+-! En | ei | no, I'm not | E|n:p1
+- vielä | yet
+- lepään | levätä | I'll rest | le|p:gr:v → p:strengthened|ä|ä:st:tä → ä|n:p1
+- ensin | first
+@ Anna ei lepää, vaikka hän on sairas. = Anna isn't resting, even though she's ill. || Anna isn't resting, even though she's tired. || Anna is resting because she's ill.
+-! ei | ei | isn't
+-! lepää | levätä | resting | le|p:gr:v → p:strengthened|ä|ä:st:tä → ä
+- vaikka | even though
+- sairas | ill
+ph 1-2 neg isn't resting
+
+## c9f3 | listening and chatting
+@ Kuuntelen radiota keittiössä. = I listen to the radio in the kitchen. || I listen to the radio in the bedroom. || She listens to the radio in the kitchen.
+- Kuuntelen | kuunnella | I listen to | Kuu|nt:gr:nn → nt:strengthened|el|e:st:la → e|n:p1
+- radiota | radio | the radio | radio|ta:par::(object)
+- keittiössä | keittiö | in the kitchen | keittiö|ssä:ine::in
+! kuunnella, kuuntelen :: Verbs ending in -lla or -llä take an e before the person ending, and here nn also turns into nt.
+@ Juttelemme usein puhelimessa. = We often chat on the phone. || We sometimes chat on the phone. || They often chat on the phone.
+- Juttelemme | jutella | we chat | Ju|tt:gr:t → tt:strengthened|el|e:st:la → e|mme:p4
+- puhelimessa | puhelin | on the phone | puheli|me:st:n → me|ssa:ine::in
+@ Liisa juttelee naapurin kanssa pihalla. = Liisa is chatting with the neighbour in the yard. || Liisa is chatting with her boss in the yard. || Liisa is chatting with the neighbour in the park.
+- juttelee | jutella | is chatting | ju|tt:gr:t → tt:strengthened|el|e:st:la → e|e:p3
+-! naapurin | naapuri | the neighbour | naapuri|n:gen::(with)
+- kanssa | with
+- pihalla | piha | in the yard | piha|lla:ade::in
+? Kenen kanssa juttelet? = Who are you chatting with?
+@ Juttelen työkaverin kanssa. = I'm chatting with a colleague. || I'm chatting with the boss. || She's chatting with a colleague.
+- Kenen | kuka | who | Ke:st:kuka → ke|nen:gen
+- juttelet | jutella | are you chatting | ju|tt:gr:t → tt:strengthened|el|e:st:la → e|t:p2
+- Juttelen | jutella | I'm chatting | Ju|tt:gr:t → tt:strengthened|el|e:st:la → e|n:p1
+- työkaverin | työkaveri | a colleague | työkaveri|n:gen::(with)
+@ Et kuuntele minua! = You're not listening to me! || You're not listening to her! || I'm not listening to you!
+-! Et | ei | you're not | E|t:p2
+- kuuntele | kuunnella | listening to
+- minua | minä | me | min|u:st:ä → u|a:par::(object)
+ph 0-1 neg you're not
+
+## c9f4 | thinking, working, kissing
+@ Ajattelen sinua usein. = I often think of you. || I often think of her. || You often think of me.
+- Ajattelen | ajatella | I think of | Aja|tt:gr:t → tt:strengthened|el|e:st:la → e|n:p1
+- sinua | sinä | you | sin|u:st:ä → u|a:par::(object)
+! ajatella, ajattelen :: One t in the dictionary form becomes tt in the person forms. Jutella works the same way: juttelen.
+? Mitä ajattelet? = What are you thinking about?
+@ Ajattelen lomaa. = I'm thinking about the holiday. || I'm thinking about work. || She's thinking about the holiday.
+-! Mitä | mikä | what | Mi:st:mikä → mi|tä:par::(object)
+- ajattelet | ajatella | are you thinking about | aja|tt:gr:t → tt:strengthened|el|e:st:la → e|t:p2
+-! Ajattelen | ajatella | I'm thinking about | Aja|tt:gr:t → tt:strengthened|el|e:st:la → e|n:p1
+-! lomaa | loma | the holiday | loma|a:par::(object)
+? Missä työskentelet? = Where do you work?
+@ Työskentelen sairaalassa. = I work at a hospital. || I work at a school. || She works at a hospital.
+- työskentelet | työskennellä | do you work | työske|nt:gr:nn → nt:strengthened|el|e:st:lä → e|t:p2
+- Työskentelen | työskennellä | I work | Työske|nt:gr:nn → nt:strengthened|el|e:st:lä → e|n:p1
+- sairaalassa | sairaala | at a hospital | sairaala|ssa:ine::in
+@ Mikko ei työskentele tänään, koska hän on lomalla. = Mikko isn't working today because he's on holiday. || Mikko isn't working today because he's ill. || Mikko isn't working tomorrow because he's on holiday.
+-! ei | ei | isn't
+- työskentele | työskennellä | working | työske|nt:gr:nn → nt:strengthened|el|e:st:lä → e
+- lomalla | loma | on holiday | loma|lla:ade::on
+ph 1-2 neg isn't working
+@ Pekka suutelee Annaa asemalla. = Pekka is kissing Anna at the station. || Anna is kissing Pekka at the station. || Pekka is kissing Anna at the airport.
+- suutelee | suudella | is kissing | suu|t:gr:d → t:strengthened|el|e:st:la → e|e:p3
+- Annaa | Anna | Anna | Anna|a:par::(object)
+- asemalla | asema | at the station | asema|lla:ade::at
+! suudella, suutelee :: Here d in the dictionary form turns into t in the person forms.

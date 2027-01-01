@@ -1,0 +1,91 @@
+// Chapter 9, unit c9a: jobs and what people do at work. Our own sentences.
+# c9a | Jobs
+
+## c9a1 | who does what | flat
+@ Liisa on lääkäri. = Liisa is a doctor. || Liisa is a teacher. || Anna is a doctor.
+! No word for a :: Finnish has no a or an, so on lääkäri means is a doctor.
+@ Mikko on kokki ravintolassa. = Mikko is a cook in a restaurant. || Mikko is a waiter in a restaurant. || Mikko is a cook in a school.
+- kokki | cook
+@ Sairaanhoitaja on töissä sairaalassa. = The nurse works at a hospital. || The doctor works at a hospital. || The nurse works at a school.
+- Sairaanhoitaja | the nurse
+- sairaalassa | sairaala | at a hospital | sairaala|ssa:ine::in / at
+! olla töissä :: Olla töissä means to be at work or to work somewhere: olen töissä sairaalassa, I work at a hospital.
+@ Anna on opettaja pienessä koulussa. = Anna is a teacher at a small school. || Anna is a teacher at a big school. || Anna is a pupil at a small school.
+@ Pekka on bussikuski ja herää aikaisin. = Pekka is a bus driver and wakes up early. || Pekka is a bus driver and wakes up late. || Pekka is a taxi driver and wakes up early.
+- bussikuski | bus driver
+- herää | herätä | wakes up | herä|ä:st:tä → ä
+
+## c9a2 | what do you do?
+@ Mitä teet työksesi? = What do you do for a living? || What are you doing today? || What does he do for a living?
+- teet | tehdä | do you do | te|e:st:hdä → e|t:p2
+- työksesi | työ | for a living | työ|kse:tra::as / for|si:px2
+! Mitä teet työksesi? :: This is a set phrase for asking about someone's job. About another person you say Mitä hän tekee työkseen?
+? Mitä Sari tekee työkseen? = What does Sari do for a living?
+@ Hän on kampaaja. = She's a hairdresser. || She's a cleaner. || She's a shop assistant.
+- kampaaja | hairdresser
+@ Kampaaja leikkaa Liisan hiukset. = The hairdresser cuts Liisa's hair. || The hairdresser washes Liisa's hair. || The hairdresser cuts Anna's hair.
+-! leikkaa | leikata | cuts | lei|kk:gr:k → kk:strengthened|a:st:ta → a|a:p3
+- hiukset | hius | hair | hiu|kse:st:s → kse|t:pl::(object)
+! hiukset :: Hair on your head is usually plural in Finnish: hiukset.
+? Missä Ville on töissä? = Where does Ville work?
+@ Hän on myyjä isossa kaupassa. = He's a shop assistant in a big shop. || He's a shop assistant in a small shop. || He's a cook in a big restaurant.
+- myyjä | shop assistant
+-! kaupassa | kauppa | shop | kau|p:gr:pp → p:softened|a|ssa:ine::in
+? Oletko opettaja? = Are you a teacher?
+@ En ole, olen tutkija yliopistossa. = No, I'm a researcher at a university. || No, I'm a student at a university. || No, she's a researcher at a university.
+-! En | ei | no, I'm not | E|n:p1
+-! ole | olla | am | ol|e:st:la → e
+- tutkija | researcher
+ph 0-1 neg no, I'm not
+
+## c9a3 | early, late and not at all
+@ Lääkäri ei ole tänään töissä. = The doctor isn't at work today. || The doctor is at work today. || The nurse isn't at work today.
+-! ei | ei | isn't
+-! ole | olla | be | ol|e:st:la → e
+ph 1-2 neg isn't
+@ Siivooja tulee toimistoon jo kuudelta. = The cleaner gets to the office as early as six. || The cleaner gets to the office as early as eight. || The cook gets to the office as early as six.
+-! tulee | tulla | gets | tul|e:st:la → e|e:p3
+- Siivooja | the cleaner
+- toimistoon | toimisto | to the office | toimisto|on:ill::to
+-! jo | jo | as early as
+@ Poliisi on usein töissä myös yöllä. = The police officer often works at night too. || The police officer often works at the weekend too. || The nurse often works at night too.
+- Poliisi | the police officer
+@ Kokki ei halua tehdä ruokaa kotona. = The cook doesn't want to cook at home. || The cook wants to cook at home. || The waiter doesn't want to cook at home.
+-! ei | ei | doesn't
+-! tehdä | tehdä | make
+- halua | haluta | want
+ph 1-2 neg doesn't want
+! tehdä ruokaa :: Tehdä ruokaa, literally to make food, is the everyday way to say to cook.
+@ Toimittaja kirjoittaa paljon ja juo paljon kahvia. = The journalist writes a lot and drinks a lot of coffee. || The journalist reads a lot and drinks a lot of coffee. || The journalist writes a lot and drinks a lot of tea.
+- Toimittaja | the journalist
+-! kirjoittaa | kirjoittaa | writes | kirjoitta|a:p3
+-! juo | juoda | drinks
+-! kahvia | kahvi | coffee | kahvi|a:par::of
+
+## c9a4 | good and bad sides
+@ Isona Ville haluaa olla poliisi. = Ville wants to be a police officer when he grows up. || Ville wants to be a bus driver when he grows up. || Anna wants to be a police officer when she grows up.
+- Isona | iso | when grown up | Iso|na:ess::when (being)
+! isona :: Isona, literally as a big one, means when I grow up, or when he or she grows up.
+@ Aino on insinööri, mutta hän ei pidä matematiikasta. = Aino is an engineer, but she doesn't like maths. || Aino is a teacher, but she doesn't like maths. || Aino is an engineer, but she doesn't like music.
+- insinööri | engineer
+-! ei | ei | doesn't
+- matematiikasta | matematiikka | maths | matematii|k:gr:kk → k:softened|a|sta:ela::(about)
+ph 5-6 neg doesn't like
+? Onko lääkärin työ vaikeaa? = Is a doctor's work hard?
+@ On, mutta se on myös mukavaa. = Yes, but it's also nice. || Yes, but it's also boring. || No, it isn't, but it's nice.
+-! myös | myös | also
+- On | olla | yes, it is
+-! on | olla | is
+- työ | work
+-! mukavaa | mukava | nice | mukava|a:par::(opinion)
+! On :: Finns often answer yes by repeating the verb: Onko…? On.
+@ Sari on yrittäjä ja pitää kahvilaa. = Sari is an entrepreneur and runs a café. || Sari is an entrepreneur and runs a restaurant. || Sari is a waitress and works at a café.
+- yrittäjä | entrepreneur
+-! on | olla | is
+-! pitää | pitää | runs | pitä|ä:p3
+- kahvilaa | kahvila | a café | kahvila|a:par::(object)
+! pitää :: Pitää with a partitive, like pitää kahvilaa, means to run a business. With -sta it means to like.
+@ Tarjoilija on väsynyt, koska ravintola on täynnä. = The waiter is tired, because the restaurant is full. || The waiter is hungry, because the restaurant is full. || The cook is tired, because the restaurant is full.
+- Tarjoilija | the waiter
+-! on | olla | is
+- ravintola | restaurant

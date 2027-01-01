@@ -32,7 +32,7 @@
 -! täytyy | täytyä | have to
 - siivota | to tidy up
 ph 4-5 must I have to
-@ Minulla on sinulle pieni lahja. = I have a little present for you. || I have a big present for you. || I have a little present for Mum.
+@ Minulla on sinulle pieni lahja. = I have a little present for you. || I have a big present for you. || I have a little cake for you.
 - Minulla | minä | I have | Min|u:st:ä → u|lla:ade::(owner)
 - on | olla | have
 - sinulle | sinä | for you | sin|u:st:ä → u|lle:all::for

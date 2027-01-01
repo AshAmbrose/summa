@@ -974,7 +974,9 @@ const HARM_WORDS = ['talo', 'kylä', 'koulu', 'päivä', 'ilta', 'yö', 'sauna',
 const HARM_VERBS = ['asut', 'olet', 'puhut', 'menet', 'syöt', 'tiedät', 'haluat', 'tulet', 'nukut', 'käyt'];
 const HARM_END = [['ssa', 'ssä', 'in'], ['sta', 'stä', 'from'], ['lla', 'llä', 'at / on'], ['lta', 'ltä', 'from (off)']];
 const SOUND_PAIRS = [['tuli', 'fire', 'tuuli', 'wind'], ['sika', 'pig', 'siika', 'whitefish'], ['muta', 'mud', 'muuta', 'other'], ['vapa', 'fishing rod', 'vapaa', 'free'], ['mato', 'worm', 'matto', 'rug'], ['kuka', 'who', 'kukka', 'flower'], ['tuki', 'support', 'tukki', 'log'], ['kansa', 'people, nation', 'kanssa', 'with']];
-const VERB_TABLES = {olla: ['olen', 'olet', 'on', 'olemme', 'olette', 'ovat'], asua: ['asun', 'asut', 'asuu', 'asumme', 'asutte', 'asuvat'], puhua: ['puhun', 'puhut', 'puhuu', 'puhumme', 'puhutte', 'puhuvat'], pitää: ['pidän', 'pidät', 'pitää', 'pidämme', 'pidätte', 'pitävät'], rakastaa: ['rakastan', 'rakastat', 'rakastaa', 'rakastamme', 'rakastatte', 'rakastavat'], etsiä: ['etsin', 'etsit', 'etsii', 'etsimme', 'etsitte', 'etsivät'],
+const VERB_TABLES = {tavata: ['tapaan', 'tapaat', 'tapaa', 'tapaamme', 'tapaatte', 'tapaavat'], levätä: ['lepään', 'lepäät', 'lepää', 'lepäämme', 'lepäätte', 'lepäävät'], pakata: ['pakkaan', 'pakkaat', 'pakkaa', 'pakkaamme', 'pakkaatte', 'pakkaavat'],
+  kuunnella: ['kuuntelen', 'kuuntelet', 'kuuntelee', 'kuuntelemme', 'kuuntelette', 'kuuntelevat'], ajatella: ['ajattelen', 'ajattelet', 'ajattelee', 'ajattelemme', 'ajattelette', 'ajattelevat'], jutella: ['juttelen', 'juttelet', 'juttelee', 'juttelemme', 'juttelette', 'juttelevat'],
+  olla: ['olen', 'olet', 'on', 'olemme', 'olette', 'ovat'], asua: ['asun', 'asut', 'asuu', 'asumme', 'asutte', 'asuvat'], puhua: ['puhun', 'puhut', 'puhuu', 'puhumme', 'puhutte', 'puhuvat'], pitää: ['pidän', 'pidät', 'pitää', 'pidämme', 'pidätte', 'pitävät'], rakastaa: ['rakastan', 'rakastat', 'rakastaa', 'rakastamme', 'rakastatte', 'rakastavat'], etsiä: ['etsin', 'etsit', 'etsii', 'etsimme', 'etsitte', 'etsivät'],
   nukkua: ['nukun', 'nukut', 'nukkuu', 'nukumme', 'nukutte', 'nukkuvat'],
   lukea: ['luen', 'luet', 'lukee', 'luemme', 'luette', 'lukevat'],
   syödä: ['syön', 'syöt', 'syö', 'syömme', 'syötte', 'syövät'],
@@ -1226,11 +1228,12 @@ function withTimeout(pr, ms){ return Promise.race([pr, new Promise((_, rej) => s
 const SAME_WORDS = `all whole entire|flat apartment|film movie|shop store|holiday vacation|autumn fall|mum mom mother|dad father|grandma grandmother granny|grandpa grandfather grandad
 big large|small little|child kid|children kids|car automobile|home house|buy purchase|often frequently|quick fast|begin start|also too|toilet bathroom loo|rubbish trash garbage|queue line|cinema movies|biscuit cookie|sweets candy|pavement sidewalk|weekend weekends
 speak talk|class course|because since as|finish end stop|finishes ends stops|yes yeah yep yup|sorry excuse pardon|tv television telly|football soccer|bike bicycle|ill sick|trousers pants|jumper sweater pullover|hoover vacuum|beautiful pretty|expensive pricey dear
-immediately straight|everyone everybody|someone somebody|nobody none|happy glad cheerful|quite pretty rather fairly|paper newspaper|centre center|colour color|grey gray|favourite favorite|theatre theater|noise sound|reply answer|clean tidy|talkative chatty|journey trip|town city|yard garden|email mail|study learn|maybe perhaps|nearly almost|film films|phone telephone|photo picture|tea teas|nice lovely pleasant|fix repair mend|leave depart|bother disturb annoy|until till|like enjoy|only just|make prepare|may can could|ring buzz|outdoors outside|indoors inside|shut closed|native mother first|tongue language|cabin cottage|thin slim slender|search look|bright light|lively energetic|great wonderful|big older elder|little younger|cool chilly|oatmeal porridge|normally usually|cycle bike|what which`;
+immediately straight|everyone everybody|someone somebody|nobody none|happy glad cheerful|quite pretty rather fairly|paper newspaper|centre center|colour color|grey gray|favourite favorite|theatre theater|noise sound|reply answer|clean tidy|talkative chatty|journey trip|town city|yard garden|email mail|study learn|maybe perhaps|nearly almost|film films|phone telephone|photo picture|tea teas|nice lovely pleasant|fix repair mend|leave depart|bother disturb annoy|until till|like enjoy|only just|make prepare|may can could|ring buzz|outdoors outside|indoors inside|shut closed|native mother first|tongue language|cabin cottage|thin slim slender|search look|bright light|lively energetic|great wonderful|big older elder|little younger|cool chilly|oatmeal porridge|normally usually|cycle bike|what which
+sofa couch|lift elevator|wide broad|ring call phone|calling ringing phoning|book reserve|booking reservation|quiet peaceful calm|anyone anybody|visit go|pharmacy drugstore chemist|comfortable comfy|completely totally|look seem check|slot turn|close shut|fridge refrigerator|rug carpet|cupboard closet cabinet wardrobe|metro subway underground|plane airplane aeroplane|tram streetcar|colleague coworker|boss manager|contract agreement|shopping groceries|tasty delicious|salty salted|guests visitors|present gift`;
 const SYN = {};
 SAME_WORDS.split(/[|\n]/).forEach(g => { const ws = g.trim().split(' '); ws.forEach(a => { SYN[a] = [...new Set([...(SYN[a] || []), ...ws.filter(b => b !== a)])]; }); });
 // these only work one way: "lovely" or "so" is fine where the Finnish says nice or really, but not the other way round
-const ALSO = {very: ['really'], so: ['really'], good: ['nice', 'well', 'fine'], nothing: ['anything'], outside: ['yard'], when: ['what', 'time'], magazine: ['paper'], have: ['take', 'eat', 'drink'], having: ['taking', 'eating', 'drinking'], biking: ['cycling', 'cycle'], leaving: ['going'], heading: ['going', 'leaving', 'leave'], off: ['leave'], country: ['nationality'], blowing: ['windy'], beanie: ['hat'], nice: ['good'], works: ['suits'], work: ['suit'], fine: ['suits', 'well', 'good'], with: ['has', 'have'], a: ['one'], an: ['one'], really: ['lot'], place: ['flat', 'home'], great: ['nice', 'good'], get: ['buy'], go: ['leave', 'travel'], goes: ['leaves'], going: ['leaving', 'leave'], many: ['lot'], much: ['lot'], cook: ['make', 'food'], cooks: ['makes', 'food'], cooking: ['making', 'make', 'food'], lovely: ['beautiful'], tasty: ['good'], use: ['take']};
+const ALSO = {very: ['really'], so: ['really'], good: ['nice', 'well', 'fine'], nothing: ['anything'], outside: ['yard'], when: ['what', 'time'], magazine: ['paper'], have: ['take', 'eat', 'drink'], having: ['taking', 'eating', 'drinking'], biking: ['cycling', 'cycle'], leaving: ['going'], heading: ['going', 'leaving', 'leave'], off: ['leave'], country: ['nationality'], blowing: ['windy'], beanie: ['hat'], nice: ['good'], works: ['suits'], work: ['suit'], fine: ['suits', 'well', 'good'], with: ['has', 'have'], a: ['one'], an: ['one'], really: ['lot'], place: ['flat', 'home'], great: ['nice', 'good'], get: ['buy'], go: ['leave', 'travel'], goes: ['leaves'], going: ['leaving', 'leave'], many: ['lot'], much: ['lot'], cook: ['make', 'food'], cooks: ['makes', 'food'], cooking: ['making', 'make', 'food'], lovely: ['beautiful'], tasty: ['good'], use: ['take'], leave: ['go'], travel: ['go'], travelling: ['going'], asleep: ['sleeping'], sleeping: ['asleep'], hurry: ['busy'], busy: ['hurry'], seeing: ['meeting'], see: ['meet'], drive: ['take'], visiting: ['going']};
 const synsOf = t => {
   const b = t.replace(/'s$/, ''), out = [...(SYN[b] || []), ...(ALSO[b] || [])];
   // begins → begin → start, and talking → talk → speak
@@ -1262,7 +1265,33 @@ function clockWords(h, m){
   const at = HOURS[h], next = HOURS[h === 12 ? 1 : h + 1], w = n => n === 15 ? 'quarter' : numWords(String(n)).join(' ');
   return m === 0 ? at : m === 30 ? `half past ${at}` : m < 30 ? `${w(m)} past ${at}` : `${w(60 - m)} to ${next}`;
 }
+const ORDINALS = ['', 'first','second','third','fourth','fifth','sixth','seventh','eighth','ninth','tenth','eleventh','twelfth','thirteenth','fourteenth','fifteenth','sixteenth','seventeenth','eighteenth','nineteenth','twentieth'];
 const SAME_PHRASE = [
+  // ordinals in figures, and dates in either order: "May 5th" and "5 May" are "the fifth of May"
+  [/\b(\d{1,2})(?:st|nd|rd|th)\b/g, (all, n) => ORDINALS[+n] || all],
+  [/\b(january|february|march|april|may|june|july|august|september|october|november|december) (?:the )?(\w+)(?=[.,?!]|$| and| but)/g, (all, m, d) => ORDINALS.includes(d) ? `the ${d} of ${m}` : ORDINALS[+d] ? `the ${ORDINALS[+d]} of ${m}` : all],
+  [/\b(\d{1,2}) (?=(?:january|february|march|april|may|june|july|august|september|october|november|december)\b)/g, (all, n) => ORDINALS[+n] ? `the ${ORDINALS[+n]} of ` : all],
+  [/\bwasher\b/g, 'washing machine'],
+  [/\b(?:row ?house|townhouse)\b/g, 'terraced house'],
+  [/\bapartment (?:building|block)\b/g, 'block of flats'],
+  [/\blive in a (?:rented|rental) (?:flat|apartment|home|house|place)\b|\brent a (?:flat|home|place)\b/g, 'rent my home'],
+  [/\b(?:on|by) (?:my|your|his|her|our|their) ?(?:own|self|selves)\b/g, 'alone'],
+  [/\b(?:just )?(?:one|a) (?:moment|second|minute)\b(?=[.,!]|$)/g, 'just a moment'],
+  [/\bacross (?:the street )?from\b/g, 'opposite'],
+  [/\bbeside\b/g, 'next to'],
+  [/\bin my opinion,?\b/g, 'i think'],
+  [/\bin (?:total|all)\b/g, 'altogether'],
+  [/\b(?:great|lovely) time\b/g, 'really nice time'],
+  [/\b(am|is|are) out of (?=\w+(?:[.,!]|$))/g, 'have run out of '],
+  [/\bas well\b(?! as)/g, 'too'],
+  [/\b(?:policeman|policewoman|cop)\b/g, 'police officer'],
+  [/\bwhat is your (?:job|profession)\b|\bwhat do you do for work\b/g, 'what do you do for a living'],
+  [/\b(get|getting|gets) (?:my|your|his|her|the) (?:salary|pay|wages)\b/g, '$1 paid'],
+  [/\b(?:opens only|only opens) at\b/g, 'does not open until'],
+  [/\b(?:right|just|over) (here|there)\b/g, '$1'],
+  [/\b(?:fly|flies|flying) to (\w+)/g, 'travelling to $1 by plane'],
+  [/\bwould (?:love|be glad|be delighted) to\b/g, 'would be happy to'],
+  [/\b(can )?not find\b/g, 'not find'],
   [/\b(\d{1,2})[:.](\d\d)\b(?!\s*(?:euro|€|cent|degree|km|kg))/g, (all, h, m) => clockWords(h, m) || all],
   [/\b(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve) (thirty|fifteen|forty[ -]five)\b(?= *(?:$|[.,?!]|in |at |on |today|tomorrow|and |but |because))/g, (all, h, m) => clockWords(HOURS.indexOf(h) || 12, {thirty: 30, fifteen: 15}[m] || 45)],
   [/\bhalf (?=(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)\b)/g, 'half past '],

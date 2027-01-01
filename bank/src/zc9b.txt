@@ -1,0 +1,130 @@
+// Chapter 9, unit c9b: words for the office and little moments at work. Our own sentences.
+# c9b | At the office
+
+## c9b1 | the office and the people | flat
+@ Toimisto on keskustassa. = The office is in the city centre. || The shop is in the city centre. || The office is in the village.
+- Toimisto | office
+- on | olla | is
+- keskustassa | keskusta | in the city centre | keskusta|ssa:ine::in
+@ Pomon työhuone on iso ja valoisa. = The boss's office is big and bright. || The boss's office is small and bright. || Pekka's office is big and bright.
+- Pomon | pomo | the boss's | Pomo|n:gen::'s
+- työhuone | office
+- iso | big
+- ja | and
+- valoisa | bright
+! toimisto, työhuone :: Toimisto is the whole office, the place where people work. Työhuone is one room for working in.
+@ Tietokone on pöydällä. = The computer is on the table. || The phone is on the table. || The computer is under the table.
+- Tietokone | computer
+- pöydällä | pöytä | on the table | pöy|d:gr:t → d:softened|ä|llä:ade::on
+@ Tulostin ei toimi. = The printer isn't working. || The computer isn't working. || The phone isn't working.
+- Tulostin | printer
+- ei | ei | isn't
+- toimi | toimia | working
+ph 1-2 neg isn't working
+@ Pekka on uusi työkaveri. = Pekka is a new colleague. || Pekka is the new boss. || Mikko is a new colleague.
+- uusi | new
+- työkaveri | colleague
+
+## c9b2 | passwords, emails and calls
+@ En muista salasanaa. = I don't remember the password. || I don't remember the address. || He doesn't remember the password.
+-! En | ei | I don't | E|n:p1
+- muista | muistaa | remember
+- salasanaa | salasana | the password | salasana|a:par::(negative)
+ph 0-1 neg I don't remember
+@ Tarvitsen uuden salasanan. = I need a new password. || I need a new computer. || You need a new password.
+- Tarvitsen | tarvita | I need | Tarvi|tse:st:ta → tse|n:p1
+- uuden | uusi | a new | uu|de:st:si → de|n:acc::(matching)
+- salasanan | salasana | password | salasana|n:acc::(whole thing)
+! salasanan :: The -n shows one whole thing: you need a whole new password. The describing word takes -n too: uuden salasanan.
+@ Luen sähköpostit aamulla. = I read the emails in the morning. || I read the emails in the evening. || I write the emails in the morning.
+- Luen | lukea | I read | Lue:gr:luke → lue:softened|n:p1
+- sähköpostit | sähköposti | the emails | sähköposti|t:pl::(object)
+- aamulla | aamu | in the morning | aamu|lla:ade::in the (morning)
+! sähköpostit :: A plural -t object means all of them: I read the emails, every one.
+@ Puhelin soi, mutta en ehdi vastata. = The phone is ringing, but I don't have time to answer. || The phone is ringing, but I don't want to answer. || The phone is ringing, but he doesn't have time to answer.
+- Puhelin | phone
+- soi | soida | is ringing
+- mutta | but
+- en | ei | I don't | e|n:p1
+-! ehdi | ehtiä | have time
+- vastata | to answer
+ph 3-4 neg I don't have time
+? Toimiiko tietokone jo? = Is the computer working yet?
+@ Ei, se on vielä rikki. = No, it's still broken. || No, it's still slow. || No, it's still at home.
+- Toimiiko | toimia | is (it) working | Toimi|i:p3|ko:ko
+- tietokone | computer
+-! jo | jo | yet
+-! Ei | ei | no
+- se | se | it
+- vielä | still
+- rikki | broken
+
+## c9b3 | coffee and lunch breaks
+@ Kahvitauko on kello kymmenen. = The coffee break is at ten o'clock. || The lunch break is at ten o'clock. || The coffee break is at two o'clock.
+- Kahvitauko | coffee break
+-! kello | kello | at (o'clock)
+- kymmenen | ten
+@ Lounastauko alkaa puoli kaksitoista. = The lunch break starts at half past eleven. || The lunch break starts at half past twelve. || The lunch break ends at half past eleven.
+- Lounastauko | lunch break
+- alkaa | alkaa | starts | alka|a:p3
+- puoli | half (to)
+- kaksitoista | twelve
+! puoli kaksitoista :: Puoli kaksitoista is half past eleven: it is halfway to twelve.
+@ Kahvitauolla puhumme usein lomasta. = During the coffee break we often talk about holidays. || During the coffee break we often talk about work. || During the lunch break we often talk about holidays.
+- Kahvitauolla | kahvitauko | during the coffee break | Kahvitauo:gr:kahvitauko → kahvitauo:softened|lla:ade::during
+- puhumme | puhua | we talk | puhu|mme:p4
+- usein | often
+- lomasta | loma | about holidays | loma|sta:ela::about
+! Kahvitauolla :: The k of tauko drops out before -lla: tauko, tauolla.
+? Mennäänkö kahville? = Shall we go for coffee?
+@ Nyt en voi, minulla on kiire. = I can't right now, I'm busy. || I can't right now, I'm hungry. || She can't right now, she's busy.
+- Mennäänkö | mennä | shall we go | Men|nään:pass:-nään:we (spoken)|kö:ko
+- kahville | kahvi | for coffee | kahvi|lle:all::for
+- Nyt | now
+- voi | voida | can
+- minulla | minä | I | min|u:st:ä → u|lla:ade::(owner)
+-! on | olla | have
+- kiire | a hurry
+ph 1-2 neg I can't
+ph 3-4 poss I have
+! minulla on kiire :: Minulla on kiire is literally "I have a hurry". It means I'm busy or I'm in a hurry.
+@ Perjantaina työkaverit tuovat pullaa. = On Friday the colleagues are bringing buns. || On Monday the colleagues are bringing buns. || On Friday the colleagues are bringing cheese.
+- Perjantaina | perjantai | on Friday | Perjantai|na:ess::on (day)
+- työkaverit | työkaveri | the colleagues | työkaveri|t:pl
+- tuovat | tuoda | are bringing | tuo|vat:p6
+- pullaa | pulla | buns | pulla|a:par::some
+
+## c9b4 | keys, hours, pay and holidays
+? Missä työhuoneen avain on? = Where is the key to the office?
+@ Se on pomolla. = The boss has it. || Pekka has it. || It's on the table.
+- Missä | mikä | where | Mi:st:mikä → mi|ssä:ine::where
+- työhuoneen | työhuone | to the office | työhuon|ee:st:e → ee|n:gen
+- avain | key
+-! Se | se | it
+- pomolla | pomo | with the boss | pomo|lla:ade::(owner)
+! pomolla :: Se on pomolla means the boss has it. The one who has something takes -lla, just as in minulla on.
+@ Työaika on kahdeksasta neljään. = Working hours are from eight to four. || Working hours are from nine to four. || Working hours are from eight to five.
+- Työaika | working hours
+- kahdeksasta | kahdeksan | from eight | kahdeks|a:st:an → a|sta:ela::from
+- neljään | neljä | to four | neljä|än:ill::to
+! kahdeksasta neljään :: From one time to another: the first number takes -sta or -stä, and the second takes the "into" ending.
+@ Saan palkan huomenna. = I get paid tomorrow. || I get paid today. || You get paid tomorrow.
+- Saan | saada | I get | Saa|n:p1
+- palkan | palkka | the pay | pal|k:gr:kk → k:softened|a|n:acc::(whole thing)
+- huomenna | tomorrow
+? Milloin sinulla alkaa loma? = When does your holiday start?
+@ Minulla alkaa loma heinäkuussa. = My holiday starts in July. || My holiday starts in June. || My holiday ends in July.
+- Milloin | when
+- sinulla | sinä | you | sin|u:st:ä → u|lla:ade::(owner)
+- loma | holiday
+- Minulla | minä | I | Min|u:st:ä → u|lla:ade::(owner)
+- heinäkuussa | heinäkuu | in July | heinäkuu|ssa:ine::in (month)
+@ Pomo ei ole töissä, koska hän on lomalla. = The boss isn't at work, because he's on holiday. || Pekka isn't at work, because he's on holiday. || The boss isn't at work, because he's ill.
+- Pomo | the boss
+-! ei | ei | isn't
+- ole | olla | be | ol|e:st:la → e
+- töissä | työ | at work | t|ö:st:yö → ö|i:pl|ssä:ine::at (work)
+- koska | because
+- hän | he / she
+- lomalla | loma | on holiday | loma|lla:ade::on
+ph 1-2 neg isn't
