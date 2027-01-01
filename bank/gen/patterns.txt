@@ -8,21 +8,21 @@
 ## P0001~g1-pat-live | home
 @ Hän asuu Suomessa. = She lives in Finland. || You live in Finland. || She lives in Canada.
 - Hän | hän | he / she
-- asuu | asua | live | asu|u:p3:-V:he/she
+- asuu | asua | live | asu|u:p3
 - Suomessa | Suomi | in Finland | Suom|e:st:i → e|ssa:ine
 ! hän is he or she :: Finnish has one word for he and she: hän. Context tells you which.
 # y3b | patterns
 ## P0002~g1-pat-live | home
 @ Hän asuu Turussa. = She lives in Turku. || The children live in Turku. || She lives in Vancouver.
 - Hän | hän | he / she
-- asuu | asua | live | asu|u:p3:-V:he/she
+- asuu | asua | live | asu|u:p3
 - Turussa | Turku | in Turku | Tu|r:gr:rk → r|u|ssa:ine
 ! hän is he or she :: Finnish has one word for he and she: hän. Context tells you which.
 # y2e | patterns
 ## P0003~g1-pat-live | home
 @ Anna asuu Suomessa. = Anna lives in Finland. || You live in Finland. || Anna lives in Canada.
 - Anna | Anna | Anna
-- asuu | asua | live | asu|u:p3:-V:he/she
+- asuu | asua | live | asu|u:p3
 - Suomessa | Suomi | in Finland | Suom|e:st:i → e|ssa:ine
 # g1 | patterns
 ## P0004~g1-pat-live | home
@@ -40,14 +40,14 @@
 ## P0006~g1-pat-live | home
 @ Hän asuu Vancouverissa. = She lives in Vancouver. || I live in Vancouver. || She lives in Finland.
 - Hän | hän | he / she
-- asuu | asua | live | asu|u:p3:-V:he/she
+- asuu | asua | live | asu|u:p3
 - Vancouverissa | Vancouver | in Vancouver | Vancouver|i:hv:+i|ssa:ine
 ! hän is he or she :: Finnish has one word for he and she: hän. Context tells you which.
 # y3b | patterns
 ## P0007~g1-pat-live | home
 @ Mikko asuu Turussa. = Mikko lives in Turku. || You live in Turku. || Mikko lives in Vancouver.
 - Mikko | Mikko | Mikko
-- asuu | asua | live | asu|u:p3:-V:he/she
+- asuu | asua | live | asu|u:p3
 - Turussa | Turku | in Turku | Tu|r:gr:rk → r|u|ssa:ine
 # g1 | patterns
 ## P0008~g1-pat-live | home
@@ -59,7 +59,7 @@
 ## P0009~g1-pat-live | home
 @ Anna asuu Kanadassa. = Anna lives in Canada. || I live in Canada. || Anna lives in Helsinki.
 - Anna | Anna | Anna
-- asuu | asua | live | asu|u:p3:-V:he/she
+- asuu | asua | live | asu|u:p3
 - Kanadassa | Kanada | in Canada | Kanada|ssa:ine
 # y3b | patterns
 ## P0010~g1-pat-live | home
@@ -85,7 +85,7 @@
 ## P0013~g1-pat-live | home
 @ Hän asuu Helsingissä. = He lives in Helsinki. || I live in Helsinki. || He lives in Finland.
 - Hän | hän | he / she
-- asuu | asua | live | asu|u:p3:-V:he/she
+- asuu | asua | live | asu|u:p3
 - Helsingissä | Helsinki | in Helsinki | Helsi|ng:gr:nk → ng|i|ssä:ine
 ! hän is he or she :: Finnish has one word for he and she: hän. Context tells you which.
 # g1 | patterns
@@ -106,13 +106,13 @@
 ## P0016~g1-pat-live | home
 @ Isä asuu Turussa. = Dad lives in Turku. || We live in Turku. || Dad lives in Helsinki.
 - Isä | isä | Dad
-- asuu | asua | live | asu|u:p3:-V:he/she
+- asuu | asua | live | asu|u:p3
 - Turussa | Turku | in Turku | Tu|r:gr:rk → r|u|ssa:ine
 # y2e | patterns
 ## P0017~g1-pat-live | home
 @ Anna asuu Helsingissä. = Anna lives in Helsinki. || You live in Helsinki. || Anna lives in Canada.
 - Anna | Anna | Anna
-- asuu | asua | live | asu|u:p3:-V:he/she
+- asuu | asua | live | asu|u:p3
 - Helsingissä | Helsinki | in Helsinki | Helsi|ng:gr:nk → ng|i|ssä:ine
 # g1 | patterns
 ## P0018~g1-pat-live | home
@@ -149,7 +149,7 @@
 ## P0023~g1-pat-live | home
 @ Mikko asuu Suomessa. = Mikko lives in Finland. || We live in Finland. || Mikko lives in Helsinki.
 - Mikko | Mikko | Mikko
-- asuu | asua | live | asu|u:p3:-V:he/she
+- asuu | asua | live | asu|u:p3
 - Suomessa | Suomi | in Finland | Suom|e:st:i → e|ssa:ine
 # y3b | patterns
 ## P0024~g1-pat-live | home
@@ -173,13 +173,13 @@
 ## P0027~g1-pat-live | home
 @ Äiti asuu Helsingissä. = Mum lives in Helsinki. || They live in Helsinki. || Mum lives in Finland.
 - Äiti | äiti | Mum
-- asuu | asua | live | asu|u:p3:-V:he/she
+- asuu | asua | live | asu|u:p3
 - Helsingissä | Helsinki | in Helsinki | Helsi|ng:gr:nk → ng|i|ssä:ine
 # g1 | patterns
 ## P0028~g1-pat-live | home
 @ Hän asuu Kanadassa. = She lives in Canada. || They live in Canada. || She lives in Finland.
 - Hän | hän | he / she
-- asuu | asua | live | asu|u:p3:-V:he/she
+- asuu | asua | live | asu|u:p3
 - Kanadassa | Kanada | in Canada | Kanada|ssa:ine
 ! hän is he or she :: Finnish has one word for he and she: hän. Context tells you which.
 # g1 | patterns
@@ -212,7 +212,7 @@
 ## P0033~g1-pat-speak | people
 @ Äiti puhuu saksaa. = Mum speaks German. || They speak German. || Mum speaks English.
 - Äiti | äiti | Mum
-- puhuu | puhua | speak | puhu|u:p3:-V:he/she
+- puhuu | puhua | speak | puhu|u:p3
 - saksaa | saksa | German | saksa|a:par::(partitive object)
 # y3h | patterns
 ## P0034~g1-pat-speak | people
@@ -238,7 +238,7 @@
 ## P0037~g1-pat-speak | people
 @ Äiti puhuu ruotsia. = Mum speaks Swedish. || The children speak Swedish. || Mum speaks Finnish.
 - Äiti | äiti | Mum
-- puhuu | puhua | speak | puhu|u:p3:-V:he/she
+- puhuu | puhua | speak | puhu|u:p3
 - ruotsia | ruotsi | Swedish | ruotsi|a:par::(partitive object)
 # g7 | patterns
 ## P0038~g1-pat-speak | people
@@ -251,7 +251,7 @@
 ## P0039~g1-pat-speak | people
 @ Hän puhuu ruotsia. = She speaks Swedish. || They speak Swedish. || She speaks English.
 - Hän | hän | he / she
-- puhuu | puhua | speak | puhu|u:p3:-V:he/she
+- puhuu | puhua | speak | puhu|u:p3
 - ruotsia | ruotsi | Swedish | ruotsi|a:par::(partitive object)
 ! hän is he or she :: Finnish has one word for he and she: hän. Context tells you which.
 # g1 | patterns
@@ -284,7 +284,7 @@
 ## P0044~g1-pat-speak | people
 @ Hän puhuu suomea. = He speaks Finnish. || We speak Finnish. || He speaks English.
 - Hän | hän | he / she
-- puhuu | puhua | speak | puhu|u:p3:-V:he/she
+- puhuu | puhua | speak | puhu|u:p3
 - suomea | suomi | Finnish | suom|e:st:i → e|a:par::(partitive object)
 ! hän is he or she :: Finnish has one word for he and she: hän. Context tells you which.
 # g1 | patterns
@@ -298,7 +298,7 @@
 ## P0046~g1-pat-speak | people
 @ Hän puhuu saksaa. = He speaks German. || You speak German. || He speaks Finnish.
 - Hän | hän | he / she
-- puhuu | puhua | speak | puhu|u:p3:-V:he/she
+- puhuu | puhua | speak | puhu|u:p3
 - saksaa | saksa | German | saksa|a:par::(partitive object)
 ! hän is he or she :: Finnish has one word for he and she: hän. Context tells you which.
 # g1 | patterns
@@ -329,7 +329,7 @@
 ## P0051~g1-pat-speak | people
 @ Anna puhuu saksaa. = Anna speaks German. || You speak German. || Anna speaks English.
 - Anna | Anna | Anna
-- puhuu | puhua | speak | puhu|u:p3:-V:he/she
+- puhuu | puhua | speak | puhu|u:p3
 - saksaa | saksa | German | saksa|a:par::(partitive object)
 # y3h | patterns
 ## P0052~g1-pat-speak | people
@@ -366,7 +366,7 @@
 ## P0057~g1-pat-speak | people
 @ Äiti puhuu englantia. = Mum speaks English. || You speak English. || Mum speaks Finnish.
 - Äiti | äiti | Mum
-- puhuu | puhua | speak | puhu|u:p3:-V:he/she
+- puhuu | puhua | speak | puhu|u:p3
 - englantia | englanti | English | englanti|a:par::(partitive object)
 # y3h | patterns
 ## P0058~g1-pat-speak | people
@@ -919,7 +919,7 @@
 ## P0144~g2-pat-from | town
 @ Hän tulee kahvilasta. = He's coming from the café. || I'm coming from the café. || He's coming from school.
 - Hän | hän | he / she
-- tulee | tulla | come | tul|e:st:la → e|e:p3:-V:he/she
+- tulee | tulla | come | tul|e:st:la → e|e:p3
 - kahvilasta | kahvila | from the café | kahvila|sta:ela
 ! hän is he or she :: Finnish has one word for he and she: hän. Context tells you which.
 # g2 | patterns
@@ -932,7 +932,7 @@
 ## P0146~g2-pat-from | town
 @ Mikko tulee töistä. = Mikko is coming from work. || You're coming from work. || Mikko is coming from the café.
 - Mikko | Mikko | Mikko
-- tulee | tulla | come | tul|e:st:la → e|e:p3:-V:he/she
+- tulee | tulla | come | tul|e:st:la → e|e:p3
 - töistä | työ | from work | t|ö:st:yö → ö|i:pl|stä:ela::from (work)
 # g2 | patterns
 ## P0147~g2-pat-from | town
@@ -957,7 +957,7 @@
 ## P0150~g2-pat-from | town
 @ Isä tulee koulusta. = Dad is coming from school. || We're coming from school. || Dad is coming from the sauna.
 - Isä | isä | Dad
-- tulee | tulla | come | tul|e:st:la → e|e:p3:-V:he/she
+- tulee | tulla | come | tul|e:st:la → e|e:p3
 - koulusta | koulu | from school | koulu|sta:ela
 # g2 | patterns
 ## P0151~g2-pat-from | town
@@ -982,7 +982,7 @@
 ## P0154~g2-pat-from | town
 @ Anna tulee saunasta. = Anna is coming from the sauna. || You're coming from the sauna. || Anna is coming from work.
 - Anna | Anna | Anna
-- tulee | tulla | come | tul|e:st:la → e|e:p3:-V:he/she
+- tulee | tulla | come | tul|e:st:la → e|e:p3
 - saunasta | sauna | from the sauna | sauna|sta:ela
 # g2 | patterns
 ## P0155~g2-pat-from | town
@@ -1014,13 +1014,13 @@
 ## P0159~g2-pat-from | town
 @ Mikko tulee koulusta. = Mikko is coming from school. || You're coming from school. || Mikko is coming from the shop.
 - Mikko | Mikko | Mikko
-- tulee | tulla | come | tul|e:st:la → e|e:p3:-V:he/she
+- tulee | tulla | come | tul|e:st:la → e|e:p3
 - koulusta | koulu | from school | koulu|sta:ela
 # g3 | patterns
 ## P0160~g2-pat-from | town
 @ Äiti tulee kahvilasta. = Mum is coming from the café. || I'm coming from the café. || Mum is coming from school.
 - Äiti | äiti | Mum
-- tulee | tulla | come | tul|e:st:la → e|e:p3:-V:he/she
+- tulee | tulla | come | tul|e:st:la → e|e:p3
 - kahvilasta | kahvila | from the café | kahvila|sta:ela
 # g2 | patterns
 ## P0161~g2-pat-from | town
@@ -1045,7 +1045,7 @@
 ## P0164~g2-pat-from | town
 @ Anna tulee koulusta. = Anna is coming from school. || We're coming from school. || Anna is coming from the sauna.
 - Anna | Anna | Anna
-- tulee | tulla | come | tul|e:st:la → e|e:p3:-V:he/she
+- tulee | tulla | come | tul|e:st:la → e|e:p3
 - koulusta | koulu | from school | koulu|sta:ela
 # g2 | patterns
 ## P0165~g2-pat-from | town
@@ -1077,19 +1077,19 @@
 ## P0169~g2-pat-from | town
 @ Mikko tulee kahvilasta. = Mikko is coming from the café. || The children are coming from the café. || Mikko is coming from the shop.
 - Mikko | Mikko | Mikko
-- tulee | tulla | come | tul|e:st:la → e|e:p3:-V:he/she
+- tulee | tulla | come | tul|e:st:la → e|e:p3
 - kahvilasta | kahvila | from the café | kahvila|sta:ela
 # g3 | patterns
 ## P0170~g2-pat-from | town
 @ Äiti tulee kirjastosta. = Mum is coming from the library. || The children are coming from the library. || Mum is coming from the café.
 - Äiti | äiti | Mum
-- tulee | tulla | come | tul|e:st:la → e|e:p3:-V:he/she
+- tulee | tulla | come | tul|e:st:la → e|e:p3
 - kirjastosta | kirjasto | from the library | kirjasto|sta:ela
 # g3 | patterns
 ## P0171~g2-pat-from | town
 @ Mikko tulee kirjastosta. = Mikko is coming from the library. || They're coming from the library. || Mikko is coming from the café.
 - Mikko | Mikko | Mikko
-- tulee | tulla | come | tul|e:st:la → e|e:p3:-V:he/she
+- tulee | tulla | come | tul|e:st:la → e|e:p3
 - kirjastosta | kirjasto | from the library | kirjasto|sta:ela
 # g2 | patterns
 ## P0172~g2-pat-from | town
@@ -1508,7 +1508,7 @@
 ## P0230~c2b-pat-speak | people
 @ Hän puhuu ranskaa. = He speaks French. || You speak French. || He speaks Finnish.
 - Hän | hän | he / she
-- puhuu | puhua | speak | puhu|u:p3:-V:he/she
+- puhuu | puhua | speak | puhu|u:p3
 - ranskaa | ranska | French | ranska|a:par::(partitive object)
 ! hän is he or she :: Finnish has one word for he and she: hän. Context tells you which.
 # c2b | patterns
@@ -1609,55 +1609,55 @@
 ## P0244~c2f-pat-price | numbers
 @ Kirja maksaa viisi euroa. = The book costs five euros. || The book costs two euros. || Coffee costs five euros.
 - Kirja | kirja | the book
-- maksaa | maksaa | costs | maksa|a:p3:-V:it
+- maksaa | maksaa | costs | maksa|a:p3
 - viisi | viisi | five
 - euroa | euro | euros | euro|a:par::(after a number, not 1)
 # c2f | patterns
 ## P0245~c2f-pat-price | numbers
 @ Tee maksaa kahdeksan euroa. = Tea costs eight euros. || Tea costs five euros. || Coffee costs eight euros.
 - Tee | tee | tea
-- maksaa | maksaa | costs | maksa|a:p3:-V:it
+- maksaa | maksaa | costs | maksa|a:p3
 - kahdeksan | kahdeksan | eight
 - euroa | euro | euros | euro|a:par::(after a number, not 1)
 # c2f | patterns
 ## P0246~c2f-pat-price | numbers
 @ Tee maksaa viisi euroa. = Tea costs five euros. || Tea costs seven euros. || Coffee costs five euros.
 - Tee | tee | tea
-- maksaa | maksaa | costs | maksa|a:p3:-V:it
+- maksaa | maksaa | costs | maksa|a:p3
 - viisi | viisi | five
 - euroa | euro | euros | euro|a:par::(after a number, not 1)
 # c2f | patterns
 ## P0247~c2f-pat-price | numbers
 @ Jäätelö maksaa seitsemän euroa. = Ice cream costs seven euros. || Ice cream costs three euros. || The ticket costs seven euros.
 - Jäätelö | jäätelö | ice cream
-- maksaa | maksaa | costs | maksa|a:p3:-V:it
+- maksaa | maksaa | costs | maksa|a:p3
 - seitsemän | seitsemän | seven
 - euroa | euro | euros | euro|a:par::(after a number, not 1)
 # c2f | patterns
 ## P0248~c2f-pat-price | numbers
 @ Lippu maksaa neljä euroa. = The ticket costs four euros. || The ticket costs eight euros. || The book costs four euros.
 - Lippu | lippu | the ticket
-- maksaa | maksaa | costs | maksa|a:p3:-V:it
+- maksaa | maksaa | costs | maksa|a:p3
 - neljä | neljä | four
 - euroa | euro | euros | euro|a:par::(after a number, not 1)
 # c2f | patterns
 ## P0249~c2f-pat-price | numbers
 @ Kahvi maksaa kahdeksan euroa. = Coffee costs eight euros. || Coffee costs two euros. || The book costs eight euros.
 - Kahvi | kahvi | coffee
-- maksaa | maksaa | costs | maksa|a:p3:-V:it
+- maksaa | maksaa | costs | maksa|a:p3
 - kahdeksan | kahdeksan | eight
 - euroa | euro | euros | euro|a:par::(after a number, not 1)
 # c2f | patterns
 ## P0250~c2f-pat-price | numbers
 @ Kahvi maksaa kaksi euroa. = Coffee costs two euros. || Coffee costs eight euros. || Ice cream costs two euros.
 - Kahvi | kahvi | coffee
-- maksaa | maksaa | costs | maksa|a:p3:-V:it
+- maksaa | maksaa | costs | maksa|a:p3
 - kaksi | kaksi | two
 - euroa | euro | euros | euro|a:par::(after a number, not 1)
 # c2f | patterns
 ## P0251~c2f-pat-price | numbers
 @ Jäätelö maksaa kymmenen euroa. = Ice cream costs ten euros. || Ice cream costs nine euros. || The book costs ten euros.
 - Jäätelö | jäätelö | ice cream
-- maksaa | maksaa | costs | maksa|a:p3:-V:it
+- maksaa | maksaa | costs | maksa|a:p3
 - kymmenen | kymmenen | ten
 - euroa | euro | euros | euro|a:par::(after a number, not 1)

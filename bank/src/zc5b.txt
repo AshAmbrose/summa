@@ -52,7 +52,7 @@ ph 1-2 neg doesn't sleep
 @ Imuroin yleensä lauantaisin. = I usually hoover on Saturdays. || I usually hoover on Sundays. || I always hoover on Saturdays.
 - Imuroin | imuroida | I hoover | Imuroi|n:p1
 - lauantaisin | lauantai | on Saturdays | lauantai|sin:evr
-@ Isä imuroi ja lapset syövät. = Dad is hoovering and the children are eating. || Mum is hoovering and the children are eating. || Dad is hoovering and the children are sleeping.
+@ Isä imuroi, ja lapset syövät. = Dad is hoovering and the children are eating. || Mum is hoovering and the children are eating. || Dad is hoovering and the children are sleeping.
 - imuroi | imuroida | is hoovering
 - syövät | syödä | are eating | syö|vät:p6
 @ En syö lihaa. = I don't eat meat. || I don't eat fish. || I eat meat.

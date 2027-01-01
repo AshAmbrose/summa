@@ -22,7 +22,7 @@
 @ Siivoan lauantaisin. = I clean on Saturdays. || I clean on Sundays. || She cleans on Saturdays.
 - Siivoan | siivota | I clean | Siivo|a:st:ta → a|n:p1
 ! Verb type 4 :: Most type 4 verbs end in a vowel plus -ta or -tä, like siivota (to clean). Drop the t and add the person ending: siivoan, I clean.
-@ Pekka tiskaa ja Anna siivoaa. = Pekka is washing up and Anna is cleaning. || Pekka is cleaning and Anna is washing up. || Pekka is washing up and Anna is cooking.
+@ Pekka tiskaa, ja Anna siivoaa. = Pekka is washing up and Anna is cleaning. || Pekka is cleaning and Anna is washing up. || Pekka is washing up and Anna is cooking.
 - tiskaa | tiskata | is washing up | tiska|a:st:ta → a
 - siivoaa | siivota | is cleaning | siivo|a:st:ta → a|a:p3
 ! siivoaa :: For he or she, a type 4 stem usually doubles its last vowel: siivoaa. If the stem already ends in two a's or two ä's, nothing is added: hän tiskaa.

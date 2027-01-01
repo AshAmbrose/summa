@@ -17,7 +17,7 @@
 ## g2b | travel
 @ Olen kotoisin Englannista. = I'm from England. || I'm going to England. || I live in England.
 - kotoisin | originally (from)
-- Englannista | Englanti | from England | Englan|n:gr:nt → nn|i|sta:ela
+- Englannista | Englanti | from England | Engla|nn:gr:nt → nn|i|sta:ela
 ! Where you're from :: olen kotoisin + -sta is the usual way to say where you come from.
 @ Olen kotoisin Englannista, mutta asun nyt Kanadassa. = I'm from England, but I live in Canada now. || I'm from Canada, but I live in England now. || I'm from England, and I lived in Canada before.
 - asun | asua | I live | asu|n:p1

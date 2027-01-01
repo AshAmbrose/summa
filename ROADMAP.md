@@ -23,6 +23,7 @@ What's planned for Summa, roughly in order. Feedback from real learners turns in
 - Progress that syncs between devices
 
 ## Recently finished
+- One-command check (tools/check.sh) with a rule for every recurring content mistake, and a writing guide for new chapters
 - Translation check accepts far more everyday wordings (synonyms, clock times like 4:30, have to / must), and catches wrong numbers and swapped halves. tests/answers.json holds over 400 fair answers that must pass
 - Chapter 5, An ordinary day: 8 units and 160 sentences, all checked by Gemini: daily routine, the five verb types, telling the time, want to / can / have to, and making plans in spoken Finnish
 - Translation check follows the app's own translation, so idioms and temperatures (minus ten, ten below zero) no longer need a word-for-word answer; swapped places and an added "not" are caught

@@ -1,0 +1,27 @@
+{
+ "reviewer": "Gemini, 2027-01-01 (label rule from its chapter 5 review)",
+ "verdict": "ok",
+ "note": "Same words and splits as already approved. Only the he/she ending label changed from the code -V to the letter itself, as Gemini asked for lähtee and menee.",
+ "forms": [
+  [
+   "asuu",
+   "asua",
+   "asu|u:p3"
+  ],
+  [
+   "puhuu",
+   "puhua",
+   "puhu|u:p3"
+  ],
+  [
+   "tulee",
+   "tulla",
+   "tul|e:st:la → e|e:p3"
+  ],
+  [
+   "maksaa",
+   "maksaa",
+   "maksa|a:p3"
+  ]
+ ]
+}

@@ -34,13 +34,13 @@ def conj(lemma, gloss, forms):
     """forms: list of 6 (surface, segs). gloss: English base verb."""
     return {p + 1: (s, lemma, gloss, g) for p, (s, g) in enumerate(forms)}
 
-ASUA = conj('asua', 'live', [('asun', 'asu|n:p1'), ('asut', 'asu|t:p2'), ('asuu', 'asu|u:p3:-V:he/she'),
+ASUA = conj('asua', 'live', [('asun', 'asu|n:p1'), ('asut', 'asu|t:p2'), ('asuu', 'asu|u:p3'),
                             ('asumme', 'asu|mme:p4'), ('asutte', 'asu|tte:p5'), ('asuvat', 'asu|vat:p6')])
-PUHUA = conj('puhua', 'speak', [('puhun', 'puhu|n:p1'), ('puhut', 'puhu|t:p2'), ('puhuu', 'puhu|u:p3:-V:he/she'),
+PUHUA = conj('puhua', 'speak', [('puhun', 'puhu|n:p1'), ('puhut', 'puhu|t:p2'), ('puhuu', 'puhu|u:p3'),
                                ('puhumme', 'puhu|mme:p4'), ('puhutte', 'puhu|tte:p5'), ('puhuvat', 'puhu|vat:p6')])
 OLLA = conj('olla', 'be', [('olen', 'ol|e:st:la → e|n:p1'), ('olet', 'ol|e:st:la → e|t:p2'), ('on', None),
                           ('olemme', 'ol|e:st:la → e|mme:p4'), ('olette', 'ol|e:st:la → e|tte:p5'), ('ovat', 'o|vat:p6')])
-TULLA = conj('tulla', 'come', [('tulen', 'tul|e:st:la → e|n:p1'), ('tulet', 'tul|e:st:la → e|t:p2'), ('tulee', 'tul|e:st:la → e|e:p3:-V:he/she'),
+TULLA = conj('tulla', 'come', [('tulen', 'tul|e:st:la → e|n:p1'), ('tulet', 'tul|e:st:la → e|t:p2'), ('tulee', 'tul|e:st:la → e|e:p3'),
                               ('tulemme', 'tul|e:st:la → e|mme:p4'), ('tulette', 'tul|e:st:la → e|tte:p5'), ('tulevat', 'tul|e:st:la → e|vat:p6')])
 
 def w(surface, lemma, gloss, segs=None): return (surface, lemma, gloss, segs)
@@ -185,7 +185,7 @@ NEG_VERBS = {
     6: w('eivät', 'ei', "don't", 'ei|vät:p6'),
 }
 PUHU_STEM = w('puhu', 'puhua', 'speak')
-MAKSAA_3 = w('maksaa', 'maksaa', 'costs', 'maksa|a:p3:-V:it')
+MAKSAA_3 = w('maksaa', 'maksaa', 'costs', 'maksa|a:p3')
 EUROA = w('euroa', 'euro', 'euros', 'euro|a:par::(after a number, not 1)')
 
 C1C_PLACES = [

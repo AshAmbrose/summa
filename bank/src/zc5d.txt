@@ -16,7 +16,7 @@
 @ Kauppa aukeaa kello kymmenen. = The shop opens at ten. || The shop closes at ten. || The shop opens at nine.
 - aukeaa | aueta | opens | au|k:gr:– → k:strengthened|e|a:st:ta → a|a:p3
 ! kello kymmenen :: Kello and a number can also say when something happens: kello kymmenen, at ten o'clock.
-@ Kello on puoli kaksitoista ja minulla on nälkä. = It's half past eleven and I'm hungry. || It's half past twelve and I'm hungry. || It's half past eleven and I'm tired.
+@ Kello on puoli kaksitoista, ja minulla on nälkä. = It's half past eleven and I'm hungry. || It's half past twelve and I'm hungry. || It's half past eleven and I'm tired.
 - Kello | kello | the time
 - puoli | half (to)
 - kaksitoista | twelve

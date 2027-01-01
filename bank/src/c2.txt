@@ -40,7 +40,7 @@
 @ Ranska on kaunis maa. = France is a beautiful country. || France is a big country. || Spain is a beautiful country.
 - Ranska | Ranska | France
 - kaunis | beautiful
-@ Oulu on pohjoisessa ja Helsinki on etelässä. = Oulu is in the north and Helsinki is in the south. || Oulu is in the south and Helsinki is in the north. || Oulu is in the east and Helsinki is in the west.
+@ Oulu on pohjoisessa, ja Helsinki on etelässä. = Oulu is in the north and Helsinki is in the south. || Oulu is in the south and Helsinki is in the north. || Oulu is in the east and Helsinki is in the west.
 - Oulu | Oulu | Oulu
 - pohjoisessa | pohjoinen | in the north | pohjoi|se:st:nen → se|ssa:ine::in
 - Helsinki | Helsinki | Helsinki
@@ -53,7 +53,7 @@
 - Asun | asua | I live | Asu|n:p1
 - Kanadassa | Kanada | in Canada | Kanada|ssa:ine::in
 @ Asun Kanadassa, mutta olen kotoisin Englannista. = I live in Canada, but I'm from England. || I live in England, but I'm from Canada. || You live in Canada, but you're from England.
-- Englannista | Englanti | from England | Englan|n:gr:nt → nn|i|sta:ela::from
+- Englannista | Englanti | from England | Engla|nn:gr:nt → nn|i|sta:ela::from
 @ Me asumme Kanadassa, mutta vaimoni on kotoisin Suomesta. = We live in Canada, but my wife is from Finland. || We live in Finland, but my wife is from Canada. || They live in Canada, but my wife is from Finland.
 - asumme | asua | we live | asu|mme:p4
 - vaimoni | vaimo | my wife | vaimo|ni:px1
@@ -225,7 +225,7 @@ ph 0-1 poss do you have
 
 ## c2e1 | home
 @ Asun Englannissa. = I live in England. || I'm from England. || You live in England.
-- Englannissa | Englanti | in England | Englan|n:gr:nt → nn|i|ssa:ine::in
+- Englannissa | Englanti | in England | Engla|nn:gr:nt → nn|i|ssa:ine::in
 ! k, p, t can change :: Before many endings, k, p and t weaken: Englanti → Englannissa, kauppa → kaupassa, Turkki → Turkissa. You'll see these changes everywhere.
 @ Olen kotoisin Englannista, mutta nyt asun Suomessa. = I'm from England, but now I live in Finland. || I'm from Finland, but now I live in England. || You're from England, but now you live in Finland.
 @ Olen kotoisin Englannista, mutta asun nyt Suomessa ja puhun vähän suomea. = I'm from England, but I now live in Finland and speak a little Finnish. || I'm from Finland, but I now live in England and speak a little English. || I'm from England, but I now live in Finland and don't speak Finnish.

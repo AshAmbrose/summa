@@ -60,10 +60,14 @@ cd bank && python3 build.py
 
 ## Tests
 
+```sh
+sh tools/check.sh         # build, every test, and the ready-to-publish check
+sh tools/check.sh draft   # the same without the publish check, while writing a chapter
 ```
-python3 -m unittest discover -s tests
-node --test tests/test_app.js
-```
+
+- `tests/rules.js`: one rule for each kind of mistake found in reviews so far (commas, word breakdowns, wrong options, labels, untaught grammar). Each rule is also tested on a planted mistake, to prove it works.
+- `tests/answers.json`: natural answers that must be accepted and wrong ones that must not.
+- `bank/AUTHORING.md`: how to write a new unit.
 
 ## Status
 

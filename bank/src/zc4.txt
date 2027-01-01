@@ -13,9 +13,9 @@
 @ Tässä ovat äiti ja isä. = Here are Mum and Dad. || Here are Grandma and Grandpa. || Here is Mum, not Dad.
 - Tässä | tämä | here | Tä:st:tämä → tä|ssä:ine
 - isä | dad
-@ Äiti on opettaja ja isä on lääkäri. = Mum is a teacher and Dad is a doctor. || Dad is a teacher and Mum is a doctor. || Mum is a teacher and Dad is a cook.
+@ Äiti on opettaja, ja isä on lääkäri. = Mum is a teacher and Dad is a doctor. || Dad is a teacher and Mum is a doctor. || Mum is a teacher and Dad is a cook.
 - lääkäri | doctor
-@ Veljeni nimi on Mikko ja siskoni nimi on Liisa. = My brother's name is Mikko and my sister's name is Liisa. || My sister's name is Mikko and my brother's name is Liisa. || My brother is Mikko and my cousin is Liisa.
+@ Veljeni nimi on Mikko, ja siskoni nimi on Liisa. = My brother's name is Mikko and my sister's name is Liisa. || My sister's name is Mikko and my brother's name is Liisa. || My brother is Mikko and my cousin is Liisa.
 - Veljeni | veli | my brother's | Velje:st:veli → velje|ni:px1
 - siskoni | sisko | my sister's | sisko|ni:px1
 ! veli :: veli is one of the old -i words. Its stem is velje-: veljeni (my brother), kaksi veljeä (two brothers).
@@ -59,7 +59,7 @@
 - Onko | olla | is | On|ko:ko
 - poikasi | poika | your son | poika|si:px2
 ! sinun …-si :: Your works like my: sinun poikasi, your son. You can also just say poikasi.
-@ Tyttäreni on yhdeksän ja poikani on kuusi. = My daughter is nine and my son is six. || My daughter is six and my son is nine. || My daughter is nine and my son is seven.
+@ Tyttäreni on yhdeksän, ja poikani on kuusi. = My daughter is nine and my son is six. || My daughter is six and my son is nine. || My daughter is nine and my son is seven.
 - Tyttäreni | tytär | my daughter | Tyttäre:st:tytär → tyttäre|ni:px1
 - yhdeksän | nine
 - poikani | poika | my son | poika|ni:px1
@@ -113,7 +113,7 @@
 - Ukki | ukki | grandpa
 - eläkkeellä | eläke | retired | elä|kk:gr:k → kk:strengthened|ee:st:e → ee|llä:ade::on (a pension)
 ! eläkkeellä :: Literally "on a pension". Olla eläkkeellä means to be retired.
-@ Äiti on töissä ja isä on eläkkeellä. = Mum is at work and Dad is retired. || Dad is at work and Mum is retired. || Mum is at work and Dad is unemployed.
+@ Äiti on töissä, ja isä on eläkkeellä. = Mum is at work and Dad is retired. || Dad is at work and Mum is retired. || Mum is at work and Dad is unemployed.
 @ Veljeni on työtön. = My brother is unemployed. || My brother is retired. || My brother is a student.
 - Veljeni | veli | my brother | Velje:st:veli → velje|ni:px1
 - työtön | työtön | unemployed | työ|tön:car
@@ -150,7 +150,7 @@
 @ En ole. Olen sinkku. = No, I'm not. I'm single. || Yes, I am. I'm married. || No, I'm not. I'm engaged.
 - En | ei | I'm not | E|n:p1
 - Olen | olla | I am | Ol|e:st:la → e|n:p1
-@ Opettaja on naimisissa ja hänellä on kaksi lasta. = The teacher is married and has two children. || The teacher is single and has two children. || The teacher is married and has two cats.
+@ Opettaja on naimisissa, ja hänellä on kaksi lasta. = The teacher is married and has two children. || The teacher is single and has two children. || The teacher is married and has two cats.
 - hänellä | hän | he / she has | häne:st:hän → häne|llä:ade::(owner)
 - lasta | lapsi | children | las:st:lapsi → las|ta:par::(after a number, not 1)
 ph 4-5 poss has
@@ -426,7 +426,7 @@ ph 0-1 poss does he have
 @ Takki on musta. = The coat is black. || The coat is white. || The hat is black.
 - Takki | takki | coat / jacket
 - musta | black
-@ Paita on valkoinen ja housut ovat siniset. = The shirt is white and the trousers are blue. || The shirt is blue and the trousers are white. || The shirt is white and the skirt is blue.
+@ Paita on valkoinen, ja housut ovat siniset. = The shirt is white and the trousers are blue. || The shirt is blue and the trousers are white. || The shirt is white and the skirt is blue.
 - Paita | paita | shirt
 - valkoinen | white
 - housut | trousers
@@ -487,7 +487,7 @@ ph 2-3 poss I wear / I have
 @ Lenkkarit ovat valkoiset. = The trainers are white. || The trainers are black. || The socks are white.
 - Lenkkarit | lenkkari | trainers | Lenkkari|t:pl
 - valkoiset | valkoinen | white | valkoi|se:st:nen → se|t:pl
-@ Vyö on musta ja huivi on liila. = The belt is black and the scarf is lilac. || The belt is lilac and the scarf is black. || The bag is black and the scarf is lilac.
+@ Vyö on musta, ja huivi on liila. = The belt is black and the scarf is lilac. || The belt is lilac and the scarf is black. || The bag is black and the scarf is lilac.
 - Vyö | vyö | belt
 - huivi | scarf, headscarf
 - liila | lilac, light purple

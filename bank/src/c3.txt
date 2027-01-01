@@ -153,7 +153,7 @@ ph 2-3 num twenty degrees
 @ Suomen pääkaupunki on Helsinki. = The capital of Finland is Helsinki. || The capital of Sweden is Helsinki. || The capital of Finland is Tampere.
 - Suomen | Suomi | Finland's | Suom|e:st:i → e|n:gen::of
 - pääkaupunki | capital city
-@ Suomen pääkaupunki on Helsinki ja Ruotsin pääkaupunki on Tukholma. = The capital of Finland is Helsinki and the capital of Sweden is Stockholm. || The capital of Sweden is Helsinki and the capital of Finland is Stockholm. || The capital of Finland is Stockholm and the capital of Sweden is Helsinki.
+@ Suomen pääkaupunki on Helsinki, ja Ruotsin pääkaupunki on Tukholma. = The capital of Finland is Helsinki and the capital of Sweden is Stockholm. || The capital of Sweden is Helsinki and the capital of Finland is Stockholm. || The capital of Finland is Stockholm and the capital of Sweden is Helsinki.
 - Ruotsin | Ruotsi | Sweden's | Ruotsi|n:gen::of
 @ Kanadan pääkaupunki ei ole Toronto vaan Ottawa. = The capital of Canada isn't Toronto but Ottawa. || The capital of Canada is Toronto, not Ottawa. || The capital of Canada isn't Ottawa but Toronto.
 - Kanadan | Kanada | Canada's | Kanada|n:gen::of
