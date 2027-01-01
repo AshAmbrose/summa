@@ -178,7 +178,7 @@ Object.assign(D.LESSONS, {
     [['a / the', 'huone', 'osoite', 'nainen', 'punainen'], ['of (-n)', 'huoneen', 'osoitteen', 'naisen', 'punaisen'], ['partitive', 'huonetta', 'osoitetta', 'naista', 'punaista'], ['in', 'huoneessa', 'osoitteessa', 'naisessa', 'punaisessa'], ['into', 'huoneeseen', 'osoitteeseen', 'naiseen', 'punaiseen'], ['several', 'huoneet', 'osoitteet', 'naiset', 'punaiset']],
     ['-e words: the e is doubled before most endings, and the partitive is -tta or -ttä.', '-nen words: nen turns into se before most endings, and the partitive is -sta or -stä.', 'A describing word takes the same ending as its noun: suomalaisessa perheessä.'],
     'osoite gets stronger, not weaker: one t in osoite, but two in osoitteen.'),
-  c7d: L('A word that ends in -i can belong to three groups. Newer words keep the i, many old ones change it to e.',
+  c7d: L('Words that end in -i fall into four groups. Newer words keep the i, and many old ones change it to e.',
     ['', 'hotelli', 'järvi', 'kieli', 'uusi'],
     [['a / the', 'hotelli', 'järvi', 'kieli', 'uusi'], ['of (-n)', 'hotellin', 'järven', 'kielen', 'uuden'], ['partitive', 'hotellia', 'järveä', 'kieltä', 'uutta'], ['in', 'hotellissa', 'järvessä', 'kielessä', 'uudessa'], ['into', 'hotelliin', 'järveen', 'kieleen', 'uuteen'], ['several', 'hotellit', 'järvet', 'kielet', 'uudet']],
     ['Like hotelli: pankki, tori, kahvi, banaani and most newer words.', 'Like järvi: nimi, talvi, lehti, Suomi.', 'Like kieli: pieni, suuri, meri, saari, with -ta or -tä in the partitive.', 'Like uusi: vesi, käsi, vuosi, kuukausi.'],
