@@ -1,0 +1,94 @@
+// Chapter 6, unit c6b: flats, houses and renting. Our own sentences.
+# c6b | Flats and houses
+
+## c6b1 | kinds of home | flat
+@ Tämä on pieni yksiö. = This is a small studio flat. || This is a big studio flat. || This is a small two-room flat.
+- yksiö | studio flat
+! yksiö, kaksio, kolmio :: These count rooms, not bedrooms. A yksiö has one main room, a kaksio two and a kolmio three. The kitchen and bathroom are not counted.
+@ Meillä on valoisa kaksio. = We have a bright two-room flat. || We have a bright three-room flat. || They have a bright two-room flat.
+- Meillä | me | we have | Mei:st:me → mei|llä:ade::(owner)
+- valoisa | bright
+- kaksio | two-room flat
+ph 0-1 poss we have
+@ Meidän kolmiossa on kaksi makuuhuonetta. = Our three-room flat has two bedrooms. || Our three-room flat has three bedrooms. || Their three-room flat has two bedrooms.
+- Meidän | me | our | Mei:st:me → mei|dän:gen
+- kolmiossa | kolmio | in the three-room flat | kolmio|ssa:ine::in
+- makuuhuonetta | makuuhuone | bedrooms | makuuhuone|tta:par::(after a number, not 1)
+@ Asun rivitalossa. = I live in a terraced house. || I live in a block of flats. || She lives in a terraced house.
+- rivitalossa | rivitalo | in a terraced house | rivitalo|ssa:ine::in
+@ Omakotitalo on usein kallis. = A detached house is often expensive. || A detached house is often cheap. || A terraced house is often expensive.
+- Omakotitalo | omakotitalo | a detached house
+- kallis | expensive
+! omakotitalo :: A house for one household, standing on its own. A rivitalo is a terraced house and a kerrostalo is a block of flats.
+
+## c6b2 | in the building
+@ Tämä kerrostalo on aika vanha. = This block of flats is quite old. || This block of flats is quite new. || This terraced house is quite old.
+- kerrostalo | block of flats
+@ Talossa on viisi kerrosta, mutta ei hissiä. = The building has five floors, but no lift. || The building has four floors, but no lift. || The building has five floors and a lift.
+- Talossa | talo | in the building | Talo|ssa:ine::in
+- kerrosta | kerros | floors | kerros|ta:par::(after a number, not 1)
+- ei | ei | no
+- hissiä | hissi | lift | hissi|ä:par::(negative)
+! ei hissiä :: When something is not there, the thing takes the partitive: hissi, but ei hissiä.
+? Asutko kerrostalossa? = Do you live in a block of flats?
+- kerrostalossa | kerrostalo | in a block of flats | kerrostalo|ssa:ine::in
+@ En, asun omakotitalossa. = No, I live in a detached house. || Yes, I live in a detached house. || No, I live in a terraced house.
+-! En | ei | no | E|n:p1
+- omakotitalossa | omakotitalo | in a detached house | omakotitalo|ssa:ine::in
+! En :: The word for no changes with the person, so in an answer about yourself it is usually en.
+@ Hissi ei toimi tänään. = The lift isn't working today. || The lift is working today. || The sauna isn't working today.
+- Hissi | hissi | the lift
+- ei | ei | isn't
+- toimi | toimia | working
+ph 1-2 neg isn't working
+@ Kerrostalossa on yhteinen sauna. = The block of flats has a shared sauna. || The terraced house has a shared sauna. || The block of flats has a shared laundry room.
+- Kerrostalossa | kerrostalo | in the block of flats | Kerrostalo|ssa:ine::in
+- yhteinen | shared
+
+## c6b3 | rent
+? Paljonko vuokra on? = How much is the rent?
+- vuokra | rent
+@ Vuokra on tuhat euroa kuussa. = The rent is a thousand euros a month. || The rent is a thousand euros a week. || The rent is two thousand euros a month.
+- euroa | euro | euros | euro|a:par::(amount)
+- Vuokra | vuokra | the rent
+- kuussa | kuu | a month | kuu|ssa:ine::in (a month)
+! kuussa :: Kuussa means in a month, so it is how you say a month or per month with prices.
+@ Asun vuokralla keskustassa. = I rent my home in the city centre. || I own my home in the city centre. || You rent your home in the city centre.
+! asua vuokralla :: Literally to live on rent. It means that you rent your home instead of owning it.
+@ Yksiö on halpa, mutta todella pieni. = The studio flat is cheap, but really small. || The studio flat is expensive, but really small. || The studio flat is cheap, but really dark.
+- Yksiö | yksiö | the studio flat
+- halpa | cheap
+@ Minun täytyy maksaa vuokra tänään. = I have to pay the rent today. || I have to pay the rent tomorrow. || I want to pay the rent today.
+- Minun | minä | I | Min|u:st:ä → u|n:gen::(must)
+-! täytyy | täytyä | have to / must
+- maksaa | to pay
+- vuokra | the rent
+ph 0-1 must I have to
+? Kuinka iso asunto on? = How big is the flat?
+- asunto | the flat
+@ Se on viisikymmentä neliötä. = It's fifty square metres. || It's fifteen square metres. || It's sixty square metres.
+-! Se | se | it
+- neliötä | neliö | square metres | neliö|tä:par::(after a number, not 1)
+! neliö :: Neliö means a square. When talking about homes it is short for neliömetri, square metre.
+
+## c6b4 | looking for a home
+@ Etsimme rauhallista asuntoa. = We're looking for a quiet flat. || We're looking for a cheap flat. || They're looking for a quiet flat.
+- rauhallista | rauhallinen | quiet | rauhalli|s:st:nen → s|ta:par::(matching)
+! etsiä :: The thing you are looking for takes the partitive, and so does the word that describes it: rauhallista asuntoa.
+@ Anna etsii halpaa yksiötä. = Anna is looking for a cheap studio flat. || Anna is looking for a big studio flat. || Anna is looking for a cheap two-room flat.
+- Anna | Anna | Anna
+- yksiötä | yksiö | studio flat | yksiö|tä:par::(object)
+@ Alue on rauhallinen ja viihtyisä. = The area is quiet and pleasant. || The area is noisy but pleasant. || The flat is quiet and pleasant.
+- Alue | alue | the area
+- rauhallinen | quiet
+- viihtyisä | pleasant
+! viihtyisä :: Said of a home or a place where you feel comfortable, a bit like cosy or pleasant.
+@ Meillä on mukavat naapurit. = We have nice neighbours. || We have a nice neighbour. || They have nice neighbours.
+- Meillä | me | we have | Mei:st:me → mei|llä:ade::(owner)
+- mukavat | mukava | nice | mukava|t:pl
+- naapurit | naapuri | neighbours | naapuri|t:pl
+ph 0-1 poss we have
+@ Haluamme asua keskustassa, mutta se on kallista. = We want to live in the city centre, but it's expensive. || We want to live in the city centre, and it's cheap. || We don't want to live in the city centre, because it's expensive.
+- asua | to live
+-! se | se | it
+- kallista | kallis | expensive | kallis|ta:par::(opinion)

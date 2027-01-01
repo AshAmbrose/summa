@@ -1,0 +1,97 @@
+// Chapter 7, unit c7a: places around town, when they're open and what people do there. Our own sentences.
+# c7a | Around town
+
+## c7a1 | places in town | flat
+@ Kirkko on torin vieressä. = The church is next to the market square. || The church is in the middle of the market square. || The museum is next to the market square.
+- Kirkko | kirkko | church
+- torin | tori | the market square | tori|n:gen
+! vieressä :: Vieressä means next to. It comes after the other word, which takes -n: torin vieressä, next to the market square.
+@ Kauppahalli on lähellä satamaa. = The market hall is near the harbour. || The market hall is far from the harbour. || The market hall is near the station.
+- Kauppahalli | kauppahalli | market hall
+- satamaa | satama | the harbour | satama|a:par::(near it)
+! kauppahalli :: A kauppahalli is an indoor market hall with food stalls. A tori is an open-air market square.
+@ Puistossa on pieni museo. = There's a small museum in the park. || There's a big museum in the park. || There's a small church in the park.
+- on | olla | there is
+- Puistossa | puisto | in the park | Puisto|ssa:ine::in
+- museo | museum
+@ Sairaala on yliopiston vieressä. = The hospital is next to the university. || The hospital is next to the library. || The pharmacy is next to the university.
+- on | olla | is
+- Sairaala | sairaala | hospital
+- yliopiston | yliopisto | the university | yliopisto|n:gen
+@ Keskustassa on kaksi apteekkia. = There are two pharmacies in the city centre. || There are two museums in the city centre. || There's one pharmacy in the city centre.
+- on | olla | there are
+- Keskustassa | keskusta | in the city centre | Keskusta|ssa:ine::in
+- apteekkia | apteekki | pharmacies | apteekki|a:par::(after a number, not 1)
+ph 2-3 num two pharmacies
+
+## c7a2 | open and closed
+@ Apteekki on auki kahdeksaan asti. = The pharmacy is open until eight. || The pharmacy is open from eight. || The library is open until eight.
+- on | olla | is
+- Apteekki | apteekki | pharmacy
+- kahdeksaan | kahdeksan | eight | kahdeks|a:st:an → a|an:ill
+! auki, kiinni :: Auki means open and kiinni means closed. They never change their form, even when you talk about many places.
+! asti :: Asti means until. A clock time before it takes the into ending: kahdeksaan asti, until eight.
+@ Maanantaisin museo on kiinni, mutta kirjasto on auki. = On Mondays the museum is closed, but the library is open. || On Mondays the museum is open, but the library is closed. || On Sundays the museum is closed, but the library is open.
+- Maanantaisin | maanantai | on Mondays | Maanantai|sin:evr::every (Monday)
+- museo | museum
+@ Huvipuisto ei ole auki talvella. = The amusement park isn't open in winter. || The amusement park is open in winter. || The amusement park isn't open in summer.
+- Huvipuisto | huvipuisto | amusement park
+- ei | ei | isn't
+- ole | olla | be | ol|e:st:la → e
+ph 1-2 neg isn't
+@ Kirjasto aukeaa vasta kymmeneltä. = The library doesn't open until ten. || The library doesn't open until nine. || The library doesn't close until ten.
+- vasta | vasta | not until
+- kymmeneltä | kymmenen | ten | kymmen|e:st:en → e|ltä:abl::at (time)
+? Onko apteekki vielä auki? = Is the pharmacy still open?
+@ Ei ole, se on jo kiinni. = No, it's already closed. || Yes, it's still open. || No, it isn't open yet.
+- vielä | vielä | still
+-! Ei | ei | it isn't
+- ole | olla | be | ol|e:st:la → e
+- jo | jo | already
+
+## c7a3 | things to do
+@ Kesällä käymme usein uimarannalla. = In summer we often go to the beach. || In winter we often go to the beach. || In summer we rarely go to the beach.
+- käymme | käydä | we go | käy|mme:p4
+- uimarannalla | uimaranta | to the beach | uimara|nn:gr:nt → nn:softened|a|lla:ade::on
+! uimarannalla :: A beach takes -lla, and nt softens to nn: uimaranta, uimarannalla. With käydä, English says to the beach.
+@ Lapset haluavat mennä huvipuistoon. = The children want to go to the amusement park. || The children don't want to go to the amusement park. || The children want to go to the swimming pool.
+- haluavat | haluta | want | halu|a:st:ta → a|vat:p6
+- huvipuistoon | huvipuisto | to the amusement park | huvipuisto|on:ill::to
+@ Elokuvateatterissa on tänään hyvä elokuva. = There's a good film on at the cinema today. || There's a bad film on at the cinema today. || There was a good film on at the cinema yesterday.
+- on | olla | there is
+- Elokuvateatterissa | elokuvateatteri | at the cinema | Elokuvateatteri|ssa:ine::in
+@ Liisa opiskelee yliopistossa. = Liisa studies at the university. || Liisa works at the university. || Liisa studies at the library.
+- opiskelee | opiskella | studies | opiskel|e:st:la → e|e:p3
+- yliopistossa | yliopisto | at the university | yliopisto|ssa:ine::in
+@ En halua syödä ravintolassa, koska se on kallista. = I don't want to eat in a restaurant, because it's expensive. || I want to eat in a restaurant, although it's expensive. || I don't want to eat at home, because it's expensive.
+- on | olla | is
+-! En | ei | I don't | E|n:p1
+- halua | haluta | want
+- ravintolassa | ravintola | in a restaurant | ravintola|ssa:ine::in
+ph 0-1 neg I don't want
+
+## c7a4 | getting there
+@ Odotamme junaa rautatieasemalla. = We're waiting for a train at the railway station. || We're waiting for a bus at the railway station. || We're waiting for a train at the airport.
+- Odotamme | odottaa | we're waiting for | Odo|t:gr:tt → t:softened|a|mme:p4
+- junaa | juna | a train | juna|a:par::(object)
+- rautatieasemalla | rautatieasema | at the railway station | rautatieasema|lla:ade::at
+! asemalla :: Stations take -lla: rautatieasemalla (at the railway station), lentoasemalla (at the airport), linja-autoasemalla (at the bus station).
+@ Anna odottaa ystävää pysäkillä. = Anna is waiting for a friend at the stop. || Anna is waiting for a bus at the stop. || Anna is waiting for a friend at the station.
+- odottaa | odottaa | is waiting for | odotta|a:p3
+- ystävää | ystävä | a friend | ystävä|ä:par::(object)
+- pysäkillä | pysäkki | at the stop | pysä|k:gr:kk → k:softened|i|llä:ade::at
+! pysäkillä :: A bus or tram stop takes -lla or -llä, and kk softens to k: pysäkki, pysäkillä.
+? Missä lentoasema on? = Where is the airport?
+@ Se on kaukana keskustasta. = It's far from the city centre. || It's close to the city centre. || It's in the city centre.
+- lentoasema | airport
+- Se | se | it
+- kaukana | kaukana | far
+- keskustasta | keskusta | from the city centre | keskusta|sta:ela::from
+@ Satamassa on iso laiva. = There's a big ship in the harbour. || There's a small ship in the harbour. || There's a big ship on the beach.
+- on | olla | there is
+- Satamassa | satama | in the harbour | Satama|ssa:ine::in
+- laiva | ship
+@ Mummo käy sunnuntaisin kirkossa. = Grandma goes to church on Sundays. || Grandma goes to church on Saturdays. || Grandpa goes to church on Sundays.
+-! käy | käydä | goes
+- kirkossa | kirkko | to church | kir|k:gr:kk → k:softened|o|ssa:ine::in
+! käydä kirkossa :: With käydä, the place you visit takes -ssa or -lla: käyn kirkossa, I go to church.

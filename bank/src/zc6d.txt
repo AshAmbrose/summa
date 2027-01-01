@@ -1,0 +1,93 @@
+// Chapter 6, unit c6d: onto, on and off. The outside cases, and home and outdoors. Our own sentences.
+# c6d | Onto, on, off
+
+## c6d1 | at the market | flat
+@ Mikko on torilla. = Mikko is at the market. || Mikko is going to the market. || Mikko is coming from the market.
+! torilla :: -lla or -llä means on or at. A market square is an open place, so you are torilla.
+@ Menen torille. = I'm going to the market. || I'm at the market. || I'm coming from the market.
+- torille | tori | to the market | tori|lle:all::to
+@ Tulemme torilta. = We're coming from the market. || We're going to the market. || They're coming from the market.
+- torilta | tori | from the market | tori|lta:abl::from
+! torille, torilla, torilta :: These three go together: -lle is to, -lla is at or on, and -lta is from. Depending on the vowels in the word, -lla and -lta can also be -llä and -ltä.
+@ Ostamme kalaa torilta. = We buy fish at the market. || We eat fish at the market. || We buy bread at the market.
+- Ostamme | ostaa | we buy | Osta|mme:p4
+- kalaa | kala | fish | kala|a:par::some
+! ostaa torilta :: Finnish buys things from a place, so it says torilta where English says at the market.
+@ Emme mene tänään torille, koska sataa. = We're not going to the market today, because it's raining. || We're going to the market today, although it's raining. || We're not going to the market tomorrow, because it's raining.
+-! Emme | ei | we aren't | E|mme:p4
+-! mene | mennä | going
+-! sataa | sataa | it's raining | sata|a:p3
+ph 0-1 neg we're not going
+
+## c6d2 | on the furniture
+@ Kissa nukkuu tuolilla. = The cat is sleeping on the chair. || The cat is sleeping on the sofa. || The dog is sleeping on the chair.
+- nukkuu | nukkua | is sleeping | nukku|u:p3
+- tuolilla | tuoli | on the chair | tuoli|lla:ade::on
+@ Kissa hyppää pöydälle. = The cat jumps onto the table. || The cat jumps off the table. || The cat is sleeping on the table.
+- hyppää | hypätä | jumps | hy|pp:gr:p → pp:strengthened|ä:st:tä → ä|ä:p3
+- pöydälle | pöytä | onto the table | pöy|d:gr:t → d:softened|ä|lle:all::onto
+@ Lusikka putoaa pöydältä lattialle. = The spoon falls off the table onto the floor. || The spoon falls off the chair onto the floor. || The knife falls off the table onto the floor.
+- Lusikka | lusikka | the spoon
+- putoaa | pudota | falls | pu|t:gr:d → t:strengthened|o|a:st:ta → a|a:p3
+- pöydältä | pöytä | off the table | pöy|d:gr:t → d:softened|ä|ltä:abl::off
+- lattialle | lattia | onto the floor | lattia|lle:all::onto
+! pöydälle, pöydältä :: Pöytä softens t to d before these endings: pöydälle (onto the table), pöydällä (on it), pöydältä (off it).
+@ Mikko laittaa rahaa pöydälle. = Mikko puts some money on the table. || Mikko takes some money off the table. || Mikko puts some money in the cupboard.
+- laittaa | laittaa | puts | laitta|a:p3
+- rahaa | raha | money | raha|a:par::some
+@ Koira nukkuu lattialla, koska sohvalla nukkuu kissa. = The dog is sleeping on the floor, because the cat is sleeping on the sofa. || The cat is sleeping on the floor, because the dog is sleeping on the sofa. || The dog is sleeping on the floor, because the cat is sleeping on the chair.
+-! nukkuu | nukkua | is sleeping | nukku|u:p3
+- lattialla | lattia | on the floor | lattia|lla:ade::on
+! sohvalla nukkuu kissa :: When the place comes first, the new thing comes last: sohvalla nukkuu kissa means there is a cat sleeping on the sofa.
+
+## c6d3 | outdoors and home
+@ Koira haluaa ulos. = The dog wants to go out. || The dog wants to come in. || The dog doesn't want to go out.
+- haluaa | haluta | wants | halu|a:st:ta → a|a:p3
+- ulos | ulos | out
+! ulos, ulkona, ulkoa :: Ulos is (to) outside, ulkona is outside and ulkoa is from outside. Their endings are not the usual ones, so learn the three words together.
+@ Lapset leikkivät ulkona pihalla. = The children are playing outside in the yard. || The children are playing indoors. || The children are coming in from the yard.
+- leikkivät | leikkiä | are playing | leikki|vät:p6
+@ Isä tulee ulkoa ja juo kuumaa teetä. = Dad comes in from outside and drinks hot tea. || Dad goes outside and drinks hot tea. || Dad comes in from outside and drinks hot coffee.
+-! juo | juoda | drinks
+- tulee | tulla | comes | tul|e:st:la → e|e:p3
+- ulkoa | ulkoa | from outside
+- kuumaa | kuuma | hot | kuuma|a:par
+- teetä | tee | tea | tee|tä:par::some
+@ Pekka lähtee kotoa kello seitsemän. = Pekka leaves home at seven. || Pekka comes home at seven. || Pekka leaves home at six.
+- lähtee | lähteä | leaves | lähte|e:p3
+! kotiin, kotona, kotoa :: Kotiin is (to) home, kotona is at home and kotoa is from home. Kotona and kotoa don't use the usual endings.
+? Oletko jo kotona? = Are you home yet?
+@ En ole, olen vielä asemalla. = No, I'm still at the station. || No, I'm still at work. || No, she's still at the station.
+-! Oletko | olla | are you | Ol|e:st:la → e|t:p2|ko:ko
+-! jo | jo | already / yet
+-! En | ei | I'm not | E|n:p1
+- ole | olla | be | ol|e
+-! vielä | vielä | still
+- asemalla | asema | at the station | asema|lla:ade::at
+ph 0-1 neg I'm not
+
+## c6d4 | other places with -lla
+@ Aino juo kahvia parvekkeella. = Aino is drinking coffee on the balcony. || Aino is drinking tea on the balcony. || Aino is drinking coffee in the kitchen.
+-! juo | juoda | is drinking
+- Aino | Aino | Aino
+- parvekkeella | parveke | on the balcony | parve|kk:gr:k → kk:strengthened|ee:st:e → ee|lla:ade::on
+@ Soitan Liisalle illalla. = I'll call Liisa in the evening. || Liisa will call me in the evening. || I'll call Liisa in the morning.
+- Soitan | soittaa | I'll call | Soi|t:gr:tt → t:softened|a|n:p1
+- Liisalle | Liisa | Liisa | Liisa|lle:all::to
+! soittaa + -lle :: The person you phone takes -lle: soitan Liisalle, I'll call Liisa.
+@ Mummo on matkalla asemalle. = Grandma is on her way to the station. || Grandma is on her way from the station. || Grandpa is on his way to the station.
+- Mummo | mummo | Grandma
+- matkalla | matka | on the way | matka|lla:ade::on
+- asemalle | asema | to the station | asema|lle:all::to
+! asemalla, matkalla :: Some places and situations simply take -lla: asemalla (at the station), pihalla (in the yard), matkalla (on the way), lomalla (on holiday), kurssilla (on a course). Learn the ending with the word.
+? Tuleeko Ville tänään kurssille? = Is Ville coming to the course today?
+@ Ei tule, hän on lomalla. = No, he's on holiday. || No, he's at work. || No, I'm on holiday.
+- Tuleeko | tulla | is … coming | Tul|e:st:la → e|e:p3|ko:ko
+- kurssille | kurssi | to the course | kurssi|lle:all::to
+-! Ei | ei | isn't
+-! tule | tulla | coming
+- lomalla | loma | on holiday | loma|lla:ade::on
+ph 0-1 neg isn't coming
+@ Lapset tulevat rannalta kotiin. = The children are coming home from the beach. || The children are going from home to the beach. || The children are coming home from the market.
+- tulevat | tulla | are coming | tul|e:st:la → e|vat:p6
+- rannalta | ranta | from the beach | ra|nn:gr:nt → nn:softened|a|lta:abl::from

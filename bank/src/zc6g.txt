@@ -1,0 +1,101 @@
+// Chapter 6, unit c6g: commands to one person, on moving day. Our own sentences.
+# c6g | Do this, don't do that
+
+## c6g1 | come in | flat
+@ Tule vain sisään! = Do come in! || Do come out! || Don't come in!
+- Tule | tulla | come
+- vain | just
+- sisään | in
+! Telling someone to do something :: Take the minä form and drop the -n: tulen, I come, gives tule, come. This is how you speak to one person.
+@ Ole hyvä ja avaa ovi. = Please open the door. || Please shut the door. || Please open the window.
+- Ole | olla | be | Ol|e:st:la → e
+- avaa | avata | open
+! Ole hyvä :: Finnish has no exact word for please. Ole hyvä ja, literally be good and, makes a request polite. A friendly voice often does the same job.
+@ Ota tuo laatikko. = Take that box. || Take that bag. || Bring that box.
+- Ota | ottaa | take
+- laatikko | box
+! No ending on the thing :: When a command is about one whole thing, that thing usually has no ending: avaa ovi, ota laatikko.
+@ Kanna laatikot sisään. = Carry the boxes in. || Carry the boxes out. || Carry the box in.
+- Kanna | kantaa | carry
+@ Laita lamppu pöydälle. = Put the lamp on the table. || Put the lamp under the table. || Put the book on the table.
+- Laita | laittaa | put | Lai|t:gr:tt → t|a
+- lamppu | lamp
+- pöydälle | pöytä | on the table | pöy|d:gr:t → d:softened|ä|lle:all::onto
+
+## c6g2 | where things go
+@ Vie sohva olohuoneeseen. = Take the sofa into the living room. || Take the sofa into the bedroom. || Take the table into the living room.
+- Vie | viedä | take
+- olohuoneeseen | olohuone | into the living room | olohuon|ee:st:e → ee|seen:ill::into
+- sohva | sofa
+! vie :: Vie means take something to another place. Bringing something here is a different verb, tuoda.
+@ Laita matto lattialle. = Put the rug on the floor. || Take the rug off the floor. || Put the rug on the sofa.
+- Laita | laittaa | put | Lai|t:gr:tt → t|a
+- matto | rug
+- lattialle | lattia | on the floor | lattia|lle:all::onto
+@ Siirrä tuolit keittiöön. = Move the chairs into the kitchen. || Move the chairs out of the kitchen. || Move the chair into the kitchen.
+- Siirrä | siirtää | move
+- tuolit | tuoli | the chairs | tuoli|t:pl
+@ Istu tähän ja juo kahvia. = Sit here and have some coffee. || Stand here and have some coffee. || Sit here and have some tea.
+- Istu | istua | sit
+- tähän | tämä | here | tä:st:tämä → tä|hän:ill::to (this spot)
+- juo | juoda | drink
+? Mihin lamppu tulee? = Where does the lamp go?
+- Mihin | mikä | where | Mi|hin:ill::to
+-! tulee | tulla | goes | tul|e:st:la → e|e:p3
+@ Laita se makuuhuoneeseen. = Put it in the bedroom. || Put it in the bathroom. || Take it out of the bedroom.
+- Laita | laittaa | put | Lai|t:gr:tt → t|a
+- se | se | it
+- makuuhuoneeseen | makuuhuone | into the bedroom | makuuhuon|ee:st:e → ee|seen:ill::into
+
+## c6g3 | don't
+@ Älä mene vielä! = Don't go yet! || Don't come yet! || Go now!
+- Älä | don't
+- mene | mennä | go
+- vielä | yet
+ph 0-1 neg don't go
+! Don't :: To tell one person not to do something, use älä and the same short form: mene, go, but älä mene, don't go.
+@ Älä avaa ikkunaa, täällä on kylmä. = Don't open the window, it's cold in here. || Don't close the window, it's cold in here. || Don't open the window, it's hot in here.
+- avaa | avata | open
+- ikkunaa | ikkuna | the window | ikkuna|a:par::(after don't)
+- täällä | in here
+ph 0-1 neg don't open
+! After älä :: As after other negatives, the thing takes the partitive: avaa ikkuna, but älä avaa ikkunaa.
+@ Älä nosta sohvaa yksin! = Don't lift the sofa on your own! || Don't lift the table on your own! || Lift the sofa on your own!
+- nosta | nostaa | lift
+- sohvaa | sohva | the sofa | sohva|a:par::(after don't)
+- yksin | on your own
+ph 0-1 neg don't lift
+@ Ville, älä istu siinä, tule auttamaan! = Ville, don't sit there, come and help! || Ville, don't stand there, come and help! || Ville, sit there, don't come and help!
+- Ville | Ville
+- istu | istua | sit
+ph 1-2 neg don't sit
+- siinä | se | there
+- tule | tulla | come
+- auttamaan | auttaa | and help | autta|ma:inf|an:ill::to (do)
+@ Älä päästä kissaa ulos! = Don't let the cat out! || Don't let the dog out! || Let the cat out!
+-! päästä | päästää | let
+ph 0-1 neg don't let
+- kissaa | kissa | the cat | kissa|a:par::(after don't)
+- ulos | out
+
+## c6g4 | a busy day
+@ Sulje ovi, koska kissa on eteisessä. = Shut the door, because the cat is in the hall. || Open the door, because the cat is in the hall. || Shut the door, because the cat is in the kitchen.
+- Sulje | sulkea | shut | Sul|j:gr:k → j:softened|e
+- eteisessä | eteinen | in the hall | etei|se:st:nen → se|ssä:ine::in
+@ Ole hiljaa, vauva nukkuu. = Be quiet, the baby is asleep. || Be quiet, the baby is awake. || Be quiet, the dog is asleep.
+- nukkuu | nukkua | is asleep | nukku|u:p3
+@ Odota vähän, etsin avainta. = Wait a moment, I'm looking for the key. || Wait a moment, she's looking for the key. || Wait a moment, I'm looking for the cat.
+- etsin | etsiä | I'm looking for | etsi|n:p1
+- Odota | odottaa | wait
+- vähän | a moment
+? Voinko auttaa? = Can I help?
+- auttaa | to help
+@ Voit, vie tämä matto ulos. = Yes, take this rug outside. || Yes, bring this rug inside. || No, leave this rug outside.
+- Voit | voida | yes, you can | voi|t:p2
+- vie | viedä | take
+- matto | rug
+- ulos | out
+! Voit :: Finnish often answers yes by repeating the verb: Voinko auttaa? Voit. (Can I? You can.)
+@ Soita Mikolle illalla. = Ring Mikko in the evening. || Ring Mikko in the morning. || Visit Mikko in the evening.
+- Soita | soittaa | ring
+- Mikolle | Mikko | Mikko | Mi|k:gr:kk → k:softened|o|lle:all::(to)

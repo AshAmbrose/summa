@@ -1,0 +1,103 @@
+// Chapter 7, unit c7e: here, there and over there, with simple directions around town. Our own sentences.
+# c7e | Here, there, over there
+
+## c7e1 | where is it? | flat
+@ Apteekki on tuolla. = The pharmacy is over there. || The pharmacy is here. || The café is over there.
+- tuolla | over there
+! Three places :: Täällä is here, tuolla is over there, somewhere you can point at, and siellä is there, a place you can't see or have just talked about.
+@ Täällä on kiva puisto. = There's a nice park here. || There's a nice park over there. || There's a nice café here.
+- Täällä | here
+- puisto | park
+ph 0-1 exist there is
+@ Pysäkki on tässä. = The stop is right here. || The stop is over there. || The station is right here.
+- Pysäkki | pysäkki | stop
+- tässä | tämä | right here | tä:st:tämä → tä|ssä:ine
+! täällä and tässä :: Täällä is a wide here, such as this town or this building. Tässä is a small spot, right by you.
+@ Täällä ei ole pankkia. = There's no bank here. || There's a bank here. || There's no pharmacy here.
+-! ei | ei | there isn't
+- pankkia | pankki | a bank | pankki|a:par::(negative)
+ph 1-2 neg there isn't
+? Missä museo on? = Where is the museum?
+@ Se on tuolla, torin vieressä. = It's over there, next to the market square. || It's over there, behind the market square. || It's over there, next to the station.
+- museo | museum
+- torin | tori | the market square | tori|n:gen
+- vieressä | next to
+
+## c7e2 | coming and going
+@ Tule tänne! = Come here! || Go over there! || Don't come here!
+-! Tule | tulla | come
+- tänne | to here
+! Here has three forms :: Tänne is to here, täällä is in here and täältä is from here. Tuonne, tuolla, tuolta and sinne, siellä, sieltä work the same way.
+@ Bussi tulee tuolta. = The bus is coming from over there. || The bus is going over there. || The tram is coming from over there.
+- tulee | tulla | comes | tul|e:st:la → e|e:p3
+- tuolta | from over there
+? Milloin menet kirjastoon? = When are you going to the library?
+@ Menen sinne illalla. = I'm going there in the evening. || I'm going there in the morning. || I'm coming from there in the evening.
+- Milloin | when
+- sinne | there
+! sinne :: With a verb of going, use the to-form: menen sinne, I'm going there. siellä is only for being there.
+@ Mennäänkö tuonne istumaan? = Shall we go and sit over there? || Shall we go and sit here? || Shall we go and eat over there?
+- tuonne | over there
+- istumaan | istua | to sit | istu|ma:inf|an:ill::to (do)
+@ Tuolla on penkki, voimme istua siihen. = There's a bench over there, we can sit on it. || There's a chair over there, we can sit on it. || There's a bench over there, you can sit on it.
+- penkki | bench
+- siihen | se | on it
+ph 0-1 exist there is
+! istua siihen :: Finnish uses the to-form for where you sit down: istun siihen. Once you are sitting, it is istun siinä.
+
+## c7e3 | this spot and that spot
+@ Mene tästä suoraan. = Go straight on from here. || Turn right here. || Go straight on to here.
+- Mene | mennä | go
+- tästä | tämä | from here | tä:st:tämä → tä|stä:ela::from
+- suoraan | straight on
+@ Käänny siitä vasemmalle. = Turn left there. || Turn right there. || Go straight on there.
+- Käänny | kääntyä | turn
+-! siitä | se | there | sii|tä:ela::from
+- vasemmalle | vasen | to the left | vasem|ma:st:n → ma|lle:all::to
+! siitä :: Directions often use the from-form for the spot where you turn: käänny siitä, turn there.
+@ Älä jätä pyörää tuohon. = Don't leave the bike there. || Leave the bike there. || Don't leave the car there.
+- jätä | jättää | leave
+- pyörää | pyörä | the bike | pyörä|ä:par::(after don't)
+- tuohon | tuo | there | tuo|hon:ill::to (that spot)
+ph 0-1 neg don't leave
+@ Tuosta lähtee bussi keskustaan. = A bus to the city centre leaves from just there. || A bus from the city centre stops just there. || A train to the city centre leaves from just there.
+- Tuosta | tuo | from there | Tuo|sta:ela::from
+- lähtee | lähteä | leaves | lähte|e:p3
+- keskustaan | keskusta | to the city centre | keskusta|an:ill
+! This and that spot :: Tässä comes from tämä, siinä from se and tuossa from tuo. Each has a to-form, an in-form and a from-form: tähän, tässä, tästä; siihen, siinä, siitä; tuohon, tuossa, tuosta.
+@ Tästä on torille vain viisi minuuttia. = It's only five minutes from here to the market square. || It's only five minutes from the market square to the station. || It's only fifteen minutes from here to the market square.
+- Tästä | tämä | from here | Tä:st:tämä → tä|stä:ela::from
+- torille | tori | to the market square | tori|lle:all::to
+- vain | only
+
+## c7e4 | asking the way
+? Onko tässä lähellä kahvilaa? = Is there a café near here?
+@ On, tuossa kirkon vieressä. = Yes, just there next to the church. || Yes, just there next to the library. || No, not near the church.
+- Onko | olla | is there | On|ko:ko
+- lähellä | near
+- kahvilaa | kahvila | a café | kahvila|a:par::(any)
+- On | olla | yes, there is
+- tuossa | tuo | just there | tuo|ssa:ine
+- kirkon | kirkko | the church | kir|k:gr:kk → k:softened|o|n:gen
+@ Käymme usein Turussa, koska Anna asuu siellä. = We often go to Turku because Anna lives there. || We often go to Turku because Anna works there. || Anna often comes here because we live here.
+- siellä | there
+? Käytkö tänään kaupassa? = Are you going to the shop today?
+@ Käyn, tarvitsetko sieltä jotain? = Yes, do you need anything from there? || No, do you need anything from there? || Yes, do you want to come there with me?
+- Käytkö | käydä | are you going | Käy|t:p2|kö:ko
+- Käyn | käydä | yes, I am | Käy|n:p1
+- tarvitsetko | tarvita | do you need | tarvi|tse:st:ta → tse|t:p2|ko:ko
+- sieltä | from there
+- jotain | anything
+@ Anteeksi, miten pääsen täältä satamaan? = Excuse me, how do I get to the harbour from here? || Excuse me, how do I get here from the harbour? || Excuse me, how do I get to the station from here?
+- miten | how
+- pääsen | päästä | I get | pääs|e:st:tä → e|n:p1
+-! täältä | from here
+- satamaan | satama | to the harbour | satama|an:ill::to
+@ Kauppahalli on siinä, mutta se ei ole vielä auki. = The market hall is just there, but it isn't open yet. || The market hall is just there, but it isn't closed yet. || The market hall is just there, and it's already open.
+- Kauppahalli | kauppahalli | market hall
+-! ei | ei | isn't
+- siinä | se | just there
+- ole | olla | is | ol|e:st:la → e
+- vielä | yet
+- auki | open
+ph 5-6 neg isn't

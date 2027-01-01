@@ -1,0 +1,99 @@
+// Chapter 6, unit c6f: this, that and it. Our own sentences.
+# c6f | This, that and it
+
+## c6f1 | this and that | flat
+@ Tämä sänky on leveä. = This bed is wide. || This bed is narrow. || This sofa is wide.
+- Tämä | this
+- sänky | bed
+- leveä | wide
+@ Tuo pöytä on matala. = That table is low. || That table is high. || That chair is low.
+- Tuo | tuo | that
+- matala | low
+! tämä and tuo :: Tämä is this, something close to you. Tuo is that, something you can point at a bit further away.
+@ Tämä matto on pehmeä. = This rug is soft. || This rug is hard. || This bed is soft.
+- matto | rug
+- pehmeä | soft
+@ Tuo kaappi on korkea. = That cupboard is tall. || That cupboard is low. || That shelf is tall.
+- kaappi | cupboard
+- korkea | tall / high
+@ Tämä laatikko on painava. = This box is heavy. || This box is light. || This bag is heavy.
+- laatikko | box
+- painava | heavy
+
+## c6f2 | it
+? Onko sohva uusi? = Is the sofa new?
+@ Ei, se on vanha, mutta se on puhdas. = No, it's old, but it's clean. || No, it's old, and it's dirty. || Yes, it's new, and it's clean.
+-! Ei | ei | no
+-! se | se | it
+- vanha | old
+- puhdas | clean
+! se :: Se usually means it: something already mentioned. Here se is the sofa from the question.
+@ Minulla on uusi sänky, ja se on todella leveä. = I have a new bed, and it's really wide. || I have a new bed, and it's really narrow. || I have an old bed, and it's really wide.
+- Minulla | minä | I have | Min|u:st:ä → u|lla:ade::(owner)
+ph 0-1 poss I have
+@ Keittiö on pieni, mutta siisti. = The kitchen is small but tidy. || The kitchen is big but tidy. || The kitchen is small and messy.
+- siisti | tidy
+? Millainen tuo asunto on? = What's that flat like?
+@ Se on pieni ja vanha, mutta pidän siitä. = It's small and old, but I like it. || It's big and old, but I like it. || It's small and old, and I don't like it.
+-! Se | se | it
+- pidän | pitää | I like | pi|d:gr:t → d:softened|ä|n:p1
+-! siitä | se | it | sii|tä:ela
+! tää, toi, se :: In everyday speech people usually say tää for tämä and toi for tuo. Se stays se.
+@ Parveke on kapea, mutta pitkä. = The balcony is narrow but long. || The balcony is wide and long. || The balcony is narrow but short.
+- Parveke | balcony
+- kapea | narrow
+- pitkä | long
+
+## c6f3 | these, those and they
+@ Nämä tuolit ovat kovat. = These chairs are hard. || These chairs are soft. || This chair is hard.
+- tuolit | tuoli | chairs | tuoli|t:pl
+- ovat | olla | are | o|vat:p6
+- kovat | kova | hard | kova|t:pl
+! nämä, nuo, ne :: The plural of tämä is nämä (these), of tuo nuo (those) and of se ne (they, for things). In speech you often hear nää and noi.
+@ Nuo ikkunat ovat likaiset. = Those windows are dirty. || Those windows are clean. || These windows are dirty.
+- Nuo | those
+- ikkunat | ikkuna | windows | ikkuna|t:pl
+- ovat | olla | are | o|vat:p6
+- likaiset | likainen | dirty | likai|se:st:nen → se|t:pl
+! Nämä tuolit ovat kovat :: When you talk about particular things like these, the describing word can take the plural -t too: ikkunat ovat likaiset. Later you will also meet another ending here, as in tuolit ovat kovia.
+@ Nämä lasit eivät ole puhtaat. = These glasses aren't clean. || These glasses are clean. || These cups aren't clean.
+- lasit | lasi | glasses | lasi|t:pl
+- eivät | ei | aren't | ei|vät:p6
+-! ole | olla | are | ol|e:st:la → e
+- puhtaat | puhdas | clean | puh|t:gr:d → t:strengthened|aa:st:as → aa|t:pl
+ph 2-3 neg aren't
+? Ovatko nämä pyyhkeet likaiset? = Are these towels dirty?
+@ Eivät, ne ovat puhtaat. = No, they're clean. || Yes, they're dirty. || No, they're old.
+-! Eivät | ei | no | Ei|vät:p6
+- ovat | olla | are | o|vat:p6
+- ne | they
+- puhtaat | puhdas | clean | puh|t:gr:d → t:strengthened|aa:st:as → aa|t:pl
+! Eivät :: The Finnish no is a verb, so it can change with the person. In an answer about they, you can say eivät.
+@ Nuo kengät ovat vanhat, mutta ne ovat mukavat. = Those shoes are old, but they're comfortable. || Those shoes are new, but they're comfortable. || Those shoes are old, but they're cheap.
+- ovat | olla | are | o|vat:p6
+- vanhat | vanha | old | vanha|t:pl
+-! mukavat | mukava | comfortable | mukava|t:pl
+
+## c6f4 | why and which
+@ Asunto on sotkuinen, koska muutamme tänään. = The flat is messy because we're moving today. || The flat is tidy because we're moving today. || The flat is messy because they're moving today.
+- sotkuinen | messy
+- muutamme | muuttaa | we're moving | muu|t:gr:tt → t:softened|a|mme:p4
+@ En halua tuota mattoa, koska se on likainen. = I don't want that rug, because it's dirty. || I want that rug, because it's clean. || I don't want that sofa, because it's dirty.
+-! En | ei | I don't | E|n:p1
+- halua | haluta | want
+- tuota | tuo | that | tuo|ta:par::(negative)
+- mattoa | matto | rug | matto|a:par::(negative)
+- likainen | dirty
+ph 0-1 neg I don't want
+@ Tuo laukku on kevyt, koska se on tyhjä. = That bag is light because it's empty. || That bag is heavy because it's full. || That box is light because it's empty.
+- laukku | bag
+- kevyt | light
+- tyhjä | empty
+@ Onko tämä tuoli kova vai pehmeä? = Is this chair hard or soft? || Is this chair old or new? || Is that bed hard or soft?
+- Onko | olla | is | On|ko:ko
+- tuoli | chair
+- kova | hard
+! vai :: In a question, vai is the or that asks you to choose one of two.
+@ Pöytä on uusi, mutta nämä tuolit ovat vanhat. = The table is new, but these chairs are old. || The table is old, but these chairs are new. || The table is new, but those beds are old.
+- ovat | olla | are | o|vat:p6
+- vanhat | vanha | old | vanha|t:pl

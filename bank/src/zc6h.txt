@@ -1,0 +1,89 @@
+// Chapter 6, unit c6h: booking a weekly sauna slot by phone. Our own sentences.
+# c6h | Booking a sauna slot
+
+## c6h1 | calling | flat
+@ Huoltoyhtiö Virtanen, hyvää päivää. = Virtanen Maintenance, good afternoon. || Virtanen Maintenance, good evening. || Virtanen Taxis, good afternoon.
+- Huoltoyhtiö | maintenance company
+- Virtanen | Virtanen (surname)
+- hyvää | hyvä | good | hyvä|ä:par::(greeting)
+- päivää | päivä | day | päivä|ä:par::(greeting)
+! huoltoyhtiö :: In Finland a block of flats often has a huoltoyhtiö, a company that looks after the building.
+? Huoltoyhtiö Virtanen, hyvää päivää. = Virtanen Maintenance, good afternoon.
+@ Hei, täällä on Liisa Nieminen. = Hello, this is Liisa Nieminen. || Hello, this is Anna Nieminen. || Goodbye, this is Liisa Nieminen.
+- Nieminen | Nieminen (surname)
+- Hei | hei | hello
+! täällä on :: On the phone, täällä on and a name means this is. Literally it is here is.
+@ Haluaisin varata saunavuoron. = I would like to book a sauna slot. || We would like to book a sauna slot. || I would like to book a laundry slot.
+- Haluaisin | haluta | I would like | Halua|isi:cond|n:p1
+- saunavuoron | saunavuoro | a sauna slot | saunavuoro|n:acc::(whole thing)
+! haluaisin :: Haluaisin means I would like. It is a politer way to ask than haluan, I want.
+@ Mä oon uusi asukas. = I'm a new resident. || I'm looking for a new flat. || She is a new resident.
+~ Olen uusi asukas.
+- asukas | resident
+? Mikä teidän asunnon numero on? = What is your flat number?
+@ Se on B kaksitoista. = It's B twelve. || It's B twenty. || It's D twelve.
+- Se | se | it
+- B | B (stairwell letter)
+! B kaksitoista :: A Finnish flat number often has a letter for the stairwell and then the number of the flat.
+@ Mikä teidän asunnon numero on? = What is your flat number? || What is your phone number? || Where is your flat?
+- teidän | te | your | tei:st:te → tei|dän:gen
+- asunnon | asunto | of the flat | asu|nn:gr:nt → nn:softened|o|n:gen
+
+## c6h2 | choosing a time
+@ Onko torstaina vapaata vuoroa? = Is there a free slot on Thursday? || Is there a free slot on Tuesday? || Is your slot on Thursday?
+- vapaata | vapaa | free | vapaa|ta:par
+- vuoroa | vuoro | slot / turn | vuoro|a:par
+@ Hetkinen, mä katson. = Just a moment, I'll have a look. || Just a moment, I'll call. || Just a moment, you have a look.
+~ Hetkinen, katson.
+- Hetkinen | just a moment
+- katson | katsoa | I'll look | katso|n:p1
+? Onko torstaina vapaata vuoroa? = Is there a free slot on Thursday?
+@ Torstaina ei valitettavasti ole vapaata. = Unfortunately there's nothing free on Thursday. || Unfortunately there's nothing free on Tuesday. || Luckily there's something free on Thursday.
+- ei | ei | not
+- valitettavasti | unfortunately
+- ole | olla | is | ol|e:st:la → e
+- vapaata | vapaa | anything free | vapaa|ta:par
+@ Käykö teille perjantaina kuudelta? = Would Friday at six suit you? || Would Friday at seven suit you? || Would Saturday at six suit you?
+- teille | te | you | tei:st:te → tei|lle:all::for (you)
+! teille :: Te and teille are used for several people, and also to speak politely to one person.
+? Käykö teille perjantaina kuudelta? = Would Friday at six suit you?
+@ Kuudelta mä en ehdi, käykö kahdeksalta? = I can't make it at six, would eight work? || I can't make it at eight, would six work? || I can't make it at six, would seven work?
+- ehdi | ehtiä | make it
+~ Kuudelta en ehdi, käykö kahdeksalta?
+- käykö | käydä | does it work | käy|kö:ko
+ph 2-3 neg I can't make it
+! kuudelta :: A clock time with -lta or -ltä means at: kuudelta, at six.
+? Kuudelta mä en ehdi, käykö kahdeksalta? = I can't make it at six, would eight work?
+@ Sopii, se vuoro on vapaa. = That's fine, that slot is free. || That's fine, that slot is taken. || That's fine, the whole evening is free.
+- se | se | that
+- vuoro | slot / turn
+- vapaa | free
+
+## c6h3 | price and goodbye
+@ Paljonko saunavuoro maksaa kuussa? = How much does a sauna slot cost a month? || How much does a sauna slot cost a week? || When is the sauna slot each month?
+- saunavuoro | sauna slot
+- kuussa | kuu | a month | kuu|ssa:ine::(a month)
+? Paljonko saunavuoro maksaa kuussa? = How much does a sauna slot cost a month?
+@ Se maksaa kymmenen euroa kuussa. = It costs ten euros a month. || It costs twelve euros a month. || It costs ten euros a week.
+- kuussa | kuu | a month | kuu|ssa:ine::(a month)
+- Se | se | it
+@ Selvä, vuoro alkaa kuudelta. = Right, the slot starts at six. || Right, the slot ends at six. || Right, the slot starts at seven.
+- alkaa | alkaa | starts | alka|a:p3
+- vuoro | slot / turn
+@ Täytyykö mun maksaa heti? = Do I have to pay straight away? || Do you have to pay straight away? || Do I have to pay next month?
+-! Täytyykö | täytyä | do (I) have to | Täytyy|kö:ko
+~ Täytyykö minun maksaa heti?
+- mun | minä | I | mu:sp:minu → mu|n:gen
+- maksaa | to pay
+ph 0-1 must do I have to
+! mun :: Spoken mun is written minun. Minun täytyy means I have to.
+? Täytyykö mun maksaa heti? = Do I have to pay straight away?
+@ Ei tarvitse, lasku tulee postissa. = No, there's no need, the bill comes by post. || Yes, you have to, the bill comes by post. || No, there's no need, the money comes by post.
+- Ei | ei | no / not
+- tarvitse | tarvita | need to
+- tulee | tulla | comes | tul|e:st:la → e|e:p3
+- lasku | bill
+- postissa | posti | by post | posti|ssa:ine::in
+@ Kiitos ja kuulemiin! = Thank you and goodbye! || Sorry and goodbye! || Thank you and welcome!
+- kuulemiin | goodbye (on the phone)
+! kuulemiin :: Kuulemiin is goodbye on the phone, literally until we hear. Face to face, people say näkemiin.
