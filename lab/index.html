@@ -42,11 +42,26 @@ input[type=text],textarea{width:100%;font:inherit;font-size:19px;padding:12px 14
 </head>
 <body>
 <main id="app"></main>
+<script src="chapter1.js"></script>
 <script src="chapter2.js"></script>
+<script src="chapter3.js"></script>
+<script src="chapter4.js"></script>
 <script src="chapter5.js"></script>
+<script src="chapter6.js"></script>
+<script src="chapter7.js"></script>
+<script src="chapter8.js"></script>
+<script src="chapter9.js"></script>
 <script src="end.js"></script>
+<script src="end_art.js"></script>
+<script src="end_ch1.js"></script>
 <script src="end_ch2.js"></script>
+<script src="end_ch3.js"></script>
+<script src="end_ch4.js"></script>
 <script src="end_ch5.js"></script>
+<script src="end_ch6.js"></script>
+<script src="end_ch7.js"></script>
+<script src="end_ch8.js"></script>
+<script src="end_ch9.js"></script>
 <script>
 {
 /* ---------- content: every source sentence marked with an id is a checked sentence from the app ---------- */
@@ -156,7 +171,7 @@ function wireKeys(inp){ $$('[data-ch]').forEach(b => { b.onpointerdown = e => e.
 function home(){
   cur = null;
   document.body.classList.remove('dusk');
-  app.innerHTML = `<h1>Summa exercise lab</h1><p class="mute">Trial versions, separate from Summa.</p>${ENDS.map(([n, E]) => `<button class="endcard" data-end="${n}">${E.SCENE}<span>End of chapter ${n}<small>${n === 2 ? 'New: a day at the harbour' : "For later: Mikko's Monday"}</small></span></button>`).join('')}<h2>Single exercises</h2><p class="mute">Changed after your notes. Play one again if you like.</p>` +
+  app.innerHTML = `<h1>Summa exercise lab</h1><p class="mute">Trial versions, separate from Summa.</p>${ENDS.map(([n, E]) => `<button class="endcard" data-end="${n}">${E.SCENE}<span>End of chapter ${n}<small>${E.card}${E.done() ? `, ${E.done()} of 3 lanterns lit` : ''}</small></span></button>`).join('')}<h2>Single exercises</h2><p class="mute">Changed after your notes. Play one again if you like.</p>` +
     EX.map((e, i) => { const v = verdicts[e.k]; return `<button class="ex" data-i="${i}"><svg viewBox="0 0 52 52" fill="var(--pri)" stroke="var(--pri)" stroke-width="0" aria-hidden="true">${e.ic}</svg><div><b>${e.t}</b><span>${e.d}</span>${v && v.v ? `<span class="v">You said: ${esc(v.v)}</span>` : ''}</div></button>`; }).join('');
   $$('[data-end]').forEach(b => b.onclick = ENDS.find(e => e[0] === +b.dataset.end)[1].hub);
   $$('.ex').forEach(b => b.onclick = () => { cur = EX[+b.dataset.i]; cur.f(); }); scrollTo(0, 0);
@@ -337,7 +352,8 @@ function clues(){
   })();
 }
 const saveVerdict = async (k, d) => { verdicts[k] = d; try { localStorage.setItem('summa-lab', JSON.stringify(verdicts)); } catch (e) {} if (!db) return "Saved on this phone only, so mention it in the chat. Tap Not now to go on."; try { await db.doc('verdicts/' + k).set(d); return true; } catch (e) { return "That didn't save. Try again, or tell Claude in the chat."; } };
-const ENDS = [2, 5].map(n => [n, endOfChapter(n, {$, $$, app, esc, shuffle, say, note, home, saveVerdict, verdicts: () => verdicts, hasVoice: () => !!(voice || tts)})]);
+const ENDS = [1, 2, 3, 4, 5, 6, 7, 8, 9].map(n => [n, endOfChapter(n, {$, $$, app, esc, shuffle, say, note, home, saveVerdict, verdicts: () => verdicts, hasVoice: () => !!(voice || tts)})]);
+window.LAB_ENDS = ENDS; // for tools/play_ends.py
 home();
 }
 </script>

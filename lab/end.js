@@ -1,6 +1,8 @@
 /* End of a chapter: three things to clear (course, board, story) before the next one opens.
    The engine is here. Each chapter's words, story and pictures are in end_ch2.js, end_ch5.js and so on. */
 window.END_CHAPTERS = {};
+// words that keep their capital when a sentence is broken into tiles
+window.END_NAMES = /^(Mikko|Mikon|Mikolla|Anna|Annan|Annalla|Hannan|Liisa|Liisan|Pekka|Pekan|Ville|Villen|Aino|Ainon|Sari|Sarin|Tom|Tomin|Maija|Maijan|Oulu|Kiina|Ranska|Tukholma|Lapissa|Suomi|Suomen|Suomessa|Helsinki|Helsingin|Helsingissä|Turku|Turun|Turussa|Ruotsi|Ruotsin|Ruotsissa|Kanada|Kanadan|Viro|Viron|Espanja|Italia|Virtanen|Huoltoyhtiö)[,.!?]?$/;
 function endOfChapter(no, api){
 const {$, $$, app, esc, shuffle, say, note, hasVoice, home, saveVerdict, verdicts} = api, DATA = window['CH' + no];
 let st = {prior: {}}; try { st = Object.assign(st, JSON.parse(localStorage.getItem('summa-end' + no) || '{}')); } catch (e) {}
@@ -27,10 +29,10 @@ function hub(){
   const leg = (k, t, s, res) => `<button class="leg ${d[k] ? 'done' : ''}" data-k="${k}"><svg viewBox="0 0 56 56" aria-hidden="true">${k === 'c' && C.walk ? '<path d="M28 50V6M28 11h17l6 6-6 6H28zM28 27H12l-6 6 6 6h16z" fill="none" stroke="#F0809E" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>' : IC[k]}</svg><div><b>${t}</b><span>${s}</span></div><i>${d[k] ? res : 'Start'}</i></button>`;
   app.innerHTML = `<div class="hero ${d.c ? 'lit-c' : ''} ${d.b ? 'lit-b' : ''} ${d.s ? 'lit-s' : ''} ${left ? '' : 'all'}">${SCENE}<button class="bk" id="back" aria-label="Back to the lab">←</button><div class="ttl"><h1>Chapter ${no}</h1><p>${left === 3 ? 'Light all three lanterns to finish' : left ? `${left} ${left === 1 ? 'lantern' : 'lanterns'} to go` : 'All three lanterns are lit'}</p></div></div>
     ${leg('c', C.walk ? 'The walk' : 'The course', 'Every unit, with more on your weaker ones', d.c && `${st.course.right}/${st.course.n}`)}${leg('b', 'Clear the board', `${WORDS.length} words from the whole chapter`, 'Cleared')}${leg('s', 'The story', C.storyLine, 'Read')}
-    <button class="gate ${left ? '' : 'open'}" id="gate">${left ? `Chapter ${no + 1} opens when all three are done` : `Open chapter ${no + 1}: ${C.next}`}</button><p class="mute" id="gm"></p><div class="row"><button class="btn" id="look">What do you think of this page?</button><button class="btn" id="rst">Put the lanterns out</button></div>`;
+    <button class="gate ${left ? '' : 'open'}" id="gate">${left ? C.next ? `Chapter ${no + 1} opens when all three are done` : 'This is the last chapter' : C.next ? `Open chapter ${no + 1}: ${C.next}` : 'You have finished the book'}</button><p class="mute" id="gm"></p><div class="row"><button class="btn" id="look">What do you think of this page?</button><button class="btn" id="rst">Put the lanterns out</button></div>`;
   back(() => { document.body.classList.remove('dusk'); home(); });
   $$('.leg').forEach(b => b.onclick = () => ({c: prior, b: board, s: story})[b.dataset.k]());
-  $('#gate').onclick = () => { $('#gm').textContent = left ? 'Still to do: ' + [!d.c && (C.walk ? 'the walk' : 'the course'), !d.b && 'the board', !d.s && 'the story'].filter(Boolean).join(', ') + '.' : `In the app this would take you into chapter ${no + 1}.`; };
+  $('#gate').onclick = () => { $('#gm').textContent = left ? 'Still to do: ' + [!d.c && (C.walk ? 'the walk' : 'the course'), !d.b && 'the board', !d.s && 'the story'].filter(Boolean).join(', ') + '.' : C.next ? `In the app this would take you into chapter ${no + 1}.` : 'All nine chapters. Onneksi olkoon!'; };
   $('#look').onclick = () => verdict(`end${no}-page`, 'How does the page look?', 'Think about the picture, the lanterns and having to clear all three.', hub);
   $('#rst').onclick = () => { delete st.course; delete st.board; delete st.story; keep(); hub(); }; scrollTo(0, 0);
 }
@@ -92,7 +94,7 @@ function course(prev){
     const fin = good => { run[u][1]++; if (good) { run[u][0]++; right++; } if (prev || (i < N * 2 && i % 2)) marks[n] = run[u][0] / run[u][1]; $$('#body button').forEach(b => { if (b.id !== 'pl') b.disabled = true; }); $('#fb').innerHTML = note(good, good ? 'Right.' : 'The answer:', `<div class="fi">${esc(it.fi)}</div>${esc(it.en)}`); say(it.fi); i++; next(go); };
     if (q.k === 'hear') { say(it.fi); $('#pl').onclick = () => say(it.fi, .8); }
     if (q.k === 'order') {
-      const ans = it.w, tiles = shuffle(ans), got = [], lc = w => w === ans[0] && !/^(Mikko|Anna|Liisa|Pekka|Pekan|Maija|Pedro|Oulu|Kiina|Ranska|Tukholma|Lapissa)$/.test(w) ? w.toLowerCase() : w;
+      const ans = it.w, tiles = shuffle(ans), got = [], lc = w => w === ans[0] && !window.END_NAMES.test(w) ? w.toLowerCase() : w;
       const draw = () => { $('#sl').innerHTML = got.map((k, j) => `<button class="t" data-j="${j}">${esc(lc(tiles[k]))}</button>`).join(''); $('#ti').innerHTML = tiles.map((w, k) => `<button class="t ${got.includes(k) ? 'used' : ''}" data-k="${k}" ${got.includes(k) ? 'disabled' : ''}>${esc(lc(w))}</button>`).join(''); $('#ck').disabled = got.length < tiles.length; $$('#sl .t').forEach(b => b.onclick = () => { got.splice(+b.dataset.j, 1); draw(); }); $$('#ti .t').forEach(b => b.onclick = () => { got.push(+b.dataset.k); draw(); }); }; draw();
       let moved = false; $('#ck').onclick = () => { const m = got.map(k => tiles[k]).join(' '), ok = m === ans.join(' '); if (!ok && !moved) { moved = true; $('#fb').innerHTML = note(false, 'The words are right, but the order is different.', 'Tap a word to take it out, and try once more.'); return; } fin(ok); };
     } else $$('.list .t').forEach(b => b.onclick = () => { const ok = b.textContent === q.a; $$('.list .t').forEach(x => { if (x.textContent === q.a) x.classList.add('ok'); }); if (!ok) b.classList.add('no'); fin(ok); });
@@ -147,5 +149,5 @@ function story(){
     if (!k) scrollTo(0, 0); else $('.task').scrollIntoView({block: 'nearest'});
   })();
 }
-return {hub, SCENE, PIC};
+return {hub, SCENE, PIC, card: C.card, done: () => [st.course, st.board, st.story].filter(Boolean).length, C};
 }
