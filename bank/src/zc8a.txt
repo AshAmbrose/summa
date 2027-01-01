@@ -1,0 +1,130 @@
+// Chapter 8, unit c8a: buying fruit, vegetables, meat, fish and other food. Our own sentences.
+# c8a | In the food shop
+
+## c8a1 | fruit and vegetables | flat
+@ Otan viisi omenaa ja kaksi banaania. = I'll take five apples and two bananas. || I'll take two apples and five bananas. || I'll take five tomatoes and two bananas.
+-! Otan | ottaa | I'll take | O|t:gr:tt → t:softened|a|n:p1
+-! omenaa | omena | apples | omena|a:par::(after a number, not 1)
+- banaania | banaani | bananas | banaani|a:par::(after a number, not 1)
+ph 1-2 num five apples
+ph 4-5 num two bananas
+! After a number :: After any number except one, the thing is in the partitive singular: viisi omenaa, five apples.
+@ Tomaatti on punainen, ja kurkku on vihreä. = The tomato is red, and the cucumber is green. || The tomato is green, and the cucumber is red. || The apple is red, and the cucumber is green.
+- Tomaatti | tomato
+- on | olla | is
+- kurkku | cucumber
+@ Keitossa on perunaa, porkkanaa ja sipulia. = There's potato, carrot and onion in the soup. || There's potato, tomato and onion in the soup. || There's potato, carrot and onion in the salad.
+- Keitossa | keitto | in the soup | Kei|t:gr:tt → t:softened|o|ssa:ine::in
+-! on | olla | there is
+- perunaa | peruna | potato | peruna|a:par::some
+- porkkanaa | porkkana | carrot | porkkana|a:par::some
+- sipulia | sipuli | onion | sipuli|a:par::some
+! perunaa, porkkanaa :: The partitive singular talks about food as stuff, not as counted pieces: perunaa is some potato.
+@ Torilla on jo mansikoita. = There are already strawberries at the market. || There are already blueberries at the market. || There are no strawberries at the market yet.
+-! Torilla | tori | at the market | Tori|lla:ade::at
+-! on | olla | there are
+-! jo | jo | already
+- mansikoita | mansikka | strawberries | mansi|k:gr:kk → k:softened|o:st:a → o|i:pl|ta:par::some
+! mansikoita :: This is the partitive plural: some strawberries, with no number. The i shows that there are many.
+@ Mustikka on pieni sininen marja. = A blueberry is a small blue berry. || A blueberry is a small red berry. || A strawberry is a small blue berry.
+- Mustikka | blueberry
+-! on | olla | is
+- marja | berry
+
+## c8a2 | meat, fish and eggs
+@ Pekka ostaa lihaa ja makkaraa. = Pekka is buying meat and sausage. || Pekka is buying meat and cheese. || I'm buying meat and sausage.
+- Pekka | Pekka
+- ostaa | ostaa | is buying | osta|a:p3
+- lihaa | liha | meat | liha|a:par::some
+- makkaraa | makkara | sausage | makkara|a:par::some
+@ Tänään ostamme lohta, koska on perjantai. = Today we're buying salmon, because it's Friday. || Today we're buying salmon, because it's Saturday. || Today we're buying chicken, because it's Friday.
+- Tänään | today
+- ostamme | ostaa | we're buying | osta|mme:p4
+- lohta | lohi | salmon | loh|ta:par::some
+- koska | because
+-! on | olla | it's
+- perjantai | Friday
+! lohta :: Lohi (salmon) loses its i in the partitive: lohta.
+@ Anna ostaa kanaa, koska Mikko ei syö kalaa. = Anna is buying chicken, because Mikko doesn't eat fish. || Anna is buying fish, because Mikko doesn't eat chicken. || Anna is buying chicken, although Mikko likes fish.
+-! ostaa | ostaa | is buying | osta|a:p3
+-! kanaa | kana | chicken | kana|a:par::some
+-! ei | ei | doesn't
+- syö | syödä | eat
+- kalaa | kala | fish | kala|a:par::some
+ph 5-6 neg doesn't eat
+@ Otan juustoa ja kuusi munaa. = I'll take some cheese and six eggs. || I'll take some cheese and two eggs. || I'll take some bread and six eggs.
+-! Otan | ottaa | I'll take | O|t:gr:tt → t:softened|a|n:p1
+- juustoa | juusto | some cheese | juusto|a:par::some
+- munaa | muna | eggs | muna|a:par::(after a number, not 1)
+ph 3-4 num six eggs
+@ Meillä ei ole yhtään leipää. = We don't have any bread at all. || We don't have any milk at all. || We have plenty of bread.
+-! Meillä | me | we have | Mei:st:me → mei|llä:ade::(owner)
+-! ei | ei | don't
+- ole | olla | have | ol|e:st:la → e
+- yhtään | yhtään | at all
+-! leipää | leipä | bread | leipä|ä:par::(negative)
+ph 1-2 neg don't
+
+## c8a3 | kilos and prices
+@ Minun täytyy ostaa kilo perunoita. = I have to buy a kilo of potatoes. || I have to buy a kilo of carrots. || You have to buy a kilo of potatoes.
+- Minun | minä | I | Min|u:st:ä → u|n:gen::(must)
+-! täytyy | täytyä | have to
+-! ostaa | ostaa | buy
+- kilo | kilo
+- perunoita | peruna | potatoes | perun|o:st:a → o|i:pl|ta:par::of
+ph 0-1 must I have to
+! kilo :: After kilo, the food is in the partitive: kilo perunoita, a kilo of potatoes.
+@ Kilo lohta maksaa kaksikymmentä euroa. = A kilo of salmon costs twenty euros. || A kilo of salmon costs twelve euros. || A kilo of meat costs twenty euros.
+-! lohta | lohi | salmon | loh|ta:par::of
+- Kilo | kilo
+- maksaa | maksaa | costs | maksa|a:p3
+- euroa | euro | euros | euro|a:par::(after a number, not 1)
+@ Paljonko puoli kiloa lihaa maksaa? = How much is half a kilo of meat? || How much is a kilo of meat? || How much is half a kilo of fish?
+-! lihaa | liha | meat | liha|a:par::of
+- Paljonko | how much
+- puoli | half
+- kiloa | kilo | kilo | kilo|a:par::(amount)
+! puoli kiloa :: Half a kilo is puoli kiloa, with kilo in the partitive.
+@ Kaksi kiloa makkaraa on liian paljon! = Two kilos of sausage is too much! || Two kilos of cheese is too much! || Two kilos of sausage isn't enough!
+-! kiloa | kilo | kilos | kilo|a:par::(after a number, not 1)
+-! makkaraa | makkara | sausage | makkara|a:par::of
+? Paljonko tämä juusto maksaa? = How much is this cheese?
+@ Kaksitoista euroa kilo. = Twelve euros a kilo. || Two euros a kilo. || Ten euros a kilo.
+- juusto | cheese
+-! kilo | kilo | a kilo
+
+## c8a4 | have we got everything?
+? Onko meillä maitoa? = Have we got any milk?
+@ Ei ole, minun täytyy käydä kaupassa. = No, I have to go to the shop. || Yes, but I have to go to the shop. || No, you have to go to the shop.
+-! minun | minä | I | min|u:st:ä → u|n:gen::(must)
+-! täytyy | täytyä | have to
+-! Onko | olla | do (we) have | On|ko:ko
+- maitoa | maito | any milk | maito|a:par::some
+-! Ei | ei | no
+-! ole | olla | have | ol|e:st:la → e
+-! käydä | käydä | go
+- kaupassa | kauppa | to the shop | kau|p:gr:pp → p:softened|a|ssa:ine::in
+ph 0-1 neg no, we don't
+! käydä kaupassa :: Käydä kaupassa means to go to the shop and come back. The shop takes -ssa, not the "into" form.
+@ Älä unohda juustoa! = Don't forget the cheese! || Don't forget the sausage! || Don't buy the cheese!
+- Älä | don't
+- unohda | unohtaa | forget | unoh|d:gr:t → d|a
+-! juustoa | juusto | the cheese | juusto|a:par::(after don't)
+ph 0-1 neg don't forget
+@ Sienet ja tomaatit ovat jo korissa. = The mushrooms and the tomatoes are already in the basket. || The mushrooms and the cucumbers are already in the basket. || The mushrooms and the tomatoes are already in the bag.
+- Sienet | sieni | the mushrooms | Sien|e:st:i → e|t:pl
+- tomaatit | tomaatti | the tomatoes | tomaa|t:gr:tt → t:softened|i|t:pl
+- ovat | olla | are | o|vat:p6
+- korissa | kori | in the basket | kori|ssa:ine::in
+@ Kauppahallissa on aina tuoretta kalaa. = There's always fresh fish in the market hall. || There's sometimes fresh fish in the market hall. || There's always fresh meat in the market hall.
+- Kauppahallissa | kauppahalli | in the market hall | Kauppahalli|ssa:ine::in
+-! on | olla | there is
+- tuoretta | tuore | fresh | tuore|tta:par::some
+? Haluatko myös makkaraa? = Would you like some sausage too?
+@ Ei kiitos, en syö lihaa. = No thank you, I don't eat meat. || Yes please, I love meat. || No thank you, I don't eat fish.
+- Haluatko | haluta | would you like | Halua|t:p2|ko:ko
+- myös | too
+-! Ei | ei | no
+-! kiitos | kiitos | thank you
+-! en | ei | I don't | e|n:p1
+ph 2-3 neg I don't eat

@@ -1,0 +1,100 @@
+// Chapter 8, unit c8c: partitive describing words for things you can't count. Our own sentences.
+# c8c | The coffee is hot
+
+## c8c1 | hot and cold | flat
+@ Kahvi on kuumaa. = The coffee is hot. || The coffee is cold. || The tea is hot.
+- Kahvi | coffee
+- on | olla | is
+- kuumaa | kuuma | hot | kuuma|a:par::(can't be counted)
+! kuumaa :: Coffee can't be counted as single things, so the describing word is usually partitive: kahvi on kuumaa.
+@ Kuppi on kuuma. = The cup is hot. || The cup is cold. || The plate is hot.
+- Kuppi | cup
+- kuuma | hot
+! kuuma or kuumaa? :: A cup is one thing that you can count, so the describing word has no ending: kuppi on kuuma.
+@ Maito on kylmää. = The milk is cold. || The milk is warm. || The juice is cold.
+- Maito | milk
+- kylmää | kylmä | cold | kylmä|ä:par::(can't be counted)
+@ Lasi on kylmä. = The glass is cold. || The glass is hot. || The bottle is cold.
+- Lasi | glass
+- kylmä | cold
+@ Tee ei ole enää kuumaa. = The tea isn't hot any more. || The tea is still hot. || The coffee isn't hot any more.
+-! Tee | tee | tea
+- ei | ei | isn't
+- ole | olla | be | ol|e:st:la → e
+ph 1-2 neg isn't
+
+## c8c2 | taste words
+@ Keitto on todella hyvää. = The soup is really good. || The soup is really hot. || The salad is really good.
+- Keitto | soup
+- hyvää | hyvä | good | hyvä|ä:par::(can't be counted)
+@ Suklaa on makeaa. = Chocolate is sweet. || Chocolate is expensive. || Juice is sweet.
+- Suklaa | chocolate
+- makeaa | makea | sweet | makea|a:par::(can't be counted)
+@ Keitto on liian suolaista. = The soup is too salty. || The soup isn't salty enough. || The soup is too sweet.
+- suolaista | suolainen | salty | suolai|s:st:nen → s|ta:par::(can't be counted)
+! suolaista :: Words ending in -nen change to -s- in the partitive and add -ta or -tä: suolainen, suolaista.
+@ Sitruuna on hapan. = A lemon is sour. || A lemon is sweet. || An apple is sour.
+- Sitruuna | lemon
+- hapan | sour
+@ Sitruunamehu on hapanta. = Lemon juice is sour. || Lemon juice is sweet. || Orange juice is sour.
+- Sitruunamehu | lemon juice
+- hapanta | hapan | sour | hapan|ta:par::(can't be counted)
+? Onko ruoka tulista? = Is the food spicy?
+@ Ei ole yhtään tulista. = No, it isn't spicy at all. || Yes, it's very spicy. || No, it isn't salty at all.
+- Onko | olla | is | On|ko:ko
+- ruoka | food
+- tulista | tulinen | spicy | tuli|s:st:nen → s|ta:par::(can't be counted)
+- Ei | ei | isn't
+ph 0-1 neg isn't
+
+## c8c3 | one thing or some stuff
+@ Omena on punainen. = The apple is red. || The apple is green. || The tomato is red.
+- Omena | apple
+- punainen | red
+@ Tämä leipä on tuoretta. = This bread is fresh. || This bread is old. || This fish is fresh.
+- Tämä | this
+- leipä | bread
+- tuoretta | tuore | fresh | tuore|tta:par::(can't be counted)
+! Tämä leipä :: Only the describing word after on takes the partitive. Tämä leipä stays in its dictionary form.
+@ Pulla on vielä lämmintä. = The pulla is still warm. || The pulla is already cold. || The bread is still warm.
+- Pulla | pulla
+- vielä | vielä | still
+- lämmintä | lämmin | warm | lämmin|tä:par::(can't be counted)
+! pulla :: Pulla is a sweet bread flavoured with cardamom, often baked as buns.
+@ Lautanen on puhdas, mutta lasi on likainen. = The plate is clean, but the glass is dirty. || The plate is dirty, but the glass is clean. || The plate is clean, but the cup is dirty.
+- Lautanen | plate
+- lasi | glass
+@ Juon vettä, koska ruoka on tulista. = I'm drinking water because the food is spicy. || I'm drinking milk because the food is spicy. || I'm drinking water because the food is salty.
+- Juon | juoda | I'm drinking | Juo|n:p1
+- vettä | vesi | water | ve|t:st:si → t|tä:par::some
+
+## c8c4 | what's it like?
+@ Millaista keitto on? = What's the soup like? || What's the salad like? || Where's the soup?
+- Millaista | millainen | what kind, what … like | Millai|s:st:nen → s|ta:par::(matching)
+- keitto | soup
+! Millaista …on? :: Millaista asks what something is like. It is partitive when you ask about something you can't count.
+? Millaista keitto on? = What's the soup like?
+@ Se on hyvää, mutta vähän suolaista. = It's good, but a bit salty. || It's good, but a bit sweet. || It's bad and a bit salty.
+- Se | it
+- hyvää | hyvä | good | hyvä|ä:par::(can't be counted)
+- vähän | a little
+@ Täällä kahvi on hyvää, mutta kallista. = The coffee here is good, but expensive. || The coffee here is bad, but cheap. || The tea here is good, but expensive.
+- Täällä | here
+- kahvi | coffee
+- hyvää | hyvä | good | hyvä|ä:par::(can't be counted)
+- kallista | kallis | expensive | kallis|ta:par::(can't be counted)
+
+## c8c5 | it tastes good
+@ Pizza maistuu hyvältä. = The pizza tastes good. || The pizza smells good. || The pasta tastes good.
+- Pizza | pizza
+- maistuu | maistua | tastes | maistu|u:p3
+- hyvältä | hyvä | good | hyvä|ltä:abl::(tastes)
+! maistua :: After maistua, the describing word usually ends in -lta or -ltä: maistuu hyvältä.
+@ Maistuuko kakku hyvältä? = Does the cake taste good? || Does the bread taste good? || Does the cake look good?
+- Maistuuko | maistua | does it taste | Maistu|u:p3|ko:ko
+- kakku | cake
+@ Kala ei maistu hyvältä. = The fish doesn't taste good. || The fish tastes good. || The meat doesn't taste good.
+- Kala | fish
+- maistu | maistua | taste
+- ei | ei | doesn't
+ph 1-2 neg doesn't taste

@@ -1,0 +1,127 @@
+// Chapter 8, unit c8b: food, drinks and tableware. Our own sentences.
+# c8b | At the table
+
+## c8b1 | food and drink | flat
+@ Ruoka on valmista. = The food is ready. || The food is good. || The food isn't ready.
+- Ruoka | ruoka | the food
+- on | olla | is
+- valmista | valmis | ready | valmis|ta:par::(matching)
+! Ruoka on valmista :: This is the usual way to call people to the table. In this phrase valmis takes the partitive ending: valmista.
+@ Lasi vettä, kiitos. = A glass of water, please. || A glass of milk, please. || A bottle of water, please.
+- Lasi | lasi | a glass
+- vettä | vesi | water | ve|t:st:si → t|tä:par::of
+- kiitos | please
+! lasi vettä :: Finnish has no word for "of" here. The drink simply goes in the partitive: lasi vettä, a glass of water.
+@ Tässä on sinulle kuppi kahvia. = Here's a cup of coffee for you. || Here's a cup of tea for you. || Here's a cup of coffee for me.
+- Tässä | tämä | here | Tä:st:tämä → tä|ssä:ine
+- sinulle | sinä | for you | sin|u:st:ä → u|lle:all::to
+- kuppi | a cup
+- kahvia | kahvi | coffee | kahvi|a:par::of
+@ Pöydällä on pullo viiniä. = There's a bottle of wine on the table. || There's a bottle of juice on the table. || There's a glass of wine on the table.
+- Pöydällä | pöytä | on the table | Pöy|d:gr:t → d:softened|ä|llä:ade::on
+- on | olla | there is
+- pullo | a bottle
+- viiniä | viini | wine | viini|ä:par::of
+@ Tässä on keitto, hyvää ruokahalua! = Here's the soup, enjoy your meal! || Here's the salad, enjoy your meal! || Here's the soup, thanks for the meal!
+- keitto | the soup
+- hyvää | hyvä | good | hyvä|ä:par::(matching)
+- ruokahalua | ruokahalu | appetite | ruokahalu|a:par::(wish)
+! Hyvää ruokahalua :: Finns say this before a meal. Word for word it means "good appetite".
+
+## c8b2 | plates, forks and spoons
+@ Haarukka on lautasen vieressä. = The fork is next to the plate. || The knife is next to the plate. || The fork is on the plate.
+- Haarukka | haarukka | the fork
+- on | olla | is
+- lautasen | lautanen | the plate | lauta|se:st:nen → se|n:gen
+- vieressä | next to
+@ Lautaset ovat kaapissa. = The plates are in the cupboard. || The glasses are in the cupboard. || The plates are on the table.
+- Lautaset | lautanen | the plates | Lauta|se:st:nen → se|t:pl
+- ovat | olla | are | o|vat:p6
+- kaapissa | kaappi | in the cupboard | kaa|p:gr:pp → p:softened|i|ssa:ine::in
+@ Saanko suolaa ja pippuria? = May I have some salt and pepper? || May I have some sugar and pepper? || Do you want some salt and pepper?
+- Saanko | saada | may I have | Saa|n:p1|ko:ko
+- suolaa | suola | salt | suola|a:par::some
+- ja | and
+- pippuria | pippuri | pepper | pippuri|a:par::some
+@ En löydä lusikkaa. = I can't find a spoon. || I can't find a fork. || She can't find a spoon.
+-! En | ei | I don't | E|n:p1
+- löydä | löytää | find
+- lusikkaa | lusikka | a spoon | lusikka|a:par::(negative)
+ph 0-1 neg I can't find
+! en löydä :: Word for word this is "I don't find", and it is the usual way to say "I can't find".
+@ Minulla ei ole veistä. = I don't have a knife. || I don't have a fork. || He doesn't have a knife.
+- Minulla | minä | I | Min|u:st:ä → u|lla:ade::(owner)
+- ei | ei | don't
+- ole | olla | have | ol|e:st:la → e
+- veistä | veitsi | a knife | vei|s:st:tsi → s|tä:par::(negative)
+ph 0-2 poss I don't have
+! veitsi :: The partitive of veitsi is veistä: the t and the i both drop out.
+
+## c8b3 | what will you drink?
+@ Lapset juovat mehua, mutta aikuiset juovat viiniä. = The children are drinking juice, but the adults are drinking wine. || The children are drinking milk, but the adults are drinking wine. || The adults are drinking juice, but the children are drinking water.
+- Lapset | lapsi | the children | Lap|se:st:si → se|t:pl
+- juovat | juoda | are drinking | juo|vat:p6
+- mehua | mehu | juice | mehu|a:par::some
+- mutta | but
+- aikuiset | aikuinen | the adults | aikui|se:st:nen → se|t:pl
+@ Mikko juo kahvia ja syö pullaa. = Mikko is drinking coffee and eating a bun. || Mikko is drinking tea and eating a bun. || Mikko is drinking coffee and eating a cake.
+-! juo | juoda | is drinking
+-! syö | syödä | is eating
+- pullaa | pulla | a bun | pulla|a:par::(object)
+! pulla :: Pulla is a soft, sweet bun, often flavoured with cardamom. Finns love it with coffee.
+@ En juo olutta, koska en pidä siitä. = I don't drink beer, because I don't like it. || I don't drink wine, because I don't like it. || I drink beer, because I like it.
+-! juo | juoda | drink
+- olutta | olut | beer | olut|ta:par::(negative)
+- koska | because
+-! en | ei | I don't | e|n:p1
+- pidä | pitää | like | pi|d:gr:t → d:softened|ä
+- siitä | se | it | sii|tä:ela::(with pitää)
+ph 0-1 neg I don't drink
+ph 4-5 neg I don't like
+@ Mitä haluat juoda, mehua vai vettä? = What would you like to drink, juice or water? || What would you like to drink, juice or milk? || What would she like to drink, juice or water?
+- Mitä | mikä | what | Mi:st:mikä → mi|tä:par::(object)
+- haluat | haluta | you want | halua|t:p2
+- juoda | to drink
+- vai | or
+- vettä | vesi | water | ve|t:st:si → t|tä:par::some
+? Haluatko maitoa kahviin? = Would you like milk in your coffee?
+@ Ei kiitos, mutta otan vähän sokeria. = No thanks, but I'll have a little sugar. || Yes please, and a little sugar too. || No thanks, but I'll have a little milk.
+- Haluatko | haluta | would you like | Halua|t:p2|ko:ko
+- maitoa | maito | milk | maito|a:par::some
+- kahviin | kahvi | in your coffee | kahvi|in:ill::into
+-! Ei | ei | no
+- kiitos | thanks
+- otan | ottaa | I'll have | o|t:gr:tt → t:softened|a|n:p1
+- vähän | vähän | a little
+- sokeria | sokeri | sugar | sokeri|a:par::some
+
+## c8b4 | in the kitchen and after the meal
+@ Laitan salaattiin vähän öljyä. = I'm putting a little oil in the salad. || I'm putting a little salt in the salad. || I'm putting a little oil in the soup.
+-! Laitan | laittaa | I'm putting | Lai|t:gr:tt → t:softened|a|n:p1
+- salaattiin | salaatti | in the salad | salaatti|in:ill::into
+- öljyä | öljy | oil | öljy|ä:par::some
+@ Keitossa on liikaa suolaa. = There's too much salt in the soup. || There's too much pepper in the soup. || There's a little salt in the soup.
+- Keitossa | keitto | in the soup | Kei|t:gr:tt → t:softened|o|ssa:ine::in
+- on | olla | there is
+- liikaa | liikaa | too much
+- suolaa | suola | salt | suola|a:par::some
+@ Syömme tänään pastaa, koska riisi on loppu. = We're having pasta today, because we've run out of rice. || We're having rice today, because we've run out of pasta. || We're having salad today, because we've run out of rice.
+- Syömme | syödä | we're eating | Syö|mme:p4
+- tänään | today
+- pastaa | pasta | pasta | pasta|a:par::(object)
+- riisi | rice
+-! on | olla | is
+-! loppu | loppu | used up
+! on loppu :: When something has run out, Finns say it on loppu: maito on loppu, there's no milk left.
+@ Onko kakussa suklaata? = Is there chocolate in the cake? || Is there sugar in the cake? || Is there chocolate in the bun?
+- Onko | olla | is there | On|ko:ko
+- kakussa | kakku | in the cake | ka|k:gr:kk → k:softened|u|ssa:ine::in
+- suklaata | suklaa | chocolate | suklaa|ta:par::some
+@ Kiitos ruoasta, se oli todella hyvää! = Thanks for the meal, it was really good! || Thanks for the meal, it was really hot! || Thanks for your help, it was really good!
+- Kiitos | kiitos | thanks
+- ruoasta | ruoka | for the meal | ruoa:gr:ruoka → ruoa:softened|sta:ela::for
+- se | it
+- oli | olla | was | ol|i:past
+- todella | really
+- hyvää | hyvä | good | hyvä|ä:par::(matching)
+! Kiitos ruoasta :: Finns usually thank the cook after a meal. The thing you thank for takes -sta or -stä.

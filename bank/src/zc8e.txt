@@ -1,0 +1,112 @@
+// Chapter 8, unit c8e: postpositions that say where something is (next to, behind, under). Our own sentences.
+# c8e | Next to, behind, under
+
+## c8e1 | next to, behind, in front of | flat
+@ Tuoli on pöydän vieressä. = The chair is next to the table. || The chair is next to the bed. || The lamp is next to the table.
+- on | olla | is
+- pöydän | pöytä | the table | pöy|d:gr:t → d:softened|ä|n:gen::(next to)
+- vieressä | next to
+! After the noun :: Words like vieressä usually come after the noun, and the noun takes -n: pöydän vieressä, next to the table.
+@ Pyörä on talon takana. = The bike is behind the house. || The bike is in front of the house. || The car is behind the house.
+- talon | talo | the house | talo|n:gen::(behind)
+- takana | behind
+! The other way round :: The order is the opposite of English: talon takana is literally "the house's behind", so behind the house.
+@ Auto on oven edessä. = The car is in front of the door. || The car is next to the door. || The bike is in front of the door.
+- oven | ovi | the door | ov|e:st:i → e|n:gen::(in front of)
+- edessä | in front of
+@ Kissa nukkuu sängyn alla. = The cat is sleeping under the bed. || The cat is sleeping on the bed. || The dog is sleeping under the bed.
+- sängyn | sänky | the bed | sän|g:gr:nk → ng:softened|y|n:gen::(under)
+- alla | under
+-! nukkuu | nukkua | is sleeping | nukku|u:p3
+@ Avaimet ovat pöydän päällä. = The keys are on top of the table. || The keys are under the table. || The keys are next to the table.
+-! pöydän | pöytä | the table | pöy|d:gr:t → d:softened|ä|n:gen::(on top of)
+-! päällä | pää | on top of | pää|llä:ade::on (top)
+! päällä :: Pöydän päällä and pöydällä can both mean on the table. Päällä stresses that something is on top.
+
+## c8e2 | looking for things
+@ Avain ei ole maton alla. = The key isn't under the mat. || The key is under the mat. || The key isn't under the bed.
+- ei | ei | isn't
+- ole | olla | be | ol|e:st:la → e
+- maton | matto | the mat | ma|t:gr:tt → t:softened|o|n:gen::(under)
+ph 1-2 neg isn't
+? Missä puhelin on? = Where is the phone?
+@ Se on tyynyn alla. = It's under the pillow. || It's on top of the pillow. || It's under the table.
+- on | olla | is
+- tyynyn | tyyny | the pillow | tyyny|n:gen::(under)
+@ Mikon kengät ovat sohvan alla. = Mikko's shoes are under the sofa. || Mikko's shoes are behind the sofa. || Mikko's bag is under the sofa.
+- Mikon | Mikko | Mikko's | Mi|k:gr:kk → k:softened|o|n:gen
+-! sohvan | sohva | the sofa | sohva|n:gen::(under)
+@ En näe kissaa, koska se on kaapin takana. = I can't see the cat, because it's behind the cupboard. || I can't see the cat, because it's in front of the cupboard. || I can see the cat, although it's behind the cupboard.
+-! En | ei | I don't | E|n:p1
+- näe | nähdä | see | nä|e:st:hdä → e
+- kissaa | kissa | the cat | kissa|a:par::(object)
+- kaapin | kaappi | the cupboard | kaa|p:gr:pp → p:softened|i|n:gen::(behind)
+ph 0-1 neg I don't see
+@ Lamppu on sohvan ja ikkunan välissä. = The lamp is between the sofa and the window. || The lamp is between the sofa and the door. || The chair is between the sofa and the window.
+-! sohvan | sohva | the sofa | sohva|n:gen::(between)
+- ikkunan | ikkuna | the window | ikkuna|n:gen::(between)
+- välissä | between
+! välissä :: With välissä both things take -n: sohvan ja ikkunan välissä, between the sofa and the window.
+? Missä Villen lelut ovat? = Where are Ville's toys?
+@ Ne ovat kaikki sängyn alla. = They're all under the bed. || They're all on top of the bed. || They're all under the table.
+- lelut | lelu | toys | lelu|t:pl
+- Ne | ne | they
+- kaikki | all
+-! sängyn | sänky | the bed | sän|g:gr:nk → ng:softened|y|n:gen::(under)
+
+## c8e3 | around town
+@ Asun kaupan lähellä. = I live near the shop. || I work near the shop. || I live near the school.
+- kaupan | kauppa | the shop | kau|p:gr:pp → p:softened|a|n:gen::(near)
+- lähellä | near
+! lähellä :: Lähellä works in two ways: kaupan lähellä, or lähellä kauppaa. Both mean near the shop.
+@ Apteekki on pankkia vastapäätä. = The pharmacy is opposite the bank. || The pharmacy is next to the bank. || The library is opposite the bank.
+- pankkia | pankki | the bank | pankki|a:par::(opposite)
+- vastapäätä | opposite
+! vastapäätä :: Vastapäätä is different from vieressä or takana: the noun that goes with it takes the partitive, not -n.
+@ Kirkkoa vastapäätä on pieni kahvila. = There's a small café opposite the church. || There's a small café behind the church. || There's a big café opposite the church.
+- Kirkkoa | kirkko | the church | Kirkko|a:par::(opposite)
+- on | olla | there is
+- kahvila | café
+ph 1-2 exist there is
+? Onko koulun lähellä puistoa? = Is there a park near the school?
+@ Ei ole, mutta kirjaston takana on pieni metsä. = No, but there's a small forest behind the library. || Yes, there's a small park behind the library. || No, but there's a small forest behind the museum.
+- Onko | olla | is there | On|ko:ko
+- koulun | koulu | the school | koulu|n:gen::(near)
+- puistoa | puisto | a park | puisto|a:par::(any)
+-! Ei | ei | no
+-! ole | olla | there is | ol|e:st:la → e
+- kirjaston | kirjasto | the library | kirjasto|n:gen::(behind)
+- on | olla | there is
+- metsä | forest
+ph 0-1 neg no, there isn't
+@ Torin keskellä on iso puu. = There's a big tree in the middle of the market square. || There's a big tree next to the market square. || There's a small tree in the middle of the market square.
+- Torin | tori | the market square | Tori|n:gen::(in the middle of)
+- keskellä | in the middle of
+- puu | tree
+ph 1-2 exist there is
+
+## c8e4 | everyday life
+@ Kesällä istumme usein talon takana. = In summer we often sit behind the house. || In winter we often sit behind the house. || In summer we often sit in front of the house.
+- istumme | istua | we sit | istu|mme:p4
+@ Odotan sinua elokuvateatterin edessä. = I'm waiting for you in front of the cinema. || I'm waiting for you behind the cinema. || You're waiting for me in front of the cinema.
+- sinua | sinä | you | sin|u:st:ä → u|a:par::(object)
+- elokuvateatterin | elokuvateatteri | the cinema | elokuvateatteri|n:gen::(in front of)
+@ Talon edessä ei ole parkkipaikkaa. = There's no parking space in front of the house. || There's a parking space in front of the house. || There's no parking space behind the house.
+-! Talon | talo | the house | Talo|n:gen::(in front of)
+-! ei | ei | there isn't
+- ole | olla | be | ol|e:st:la → e
+- parkkipaikkaa | parkkipaikka | a parking space | parkkipaikka|a:par::(negative)
+ph 2-3 neg there isn't
+@ Haluan asua järven lähellä, mutta olen töissä keskustassa. = I want to live near a lake, but I work in the city centre. || I want to live near the sea, but I work in the city centre. || I don't want to live near a lake, because I work in the city centre.
+- järven | järvi | a lake | järv|e:st:i → e|n:gen::(near)
+@ Emme nuku hyvin, koska asumme baarin vieressä. = We don't sleep well, because we live next to a bar. || We sleep well, although we live next to a bar. || We don't sleep well, because we live above a bar.
+-! Emme | ei | we don't | E|mme:p4
+- nuku | nukkua | sleep
+- hyvin | well
+- baarin | baari | a bar | baari|n:gen::(next to)
+ph 0-1 neg we don't sleep
+? Missä Anna istuu? = Where is Anna sitting?
+@ Hän istuu Pekan ja Villen välissä. = She's sitting between Pekka and Ville. || She's sitting between Pekka and Mikko. || She's standing between Pekka and Ville.
+- istuu | istua | is sitting | istu|u:p3
+- Pekan | Pekka | Pekka | Pe|k:gr:kk → k:softened|a|n:gen::(between)
+- Villen | Ville | Ville | Ville|n:gen::(between)

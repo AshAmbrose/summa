@@ -1,0 +1,92 @@
+// Chapter 8, unit c8d: first, second, third, and dates. Our own sentences.
+# c8d | First, second, third
+
+## c8d1 | first to fifth | flat
+@ Tämä on ensimmäinen kerta. = This is the first time. || This is the second time. || This is the first day.
+- on | olla | is
+- ensimmäinen | first
+- kerta | time
+! kerta :: Kerta is a time in the sense of an occasion: ensimmäinen kerta, the first time. For the time on a clock Finnish uses kello.
+@ Mikko on ensimmäinen, ja Liisa on toinen. = Mikko is first and Liisa is second. || Liisa is first and Mikko is second. || Mikko is second and Liisa is third.
+- toinen | second
+! toinen :: Toinen means second, and it can also mean other or another.
+@ Vessa on kolmas ovi vasemmalla. = The toilet is the third door on the left. || The toilet is the first door on the left. || The sauna is the third door on the left.
+- Vessa | vessa | the toilet
+- kolmas | third
+@ Neljäs tuoli on rikki. = The fourth chair is broken. || The first chair is broken. || The fourth table is broken.
+- Neljäs | neljäs | fourth
+- rikki | broken
+@ Tämä on jo viides kuppi kahvia. = This is already the fifth cup of coffee. || This is already the third cup of coffee. || This is already the fifth cup of tea.
+- jo | jo | already
+- viides | fifth
+- kuppi | cup
+-! kahvia | kahvi | coffee | kahvi|a:par::of
+
+## c8d2 | floors and places in line
+@ Asumme kuudennessa kerroksessa. = We live on the sixth floor. || We live on the tenth floor. || We work on the sixth floor.
+- kuudennessa | kuudes | sixth | kuude|nne:st:s → nne|ssa:ine::on
+! Counting floors :: Finns count the ground floor as the first floor. A Finnish floor number is therefore one higher than the usual British one.
+? Onko tämä seitsemäs kerros? = Is this the seventh floor?
+@ Ei ole, tämä on vasta viides. = No, this is only the fifth. || Yes, this is the seventh. || No, this is only the third.
+- seitsemäs | seventh
+- kerros | floor
+-! Ei | ei | it isn't
+- ole | olla | is | ol|e:st:la → e
+- vasta | vasta | only
+ph 0-1 neg no, it isn't
+@ Olen yhdeksäs jonossa. = I'm ninth in the queue. || I'm sixth in the queue. || You're ninth in the queue.
+- Olen | olla | I am | Ol|e:st:la → e|n:p1
+- yhdeksäs | ninth
+- jonossa | jono | in the queue | jono|ssa:ine::in
+@ Tämä on jo kymmenes viesti tänään. = This is already the tenth message today. || This is already the second message today. || This was already the tenth message yesterday.
+- kymmenes | tenth
+- viesti | message
+@ Ville ei ole koskaan ensimmäinen, koska hän herää myöhään. = Ville is never first, because he wakes up late. || Ville is always first, because he wakes up early. || Ville is never first, because he goes to bed early.
+- ei | ei | isn't
+- koskaan | koskaan | ever
+- herää | herätä | wakes up | herä|ä:st:tä → ä
+ph 1-2 neg isn't
+
+## c8d3 | what's the date
+@ Tänään on viides toukokuuta. = Today is the fifth of May. || Today is the fifth of March. || Tomorrow is the fifth of May.
+- toukokuuta | toukokuu | of May | toukokuu|ta:par::(of the month)
+! Dates :: In a date the day comes first and the month is in the partitive: viides toukokuuta, the fifth of May.
+@ Huomenna on kuudes kesäkuuta. = Tomorrow is the sixth of June. || Today is the sixth of June. || Tomorrow is the sixth of July.
+- kesäkuuta | kesäkuu | of June | kesäkuu|ta:par::(of the month)
+! Writing dates :: In writing, an ordinal is usually a number with a full stop: 6. kesäkuuta is read kuudes kesäkuuta.
+? Onko tänään kolmas maaliskuuta? = Is it the third of March today?
+@ Ei ole, tänään on neljäs. = No, today is the fourth. || Yes, today is the third. || No, tomorrow is the fourth.
+-! Ei | ei | it isn't
+- ole | olla | is | ol|e:st:la → e
+- maaliskuuta | maaliskuu | of March | maaliskuu|ta:par::(of the month)
+-! neljäs | neljäs | the fourth
+ph 0-1 neg no, it isn't
+@ Vappu on ensimmäinen toukokuuta. = May Day is on the first of May. || May Day is on the second of May. || May Day is on the first of June.
+- Vappu | vappu | May Day
+! Vappu :: Vappu is one of the biggest celebrations of the year in Finland. Many people wear their white student caps and picnic in parks.
+@ Juhlat ovat lauantaina, mutta syntymäpäiväni on vasta kymmenes heinäkuuta. = The party is on Saturday, but my birthday isn't until the tenth of July. || The party is on Sunday, but my birthday isn't until the tenth of July. || The party is on Saturday, but my birthday was on the tenth of July.
+- Juhlat | juhla | the party | Juhla|t:pl
+- syntymäpäiväni | syntymäpäivä | my birthday | syntymäpäivä|ni:px1
+- vasta | vasta | not until
+- heinäkuuta | heinäkuu | of July | heinäkuu|ta:par::(of the month)
+
+## c8d4 | birthdays
+? Milloin sinun syntymäpäiväsi on? = When is your birthday?
+@ Se on seitsemäs joulukuuta. = It's on the seventh of December. || It's on the seventh of November. || It's on the tenth of December.
+-! sinun | sinä | your | sin|u:st:ä → u|n:gen
+- syntymäpäiväsi | syntymäpäivä | your birthday | syntymäpäivä|si:px2
+- joulukuuta | joulukuu | of December | joulukuu|ta:par::(of the month)
+@ Annan syntymäpäivä on kahdeksas tammikuuta. = Anna's birthday is on the eighth of January. || Anna's birthday is on the second of January. || Anna's birthday is on the eighth of June.
+- kahdeksas | eighth
+- tammikuuta | tammikuu | of January | tammikuu|ta:par::(of the month)
+@ Syntymäpäiväni ei ole kesällä, se on toinen helmikuuta. = My birthday isn't in summer; it's on the second of February. || My birthday isn't in winter; it's on the second of February. || My birthday isn't in summer; it's on the third of February.
+- ei | ei | isn't
+- toinen | second
+- helmikuuta | helmikuu | of February | helmikuu|ta:par::(of the month)
+ph 1-2 neg isn't
+@ Tänään on Villen kymmenes syntymäpäivä. = Today is Ville's tenth birthday. || Today is Ville's second birthday. || Tomorrow is Ville's tenth birthday.
+- Villen | Ville | Ville's | Ville|n:gen::'s
+@ Onko syntymäpäiväsi ensimmäinen vai toinen huhtikuuta? = Is your birthday on the first or the second of April? || Is your birthday on the first or the third of April? || Is his birthday on the first or the second of April?
+- Onko | olla | is | On|ko:ko
+- huhtikuuta | huhtikuu | of April | huhtikuu|ta:par::(of the month)
+! vai :: When a question asks you to choose one of two, or is vai. In statements it is tai.
