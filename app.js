@@ -1194,9 +1194,11 @@ const noListen = () => { try { return localStorage.getItem('fww-nolisten') === t
 const setNoListen = on => { try { on ? localStorage.setItem('fww-nolisten', today0()) : localStorage.removeItem('fww-nolisten'); } catch (e) {} };
 const canListen = () => !!tts && !noListen();
 const hearFirst = () => $('hear').checked && canListen();
-const STOP = new Set(['i','you','he','she','it','we','they','me','him','her','us','them','the','a','an','of','is','am','are','was','be','do','does','some','my','your','his','its','our','their','this','that','very','with','and']);
+const STOP = new Set(['i','you','he','she','it','we','they','me','him','her','us','them','the','a','an','of','is','am','are','was','be','do','does','some','my','your','his','its','our','their','this','that','very','with','and','degree','degrees']);
 const DIR = {to:['to','into','for','towards'], into:['to','into','for'], in:['in','inside','at'], from:['from','out','off'], at:['at','on','in'], on:['on','at','onto'], onto:['on','onto','to'], off:['off','from'], out:['out','from']};
-const NUM = {'1':'one','2':'two','3':'three','4':'four','5':'five','6':'six','7':'seven','8':'eight','9':'nine','10':'ten'};
+const NUM_ONES = ['zero','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve','thirteen','fourteen','fifteen','sixteen','seventeen','eighteen','nineteen'], NUM_TENS = ['','','twenty','thirty','forty','fifty','sixty','seventy','eighty','ninety'];
+// "20" counts as "twenty", and "25" as "twenty five"
+const numWords = t => { if (!/^\d{1,3}$/.test(t) || +t > 100) return [t]; const n = +t; return n === 100 ? ['hundred'] : n < 20 ? [NUM_ONES[n]] : [NUM_TENS[Math.floor(n / 10)], ...(n % 10 ? [NUM_ONES[n % 10]] : [])]; };
 async function sendAuto(item){
   item.at = Date.now();
   try { const u = await claude.use('user'); if (u) { item.by = await u.id(); item.owner = !!(await u.isOwner()); } } catch (e) {}
@@ -1229,6 +1231,9 @@ const SAME_PHRASE = [
   [/\bthank you\b/g, 'thanks'],
   [/\bvery much\b/g, 'a lot'],
   [/\bthanks so much\b|\bmany thanks\b/g, 'thanks a lot'],
+  [/(^|\s)-(?=\d)/g, '$1minus '],
+  [/\b(?:degrees )?below (?:zero|freezing)\b/g, 'minus'],
+  [/\b(\d+|ten|twenty|thirty)(?: degrees)? below\b/g, '$1 minus'],
   [/(^|[,.!?]\s*|\bthanks )(?:and )?(?:you too|(?:the )?same to you)\b/g, '$1likewise']
 ];
 function plainEn(text){
@@ -1250,9 +1255,10 @@ function personsInEn(str){
   for (const t of (plainEn(str).match(/[a-z']+/g) || [])) { if (EN_PERSON[t]) out.add(EN_PERSON[t]); }
   return out;
 }
-function checkTranslation(it, mine){
+// compare one English text with the meaning of each Finnish word
+function glossRows(it, mine){
   const mineExp = plainEn(mine);
-  const toks0 = (mineExp.match(/[a-z0-9']+/g) || []).map(t => NUM[t] || t);
+  const toks0 = (mineExp.match(/[a-z0-9']+/g) || []).flatMap(numWords);
   const han = (it.words || []).some(w => (w.lemma || '').toLowerCase() === 'hän');
   const toks = [...toks0, ...toks0.flatMap(t => SYN[t] || []), ...(han ? toks0.flatMap(t => ({he: ['she'], she: ['he'], him: ['her'], her: ['him', 'his'], his: ['her']})[t] || []) : [])];
   const near = k => toks.some(t => t === k || (t.startsWith(k) && t.length <= k.length + 4) || (k.length > 3 && t.startsWith(k.slice(0, Math.max(3, k.length - 2)))) || (t.length > 3 && k.startsWith(t.slice(0, Math.max(3, t.length - 2)))));
@@ -1296,6 +1302,42 @@ function checkTranslation(it, mine){
     else if (st === 'part') why = `means "${w.gloss}"`;
     return {w, st, why};
   });
+  return {rows, toks0, near, han};
+}
+// words that carry no meaning of their own when comparing the app's translation with an answer
+const LIGHT = new Set(['not','no','have','has','had','having','got','get','will','would','shall','did','been','being','so','really','there','here','as','if','that','than','then','too','just','for','by','about','one','ones','s']);
+const contentWords = text => (plainEn(text).match(/[a-z0-9']+/g) || []).flatMap(numWords).filter(x => !STOP.has(x) && !DIR[x] && !LIGHT.has(x));
+const nearWord = (a, b) => a === b || (Math.min(a.length, b.length) > 3 && (a.startsWith(b.slice(0, Math.max(3, b.length - 2))) || b.startsWith(a.slice(0, Math.max(3, a.length - 2)))));
+// Some words have a literal meaning that the app's own translation doesn't use ("frost" for "minus ten").
+// Then the answer doesn't need the literal meaning either, only the words the translation uses in its place.
+function excuseLiteral(it, rows, near, mine){
+  const ref = glossRows(it, it.en).rows, bad = r => r.st === 'miss' || r.st === 'part';
+  if (!rows.some((r, i) => bad(r) && ref[i] && bad(ref[i]))) return;
+  const glossed = ref.flatMap(r => contentWords(r.w.gloss || ''));
+  const used = contentWords(it.en), instead = [...new Set(used.filter(t => !glossed.some(g => nearWord(g, t))))];
+  const lacking = instead.filter(t => !near(t)), literal = rows.filter((r, i) => !bad(r) && ref[i] && ref[i].st === 'miss').length;
+  // a word found only in the wrong options changes the meaning
+  const wrong = new Set((it.alts || []).flatMap(contentWords).filter(t => ![...used, ...glossed].some(g => nearWord(g, t))));
+  const slip = contentWords(mine).find(t => wrong.has(t));
+  rows.forEach((r, i) => {
+    if (!bad(r) || !ref[i] || !bad(ref[i])) return;
+    if (slip) { r.st = 'miss'; r.why = `"${slip}" changes the meaning here`; }
+    else if (lacking.length > literal) { r.st = 'miss'; r.why = `the English here needs "${lacking.join(' ')}"`; }
+    else { r.st = 'ok'; r.why = ''; }
+  });
+}
+// true when the answer follows a wrong option word for word, in the same order, and doesn't follow the real translation:
+// "I live in England, but I'm from Canada" for "I live in Canada, but I'm from England"
+function followsWrongOption(it, mine){
+  const seq = text => (plainEn(text).match(/[a-z0-9']+/g) || []).flatMap(numWords).filter(x => x === 'and' || !STOP.has(x));
+  const inside = (a, b) => { let i = 0; for (const t of b) if (i < a.length && a[i] === t) i++; return i === a.length; };
+  const m = seq(mine), ref = seq(it.en);
+  if (inside(ref, m)) return false;
+  return (it.alts || []).some(a => { const s = seq(a); return s.length > 1 && !inside(s, ref) && inside(s, m); });
+}
+function checkTranslation(it, mine){
+  const {rows, toks0, near, han} = glossRows(it, mine);
+  excuseLiteral(it, rows, near, mine);
   // negation check: if the Finnish has a negative verb, the answer must include negation
   const negW = (it.words || []).find(w => NEG_FI.has(w.text.toLowerCase()));
   const hasNeg = toks0.some(t => NEG_EN.has(t));
@@ -1303,6 +1345,12 @@ function checkTranslation(it, mine){
     const row = rows.find(r => r.w === negW || (r.w.text && r.w.text.toLowerCase().split(/\s+/).includes(negW.text.toLowerCase())));
     if (row) { row.st = 'miss'; row.why = `missing "not" or "no" (${negW.text})`; }
     else rows.push({w: negW, st: 'miss', why: `missing "not" or "no" (${negW.text})`});
+  }
+  // and the other way round: a "not" that is in neither the Finnish nor the translation
+  const refNeg = (plainEn(it.en).match(/[a-z']+/g) || []).some(t => NEG_EN.has(t));
+  if (hasNeg && !negW && !refNeg) {
+    const vw = (it.words || []).find(w => (w.parts || []).some(p => p.note && p.note.id === 'verb-person')) || it.words[0];
+    rows.push({w: vw, st: 'miss', why: 'there is no "not" in the Finnish'});
   }
   // person check: verb ending check first (for specific verb-ending message)
   let vp = null;
@@ -1313,8 +1361,9 @@ function checkTranslation(it, mine){
     const acc = {1: ['i'], 2: ['you'], 5: ['you'], 4: ['we'], 6: ['they'], 3: han ? ['he', 'she', 'they'] : ['he', 'she', 'it', 'one']}[person];
     const PR = new Set(['i', 'you', 'he', 'she', 'it', 'we', 'they']), SKIP = new Set(['yes', 'no', 'do', 'does', 'did', 'are', 'is', 'am', 'were', 'was', 'have', 'has', 'can', 'will', 'would', 'where', 'what', 'when', 'how', 'why', 'who', 'not', 'don\'t', 'doesn\'t', 'so', 'and', 'but', 'well']);
     const base = toks0.map(t => t.replace(/'(m|re|s|ve|ll|d)$/, ''));
-    let subj = null; for (const t of base.slice(0, 6)) { if (PR.has(t)) { subj = t; break; } if (!SKIP.has(t)) break; }
-    if (acc && subj && !acc.includes(subj)) {
+    const subjOf = ts => { for (const t of ts.slice(0, 6)) { if (PR.has(t)) return t; if (!SKIP.has(t)) break; } return null; };
+    const subj = subjOf(base), refSubj = subjOf((plainEn(it.en).match(/[a-z0-9']+/g) || []).map(t => t.replace(/'(m|re|s|ve|ll|d)$/, '')));
+    if (acc && subj && subj !== refSubj && !acc.includes(subj)) {
       const row = rows.find(r => r.w === vp.w || (r.w.parts && r.w.parts.includes(vp.w.parts.find(p => p.note === vp.n))));
       if (row) { row.st = 'part'; row.why = `the ${vp.n.label === '-V' ? '-' + vp.t : vp.n.label} ending means ${person === 3 && han ? 'he or she' : vp.n.sub}`; }
     }
@@ -1358,7 +1407,7 @@ function checkTranslation(it, mine){
   }
   // never accept one of the sentence's own wrong options (it.alts)
   const altNorms = (it.alts || []).map(norm).filter(Boolean);
-  if (mineN && altNorms.includes(mineN)) {
+  if (mineN && (altNorms.includes(mineN) || followsWrongOption(it, mine))) {
     if (!rows.some(r => r.st === 'miss' || r.st === 'part')) {
       rows.push({w: {text: 'Meaning', gloss: it.en}, st: 'miss', why: 'The words are close, but the meaning is different. Compare it with the translation.'});
     }

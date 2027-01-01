@@ -23,6 +23,7 @@ What's planned for Summa, roughly in order. Feedback from real learners turns in
 - Progress that syncs between devices
 
 ## Recently finished
+- Translation check follows the app's own translation, so idioms and temperatures (minus ten, ten below zero) no longer need a word-for-word answer; swapped places and an added "not" are caught
 - Everyday phrases count as the same in translations (thanks / thank you / many thanks, bye / goodbye, hi / hello), and the Reply exercise now says what you want to say, so only one answer fits
 - Translation check fixes: never accept a sentence's own wrong options (`it.alts`), catch wrong pronouns/possessives/persons across the whole sentence, and accept fair answers like *"have boots on"* and gender-swapped *hän* translations
 - Mobile layout fix: stack long Numbers drill answer buttons one per row with `overflow-wrap: anywhere` so long Finnish numbers never overflow

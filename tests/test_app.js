@@ -398,3 +398,29 @@ test('everyday thanks and greetings count as the same phrase', () => {
   ok('Kiitos paljon, näkemiin!', 'Thank you very much, good morning', false);
   ok('Maksan kortilla, kiitos.', 'You pay by card, thank you', false);
 });
+
+test("an answer isn't asked for a literal meaning the app's own translation doesn't use", () => {
+  const find = fi => T.pool().find(i => i.fi === fi);
+  const ok = (fi, ans, want) => { const it = find(fi); assert.ok(it, `expected ${fi} in pool`); assert.equal(T.checkTranslation(it, ans).good, want, `${fi} -> ${ans}`); };
+  const cold = 'Ulkona on kymmenen astetta pakkasta.', warm = 'Ulkona on kaksikymmentä astetta lämmintä.';
+  for (const a of ['Outside it is ten degrees below freezing', "It's ten degrees below zero outside", "It's minus ten degrees outside", "Outside it's -10", "It's ten degrees of frost outside"]) ok(cold, a, true);
+  for (const a of ["It's ten degrees outside", "It's minus twenty degrees outside", "It's plus ten degrees outside", "It's minus ten"]) ok(cold, a, false);
+  for (const a of ["Outside it's 20 degrees", "It's plus twenty outside", "It's twenty degrees above zero outside"]) ok(warm, a, true);
+  for (const a of ["It's minus 20 outside", "Outside it's twenty degrees below zero", "It's twelve degrees outside"]) ok(warm, a, false);
+  ok('Minulla on koira.', "I don't have a dog at all", false);
+  ok('Asun Kanadassa, mutta olen kotoisin Englannista.', "I live in Canada but I'm from England originally", true);
+  ok('Asun Kanadassa, mutta olen kotoisin Englannista.', "I live in England but I'm originally from Canada", false);
+});
+test('a small addition to the reference passes, and the same addition to a wrong option fails', () => {
+  const add = x => x.replace(/([.!?])*$/, ' indeed$1');
+  const refs = [], alts = [];
+  for (const it of T.pool()) {
+    if (!it.words) continue;
+    if (!T.checkTranslation(it, add(it.en)).good) refs.push(`${it.id}: ${it.en}`);
+    for (const a of it.alts || []) if (T.checkTranslation(it, add(a)).good) alts.push(`${it.id}: ${a}`);
+  }
+  console.log(`small additions: ${refs.length} references rejected, ${alts.length} wrong options accepted`);
+  assert.ok(refs.length === 0, refs.join('\n'));
+  // baseline 46 on 2026-12-31 (this or that, they or she, tenses): lower this as the check improves
+  assert.ok(alts.length <= 46, alts.slice(0, 46).join('\n'));
+});
