@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Summa exercise lab</title>
-<meta name="claude:search" content="Six playable trial exercises for learning beginner Finnish: type what you hear, build the sentence from word tiles, furnish a room, find the slip, change the sentence, and guess a word from clues in Finnish. Each ends with a keep, change or drop verdict and a note.">
+<meta name="claude:search" content="Playable trial exercises for learning beginner Finnish. An end-of-chapter page set at a lakeside cabin at dusk, with an orienteering course of questions, a word board and a short story to clear before the next chapter opens. Also six single exercises: type what you hear, build the sentence from word tiles, furnish a room, find the slip, change the sentence, and guess a word from clues in Finnish. Each ends with a keep, change or drop verdict and a note.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;800&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
 <style>
@@ -38,9 +38,12 @@ input[type=text],textarea{width:100%;font:inherit;font-size:19px;padding:12px 14
 .ghost{position:fixed;font-size:44px;line-height:1;pointer-events:none;transform:translate(-50%,-70%);z-index:9}
 .ver .btn[aria-pressed=true]{background:var(--pri);color:var(--onpri);border-color:var(--pri)}
 </style>
+<link rel="stylesheet" href="end.css">
 </head>
 <body>
 <main id="app"></main>
+<script src="chapter5.js"></script>
+<script src="end.js"></script>
 <script>
 {
 /* ---------- content: every source sentence marked with an id is a checked sentence from the app ---------- */
@@ -54,42 +57,42 @@ const LISTEN = [
  {id:'c5b1-3', fi:'Lapset tanssivat olohuoneessa.', en:'The children are dancing in the living room.', tip:'olohuoneessa has a long ee and a long ss.'}
 ];
 const BUILD = [
- {id:'c5c1-1', fi:'Mikko kävelee töihin', en:'Mikko walks to work.', extra:['töissä','kävelen'], why:'töihin is to work, töissä is at work.'},
- {id:'c3b2-4', fi:'Iltapäivällä olen töissä', en:"In the afternoon I'm at work.", extra:['töihin','on'], why:'töissä is at work. olen already says I.'},
- {id:'c4d2-4', fi:'Isällä on vanha auto', en:'Dad has an old car.', extra:['Isä','Isän'], why:'To say someone has something, the owner takes -lla or -llä: isällä on.'},
- {id:'c5f1-3', fi:'Haluamme mennä saunaan', en:'We want to go to the sauna.', extra:['saunassa','Haluan'], why:'-mme is we. saunaan is into the sauna, saunassa is in it.'},
- {id:'c4d3-3', fi:'Meillä ei ole kissaa', en:"We don't have a cat.", extra:['kissa','Me'], why:'After ei ole, the thing you lack is in the partitive: kissaa.'},
- {id:'c5f4-1', fi:'Minun täytyy nyt lähteä', en:'I have to go now.', extra:['Minä','lähden'], why:'With täytyy the person takes -n (minun) and the verb stays in its dictionary form.'},
- {id:'c4h3-5', fi:'Etsin lahjaa äidille', en:"I'm looking for a present for Mum.", extra:['äiti','lahja'], why:'etsiä takes the partitive (lahjaa), and for Mum is äidille.'},
- {id:'c5g3-2', fi:'Tänään juhlimme Annan syntymäpäivää', en:"Today we're celebrating Anna's birthday.", extra:['Anna','syntymäpäivä'], why:"Annan is Anna's, and juhlia takes the partitive: syntymäpäivää."}
+ {id:'c5c1-1', fi:'Mikko kävelee töihin', en:'Mikko walks to work.', extra:['töissä','kävelen'], w:{'töissä':'töissä is at work. Going there is töihin.','kävelen':'kävelen is I walk. Mikko needs the hän form.'}, why:'töihin is to work, töissä is at work.'},
+ {id:'c3b2-4', fi:'Iltapäivällä olen töissä', en:"In the afternoon I'm at work.", extra:['töihin','on'], w:{'töihin':'töihin is to work. Being there is töissä.','on':'on is he or she is. I am is olen.'}, why:'töissä is at work. olen already says I.'},
+ {id:'c4d2-4', fi:'Isällä on vanha auto', en:'Dad has an old car.', extra:['Isä','Isän'], w:{'Isä':'isä is just Dad. The owner needs -llä: isällä on, Dad has.','Isän':"isän is Dad's. For has, use isällä."}, why:'To say someone has something, the owner takes -lla or -llä: isällä on.'},
+ {id:'c5f1-3', fi:'Haluamme mennä saunaan', en:'We want to go to the sauna.', extra:['saunassa','Haluan'], w:{'saunassa':'saunassa is in the sauna. Going there is saunaan.','Haluan':'haluan is I want. We want ends in -mme.'}, why:'-mme is we. saunaan is into the sauna, saunassa is in it.'},
+ {id:'c4d3-3', fi:'Meillä ei ole kissaa', en:"We don't have a cat.", extra:['kissa','Me'], w:{'kissa':'After ei ole, kissa needs the partitive ending.','Me':'me is we. For we have, use meillä.'}, why:'After ei ole, the thing you lack is in the partitive: kissaa.'},
+ {id:'c5f4-1', fi:'Minun täytyy nyt lähteä', en:'I have to go now.', extra:['Minä','lähden'], w:{'Minä':'With täytyy, I is minun.','lähden':'lähden is I leave. After täytyy the verb stays in its dictionary form.'}, why:'With täytyy the person takes -n (minun) and the verb stays in its dictionary form.'},
+ {id:'c4h3-5', fi:'Etsin lahjaa äidille', en:"I'm looking for a present for Mum.", extra:['äiti','lahja'], w:{'äiti':'äiti is just Mum. For Mum needs -lle.','lahja':'etsiä, to look for, takes the partitive: lahja needs an extra -a.'}, why:'etsiä takes the partitive (lahjaa), and for Mum is äidille.'},
+ {id:'c5g3-2', fi:'Tänään juhlimme Annan syntymäpäivää', en:"Today we're celebrating Anna's birthday.", extra:['Anna','syntymäpäivä'], w:{'Anna':"anna is just Anna. Anna's ends in -n.",'syntymäpäivä':'juhlia, to celebrate, takes the partitive: one more ä.'}, why:"Annan is Anna's, and juhlia takes the partitive: syntymäpäivää."}
 ];
 const SLIP = [
- {id:'c4d2-4', right:'Isällä on vanha auto.', wrong:'Isä on vanha auto.', en:'Dad has an old car.', i:0, opts:['Isällä','Isän','Isää'], why:'As it stands, it says Dad is an old car. The owner takes -lla or -llä.'},
- {id:'c4d3-3', right:'Meillä ei ole kissaa.', wrong:'Meillä ei ole kissa.', en:"We don't have a cat.", i:3, opts:['kissaa','kissan','kissat'], why:'After ei ole, the missing thing is in the partitive.'},
- {id:'c5b2-3', right:'Lapset nukkuvat jo.', wrong:'Lapset nukkuvat jo.', en:'The children are already asleep.', i:-1, why:'Nothing wrong here: lapset is plural, and so is nukkuvat.'},
- {id:'c4g1-1', right:'Pidän kahvista paljon.', wrong:'Pidän kahvia paljon.', en:'I like coffee a lot.', i:1, opts:['kahvista','kahvin','kahvi'], why:'pitää, when it means like, takes -sta or -stä.'},
- {id:'c4f2-3', right:'Kenkäni ovat ruskeat.', wrong:'Kenkäni ovat ruskea.', en:'My shoes are brown.', i:2, opts:['ruskeat','ruskeaa','ruskean'], why:'More than one shoe, so the colour takes -t as well.'},
- {id:'c5f4-1', right:'Minun täytyy nyt lähteä.', wrong:'Minä täytyy nyt lähteä.', en:'I have to go now.', i:0, opts:['Minun','Minulla','Minua'], why:'With täytyy the person takes -n.'},
- {id:'c5c1-1', right:'Mikko kävelee töihin.', wrong:'Mikko kävelee töissä.', en:'Mikko walks to work.', i:2, opts:['töihin','työ','työn'], why:'töissä is at work. Going there is töihin.'},
- {id:'c5c3-2', right:'Vauva tarvitsee unta.', wrong:'Vauva tarvitsee unta.', en:'The baby needs sleep.', i:-1, why:'Nothing wrong here: tarvitsee matches vauva, and unta is the partitive of uni.'}
+ {id:'c4d2-4', right:'Isällä on vanha auto.', wrong:'Isä on vanha auto.', en:'Dad has an old car.', i:0, c:[0,2], h:'Who has the car? Look at the ending on that word.', opts:['Isällä','Isän','Isää'], why:'As it stands, it says Dad is an old car. The owner takes -lla or -llä.'},
+ {id:'c4g1-1', right:'Pidän kahvista paljon.', wrong:'Pidän kahvia paljon.', en:'I like coffee a lot.', i:1, c:[1,2], h:'pitää, to like, wants a special ending on the thing you like.', opts:['kahvista','kahvin','kahvi'], why:'pitää, when it means like, takes -sta or -stä.'},
+ {id:'c4f2-3', right:'Kenkäni ovat ruskeat.', wrong:'Kenkäni ovat ruskea.', en:'My shoes are brown.', i:2, c:[0,2], h:'There are two shoes. Does every word show that?', opts:['ruskeat','ruskeaa','ruskean'], why:'More than one shoe, so the colour takes -t as well.'},
+ {id:'c4d3-3', right:'Meillä ei ole kissaa.', wrong:'Meillä ei ole kissa.', en:"We don't have a cat.", i:3, c:[0,3], h:'Something is missing here: ei ole. What does that do to the thing?', opts:['kissaa','kissan','kissat'], why:'After ei ole, the missing thing is in the partitive.'},
+ {id:'c5b2-3', right:'Lapset nukkuvat jo.', wrong:'Lapset nukkuvat jo.', en:'The children are already asleep.', i:-1, h:'Check each word against the English. They might all be fine.', why:'Nothing wrong here: lapset is plural, and so is nukkuvat.'},
+ {id:'c5f4-1', right:'Minun täytyy nyt lähteä.', wrong:'Minä täytyy nyt lähteä.', en:'I have to go now.', i:0, h:'Look at the person. täytyy is different from other verbs.', opts:['Minun','Minulla','Minua'], why:'With täytyy the person takes -n.'},
+ {id:'c5c1-1', right:'Mikko kävelee töihin.', wrong:'Mikko kävelee töissä.', en:'Mikko walks to work.', i:2, h:'Is Mikko already there, or on his way?', opts:['töihin','työ','työn'], why:'töissä is at work. Going there is töihin.'},
+ {id:'c5c3-2', right:'Vauva tarvitsee unta.', wrong:'Vauva tarvitsee unta.', en:'The baby needs sleep.', i:-1, h:'Check each word against the English. They might all be fine.', why:'Nothing wrong here: tarvitsee matches vauva, and unta is the partitive of uni.'}
 ];
 const CHANGE = [
- {id:'c5c1-6', fi:'Opiskelen suomea iltaisin.', ask:'Make it we', ok:['Opiskelemme suomea iltaisin','Me opiskelemme suomea iltaisin'], hint:'Only the verb changes: opiskele- and the ending for we.', why:'-n is I, -mme is we.'},
- {id:'c5f1-3', fi:'Haluamme mennä saunaan.', ask:'Make it I', ok:['Haluan mennä saunaan','Minä haluan mennä saunaan'], hint:'Only haluamme changes.', why:'The person goes on the first verb. mennä stays as it is.'},
- {id:'c5c3-2', fi:'Vauva tarvitsee unta.', ask:'Say the opposite, with not', ok:['Vauva ei tarvitse unta'], hint:'Use ei, and the verb loses its last e.', why:'After ei, the verb has no ending of its own: tarvitse.'},
- {id:'c5c1-1', fi:'Mikko kävelee töihin.', ask:'Make it a question', ok:['Käveleekö Mikko töihin'], hint:'The verb comes first and takes -kö.', why:'-ko or -kö goes on the verb, and the verb moves to the front.'},
+ {id:'c5c1-6', fi:'Opiskelen suomea iltaisin.', ask:'Make it we', ok:['Opiskelemme suomea iltaisin','Me opiskelemme suomea iltaisin'], o:['Opiskelemme suomea iltaisin.','Opiskelen suomea iltaisin.','Opiskelevat suomea iltaisin.'], hint:'Only the verb changes: opiskele- and the ending for we.', why:'-n is I, -mme is we.'},
+ {id:'c5f1-3', fi:'Haluamme mennä saunaan.', ask:'Make it I', ok:['Haluan mennä saunaan','Minä haluan mennä saunaan'], o:['Haluan mennä saunaan.','Haluan menen saunaan.','Haluaa mennä saunaan.'], hint:'Only haluamme changes.', why:'The person goes on the first verb. mennä stays as it is.'},
+ {id:'c5c3-2', fi:'Vauva tarvitsee unta.', ask:'Say the opposite, with not', ok:['Vauva ei tarvitse unta'], o:['Vauva ei tarvitse unta.','Vauva ei tarvitsee unta.','Vauva en tarvitse unta.'], hint:'Use ei, and the verb loses its last e.', why:'After ei, the verb has no ending of its own: tarvitse.'},
+ {id:'c5c1-1', fi:'Mikko kävelee töihin.', ask:'Make it a question', ok:['Käveleekö Mikko töihin'], o:['Käveleekö Mikko töihin?','Mikko käveleekö töihin?','Kävelee Mikko töihin?'], hint:'The verb comes first and takes -kö.', why:'-ko or -kö goes on the verb, and the verb moves to the front.'},
  {id:'c5b2-3', fi:'Lapset nukkuvat jo.', ask:'Make it just one child', ok:['Lapsi nukkuu jo'], hint:'One child is lapsi. The verb changes too.', why:'lapset nukkuvat, but lapsi nukkuu.'},
  {id:'c5c4-1', fi:'En siivoa tänään.', ask:'Say that you are cleaning after all', ok:['Siivoan tänään','Minä siivoan tänään'], hint:'Drop en, and put the ending for I on the verb.', why:'en siivoa, but siivoan: the -n moves from en to the verb.'},
  {id:'c4f1-1', fi:'Takki on musta.', ask:'Make it more than one coat', ok:['Takit ovat mustat'], hint:'All three words change. kk becomes k.', why:'takki, takit: the kk softens to k. The colour takes -t too.'},
  {id:'c4d2-4', fi:'Isällä on vanha auto.', ask:'Say that he does not have one', ok:['Isällä ei ole vanhaa autoa'], hint:'on becomes ei ole. Both vanha and auto change.', why:'After ei ole, the thing and its describing word are both in the partitive.'}
 ];
 const CLUES = [
- {a:'kissa', o:['kissa','koira','lintu','vauva'], c:['Se asuu meillä kotona.','Se on pieni ja pehmeä.','Se nukkuu sohvalla ja sanoo miau.'], en:['It lives at our house.','It is small and soft.','It sleeps on the sofa and says miaow.']},
- {a:'talvi', o:['kesä','syksy','talvi','kevät'], c:['Se on vuodenaika.','Silloin on usein pimeää.','Silloin järvellä on jäätä ja ulkona on lunta.'], en:['It is a season.','It is often dark then.','Then there is ice on the lake and snow outside.']},
- {a:'isoäiti', o:['isoisä','sisko','isoäiti','täti'], c:['Hän on minun perheeni jäsen.','Hän on nainen.','Hän on äitini äiti.'], en:['This person is a member of my family.','She is a woman.',"She is my mother's mother."]},
- {a:'sateenvarjo', o:['aurinkolasit','sateenvarjo','kaulaliina','lompakko'], c:['Se on minun laukussani.','En tarvitse sitä, kun aurinko paistaa.','Tarvitsen sitä, kun sataa.'], en:["It is in my bag.","I don't need it when the sun is shining.",'I need it when it rains.']},
- {a:'herätyskello', o:['puhelin','radio','lamppu','herätyskello'], c:['Se on makuuhuoneessa.','Siitä näen, mitä kello on.','Se soi aamulla, ja minun täytyy herätä.'], en:['It is in the bedroom.','I can see from it what time it is.','It rings in the morning, and I have to wake up.']},
- {a:'sauna', o:['keittiö','sauna','kahvila','koulu'], c:['Siellä on lämmin.','Ihmiset istuvat siellä illalla.','Siellä on hyvin kuuma, ja sitten menemme uimaan.'], en:['It is warm there.','People sit there in the evening.','It is very hot there, and then we go swimming.']}
+ {a:'kissa', o:['kissa','auto','kahvi','koulu'], c:['Se sanoo miau.','Se on pieni ja pehmeä.','Se asuu meillä kotona.'], en:['It says miaow.','It is small and soft.','It lives at our house.']},
+ {a:'talvi', o:['kesä','lauantai','talvi','aamu'], c:['Silloin ulkona on paljon lunta.','Se on vuodenaika.','Silloin on kylmä ja pimeä.'], en:['There is a lot of snow outside then.','It is a season.','It is cold and dark then.']},
+ {a:'isoäiti', o:['veli','koira','isoäiti','opettaja'], c:['Hän on äitini äiti.','Hän on nainen.','Hän on minun perheeni jäsen.'], en:["She is my mother's mother.",'She is a woman.','She is a member of my family.']},
+ {a:'sateenvarjo', o:['kitara','sateenvarjo','lompakko','aamupala'], c:['Tarvitsen sitä, kun sataa.','En tarvitse sitä, kun aurinko paistaa.','Se on minun laukussani.'], en:['I need it when it rains.',"I don't need it when the sun is shining.",'It is in my bag.']},
+ {a:'herätyskello', o:['sänky','kahvi','sauna','herätyskello'], c:['Se soi aamulla, ja minun täytyy herätä.','Siitä näen, mitä kello on.','Se on makuuhuoneessa.'], en:['It rings in the morning, and I have to wake up.','I can see from it what time it is.','It is in the bedroom.']},
+ {a:'sauna', o:['kauppa','sauna','järvi','koulu'], c:['Siellä on hyvin kuuma.','Ihmiset istuvat siellä illalla.','Sen jälkeen menemme uimaan.'], en:['It is very hot there.','People sit there in the evening.','After it we go swimming.']}
 ];
 const ITEMS = {kissa:['🐈','the cat'],kirja:['📕','the book'],pallo:['⚽','the ball'],takki:['🧥','the coat'],laukku:['👜','the bag'],kengat:['👞','the shoes'],kukka:['🌷','the flower'],kello:['🕰️','the clock']};
 const ZONES = {wall:[43,6,15,17,'on the wall'],sill:[13,27,20,11,'on the windowsill'],onsofa:[6,50,29,13,'on the sofa'],undersofa:[6,74,29,11,'under the sofa'],ontable:[42,45,21,13,'on the table'],undertable:[43,66,19,16,'under the table'],oncup:[72,6,23,14,'on top of the cupboard'],incup:[74,27,19,24,'in the cupboard']};
@@ -149,8 +152,10 @@ function wireKeys(inp){ $$('[data-ch]').forEach(b => { b.onpointerdown = e => e.
 
 function home(){
   cur = null;
-  app.innerHTML = `<h1>Six new exercises to try</h1><p class="mute">Trial versions, separate from Summa. Play one, then say whether it should go in.</p>` +
+  document.body.classList.remove('dusk');
+  app.innerHTML = `<h1>Summa exercise lab</h1><p class="mute">Trial versions, separate from Summa.</p><button class="endcard" id="endc">${END.SCENE}<span>End of chapter 5<small>New: the course, the board and the story</small></span></button><h2>Single exercises</h2><p class="mute">Changed after your notes. Play one again if you like.</p>` +
     EX.map((e, i) => { const v = verdicts[e.k]; return `<button class="ex" data-i="${i}"><svg viewBox="0 0 52 52" fill="var(--pri)" stroke="var(--pri)" stroke-width="0" aria-hidden="true">${e.ic}</svg><div><b>${e.t}</b><span>${e.d}</span>${v && v.v ? `<span class="v">You said: ${esc(v.v)}</span>` : ''}</div></button>`; }).join('');
+  $('#endc').onclick = END.hub;
   $$('.ex').forEach(b => b.onclick = () => { cur = EX[+b.dataset.i]; cur.f(); }); scrollTo(0, 0);
 }
 function finish(score, of, extra = ''){
@@ -162,7 +167,7 @@ function finish(score, of, extra = ''){
   $$('.ver .btn').forEach(b => b.onclick = () => { v.v = b.textContent; $$('.ver .btn').forEach(x => x.setAttribute('aria-pressed', x === b)); });
   $('#ag').onclick = () => e.f();
   $('#vs').onclick = async () => {
-    const d = {v: v.v, note: $('#vn').value.trim(), score: `${score}/${of}`, at: new Date().toISOString()}; verdicts[e.k] = d;
+    const d = {v: v.v, note: $('#vn').value.trim(), score: `${score}/${of}`, round: 2, at: new Date().toISOString()}; verdicts[e.k] = d;
     try { localStorage.setItem('summa-lab', JSON.stringify(verdicts)); } catch (x) {}
     if (!db) { $('#vm').textContent = "Saved on this phone only. Claude can't see it, so mention it in the chat."; $('#vs').textContent = 'Back to the list'; $('#vs').onclick = home; return; }
     $('#vs').disabled = true;
@@ -219,7 +224,7 @@ function build(){
         $$('#ti .t,#sl .t,#cl,#ck').forEach(b => b.disabled = true); say(s.fi); i++; next(go); return;
       }
       $$('#sl .t').forEach((b, n) => b.classList.add(ans.includes(mine[n]) ? 'ok' : 'no'));
-      $('#fb').innerHTML = note(false, 'Not yet.', mine.some(w => !ans.includes(w)) ? 'The red tile has the wrong ending for this sentence. Tap it to take it out.' : 'The words so far are right, but some are missing.');
+      $('#fb').innerHTML = note(false, 'Not yet.', mine.some(w => !ans.includes(w)) ? esc(s.w[mine.find(w => !ans.includes(w))]) + ' Tap the red tile to take it out.' : 'The words so far are right, but some are missing.');
     };
   })();
 }
@@ -232,7 +237,10 @@ const SCENE = `<svg viewBox="0 0 100 80" aria-hidden="true"><path fill="var(--wa
 function roomHtml(placed){ return `<div class="room" id="room">${SCENE}${Object.entries(ZONES).map(([k, z]) => `<button class="z" data-z="${k}" aria-label="${z[4]}" style="left:${z[0]}%;top:${z[1]}%;width:${z[2]}%;height:${z[3]}%">${placed[k] ? ITEMS[placed[k]][0] : ''}</button>`).join('')}</div>`; }
 function room(){
   let i = 0, score = 0; const placed = {}, order = shuffle(Object.keys(ITEMS));
-  (function go(){
+  frame(0, `<h2>How it works</h2><p>Each sentence tells you to put something somewhere. The ending says where:</p>${[['pöydälle','onto the table','ontable'],['kaappiin','into the cupboard','incup'],['pöydän alle','under the table','undertable'],['kaapin päälle','on top of the cupboard','oncup']].map(x => `<button class="btn" style="margin:4px 6px 4px 0" data-sh="${x[2]}"><b>${x[0]}</b> ${x[1]}</button>`).join('')}${roomHtml({})}<div class="row"><button class="btn pri" id="go">Start</button></div>`);
+  $$('[data-sh]').forEach(b => b.onclick = () => { $$('.z').forEach(z => z.classList.toggle('hot', z.dataset.z === b.dataset.sh)); say(b.querySelector('b').textContent); });
+  $('#go').onclick = () => go();
+  function go(){
     if (i >= ROOM.length) return truth();
     const s = ROOM[i]; let miss = 0, sel = null;
     frame(i, `<p class="q" style="margin:0">${esc(s.fi)}</p><div class="room-w">${roomHtml(placed)}</div><div class="tray">${order.filter(k => !Object.values(placed).includes(k)).map(k => `<button class="it" data-i="${k}" aria-label="${ITEMS[k][1]}">${ITEMS[k][0]}</button>`).join('')}</div><p class="mute">Drag it into place, or tap it and then tap the place.</p>`);
@@ -255,7 +263,7 @@ function room(){
       };
     });
     $('#room').onclick = e => { const z = e.target.closest('.z'); if (z) drop(z.dataset.z); };
-  })();
+  }
   function truth(){
     let j = 0;
     (function go(){
@@ -273,7 +281,9 @@ function slip(){
   (function go(){
     if (i >= SLIP.length) return finish(score, SLIP.length);
     const s = SLIP[i], w = s.wrong.replace('.', '').split(' '); let miss = 0;
-    frame(i, `<h2>Is there a slip?</h2><p class="q">${esc(s.en)}</p><div class="sent">${w.map((x, k) => `<button class="t" data-k="${k}">${esc(x)}</button>`).join('')}</div><p class="mute">Tap the word that's wrong.</p><div class="row"><button class="btn" id="none">Nothing is wrong</button></div><div id="fix"></div>`);
+    frame(i, `<h2>Is there a slip?</h2><p class="q">${esc(s.en)}</p><div class="sent">${w.map((x, k) => `<button class="t" data-k="${k}">${esc(x)}</button>`).join('')}</div><p class="mute">${s.c ? 'One of the two outlined words is wrong. Which?' : "Tap the word that's wrong, if there is one."}</p><div class="row">${s.c ? '' : '<button class="btn" id="none">Nothing is wrong</button>'}<button class="btn" id="hint">Hint</button></div><p id="hi"></p><div id="fix"></div>`);
+    if (s.c) $$('.sent .t').forEach((b, k) => { if (s.c.includes(k)) b.style.borderColor = 'var(--pri)'; else { b.disabled = true; b.style.opacity = .55; } });
+    let hn = 0; $('#hint').onclick = () => { hn++; $('#hi').innerHTML = esc(s.h) + (hn > 1 ? '<br>' + (s.i < 0 ? 'Nothing is wrong in this one.' : 'It is the word <b>' + esc(w[s.i]) + '</b>.') : ''); miss = Math.max(miss, hn > 1 ? 1 : 0); };
     const end = good => { $$('#body button').forEach(b => b.disabled = true); if (good && !miss) score++; $('#fb').innerHTML = note(good, good ? 'Right.' : 'Here it is:', `<div class="fi">${esc(s.right)}</div><p>${esc(s.why)}</p>`); say(s.right); i++; next(go); };
     const wrong = t => { miss++; if (miss >= 2) { if (s.i >= 0) $(`.sent [data-k="${s.i}"]`).classList.add('no'); end(false); } else $('#fb').innerHTML = note(false, 'Look again.', t); };
     $$('.sent .t').forEach(b => b.onclick = () => {
@@ -282,7 +292,7 @@ function slip(){
       $('#fix').innerHTML = `<p style="margin-top:16px">That's the one. What should it be?</p><div class="tiles">${shuffle(s.opts).map(o => `<button class="t">${esc(o)}</button>`).join('')}</div>`;
       $$('#fix .t').forEach(o => o.onclick = () => { const ok = o.textContent === s.opts[0]; o.classList.add(ok ? 'ok' : 'no'); if (ok) { b.textContent = s.opts[0]; b.className = 't ok'; end(true); } else { miss++; o.disabled = true; if (miss >= 2) end(false); } });
     });
-    $('#none').onclick = () => s.i < 0 ? end(true) : wrong('There is a slip in this one. Read each ending and check it against the English.');
+    if ($('#none')) $('#none').onclick = () => s.i < 0 ? end(true) : wrong('There is a slip in this one. Read each ending and check it against the English.');
   })();
 }
 
@@ -293,6 +303,7 @@ function change(){
     if (i >= CHANGE.length) return finish(score, CHANGE.length);
     const s = CHANGE[i]; let tries = 0, peek = false;
     frame(i, `<h2>${esc(s.ask)}</h2><p class="q fi">${esc(s.fi)}</p><label for="in" class="mute">The new sentence</label><input type="text" id="in" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" lang="fi" value="${esc(s.fi.replace('.', ''))}">${keys}<button class="btn" id="hint">Hint</button><button class="btn pri" id="ck">Check</button></div><p id="hi"></p>`);
+    if (s.o) { $('#body').innerHTML = `<h2>${esc(s.ask)}</h2><p class="q fi">${esc(s.fi)}</p><div class="tiles" style="flex-direction:column">${shuffle(s.o).map(o => `<button class="t" style="text-align:left">${esc(o)}</button>`).join('')}</div><div class="row"><button class="btn" id="hint">Hint</button></div><p id="hi"></p>`; let miss = 0; $('#hint').onclick = () => { $('#hi').textContent = s.hint; }; $$('.tiles .t').forEach(b => b.onclick = () => { if (b.textContent === s.o[0]) { b.classList.add('ok'); $$('.tiles .t').forEach(x => x.disabled = true); if (!miss) score++; $('#fb').innerHTML = note(true, 'Right.', esc(s.why)); say(s.ok[0]); i++; next(go); } else { miss++; b.classList.add('no'); b.disabled = true; $('#fb').innerHTML = note(false, 'Not that one.', esc(s.hint)); } }); return; }
     const inp = $('#in'); wireKeys(inp); $('#hint').onclick = () => { peek = true; $('#hi').textContent = s.hint; };
     const check = () => {
       const a = words(inp.value).join(' '), good = s.ok.some(o => words(o).join(' ') === a), dots = !good && s.ok.some(o => flat(words(o).join(' ')) === flat(a));
@@ -322,6 +333,8 @@ function clues(){
     });
   })();
 }
+const saveVerdict = async (k, d) => { verdicts[k] = d; try { localStorage.setItem('summa-lab', JSON.stringify(verdicts)); } catch (e) {} if (!db) return "Saved on this phone only, so mention it in the chat. Tap Not now to go on."; try { await db.doc('verdicts/' + k).set(d); return true; } catch (e) { return "That didn't save. Try again, or tell Claude in the chat."; } };
+const END = endOfChapter({$, $$, app, esc, shuffle, say, note, home, saveVerdict, verdicts: () => verdicts, hasVoice: () => !!(voice || tts)});
 home();
 }
 </script>

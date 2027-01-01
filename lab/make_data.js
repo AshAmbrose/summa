@@ -1,0 +1,13 @@
+// Collects the checked chapter 5 sentences the end-of-chapter games use. Run: node lab/make_data.js
+const { content, T } = require('../tests/content.js'), fs = require('fs'), path = require('path');
+const lc = s => s.toLowerCase(), forms = {};
+T.pool().filter(i => /^c[1-5]/.test(i.unit) && i.words && i.checked !== false).forEach(i => i.words.forEach(w => { if (w.parts.some(p => p.note && p.note.id === 'spoken')) return; (forms[lc(w.lemma)] = forms[lc(w.lemma)] || new Set()).add(lc(w.text)); }));
+const SKIP = /^(olla|ei|minä|sinä|hän|me|te|he|se|tämä|tuo|kello|mikä|kuka|jo|oma|ilta|aamu|lauantai|talvi|Anna|anna|aika)$/;
+const items = content().items.filter(i => /^c5/.test(i.unit)).map(i => {
+  const words = i.words.map(w => w.text), gaps = [];
+  i.words.forEach((w, k) => { const f = [...(forms[lc(w.lemma)] || [])].filter(x => x !== lc(w.text)); if (f.length >= 2 && !SKIP.test(lc(w.lemma)) && !w.parts.some(p => p.note && p.note.id === 'spoken') && /^[a-zåäö]/i.test(w.text) && !(k === 0 && /^[A-ZÅÄÖ]/.test(w.lemma))) gaps.push([k, f.slice(0, 5), w.gloss]); });
+  return { id: i.id, u: i.unit, fi: i.fi, en: i.en, alts: i.alts, w: words, gaps };
+});
+fs.writeFileSync(path.join(__dirname, 'chapter5.js'), '// Made by make_data.js from the checked sentences in the bank\nwindow.CH5 = ' + JSON.stringify(items).replace(/\},\{"id"/g, '},\n{"id"') + ';\n');
+console.log(items.length, 'sentences;', items.filter(i => i.gaps.length).length, 'with a gap');
+const u = {}; items.forEach(i => { u[i.u] = u[i.u] || [0, 0]; u[i.u][0]++; if (i.gaps.length) u[i.u][1]++; }); console.log(u);
