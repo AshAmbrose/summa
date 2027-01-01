@@ -436,6 +436,7 @@
   ["Isällä on parta ja silmälasit.","Dad has a beard and wears glasses"],
   ["Isällä on parta ja silmälasit.","My dad has a beard and glasses"]
 ], "wrong": [
+  ["Minulla on veli.","I have a brother"],
   ["Huomenna on tiistai.","Today is Tuesday"],
   ["Keskiviikkona olen koulussa.","I'm at school on Thursday"],
   ["He ovat tänään töissä, mutta huomenna he ovat kotona.","They're at home today but tomorrow they're at work"],
