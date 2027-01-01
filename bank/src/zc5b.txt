@@ -1,0 +1,82 @@
+// Chapter 5, unit c5b: verb types 1 and 2, plus tehdä and nähdä. Our own sentences.
+# c5b | Verb types 1 and 2
+
+## c5b1 | type 1 | flat
+@ Asun keskustassa. = I live in the city centre. || I work in the city centre. || She lives in the city centre.
+! Verb type 1 :: Type 1 verbs end in two vowels, like asua (to live). Drop the last -a or -ä and add the person ending: asun, I live.
+@ Anna laulaa suihkussa. = Anna sings in the shower. || Anna sings in the car. || Anna dances in the shower.
+- laulaa | laulaa | sings | laula|a:p3
+! laulaa :: For he or she, the last vowel of a type 1 stem is usually doubled: laula- becomes laulaa.
+@ Lapset tanssivat olohuoneessa. = The children are dancing in the living room. || The children are dancing in the kitchen. || The children are singing in the living room.
+- tanssivat | tanssia | are dancing | tanssi|vat:p6
+- olohuoneessa | olohuone | in the living room | olohuon|ee:st:e → ee|ssa:ine
+@ Istutteko ulkona? = Are you all sitting outside? || Are you all sitting inside? || Are they sitting outside?
+- Istutteko | istua | are you sitting | Istu|tte:p5|ko:ko
+@ Kirjoitan sähköpostia. = I'm writing an email. || I'm reading an email. || He's writing an email.
+- Kirjoitan | kirjoittaa | I'm writing | Kirjoi|t:gr:tt → t:softened|a|n:p1
+- sähköpostia | sähköposti | an email | sähköposti|a:par::(object)
+! kirjoitan :: The tt of kirjoittaa softens to t in I write: kirjoitan. He or she keeps tt: kirjoittaa.
+
+## c5b2 | type 1 with k, p, t
+@ Viikonloppuna nukun pitkään. = At the weekend I sleep in. || At the weekend I go to bed late. || At the weekend she sleeps in.
+- nukun | nukkua | I sleep | nu|k:gr:kk → k:softened|u|n:p1
+- pitkään | long
+! nukun :: In type 1, k, p and t often soften in the I, you, we and you-all forms: nukkua, but nukun.
+@ Vauva ei nuku yöllä. = The baby doesn't sleep at night. || The baby doesn't sleep during the day. || The baby sleeps at night.
+- nuku | nukkua | sleep
+ph 1-2 neg doesn't sleep
+@ Lapset nukkuvat jo. = The children are already asleep. || The children aren't asleep yet. || The baby is already asleep.
+- nukkuvat | nukkua | are sleeping | nukku|vat:p6
+@ Luetko paljon? = Do you read a lot? || Do you write a lot? || Does she read a lot?
+- Luetko | lukea | do you read | Lue:gr:luke → lue:softened|t:p2|ko:ko
+? Otatko kahvia? = Will you have some coffee?
+@ Kyllä kiitos, otan vähän. = Yes please, I'll have a little. || No thanks, I won't have any. || Yes please, I'll have a lot.
+- Kyllä | yes
+- kiitos | please
+- otan | ottaa | I'll have | o|t:gr:tt → t:softened|a|n:p1
+! ottaa :: Ottaa means to take. With food and drink it often means to have: otan kahvia, I'll have some coffee.
+@ Pekka soittaa iltaisin kitaraa. = Pekka plays the guitar in the evenings. || Pekka plays the piano in the evenings. || Pekka plays the guitar in the mornings.
+- soittaa | soittaa | plays | soitta|a:p3
+- kitaraa | kitara | the guitar | kitara|a:par::(object)
+
+## c5b3 | type 2
+@ Syömme lounasta kahvilassa. = We're having lunch in a café. || We're having dinner in a café. || They're having lunch in a café.
+- Syömme | syödä | we're eating | Syö|mme:p4
+! Verb type 2 :: Type 2 verbs end in -da or -dä, like syödä (to eat). Drop that ending and add the person ending: syön, syömme.
+@ Mitä juotte aamulla? = What do you all drink in the morning? || What do you all eat in the morning? || What do they drink in the morning?
+- juotte | juoda | do you drink | juo|tte:p5
+@ Liisa ui usein uimahallissa. = Liisa often swims at the swimming pool. || Liisa often swims in the lake. || Liisa rarely swims at the swimming pool.
+- ui | uida | swims
+- uimahallissa | uimahalli | at the swimming pool | uimahalli|ssa:ine
+! hän ui :: In type 2 the he or she form adds nothing to the stem: uida, hän ui.
+@ Imuroin yleensä lauantaisin. = I usually hoover on Saturdays. || I usually hoover on Sundays. || I always hoover on Saturdays.
+- Imuroin | imuroida | I hoover | Imuroi|n:p1
+- lauantaisin | lauantai | on Saturdays | lauantai|sin:evr
+@ Isä imuroi ja lapset syövät. = Dad is hoovering and the children are eating. || Mum is hoovering and the children are eating. || Dad is hoovering and the children are sleeping.
+- imuroi | imuroida | is hoovering
+- syövät | syödä | are eating | syö|vät:p6
+@ En syö lihaa. = I don't eat meat. || I don't eat fish. || I eat meat.
+- En | ei | I don't | E|n:p1
+- syö | syödä | eat
+ph 0-1 neg I don't eat
+
+## c5b4 | tehdä and nähdä
+? Mitä teette lauantaina? = What are you doing on Saturday?
+@ Emme tee mitään erityistä. = We're not doing anything special. || We're doing something special. || They're not doing anything special.
+- Emme | ei | we don't | E|mme:p4
+-! tee | tehdä | do
+- erityistä | erityinen | special | erityi|s:st:nen → s|tä:par
+ph 0-1 neg we're not doing
+@ Lapset tekevät yhdessä ruokaa. = The children are making food together. || The children are eating together. || The parents are making food together.
+- tekevät | tehdä | are making / are cooking | te|ke:st:hdä → ke|vät:p6
+! tehdä :: Tehdä, to do or make, is an irregular type 2 verb: teen, teet, tekee, teemme, teette, tekevät.
+@ Näetkö linnut puussa? = Can you see the birds in the tree? || Can you hear the birds in the tree? || Can you see the birds on the roof?
+- Näetkö | nähdä | can you see | Nä|e:st:hdä → e|t:p2|kö:ko
+- puussa | puu | in the tree | puu|ssa:ine
+! nähdä :: Nähdä, to see, is irregular in the same way as tehdä: näen, näet, näkee, näemme, näette, näkevät.
+@ Mummi näkee huonosti. = Grandma can't see very well. || Grandma can't hear very well. || Grandpa can't see very well.
+- Mummi | mummi | grandma
+- näkee | nähdä | sees | nä|ke:st:hdä → ke|e:p3
+@ Näemme usein viikonloppuisin. = We often see each other at weekends. || We rarely see each other at weekends. || We often see each other in the evenings.
+- Näemme | nähdä | we see each other | Nä|e:st:hdä → e|mme:p4
+- viikonloppuisin | viikonloppu | at weekends | viikonloppu|isin:evr

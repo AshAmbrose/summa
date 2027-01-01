@@ -1,0 +1,74 @@
+// Chapter 5, unit c5d: telling the time. Our own sentences.
+# c5d | What's the time?
+
+## c5d1 | full and half hours | flat
+@ Kello on kaksi. = It's two o'clock. || It's twelve o'clock. || It's half past two.
+- Kello | kello | the time
+- on | olla | is
+! Kello on :: To say the time, use kello on and the number: Kello on kaksi. Kello means both clock and the time.
+@ Kello on puoli viisi. = It's half past four. || It's half past five. || It's five o'clock.
+- Kello | kello | the time
+- puoli | half (to)
+! puoli viisi is half past four :: Puoli viisi means half past four, not half past five. Finnish counts towards the coming hour: you are half of the way to five.
+@ Kello on tasan seitsemän. = It's exactly seven o'clock. || It's almost seven o'clock. || It's exactly six o'clock.
+- Kello | kello | the time
+- tasan | exactly
+@ Kauppa aukeaa kello kymmenen. = The shop opens at ten. || The shop closes at ten. || The shop opens at nine.
+- aukeaa | aueta | opens
+! kello kymmenen :: Kello and a number can also say when something happens: kello kymmenen, at ten o'clock.
+@ Kello on puoli kaksitoista ja minulla on nälkä. = It's half past eleven and I'm hungry. || It's half past twelve and I'm hungry. || It's half past eleven and I'm tired.
+- Kello | kello | the time
+- puoli | half (to)
+- kaksitoista | twelve
+- minulla | minä | I am / I have | min|u:st:ä → u|lla:ade::(owner)
+ph 5-7 poss I'm hungry
+
+## c5d2 | minutes past and to
+@ Kello on kymmenen yli kolme. = It's ten past three. || It's ten to three. || It's three minutes past ten.
+- Kello | kello | the time
+- yli | past
+! yli :: Yli means past. The minutes come first and then the hour: kymmenen yli kolme, ten past three.
+@ Kello on jo varttia vaille yhdeksän. = It's already a quarter to nine. || It's already a quarter past nine. || It's already a quarter to eight.
+- Kello | kello | the time
+- varttia | vartti | a quarter | vartti|a:par::(of an hour)
+- vaille | to
+! varttia and vaille :: Varttia is a quarter of an hour and vaille means to: varttia vaille yhdeksän, a quarter to nine.
+@ Bussi lähtee kello kaksikymmentä yli seitsemän. = The bus leaves at twenty past seven. || The bus leaves at twenty to seven. || The bus leaves at twenty past six.
+- yli | past
+@ Kello on viisitoista yli kaksi. = It's fifteen minutes past two. || It's fifteen minutes to two. || It's five minutes past two.
+- Kello | kello | the time
+- viisitoista | fifteen / a quarter
+- yli | past
+@ Kello on kaksikymmentä vaille kahdeksan. = It's twenty to eight. || It's twenty past eight. || It's twenty to nine.
+- Kello | kello | the time
+- kahdeksan | eight
+@ Kello on nyt kymmenen vaille kuusi. = It's now ten to six. || It's now ten past six. || It's now ten to seven.
+- Kello | kello | the time
+! kymmenen vaille :: You will also hear kymmentä vaille kuusi, with the minutes in the partitive. Both are correct.
+
+## c5d3 | times of day and asking
+? Mitä kello on? = What time is it?
+@ Kello on varttia yli yksi. = It's a quarter past one. || It's a quarter to one. || It's a quarter past eleven.
+- Kello | kello | the time
+- yli | past
+! Mitä kello on? :: Mitä kello on? and Paljonko kello on? both mean What time is it?
+@ Anteeksi, paljonko kello on? = Excuse me, what time is it? || Excuse me, what day is it? || Excuse me, where is the clock?
+- Anteeksi | anteeksi | excuse me
+- paljonko | how much
+- kello | kello | the time
+@ Olen aina väsynyt kello kuusi aamulla. = I'm always tired at six in the morning. || I'm always tired at six in the evening. || I'm always tired at seven in the morning.
+@ Iltapäivällä juomme kahvia kello kolme. = We drink coffee at three in the afternoon. || We drink tea at three in the afternoon. || We drink coffee at two in the afternoon.
+@ Onko sinulla aikaa aamupäivällä? = Do you have time in the morning? || Do you have time in the afternoon? || Do I have time in the morning?
+- sinulla | sinä | you have | sin|u:st:ä → u|lla:ade::(owner)
+ph 0-1 poss do you have
+! aamupäivä :: Aamupäivä is the later part of the morning, from about nine to noon. Iltapäivä is the afternoon.
+@ Kello on jo kaksi yöllä, mutta en nuku vielä. = It's already two in the morning, but I'm not asleep yet. || It's already two in the morning, and I'm very tired. || It's already two in the afternoon, but I'm not asleep yet.
+- Kello | kello | the time
+-! en | ei | I'm not | e|n:p1
+- nuku | nukkua | asleep
+- vielä | vielä | yet
+ph 5-6 neg I'm not asleep
+@ Kauppa ei ole auki yöllä. = The shop isn't open at night. || The shop is open at night. || The shop isn't open in the evening.
+- ei | ei | isn't
+- ole | olla | is | ol|e:st:la → e
+ph 1-2 neg isn't

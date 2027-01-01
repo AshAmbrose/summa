@@ -1,0 +1,100 @@
+// Chapter 5, unit c5h: making plans, in spoken Finnish. Our own sentences.
+# c5h | Making plans
+
+## c5h1 | suggesting | flat
+@ Moi! Mennäänkö tänään kahville? = Hi! Shall we go for a coffee today? || Hi! Shall we go for a coffee tomorrow? || Hi! Shall we go shopping today?
+~ Hei! Menemmekö tänään kahville?
+- kahville | kahvi | for a coffee | kahvi|lle:all::for
+! mennä kahville :: Mennä kahville means to go for a coffee. It is a set phrase, and -lle here means for.
+? Mennäänkö tänään kahville? = Shall we go for a coffee today?
+@ Joo, mennään vaan! = Yes, let's go! || No, let's not go. || Yes, I'll go on my own.
+~ Kyllä, mennään vain!
+- vaan | vaan | just / sure
+! vaan :: In speech vaan is often used for vain. After a suggestion it adds an easy "sure": mennään vaan.
+@ Tuutko sä huomenna lenkille? = Are you coming for a run tomorrow? || Are you coming for a run today? || Is she coming for a run tomorrow?
+~ Tuletko sinä huomenna lenkille?
+- Tuutko | tulla | are you coming | Tuu:sp:tule → tuu|t:p2|ko:ko
+- lenkille | lenkki | for a run | len|k:gr:kk → k|i|lle:all::for (a run)
+! tuutko :: Spoken tuutko is written tuletko. Lenkki can be a run or a brisk walk.
+? Tuutko sä huomenna lenkille? = Are you coming for a run tomorrow?
+@ En mä jaksa juosta, mennään mieluummin kahville. = I don't have the energy to run, let's go for a coffee instead. || I don't have the energy to run, let's go shopping instead. || I have the energy to run, let's go for a coffee afterwards.
+~ En jaksa juosta, mennään mieluummin kahville.
+-! En | ei | I don't | E|n:p1
+- jaksa | jaksaa | have the energy
+- juosta | to run
+- mieluummin | rather / instead
+ph 0-2 neg I don't have the energy
+@ Mennäänkö syömään perjantaina? = Shall we go out to eat on Friday? || Shall we go to the cinema on Friday? || Shall we go out to eat on Sunday?
+~ Menemmekö syömään perjantaina?
+! mennä syömään :: Mennä syömään, literally go to eat, often means going out for a meal.
+? Mennäänkö syömään perjantaina? = Shall we go out to eat on Friday?
+@ Joo, se sopii mulle. = Yes, that suits me. || No, that doesn't suit me. || Yes, I'll think about it.
+~ Kyllä, se sopii minulle.
+-! se | se | that
+- sopii | sopia | suits | sopi|i:p3
+- mulle | minä | for me | mu:sp:minu → mu|lle:all::for (me)
+! mulle :: Spoken mulle is written minulle.
+
+## c5h2 | what time suits
+@ Mihin aikaan sulle sopii? = What time suits you? || What day suits you? || What place suits you?
+~ Mihin aikaan sinulle sopii?
+- sulle | sinä | for you | su:sp:sinu → su|lle:all::for (you)
+? Mihin aikaan sulle sopii? = What time suits you?
+@ Mulle käy kahdeksalta. = Eight works for me. || Nine works for me. || Eight doesn't work for me.
+~ Minulle käy kahdeksalta.
+- käy | käydä | works / suits
+- kahdeksalta | kahdeksan | at eight | kahdeks|a:st:an → a|lta:abl::at (time)
+! käydä :: Mulle käy means that works for me. Käykö and sopiiko both ask whether something suits.
+@ Sopiiko puoli yhdeksältä? = Does half past eight suit you? || Does half past nine suit you? || Does nine o'clock suit you?
+- Sopiiko | sopia | does it suit | Sopi|i:p3|ko:ko
+- yhdeksältä | yhdeksän | nine | yhdeks|ä:st:än → ä|ltä:abl::at (time)
+! puoli yhdeksältä :: Puoli yhdeksältä is at half past eight, not half past nine. It counts towards the next hour.
+? Sopiiko puoli yhdeksältä? = Does half past eight suit you?
+@ Joo, silloin mä ehdin hyvin. = Yes, I can easily make it then. || No, I can't make it then. || Yes, you can easily make it then.
+~ Kyllä, silloin ehdin hyvin.
+- silloin | then / at that time
+- ehdin | ehtiä | I can make it | eh|d:gr:t → d:softened|i|n:p1
+- hyvin | easily
+! ehtiä :: Ehtiä means to have time or to make it in time. In ehdin, t softens to d.
+@ Käykö sulle lauantaina? = Does Saturday work for you? || Does Sunday work for you? || Does Saturday work for her?
+~ Käykö sinulle lauantaina?
+? Käykö sulle lauantaina? = Does Saturday work for you?
+@ Ei oikein käy, mä oon töissä seitsemään asti. = That doesn't really work, I'm at work until seven. || That doesn't really work, I'm at home until seven. || That doesn't really work, I'm at work until eight.
+~ Ei oikein käy, olen töissä seitsemään asti.
+-! Ei | ei | it doesn't
+- oikein | really
+- seitsemään | seitsemän | seven | seitsem|ä:st:än → ä|än:ill
+ph 0-2 neg doesn't really work
+! seitsemään asti :: Asti means until. The number before it takes the "into" ending: seitsemään asti.
+
+## c5h3 | another time
+@ Mennäänkö sunnuntaina ostoksille? = Shall we go shopping on Sunday? || Shall we go shopping on Saturday? || Shall we go for a run on Sunday?
+~ Menemmekö sunnuntaina ostoksille?
+- ostoksille | ostos | shopping | osto|ks:st:s → ks|i:pl|lle:all::(shopping)
+! mennä ostoksille :: Mennä ostoksille is a set phrase for to go shopping.
+? Mennäänkö sunnuntaina ostoksille? = Shall we go shopping on Sunday?
+@ Sori, en ehdi, mä meen töihin. = Sorry, I can't make it, I'm going to work. || Sorry, I can't make it, I'm going home. || Sorry, he can't make it, he's going to work.
+~ Anteeksi, en ehdi, menen töihin.
+- Sori | sorry
+- ehdi | ehtiä | make it
+- meen | mennä | I'm going | mee:sp:mene → mee|n:p1
+ph 1-2 neg I can't make it
+! meen :: Spoken meen is written menen. Sori is the casual way to say sorry.
+@ Käykö joku toinen päivä? = Would another day work? || Would another week work? || Would the same day work?
+- joku | some
+- toinen | other / another
+! joku toinen :: Joku toinen päivä is some other day. Toinen can mean second or another.
+? Käykö joku toinen päivä? = Would another day work?
+@ Joo, maanantai käy hyvin. = Yes, Monday works well. || Yes, Tuesday works well. || No, Monday doesn't work.
+~ Kyllä, maanantai käy hyvin.
+- maanantai | Monday
+- hyvin | well
+@ Nähdään kahdelta kahvilan edessä! = See you at two outside the café! || See you at twelve outside the café! || See you at two inside the café!
+- Nähdään | nähdä | see you | Näh|dään:pass:-dään:we (spoken)
+- kahdelta | kaksi | at two | kah|de:st:ksi → de|lta:abl::at (time)
+- kahvilan | kahvila | the café | kahvila|n:gen::(outside)
+- edessä | outside / in front of
+! Nähdään :: Nähdään, literally we will see each other, is the usual see you.
+? Nähdään kahdelta kahvilan edessä! = See you at two outside the café!
+@ Selvä, nähdään siellä! = Right, see you there! || Right, see you tomorrow! || Sorry, I can't make it there.
+- Selvä | right / OK

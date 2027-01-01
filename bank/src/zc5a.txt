@@ -1,0 +1,76 @@
+// Chapter 5, unit c5a: everyday routine words, and how often things happen. Our own sentences.
+# c5a | My ordinary day
+
+## c5a1 | routine | flat
+@ Herään aikaisin. = I wake up early. || I wake up late. || She wakes up early.
+! herätä :: herätä means to wake up. The stem changes: herätä, but herään (I wake up) and herää (he or she wakes up).
+@ Herätyskello soi kello seitsemän. = The alarm clock rings at seven. || The alarm clock rings at six. || The phone rings at seven.
+- Herätyskello | herätyskello | alarm clock
+- soi | soida | rings
+- kello | o'clock
+@ Nousen sängystä. = I get out of bed. || I get into bed. || He gets out of bed.
+- Nousen | nousta | I get up | Nous|e:st:ta → e|n:p1
+- sängystä | sänky | out of bed | sän|g:gr:nk → ng:softened|y|stä:ela::out of
+! sängystä :: -sta or -stä often means out of or from. In sänky, nk softens to ng: sängystä.
+@ Käyn suihkussa. = I have a shower. || I go to the sauna. || She has a shower.
+! käydä suihkussa :: Finnish says you visit the shower: käydä suihkussa, to have a shower. The place takes -ssa.
+@ Puen vaatteet päälle. = I get dressed. || I get undressed. || I wash my clothes.
+- Puen | pukea | I put on | Pue:gr:puke → pue:softened|n:p1
+- päälle | päälle | on
+
+## c5a2 | routine
+@ Syön aamupalaa keittiössä. = I eat breakfast in the kitchen. || I eat breakfast in the living room. || I make coffee in the kitchen.
+@ Mikko juo kahvia ja lukee lehteä. = Mikko drinks coffee and reads the paper. || Mikko drinks tea and reads the paper. || Mikko drinks coffee and reads a book.
+- juo | juoda | drinks
+- kahvia | kahvi | coffee | kahvi|a:par::some
+- lukee | lukea | reads | luke|e:p3
+- lehteä | lehti | the paper | leht|e:st:i → e|ä:par::(object)
+@ Lähdemme yhdessä töihin. = We leave for work together. || We come home from work together. || They leave for work together.
+- yhdessä | together
+@ Liisa menee kouluun bussilla. = Liisa goes to school by bus. || Liisa goes to school by bike. || Liisa goes to work by bus.
+- menee | mennä | goes | men|e:st:nä → e|e:p3
+- kouluun | koulu | to school | koulu|un:ill::to
+! kouluun :: Going to a place often means a longer vowel plus -n: koulu, kouluun (to school). Töihin (to work) is a plural form of työ.
+@ Talvella minulla on aina kaulaliina kaulassa. = In winter I always wear a scarf. || In winter I always wear a hat. || In summer I always wear a scarf.
+- minulla | minä | I wear / I have | min|u:st:ä → u|lla:ade::(owner)
+- aina | always
+- kaulaliina | scarf
+- kaulassa | kaula | round my neck | kaula|ssa:ine
+ph 1-2 poss I wear / I have
+! kaulassa :: A scarf is worn on the neck, kaulassa. Minulla on kaulaliina kaulassa is literally I have a scarf on my neck.
+
+## c5a3 | routine
+@ Tulen kotiin illalla. = I come home in the evening. || I leave home in the evening. || I come home in the morning.
+- kotiin | koti | home | koti|in:ill::to
+- Tulen | tulla | I come / I get | Tul|e:st:la → e|n:p1
+@ Isä tekee ruokaa. = Dad is making food. || Dad is eating. || Mum is making food.
+- tekee | tehdä | is making | te|ke:st:hdä → ke|e:p3
+! tehdä ruokaa :: Tehdä ruokaa, literally to do food, means to cook. The verb changes a lot: teen (I make), tekee (he or she makes).
+@ Illalla katsomme televisiota. = In the evening we watch TV. || In the morning we watch TV. || In the evening we listen to the radio.
+- katsomme | katsoa | we watch | katso|mme:p4
+@ Lapsi pesee hampaat. = The child brushes their teeth. || The child washes their hands. || The child brushes their hair.
+- pesee | pestä | brushes / washes | pes|e:st:tä → e|e:p3
+- hampaat | hammas | teeth | ha|mp:gr:mm → mp:strengthened|aa:st:as → aa|t:pl
+! pestä hampaat :: In Finnish you wash your teeth: pestä hampaat. No word for his or her is needed.
+@ Joskus menen myöhään nukkumaan. = Sometimes I go to bed late. || Sometimes I go to bed early. || I never go to bed late.
+- Joskus | joskus | sometimes
+- nukkumaan | nukkua | to sleep | nukku|ma:inf|an:ill::to (do)
+
+## c5a4 | routine
+@ Ensin syön aamupalaa ja sitten luen lehteä. = First I eat breakfast and then I read the paper. || First I read the paper and then I eat breakfast. || First I make breakfast and then I read the paper.
+- Ensin | ensin | first
+- sitten | then
+- luen | lukea | I read | lue:gr:luke → lue:softened|n:p1
+? Mitä teet illalla? = What do you do in the evening?
+- teet | tehdä | you do | te|e:st:hdä → e|t:p2
+@ Yleensä luen tai katson televisiota. = I usually read or watch TV. || I always read or watch TV. || I usually cook or watch TV.
+- katson | katsoa | I watch | katso|n:p1
+@ En juo aamulla kahvia, juon vain teetä. = I don't drink coffee in the morning, I only drink tea. || I don't drink tea in the morning, I only drink coffee. || I drink coffee and tea in the morning.
+- vain | only
+! vain :: Vain means only and usually comes just before the word it limits: juon vain teetä.
+@ Liisa on aamulla aina väsynyt. = Liisa is always tired in the morning. || Liisa is sometimes tired in the morning. || Liisa is always tired in the evening.
+- aina | always
+- väsynyt | tired
+@ Käymme usein saunassa viikonloppuna. = We often have a sauna at the weekend. || We rarely have a sauna at the weekend. || We often have a sauna in the evening.
+- Käymme | käydä | we go | Käy|mme:p4
+- usein | often

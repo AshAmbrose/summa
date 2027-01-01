@@ -974,7 +974,23 @@ const HARM_WORDS = ['talo', 'kylä', 'koulu', 'päivä', 'ilta', 'yö', 'sauna',
 const HARM_VERBS = ['asut', 'olet', 'puhut', 'menet', 'syöt', 'tiedät', 'haluat', 'tulet', 'nukut', 'käyt'];
 const HARM_END = [['ssa', 'ssä', 'in'], ['sta', 'stä', 'from'], ['lla', 'llä', 'at / on'], ['lta', 'ltä', 'from (off)']];
 const SOUND_PAIRS = [['tuli', 'fire', 'tuuli', 'wind'], ['sika', 'pig', 'siika', 'whitefish'], ['muta', 'mud', 'muuta', 'other'], ['vapa', 'fishing rod', 'vapaa', 'free'], ['mato', 'worm', 'matto', 'rug'], ['kuka', 'who', 'kukka', 'flower'], ['tuki', 'support', 'tukki', 'log'], ['kansa', 'people, nation', 'kanssa', 'with']];
-const VERB_TABLES = {olla: ['olen', 'olet', 'on', 'olemme', 'olette', 'ovat'], asua: ['asun', 'asut', 'asuu', 'asumme', 'asutte', 'asuvat'], puhua: ['puhun', 'puhut', 'puhuu', 'puhumme', 'puhutte', 'puhuvat'], pitää: ['pidän', 'pidät', 'pitää', 'pidämme', 'pidätte', 'pitävät'], rakastaa: ['rakastan', 'rakastat', 'rakastaa', 'rakastamme', 'rakastatte', 'rakastavat'], etsiä: ['etsin', 'etsit', 'etsii', 'etsimme', 'etsitte', 'etsivät']};
+const VERB_TABLES = {olla: ['olen', 'olet', 'on', 'olemme', 'olette', 'ovat'], asua: ['asun', 'asut', 'asuu', 'asumme', 'asutte', 'asuvat'], puhua: ['puhun', 'puhut', 'puhuu', 'puhumme', 'puhutte', 'puhuvat'], pitää: ['pidän', 'pidät', 'pitää', 'pidämme', 'pidätte', 'pitävät'], rakastaa: ['rakastan', 'rakastat', 'rakastaa', 'rakastamme', 'rakastatte', 'rakastavat'], etsiä: ['etsin', 'etsit', 'etsii', 'etsimme', 'etsitte', 'etsivät'],
+  nukkua: ['nukun', 'nukut', 'nukkuu', 'nukumme', 'nukutte', 'nukkuvat'],
+  lukea: ['luen', 'luet', 'lukee', 'luemme', 'luette', 'lukevat'],
+  syödä: ['syön', 'syöt', 'syö', 'syömme', 'syötte', 'syövät'],
+  uida: ['uin', 'uit', 'ui', 'uimme', 'uitte', 'uivat'],
+  tehdä: ['teen', 'teet', 'tekee', 'teemme', 'teette', 'tekevät'],
+  nähdä: ['näen', 'näet', 'näkee', 'näemme', 'näette', 'näkevät'],
+  kävellä: ['kävelen', 'kävelet', 'kävelee', 'kävelemme', 'kävelette', 'kävelevät'],
+  nousta: ['nousen', 'nouset', 'nousee', 'nousemme', 'nousette', 'nousevat'],
+  siivota: ['siivoan', 'siivoat', 'siivoaa', 'siivoamme', 'siivoatte', 'siivoavat'],
+  pelata: ['pelaan', 'pelaat', 'pelaa', 'pelaamme', 'pelaatte', 'pelaavat'],
+  tarvita: ['tarvitsen', 'tarvitset', 'tarvitsee', 'tarvitsemme', 'tarvitsette', 'tarvitsevat'],
+  valita: ['valitsen', 'valitset', 'valitsee', 'valitsemme', 'valitsette', 'valitsevat'],
+  haluta: ['haluan', 'haluat', 'haluaa', 'haluamme', 'haluatte', 'haluavat'],
+  voida: ['voin', 'voit', 'voi', 'voimme', 'voitte', 'voivat'],
+  osata: ['osaan', 'osaat', 'osaa', 'osaamme', 'osaatte', 'osaavat'],
+  tykätä: ['tykkään', 'tykkäät', 'tykkää', 'tykkäämme', 'tykkäätte', 'tykkäävät']};
 const PERSONS = ['minä', 'sinä', 'hän', 'me', 'te', 'he'];
 const DRILL_NAME = {numbers: 'Numbers', harmony: 'Which ending?', sounds: 'Long or short?', verbtable: 'Verb table', wordend: 'Word + ending'};
 function drillItems(u, o){

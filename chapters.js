@@ -96,10 +96,51 @@ D.UNITS.push(
       W('käsine', 'glove', '🧤', {group: 'clothes'}), W('vyö', 'belt', '➰', {group: 'clothes'})
     ], drills: []}),
   C('c4g', 4, 'grammar', 'Liking and loving', 'pitää (to like) + -sta, and rakastaa (to love) and etsiä (to look for) + the partitive.', ['elative', 'partitive', 'gradation'], {drills: ['verbtable', 'wordend'], verbs: ['pitää', 'rakastaa', 'etsiä']}),
-  C('c4h', 4, 'scenario', 'In the clothes shop', 'Looking for clothes, asking about sizes and colours, trying things on and paying.', [], {drills: []})
+  C('c4h', 4, 'scenario', 'In the clothes shop', 'Looking for clothes, asking about sizes and colours, trying things on and paying.', [], {drills: []}),
+  C('c5a', 5, 'vocab', 'My ordinary day', 'From waking up to going to bed, and how often you do things.', [], {vocab: [
+    W('herätä', 'to wake up', '🥱'), W('herätyskello', 'alarm clock', '⏰'), W('nousta', 'to get up', '🧍'), W('käydä suihkussa', 'to have a shower', '🚿'), W('pukea päälle', 'to get dressed', '👕'), W('syödä aamupalaa', 'to eat breakfast', '🥣'),
+    W('juoda kahvia', 'to drink coffee', '☕'), W('lukea lehteä', 'to read the paper', '📰'), W('pestä hampaat', 'to brush your teeth', '🪥'), W('lähteä töihin', 'to leave for work', '💼'), W('mennä kouluun', 'to go to school', '🏫'), W('tulla kotiin', 'to come home', '🏠'),
+    W('tehdä ruokaa', 'to cook', '🍳'), W('katsoa televisiota', 'to watch TV', '📺'), W('mennä nukkumaan', 'to go to bed', '🛏️'), W('ensin', 'first', '1️⃣'), W('sitten', 'then', '➡️'), W('yleensä', 'usually', '📅'),
+    W('aina', 'always', '♾️'), W('usein', 'often', '🔁'), W('joskus', 'sometimes', '🎲'), W('vain', 'only', '☝️'), W('yhdessä', 'together', '👫')
+  ], drills: []}),
+  C('c5b', 5, 'grammar', 'Verb types 1 and 2', 'Verbs like tanssia and nukkua (type 1), verbs like syödä and uida (type 2), and the two odd ones, tehdä and nähdä.', ['verb-person', 'gradation', 'negative'], {drills: ['verbtable', 'wordend'], verbs: ['nukkua', 'lukea', 'syödä', 'uida', 'tehdä', 'nähdä']}),
+  C('c5c', 5, 'grammar', 'Verb types 3, 4 and 5', 'Verbs like kävellä and nousta (type 3), siivota and pelata (type 4), and tarvita and valita (type 5).', ['verb-person', 'stem-change', 'negative'], {drills: ['verbtable', 'wordend'], verbs: ['kävellä', 'nousta', 'siivota', 'pelata', 'tarvita', 'valita']}),
+  C('c5d', 5, 'vocab', "What's the time?", 'Reading the clock: half hours, quarters, minutes past and to, and parts of the day.', [], {vocab: [
+    W('kello', 'clock, time', '🕐'), W('tasan', 'exactly', '🎯'), W('puoli', 'half (to the next hour)', '🕧'), W('vartti', 'a quarter of an hour', '🕒'), W('yli', 'past', '⏩'), W('vaille', 'to', '⏪'),
+    W('tunti', 'hour', '⌛'), W('minuutti', 'minute', '⏱️'), W('aamulla', 'in the morning', '🌅'), W('aamupäivällä', 'in the late morning', '🌤️'), W('iltapäivällä', 'in the afternoon', '☀️'), W('illalla', 'in the evening', '🌆'), W('yöllä', 'at night', '🌙')
+  ], drills: ['numbers']}),
+  C('c5e', 5, 'grammar', 'At what time?', 'Clock times with -lta or -ltä (kahdelta, at two), after something (koulun jälkeen), and kun, when.', ['ablative', 'genitive'], {drills: ['wordend']}),
+  C('c5f', 5, 'grammar', 'Want to, can, have to', 'Two verbs together: haluan uida, osaan uida, tykkään uida. And minun täytyy, I have to.', ['necessive', 'stem-change', 'negative'], {drills: ['verbtable'], verbs: ['haluta', 'voida', 'osata', 'tykätä']}),
+  C('c5g', 5, 'grammar', 'Eat, drink, play, watch', 'Verbs whose object takes the partitive: juon vettä, pelaan tennistä, odotan bussia.', ['partitive', 'negative'], {drills: ['wordend']}),
+  C('c5h', 5, 'scenario', 'Making plans', 'Agreeing when to meet, in everyday spoken Finnish: Mennäänkö kahville? Joo, se sopii mulle.', [], {drills: []})
 );
 const L = (what, head, rows, when, trap) => ({what, head, rows, when, trap});
 Object.assign(D.LESSONS, {
+  c5b: L('Finnish verbs fall into groups by how the dictionary form ends. Know the group and you know how to build every person.',
+    ['', 'tanssia (1)', 'nukkua (1)', 'syödä (2)', 'tehdä (2, irregular)'],
+    [['minä', 'tanssin', 'nukun', 'syön', 'teen'], ['sinä', 'tanssit', 'nukut', 'syöt', 'teet'], ['hän', 'tanssii', 'nukkuu', 'syö', 'tekee'], ['me', 'tanssimme', 'nukumme', 'syömme', 'teemme'], ['te', 'tanssitte', 'nukutte', 'syötte', 'teette'], ['he', 'tanssivat', 'nukkuvat', 'syövät', 'tekevät']],
+    ['Type 1 ends in two vowels: tanssia, nukkua. Drop the last -a or -ä.', 'Type 2 ends in -da or -dä: syödä, uida. Drop the whole ending.', 'For hän, type 1 makes its last vowel long (tanssii), but type 2 adds nothing (syö).', 'To say not, use the minä form without -n: en nuku, en syö.'],
+    'Type 1 verbs with kk, pp, tt or k, p, t often soften in minä, sinä, me and te: nukun, but hän nukkuu.'),
+  c5c: L('Three more groups. Each one has its own stem, and the person endings are the same as always.',
+    ['', 'kävellä (3)', 'nousta (3)', 'siivota (4)', 'tarvita (5)'],
+    [['minä', 'kävelen', 'nousen', 'siivoan', 'tarvitsen'], ['sinä', 'kävelet', 'nouset', 'siivoat', 'tarvitset'], ['hän', 'kävelee', 'nousee', 'siivoaa', 'tarvitsee'], ['me', 'kävelemme', 'nousemme', 'siivoamme', 'tarvitsemme'], ['te', 'kävelette', 'nousette', 'siivoatte', 'tarvitsette'], ['he', 'kävelevät', 'nousevat', 'siivoavat', 'tarvitsevat']],
+    ['Type 3 ends in -la, -na, -ra or -sta (or with ä): drop the last two letters and add e.', 'Type 4 usually ends in a vowel plus -ta or -tä: drop the t.', 'Type 5 usually ends in -ita or -itä: the stem has -tse-.', 'To say not, use the minä form without -n: en kävele, en siivoa, en tarvitse.'],
+    'Type 4 verbs such as pelata already end in a long a, so hän pelaa adds nothing.'),
+  c5e: L('To say at what time, add -lta or -ltä to the hour. It means the same as kello and the plain number.',
+    ['Kello', 'At what time'],
+    [['yksi', 'yhdeltä'], ['kaksi', 'kahdelta'], ['kolme', 'kolmelta'], ['neljä', 'neljältä'], ['viisi', 'viideltä'], ['kuusi', 'kuudelta'], ['seitsemän', 'seitsemältä'], ['kahdeksan', 'kahdeksalta'], ['yhdeksän', 'yhdeksältä'], ['kymmenen', 'kymmeneltä'], ['yksitoista', 'yhdeltätoista'], ['kaksitoista', 'kahdeltatoista']],
+    ['Half hours: puoli stays as it is and the hour takes the ending: puoli kahdeksalta.', 'After something: the word before jälkeen takes -n: koulun jälkeen.', 'Ask with mihin aikaan, or monelta in everyday speech.'],
+    'puoli kahdeksalta is at half past SEVEN: half of the way to eight.'),
+  c5f: L('Put two verbs together and only the first one changes. The second stays in its dictionary form.',
+    ['First verb', 'Meaning', 'Example', 'In English'],
+    [['haluta', 'want to', 'haluan nukkua', 'I want to sleep'], ['osata', 'know how to', 'osaan uida', 'I can swim'], ['voida', 'be able to, may', 'voin tulla', 'I can come'], ['tykätä', 'like (informal)', 'tykkään laulaa', 'I like singing'], ['täytyä', 'have to', 'minun täytyy lähteä', 'I have to go']],
+    ['osata is a skill you have learned. voida is what is possible or allowed.', 'With täytyy the person takes -n (minun, sinun, Pekan), and täytyy never changes.', 'Don\'t have to is ei tarvitse: minun ei tarvitse siivota.'],
+    'minä täydyn is wrong: say minun täytyy.'),
+  c5g: L('Many everyday verbs take their object in the partitive: some of something, or an activity that just goes on.',
+    ['Verb', 'Example', 'In English'],
+    [['juoda', 'juon vettä', 'I drink water'], ['syödä', 'syön puuroa', 'I eat porridge'], ['pelata', 'pelaan tennistä', 'I play tennis'], ['kuunnella', 'kuuntelen musiikkia', 'I listen to music'], ['opiskella', 'opiskelen suomea', 'I study Finnish'], ['odottaa', 'odotan bussia', 'I\'m waiting for the bus'], ['häiritä', 'häiritsenkö sinua?', 'am I disturbing you?']],
+    ['Some of a food or drink is partitive: syön leipää.', 'Games and sports with pelata are always partitive.', 'In a negative sentence the object is partitive whatever the verb: en juo maitoa.'],
+    'odottaa and kuunnella don\'t need a word for "for" or "to": the partitive does that job.'),
   c4c: L('The partitive is the "some / of" form. In this chapter it comes after numbers, for things you can\'t count, and after ei ole. Its ending depends on how the word ends.',
     ['Word ends in', 'Ending', 'Example', 'Partitive'],
     [['one short vowel', '-a / -ä', 'sisko, täti', 'siskoa, tätiä'], ['two vowels', '-ta / -tä', 'tee, maa', 'teetä, maata'], ['a consonant', '-ta / -tä', 'mies', 'miestä'], ['-e', '-tta / -ttä', 'huone, perhe', 'huonetta, perhettä'], ['-nen', '-sta / -stä', 'nainen, suomalainen', 'naista, suomalaista'], ['some old -i words', 'short forms', 'lapsi, veli, kieli', 'lasta, veljeä, kieltä']],

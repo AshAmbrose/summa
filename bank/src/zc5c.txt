@@ -1,0 +1,91 @@
+// Chapter 5, unit c5c: verb types 3, 4 and 5. Our own sentences.
+# c5c | Verb types 3, 4 and 5
+
+## c5c1 | type 3 | flat
+@ Mikko kävelee töihin. = Mikko walks to work. || Mikko cycles to work. || Mikko walks home from work.
+- kävelee | kävellä | walks | kävel|e:st:lä → e|e:p3
+! Verb type 3 :: Type 3 verbs end in -la, -na, -ra or -sta (or -lä, -nä, -rä, -stä). Drop the last two letters and add e: kävellä, kävele-, then the person ending.
+@ Pesen kädet. = I wash my hands. || I wash my hair. || She washes her hands.
+- Pesen | pestä | I wash | Pes|e:st:tä → e|n:p1
+- kädet | käsi | hands | kä|de:st:si → de|t:pl
+@ Lapset menevät ulos. = The children are going outside. || The children are coming inside. || The child is going outside.
+- menevät | mennä | are going | men|e:st:nä → e|vät:p6
+@ Tulemme kotiin myöhään. = We're coming home late. || We're coming home early. || They're coming home late.
+- Tulemme | tulla | we're coming | Tul|e:st:la → e|mme:p4
+- kotiin | koti | home | koti|in:ill::to
+? Milloin nouset aamulla? = When do you get up in the morning?
+@ Nousen yleensä kello kuusi. = I usually get up at six. || I usually get up at seven. || I always get up at six.
+@ Opiskelen suomea iltaisin. = I study Finnish in the evenings. || I study Swedish in the evenings. || I study Finnish in the mornings.
+- Opiskelen | opiskella | I study | Opiskel|e:st:la → e|n:p1
+
+## c5c2 | type 4
+@ Siivoan lauantaisin. = I clean on Saturdays. || I clean on Sundays. || She cleans on Saturdays.
+- Siivoan | siivota | I clean | Siivo|a:st:ta → a|n:p1
+! Verb type 4 :: Most type 4 verbs end in a vowel plus -ta or -tä, like siivota (to clean). Drop the t and add the person ending: siivoan, I clean.
+@ Pekka tiskaa ja Anna siivoaa. = Pekka is washing up and Anna is cleaning. || Pekka is cleaning and Anna is washing up. || Pekka is washing up and Anna is cooking.
+- tiskaa | tiskata | is washing up | tiska|a:st:ta → a
+- siivoaa | siivota | is cleaning | siivo|a:st:ta → a|a:p3
+! siivoaa :: For he or she, a type 4 stem usually doubles its last vowel: siivoaa. If the stem already ends in two a's or two ä's, nothing is added: hän tiskaa.
+@ Lapset pelaavat jalkapalloa puistossa. = The children are playing football in the park. || The children are playing football in the garden. || The children are playing ice hockey in the park.
+- pelaavat | pelata | are playing | pela|a:st:ta → a|vat:p6
+- puistossa | puisto | in the park | puisto|ssa:ine
+@ Isä korjaa pyörää pihalla. = Dad is fixing the bike in the yard. || Dad is washing the bike in the yard. || Dad is fixing the car in the yard.
+- korjaa | korjata | is fixing | korja|a:st:ta → a
+- pyörää | pyörä | the bike | pyörä|ä:par::(object)
+- pihalla | piha | in the yard | piha|lla:ade::in
+@ Heräättekö aikaisin viikonloppuna? = Do you all wake up early at the weekend? || Do you all go to bed early at the weekend? || Do they wake up early at the weekend?
+- Heräättekö | herätä | do you all wake up | Herä|ä:st:tä → ä|tte:p5|kö:ko
+@ Pelaamme iltaisin korttia. = We play cards in the evenings. || We play chess in the evenings. || They play cards in the evenings.
+- Pelaamme | pelata | we play | Pela|a:st:ta → a|mme:p4
+- korttia | kortti | cards | kortti|a:par::(object)
+
+## c5c3 | type 5
+@ Tarvitsen apua. = I need help. || I'm offering help. || He needs help.
+! Verb type 5 :: Type 5 verbs usually end in -ita or -itä, like tarvita (to need). Drop the final -a or -ä and add -se-: tarvitse-, then the person ending.
+@ Vauva tarvitsee unta. = The baby needs sleep. || The baby needs food. || The baby is sleeping.
+- tarvitsee | tarvita | needs | tarvi|tse:st:ta → tse|e:p3
+- unta | uni | sleep | u|n:st:ni → n|ta:par::some
+@ Valitsemme elokuvaa. = We're choosing a film. || We're watching a film. || They're choosing a film.
+- Valitsemme | valita | we're choosing | Vali|tse:st:ta → tse|mme:p4
+- elokuvaa | elokuva | a film | elokuva|a:par::(object)
+@ Tarvitsetteko lisää aikaa? = Do you all need more time? || Do you all need more money? || Do they need more time?
+- Tarvitsetteko | tarvita | do you all need | Tarvi|tse:st:ta → tse|tte:p5|ko:ko
+-! lisää | lisää | more
+? Häiritsenkö sinua? = Am I disturbing you?
+@ Et häiritse yhtään. = You're not disturbing me at all. || You're disturbing me a little. || I'm not disturbing you at all.
+- Et | ei | you aren't | E|t:p2
+- häiritse | häiritä | disturbing
+- yhtään | yhtään | at all
+ph 0-1 neg you're not disturbing
+@ Melu häiritsee minua. = The noise bothers me. || The noise doesn't bother me. || The noise bothers you.
+- Melu | melu | the noise
+- häiritsee | häiritä | bothers | häiri|tse:st:tä → tse|e:p3
+- minua | minä | me | min|u:st:ä → u|a:par::(object)
+! häiritä :: The person or thing you disturb takes the partitive: minua (me), sinua (you).
+
+## c5c4 | with negatives
+@ En siivoa tänään. = I'm not cleaning today. || I'm cleaning today. || I'm not cooking today.
+-! En | ei | I'm not | E|n:p1
+- siivoa | siivota | clean
+ph 0-1 neg I'm not cleaning
+! The negative :: After en, et or ei, the verb is usually the I-form without its -n: siivoan, I clean, but en siivoa.
+@ Mikko ei pelaa jääkiekkoa. = Mikko doesn't play ice hockey. || Mikko doesn't play football. || Mikko plays ice hockey.
+- pelaa | pelata | play
+- jääkiekkoa | jääkiekko | ice hockey | jääkiekko|a:par::(object)
+ph 1-2 neg doesn't play
+@ He eivät opiskele ruotsia. = They don't study Swedish. || They don't study Finnish. || We don't study Swedish.
+- opiskele | opiskella | study
+ph 1-2 neg don't study
+@ Pekka ei koskaan tiskaa. = Pekka never washes up. || Pekka always washes up. || Pekka never cleans.
+-! tiskaa | tiskata | washes up
+! ei koskaan :: Koskaan means ever, so ei koskaan means never.
+@ En nouse vielä, koska on sunnuntai. = I'm not getting up yet, because it's Sunday. || I'm getting up now, because it's Monday. || I'm not going to bed yet, because it's Sunday.
+-! En | ei | I'm not | E|n:p1
+- vielä | vielä | yet
+- nouse | nousta | get up
+ph 0-1 neg I'm not getting up
+@ Emme tarvitse autoa, koska kävelemme töihin. = We don't need a car, because we walk to work. || We need a car, because we don't walk to work. || We don't need a bike, because we walk to work.
+- tarvitse | tarvita | need
+- autoa | auto | a car | auto|a:par::(negative)
+- kävelemme | kävellä | we walk | kävel|e:st:lä → e|mme:p4
+ph 0-1 neg we don't need

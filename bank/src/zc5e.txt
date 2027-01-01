@@ -1,0 +1,79 @@
+// Chapter 5, unit c5e: at what time things happen. Our own sentences.
+# c5e | At what time?
+
+## c5e1 | at a full hour | flat
+@ Herään seitsemältä. = I wake up at seven. || I wake up at six. || She wakes up at seven.
+- seitsemältä | seitsemän | at seven | seitsem|ä:st:än → ä|ltä:abl::at (time)
+! seitsemältä :: To say at what time, add -lta or -ltä to the number: seitsemältä, at seven. Kello seitsemän means the same.
+@ Kurssi alkaa kuudelta. = The course starts at six. || The course finishes at six. || The course starts at nine.
+- alkaa | alkaa | starts | alka|a:p3
+@ Juna lähtee kahdeksalta. = The train leaves at eight. || The train arrives at eight. || The bus leaves at eight.
+@ Lapset menevät nukkumaan yhdeksältä. = The children go to bed at nine. || The children get up at nine. || The child goes to bed at nine.
+- menevät | mennä | go | men|e:st:nä → e|vät:p6
+@ Elokuva loppuu kymmeneltä. = The film finishes at ten. || The film starts at ten. || The film finishes at nine.
+- loppuu | loppua | finishes | loppu|u:p3
+- kymmeneltä | kymmenen | at ten | kymmen|e:st:en → e|ltä:abl::at (time)
+! alkaa and loppua :: Alkaa means to start and loppua means to finish or end: elokuva alkaa, elokuva loppuu.
+
+## c5e2 | half hours and asking
+@ Mihin aikaan olet kotona? = What time will you be at home? || What time will you be at work? || What time will she be at home?
+- Mihin | mikä | what | Mi|hin:ill::at
+- aikaan | aika | time | aika|an:ill::at (time)
+- olet | olla | you are / will you be | ol|e:st:la → e|t:p2
+! Mihin aikaan? :: Mihin aikaan is a neutral way to ask at what time something happens.
+? Mihin aikaan kurssi alkaa? = What time does the course start?
+@ Se alkaa puoli kuudelta. = It starts at half past five. || It starts at half past six. || It finishes at half past five.
+- Se | se | it
+- puoli | half (to)
+- kuudelta | kuusi | six | kuu|de:st:si → de|lta:abl::at (time)
+! puoli kuudelta :: Puoli kuudelta means at half past five, counting towards six. Only the hour takes the ending, and puoli stays as it is.
+@ Monelta syötte lounasta? = What time do you all have lunch? || What time do they have lunch? || What time do you all have breakfast?
+- Monelta | moni | at what time | Mon|e:st:i → e|lta:abl::at (time)
+- syötte | syödä | do you all eat | syö|tte:p5
+! Monelta? :: Monelta is the everyday way to ask at what time. It has the same ending as the answer, as in kuudelta.
+@ Syömme yleensä puoli yhdeltä. = We usually eat at half past twelve. || We usually eat at half past one. || We usually eat at twelve o'clock.
+- Syömme | syödä | we eat | Syö|mme:p4
+- puoli | half (to)
+- yhdeltä | yksi | one | yh|de:st:ksi → de|ltä:abl::at (time)
+@ Lauantaina nousen vasta puoli kymmeneltä. = On Saturday I won't get up until half past nine. || On Saturday I won't get up until half past ten. || On Sunday I won't get up until half past nine.
+- vasta | only / not until
+- puoli | half (to)
+- kymmeneltä | kymmenen | ten | kymmen|e:st:en → e|ltä:abl::at (time)
+! vasta :: With a time, vasta means not until: vasta kymmeneltä, not until ten. The Finnish verb has no "not" in it.
+
+## c5e3 | after something
+@ Koulun jälkeen Anna menee uimahalliin. = After school Anna goes to the swimming pool. || Before school Anna goes to the swimming pool. || After school Anna goes to the library.
+- Koulun | koulu | school | Koulu|n:gen::(after)
+! jälkeen :: Jälkeen means after and comes after its word, which takes -n: koulun jälkeen, after school.
+@ Työpäivän jälkeen olen aika väsynyt. = After the working day I'm quite tired. || Before the working day I'm quite tired. || After the working day I'm quite hungry.
+- Työpäivän | työpäivä | the working day | Työpäivä|n:gen::(after)
+- olen | olla | I am | ol|e:st:la → e|n:p1
+- aika | quite
+@ Kurssin jälkeen en mene heti kotiin. = I don't go straight home after the class. || I go straight home after the class. || I don't go straight home before the class.
+- Kurssin | kurssi | the class | Kurssi|n:gen::(after)
+- heti | straight away
+ph 2-3 neg I don't go
+@ Syön aamupalaa ja sen jälkeen pesen hampaat. = I eat breakfast and after that I brush my teeth. || I brush my teeth and after that I eat breakfast. || I eat breakfast and after that I wash my hands.
+- sen | se | that | se|n:gen::(after)
+- pesen | pestä | I brush / I wash | pes|e:st:tä → e|n:p1
+! sen jälkeen :: Sen jälkeen means after that. Sen is se with the -n that jälkeen needs.
+@ Saunan jälkeen juomme teetä. = After the sauna we drink tea. || Before the sauna we drink tea. || After the sauna we drink coffee.
+- Saunan | sauna | the sauna | Sauna|n:gen::(after)
+
+## c5e4 | when something starts or ends
+@ Lapset menevät kotiin, kun koulu loppuu. = The children go home when school finishes. || The children go home when school starts. || The children leave home when school finishes.
+- kun | when
+- koulu | school
+! kun :: Kun means when in a sentence like this. A question asking when uses milloin instead.
+@ Soitan sinulle, kun työpäivä loppuu. = I'll call you when the working day finishes. || I'll call you when the working day starts. || I'll meet you when the working day finishes.
+- Soitan | soittaa | I'll call | Soi|t:gr:tt → t:softened|a|n:p1
+- sinulle | sinä | you | sin|u:st:ä → u|lle:all::to
+- työpäivä | the working day
+@ Lähdemme kotiin, kun konsertti loppuu. = We'll go home when the concert finishes. || We'll go home when the concert starts. || I'll go home when the concert finishes.
+- konsertti | concert
+@ Kello on jo kuusi, kun tulen kotiin. = It's already six when I get home. || It's already seven when I get home. || It's already six when I leave home.
+- Kello | kello | the time
+@ Kun loma alkaa, en herää aikaisin. = When the holiday starts, I won't wake up early. || When the holiday ends, I won't wake up early. || When the holiday starts, I'll wake up early.
+- loma | holiday
+- herää | herätä | wake up
+ph 3-4 neg I won't wake up

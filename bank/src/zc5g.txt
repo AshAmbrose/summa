@@ -1,0 +1,76 @@
+// Chapter 5, unit c5g: eating, drinking, playing, watching and other partitive verbs. Our own sentences.
+# c5g | Eat, drink, play, watch
+
+## c5g1 | eat and drink | flat
+@ Juon vettä. = I'm drinking water. || I'm drinking milk. || She's drinking water.
+- Juon | juoda | I drink | Juo|n:p1
+- vettä | vesi | water | ve|t:st:si → t|tä:par::some
+! vettä :: Some of a food or drink takes the partitive: juon vettä, I'm drinking water.
+@ Syön leipää ja juustoa. = I'm eating bread and cheese. || I'm eating bread and butter. || We're eating bread and cheese.
+- Syön | syödä | I eat | Syö|n:p1
+@ Lapset juovat mehua keittiössä. = The children are drinking juice in the kitchen. || The children are drinking juice in the living room. || The children are drinking milk in the kitchen.
+- juovat | juoda | are drinking | juo|vat:p6
+@ Aamulla syömme puuroa. = In the morning we eat porridge. || In the evening we eat porridge. || In the morning they eat porridge.
+- puuroa | puuro | porridge | puuro|a:par::some
+@ Perjantaisin syömme usein pizzaa. = We often have pizza on Fridays. || We always have pizza on Fridays. || We often have pizza on Saturdays.
+- pizzaa | pizza | pizza | pizza|a:par::some
+? Juotko maitoa? = Do you drink milk?
+@ En juo maitoa. = No, I don't drink milk. || Yes, I drink milk. || No, I don't drink juice.
+-! En | ei | I don't | E|n:p1
+-! juo | juoda | drink
+ph 0-1 neg I don't drink
+! En juo maitoa :: In a negative sentence the object is in the partitive, whatever the verb.
+
+## c5g2 | play, watch, listen
+@ Pelaan tennistä lauantaisin. = I play tennis on Saturdays. || I play tennis on Sundays. || I watch tennis on Saturdays.
+- Pelaan | pelata | I play | Pela|a:st:ta → a|n:p1
+- tennistä | tennis | tennis | tennis|tä:par::(object)
+! pelata :: With pelata, the game or sport is in the partitive: pelaan tennistä.
+@ Pekka ja Mikko pelaavat shakkia. = Pekka and Mikko are playing chess. || Pekka and Mikko are playing cards. || Pekka and Anna are playing chess.
+- shakkia | shakki | chess | shakki|a:par::(object)
+@ Kuuntelen musiikkia bussissa. = I listen to music on the bus. || I listen to the radio on the bus. || I listen to music on the train.
+- Kuuntelen | kuunnella | I listen to | Kuu|nt:gr:nn → nt:strengthened|el|e:st:la → e|n:p1
+- musiikkia | musiikki | music | musiikki|a:par::(object)
+- bussissa | bussi | on the bus | bussi|ssa:ine
+! kuunnella :: Kuunnella means to listen to, with no separate word for to. The nn of the dictionary form is nt in kuuntelen.
+@ Isä katsoo illalla jääkiekkoa. = Dad is watching ice hockey this evening. || Dad is playing ice hockey this evening. || Dad is watching football this evening.
+- katsoo | katsoa | is watching | katso|o:p3
+@ Liisa ei kuuntele radiota aamulla. = Liisa doesn't listen to the radio in the morning. || Liisa doesn't listen to the radio in the evening. || Liisa listens to the radio in the morning.
+- ei | ei | doesn't
+- kuuntele | kuunnella | listen to
+ph 1-2 neg doesn't listen
+@ Mitä musiikkia kuuntelet? = What music do you listen to? || What music do they listen to? || What music do you play?
+-! Mitä | mikä | what | Mi:st:mikä → mi|tä:par::(object)
+- kuuntelet | kuunnella | you listen to | kuu|nt:gr:nn → nt:strengthened|el|e:st:la → e|t:p2
+
+## c5g3 | study, celebrate, wait, disturb
+@ Opiskeletteko suomea yhdessä? = Do you study Finnish together? || Do you study Swedish together? || Do they study Finnish together?
+- Opiskeletteko | opiskella | do you study | Opiskel|e:st:la → e|tte:p5|ko:ko
+- suomea | suomi | Finnish | suom|e:st:i → e|a:par::(object)
+@ Tänään juhlimme Annan syntymäpäivää. = Today we're celebrating Anna's birthday. || Tomorrow we're celebrating Anna's birthday. || Today Anna is celebrating our birthday.
+- juhlimme | juhlia | we're celebrating | juhli|mme:p4
+- syntymäpäivää | syntymäpäivä | birthday | syntymäpäivä|ä:par::(object)
+@ Odotan bussia pysäkillä. = I'm waiting for the bus at the stop. || I'm waiting for the train at the stop. || She's waiting for the bus at the stop.
+- Odotan | odottaa | I'm waiting for | Odo|t:gr:tt → t:softened|a|n:p1
+- pysäkillä | pysäkki | at the stop | pysä|k:gr:kk → k:softened|i|llä:ade::at
+! odottaa :: Odottaa means to wait for, and what you wait for is in the partitive. The tt softens to t in odotan.
+@ Minulla on käsineet kädessä, koska on kylmä. = I'm wearing gloves because it's cold. || I'm not wearing gloves, although it's cold. || I'm wearing a hat because it's cold.
+- Minulla | minä | I wear / I have | Min|u:st:ä → u|lla:ade::(owner)
+- on | olla | is
+- käsineet | käsine | gloves | käsin|ee:st:e → ee|t:pl
+- kädessä | käsi | on my hands | kä|de:st:si → de|ssä:ine
+ph 0-1 poss I'm wearing / I have on
+! käsineet kädessä :: Gloves are worn kädessä, literally in the hand. The singular is used even for a pair of gloves.
+? Odotatko minua? = Are you waiting for me?
+@ En odota sinua vaan Pekkaa. = I'm waiting for Pekka, not for you. || I'm waiting for you, not for Pekka. || I'm calling Pekka, not you.
+-! En | ei | I'm not | E|n:p1
+- odota | odottaa | waiting for
+- vaan | vaan | but (instead)
+- Pekkaa | Pekka | Pekka | Pekka|a:par::(object)
+ph 0-1 neg I'm not waiting
+! vaan :: After a negative, vaan means but or instead: en sinua vaan Pekkaa, not you but Pekka. Don't mix it up with vain (only).
+? Häiritseekö musiikki sinua? = Is the music bothering you?
+@ Ei häiritse yhtään. = No, it's not bothering me at all. || Yes, it's bothering me a lot. || It's only bothering me a little.
+-! Ei | ei | it isn't
+- häiritse | häiritä | bothering
+ph 0-1 neg it isn't bothering
