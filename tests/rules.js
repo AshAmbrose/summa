@@ -12,7 +12,9 @@ const id = p => (p.note && p.note.id) || '';
 const has = (i, re) => i.words.some(w => re.test(lc(w.text)));
 const NEG = /^(en|et|ei|emme|ette|eivät|eikä|enkö|etkö|eikö|emmekö|ettekö|eivätkö)$/;
 const OLLA = /^(on|ole|onko|oli|ovat|olisi|oo|onks)$/;
-const isVerb = w => w.parts.some(p => /^(verb-person|past|conditional|passive|spoken)$/.test(id(p))) || OLLA.test(lc(w.text)) || NEG.test(lc(w.text)) || (w.pos || '') === 'verb';
+const isVerb = w => w.parts.some(p => /^(verb-person|past|conditional|passive|spoken)$/.test(id(p))) || OLLA.test(lc(w.text)) || NEG.test(lc(w.text)) || (w.pos || '') === 'verb'
+  // syö, ui, imuroi: the he/she form of these verbs has no ending of its own
+  || (/d[aä]$/.test(lc(w.lemma)) && lc(w.text) !== lc(w.lemma) && !w.parts.some(p => p.k === 'role'));
 const at = (i, x) => `${i.id} "${i.fi}": ${x}`;
 const first = (ctx, f) => { const i = ctx.items.find(f); if (!i) throw new Error('no sentence to plant this fault in'); return i; };
 const note = (i, f) => { for (const w of i.words) for (const p of w.parts) if (p.note && f(p, w)) return {w, p}; return null; };

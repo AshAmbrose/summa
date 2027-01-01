@@ -1,0 +1,62 @@
+# Nothing goes live until every check passes.
+# Each push to main runs tools/check.sh. The site is only published if it ends with "Ready to publish."
+# If a check fails, the live site stays as it was and GitHub emails whoever pushed.
+# Needs Settings > Pages > Source set to "GitHub Actions".
+name: Check and publish
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  deployments: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  check:
+    name: Run every check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - name: Find the version that is live now
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sha=$(gh api "repos/$GITHUB_REPOSITORY/deployments?environment=github-pages&per_page=1" --jq '.[0].sha // empty' || true)
+          if [ -n "$sha" ] && git cat-file -e "$sha^{commit}"; then echo "SUMMA_LIVE=$sha" >> "$GITHUB_ENV"; echo "Comparing with $sha"; fi
+      - name: Build, test and check
+        run: sh tools/check.sh
+      - name: Package the site
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: .
+
+  publish:
+    name: Publish to GitHub Pages
+    needs: check
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

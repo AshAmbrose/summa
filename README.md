@@ -65,6 +65,8 @@ sh tools/check.sh         # build, every test, and the ready-to-publish check
 sh tools/check.sh draft   # the same without the publish check, while writing a chapter
 ```
 
+GitHub runs the same check on every push to `main` and only publishes the site if it passes (`.github/workflows/publish.yml`). If something fails, the live site stays as it was.
+
 - `tests/rules.js`: one rule for each kind of mistake found in reviews so far (commas, word breakdowns, wrong options, labels, untaught grammar). Each rule is also tested on a planted mistake, to prove it works.
 - `tests/answers.json`: natural answers that must be accepted and wrong ones that must not.
 - `bank/AUTHORING.md`: how to write a new unit.
