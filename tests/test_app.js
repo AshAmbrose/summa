@@ -333,3 +333,12 @@ test('everyday wordings in tests/answers.json pass, and wrong answers fail', () 
   assert.deepEqual(refused, [], 'fair answers refused');
   assert.deepEqual(passed, [], 'wrong answers accepted');
 });
+
+test('new words show a dictionary meaning, not one person of the verb ("kutsua: to are you inviting")', () => {
+  const bad = [];
+  for (const c of '123456789') for (const u of 'abcdefgh') for (const w of T.newin(`c${c}${u}`) || []) {
+    const verb = T.pool().some(i => i.words.some(x => (x.lemma || '').toLowerCase() === w.fi && x.parts.some(p => p.note && p.note.id === 'verb-person')));
+    if (/'(m|re|ll)\b|^(to )?(i|we|are|is|am|will) |\bi\b/i.test(w.en) || (verb && !/^(to |be$|can\b|must\b|not\b)/.test(w.en))) bad.push(`c${c}${u} ${w.fi}: ${w.en}`);
+  }
+  assert.deepEqual(bad, [], 'give these a meaning in lemma_en.js');
+});
