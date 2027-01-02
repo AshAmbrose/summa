@@ -29,4 +29,10 @@ mieli:'mind', kanssa:'with', keskusta:'city centre', työntekijä:'employee', ri
 vaate:'item of clothing', tuntua:'to feel, to seem', nousta:'to rise, to get up', eurooppa:'Europe', matka:'trip, journey', kahvikuppi:'coffee cup', rautatieasema:'railway station',
 lapsi:'child', kuusi:'six', lentokenttä:'airport', kolme:'three', ilmainen:'free (no cost)', pakkanen:'frost (below zero)', ystävä:'friend', ne:'they, those', se:'it, that', tämä:'this',
 paljon:'a lot, much', kuulua:'to be heard (Mitä kuuluu? How are you?)', vähän:'a little', laulaa:'to sing', tanssia:'to dance', tuulla:'to blow (of wind)', paistaa:'to shine', huomen:'morning (as in Huomenta)', joka:'every; who / which', myös:'also, too',
+// chapters 4 to 9
+eläke:'pension', rakastaa:'to love', etsiä:'to look for', sovittaa:'to try on', soida:'to ring', kaula:'neck', pestä:'to wash', hammas:'tooth', käsi:'hand', korjata:'to fix', häiritä:'to disturb', jaksaa:'to have the energy', pitkään:'for a long time', kyllä:'yes; certainly', laittaa:'to put; to make (food)', ostos:'a purchase',
+toimia:'to work, to function', lentää:'to fly', hypätä:'to jump', leikkiä:'to play (of children)', mummo:'grandma', muuttaa:'to move (house); to change', siirtää:'to move (something)', nostaa:'to lift', päästää:'to let', pois:'away, out',
+ajaa:'to drive', tuntea:'to know (a person); to feel', silittää:'to stroke', hakea:'to fetch', banaani:'banana', jättää:'to leave (something)', vieras:'guest', naimisiin:'(to get) married', mummola:"grandparents' house", ensi:'next (week, year…)',
+liikaa:'too much', mielellään:'gladly', näyttää:'to look, to show', kuulostaa:'to sound', näkyä:'to be visible', ihan:'quite, completely', vastaan:'against; towards', 
+kutsua:'to invite, to call', allekirjoittaa:'to sign', vihannes:'vegetable', lähettää:'to send', pakata:'to pack', suudella:'to kiss', luottaa:'to trust', mukaan:'along, with (someone)'
 };
