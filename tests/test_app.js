@@ -335,10 +335,12 @@ test('everyday wordings in tests/answers.json pass, and wrong answers fail', () 
 });
 
 test('new words show a dictionary meaning, not one person of the verb ("kutsua: to are you inviting")', () => {
-  const bad = [];
-  for (const c of '123456789') for (const u of 'abcdefgh') for (const w of T.newin(`c${c}${u}`) || []) {
-    const verb = T.pool().some(i => i.words.some(x => (x.lemma || '').toLowerCase() === w.fi && x.parts.some(p => p.note && p.note.id === 'verb-person')));
-    if (/'(m|re|ll)\b|^(to )?(i|we|are|is|am|will) |\bi\b/i.test(w.en) || (verb && !/^(to |be$|can\b|must\b|not\b)/.test(w.en))) bad.push(`c${c}${u} ${w.fi}: ${w.en}`);
+  const verbs = new Set(T.pool().flatMap(i => i.words.filter(w => w.parts.some(p => p.note && p.note.id === 'verb-person')).map(w => w.lemma.toLowerCase())));
+  const lists = T.newin().map(l => l.split(': ')).filter(l => l.length > 1), bad = [];
+  assert.ok(lists.length > 60 && lists.some(l => l[0] === 'c9c'), 'found the word lists');
+  for (const [unit, ...rest] of lists) for (const w of rest.join(': ').split('; ')) {
+    const [fi, en = ''] = w.split('=');
+    if (fi !== 'minä' && /'(m|re|ll)\b|^(to )?(i|we|are|is|am|will) |\bi\b/i.test(en) || (verbs.has(fi) && !/^(to |not\b|can\b|must\b)/.test(en))) bad.push(`${unit} ${fi}: ${en}`);
   }
   assert.deepEqual(bad, [], 'give these a meaning in lemma_en.js');
 });
