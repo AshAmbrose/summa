@@ -21,7 +21,7 @@ if (fs.readFileSync(path.join(ROOT, 'bank.js'), 'utf8') !== code) problems.push(
 let liveHtml = ''; try { liveHtml = git('show', `${LIVE}:index.html`); } catch { notes.push(`can't see ${LIVE}, so version numbers weren't compared`); }
 if (liveHtml) {
   const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8'), ver = (h, f) => (h.match(new RegExp(f.replace('.', '\\.') + '\\?v=(\\w+)')) || [])[1];
-  git('diff', '--name-only', LIVE, '--', '*.js').split('\n').filter(f => /^[\w-]+\.js$/.test(f) && ver(html, f)).forEach(f => { if (ver(html, f) === ver(liveHtml, f)) problems.push(`${f} changed but still has ?v=${ver(html, f)} in index.html`); });
+  git('diff', '--name-only', LIVE, '--', '*.js').split('\n').filter(f => /^(ends\/)?[\w-]+\.js$/.test(f) && ver(html, f)).forEach(f => { if (ver(html, f) === ver(liveHtml, f)) problems.push(`${f} changed but still has ?v=${ver(html, f)} in index.html`); });
   // 4. Sentences that are already live and were edited: fine if meant, but worth a look
   const old = load(git('show', `${LIVE}:bank.js`)), key = i => JSON.stringify([i.fi, i.en, i.alts]);
   const edited = [...bank.values()].filter(i => old.has(i.id) && key(old.get(i.id)) !== key(i)), gone = [...old.keys()].filter(k => !bank.has(k));
