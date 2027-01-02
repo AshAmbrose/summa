@@ -75,4 +75,4 @@ GitHub runs the same check on every push to `main` and only publishes the site i
 
 See [ROADMAP.md](ROADMAP.md) for what's planned next.
 
-A personal project, built with Claude. Chapters 1 to 5 of the course are done; more follow as my class works through the book.
+A personal project, built with Claude. Chapters 1 to 6 of the course are done; more follow as my class works through the book.
