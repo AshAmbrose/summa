@@ -21,7 +21,7 @@ ph 0-1 exist there is
 - peili | mirror
 - tuolia | tuoli | chairs | tuoli|a:par::(after a number, not 1)
 ph 0-1 exist there is
-ph 3-4 num two chairs
+ph 4-5 num two chairs
 
 ## c6e2 | there isn't
 @ Makuuhuoneessa ei ole ikkunaa. = There is no window in the bedroom. || There is a window in the bedroom. || There is no window in the bathroom.
@@ -53,6 +53,7 @@ ph 5-6 neg there isn't
 -! ei | ei | there isn't
 - Parvekkeella | parveke | on the balcony | Parve|kk:gr:k → kk:strengthened|ee:st:e → ee|lla:ade::on
 ph 1-2 neg there isn't
+- mitään | mikään | anything
 ! mitään :: After ei, something (jotain) becomes mitään: ei ole mitään, there is nothing.
 
 ## c6e3 | questions
@@ -99,7 +100,7 @@ ph 0-1 exist there is
 - lamppua | lamppu | a lamp | lamppu|a:par::(negative)
 ph 5-6 neg there isn't
 @ Sängyssä on taas kissa! = There's a cat in the bed again! || There's a dog in the bed again! || There's a cat under the bed again!
-- Sängyssä | sänky | in the bed | Sän|g:gr:nk → ng:softened|y|ssä:ine::in
+- Sängyssä | sänky | in the bed | Sä|ng:gr:nk → ng:softened|y|ssä:ine::in
 - taas | again
 - kissa | a cat
 ph 0-1 exist there is

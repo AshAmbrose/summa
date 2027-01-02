@@ -29,7 +29,7 @@
 @ Soitan hänelle illalla. = I'll ring her in the evening. || I'll ring her in the morning. || She'll ring me in the evening.
 - Soitan | soittaa | I'll ring | Soi|t:gr:tt → t:softened|a|n:p1
 - hänelle | hän | him / her | häne:st:hän → häne|lle:all::to
-- illalla | ilta | in the evening | il|l:gr:lt → ll:softened|a|lla:ade::in (time of day)
+- illalla | ilta | in the evening | i|ll:gr:lt → ll:softened|a|lla:ade::in (time of day)
 ! soittaa + -lle :: You ring "to" someone in Finnish: soitan hänelle, I'll ring her.
 @ En soita hänelle tänään. = I'm not ringing him today. || I'm not ringing him tomorrow. || I'm not ringing you today.
 -! En | ei | I'm not | E|n:p1

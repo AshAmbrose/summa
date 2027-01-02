@@ -40,7 +40,7 @@
 
 ## c6a3 | at home
 @ Aamulla juon kahvia sängyssä. = In the morning I drink coffee in bed. || In the evening I drink coffee in bed. || In the morning I drink tea in bed.
-- sängyssä | sänky | in bed | sän|g:gr:nk → ng:softened|y|ssä:ine::in
+- sängyssä | sänky | in bed | sä|ng:gr:nk → ng:softened|y|ssä:ine::in
 @ Vauva nukkuu päivällä parvekkeella. = The baby sleeps on the balcony during the day. || The baby sleeps on the balcony at night. || The baby sleeps in the bedroom during the day.
 - nukkuu | nukkua | sleeps | nukku|u:p3
 - parvekkeella | parveke | on the balcony | parve|kk:gr:k → kk:strengthened|ee:st:e → ee|lla:ade::on

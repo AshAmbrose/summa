@@ -18,7 +18,7 @@
 ph 0-1 exist there is
 ! pankissa :: The word keeps its i, but kk still becomes a single k: pankki, pankissa.
 @ Kaupungissa on kaksi hotellia. = There are two hotels in the town. || There are two banks in the town. || There are three hotels in the town.
-- Kaupungissa | kaupunki | in the town | Kaupun|g:gr:nk → ng:softened|i|ssa:ine::in
+- Kaupungissa | kaupunki | in the town | Kaupu|ng:gr:nk → ng:softened|i|ssa:ine::in
 - hotellia | hotelli | hotels | hotelli|a:par::(after a number, not 1)
 ph 0-1 exist there is
 ph 2-3 num two hotels
@@ -62,7 +62,7 @@ ph 0-1 neg I don't know
 - halua | haluta | want
 - asua | to live
 - suuressa | suuri | big | suur|e:st:i → e|ssa:ine::(matching)
-- kaupungissa | kaupunki | city | kaupun|g:gr:nk → ng:softened|i|ssa:ine::in
+- kaupungissa | kaupunki | city | kaupu|ng:gr:nk → ng:softened|i|ssa:ine::in
 ph 0-1 neg I don't want
 
 ## c7d4 | uusi, vesi, käsi, vuosi

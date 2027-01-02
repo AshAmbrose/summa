@@ -24,7 +24,7 @@
 @ Hän on kampaaja. = She's a hairdresser. || She's a cleaner. || She's a shop assistant.
 - kampaaja | hairdresser
 @ Kampaaja leikkaa Liisan hiukset. = The hairdresser cuts Liisa's hair. || The hairdresser washes Liisa's hair. || The hairdresser cuts Anna's hair.
--! leikkaa | leikata | cuts | lei|kk:gr:k → kk:strengthened|a:st:ta → a|a:p3
+-! leikkaa | leikata | cuts | lei|kk:gr:k → kk:strengthened|a|a:st:ta → a
 - hiukset | hius | hair | hiu|kse:st:s → kse|t:pl::(object)
 ! hiukset :: Hair on your head is usually plural in Finnish: hiukset.
 ? Missä Ville on töissä? = Where does Ville work?

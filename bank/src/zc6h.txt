@@ -4,19 +4,19 @@
 ## c6h1 | calling | flat
 @ Huoltoyhtiö Virtanen, hyvää päivää. = Virtanen Maintenance, good afternoon. || Virtanen Maintenance, good evening. || Virtanen Taxis, good afternoon.
 - Huoltoyhtiö | maintenance company
-- Virtanen | Virtanen (surname)
+- Virtanen | Virtanen | Virtanen (surname)
 - hyvää | hyvä | good | hyvä|ä:par::(greeting)
 - päivää | päivä | day | päivä|ä:par::(greeting)
 ! huoltoyhtiö :: In Finland a block of flats often has a huoltoyhtiö, a company that looks after the building.
 ? Huoltoyhtiö Virtanen, hyvää päivää. = Virtanen Maintenance, good afternoon.
 @ Hei, täällä on Liisa Nieminen. = Hello, this is Liisa Nieminen. || Hello, this is Anna Nieminen. || Goodbye, this is Liisa Nieminen.
-- Nieminen | Nieminen (surname)
+- Nieminen | Nieminen | Nieminen (surname)
 - Hei | hei | hello
 ! täällä on :: On the phone, täällä on and a name means this is. Literally it is here is.
 @ Haluaisin varata saunavuoron. = I would like to book a sauna slot. || We would like to book a sauna slot. || I would like to book a laundry slot.
-- Haluaisin | haluta | I would like | Halua|isi:cond|n:p1
+- Haluaisin | haluta | I would like | Halu|a:st:ta → a|isi:cond|n:p1
 - saunavuoron | saunavuoro | a sauna slot | saunavuoro|n:acc::(whole thing)
-! haluaisin :: Haluaisin means I would like. It is a politer way to ask than haluan, I want.
+! haluaisin :: Haluaisin means I would like. It is a politer way to ask than haluan, I want. The -n on saunavuoron shows that you want the whole slot: you will learn that ending in chapter 9.
 @ Mä oon uusi asukas. = I'm a new resident. || I'm looking for a new flat. || She is a new resident.
 ~ Olen uusi asukas.
 - asukas | resident
@@ -26,6 +26,7 @@
 - B | B (stairwell letter)
 ! B kaksitoista :: A Finnish flat number often has a letter for the stairwell and then the number of the flat.
 @ Mikä teidän asunnon numero on? = What is your flat number? || What is your phone number? || Where is your flat?
+~ Mikä teidän asuntonne numero on?
 - teidän | te | your | tei:st:te → tei|dän:gen
 - asunnon | asunto | of the flat | asu|nn:gr:nt → nn:softened|o|n:gen
 
@@ -33,10 +34,11 @@
 @ Onko torstaina vapaata vuoroa? = Is there a free slot on Thursday? || Is there a free slot on Tuesday? || Is your slot on Thursday?
 - vapaata | vapaa | free | vapaa|ta:par
 - vuoroa | vuoro | slot / turn | vuoro|a:par
-@ Hetkinen, mä katson. = Just a moment, I'll have a look. || Just a moment, I'll call. || Just a moment, you have a look.
+@ Hetkinen, mä katon. = Just a moment, I'll have a look. || Just a moment, I'll call. || Just a moment, you have a look.
 ~ Hetkinen, katson.
 - Hetkinen | just a moment
-- katson | katsoa | I'll look | katso|n:p1
+- katon | katsoa | I'll look | kato:sp:katso → kato|n:p1
+! katon :: Spoken katon is written katson.
 ? Onko torstaina vapaata vuoroa? = Is there a free slot on Thursday?
 @ Torstaina ei valitettavasti ole vapaata. = Unfortunately there's nothing free on Thursday. || Unfortunately there's nothing free on Tuesday. || Luckily there's something free on Thursday.
 - ei | ei | not
@@ -47,13 +49,14 @@
 - teille | te | you | tei:st:te → tei|lle:all::for (you)
 ! teille :: Te and teille are used for several people, and also to speak politely to one person.
 ? Käykö teille perjantaina kuudelta? = Would Friday at six suit you?
-@ Kuudelta mä en ehdi, käykö kahdeksalta? = I can't make it at six, would eight work? || I can't make it at eight, would six work? || I can't make it at six, would seven work?
+@ Kuudelta mä en ehdi. Käykö kaheksalta? = I can't make it at six. Would eight work? || I can't make it at eight. Would six work? || I can't make it at six. Would seven work?
 - ehdi | ehtiä | make it
-~ Kuudelta en ehdi, käykö kahdeksalta?
-- käykö | käydä | does it work | käy|kö:ko
+~ Kuudelta en ehdi. Käykö kahdeksalta?
+- Käykö | käydä | does it work | Käy|kö:ko
+- kaheksalta | kahdeksan | at eight | kaheks:sp:kahdeks → kaheks|a:st:an → a|lta:abl::at (time)
 ph 2-3 neg I can't make it
-! kuudelta :: A clock time with -lta or -ltä means at: kuudelta, at six.
-? Kuudelta mä en ehdi, käykö kahdeksalta? = I can't make it at six, would eight work?
+! kuudelta :: A clock time with -lta or -ltä means at: kuudelta, at six. Spoken kaheksalta is written kahdeksalta.
+? Kuudelta mä en ehdi. Käykö kaheksalta? = I can't make it at six. Would eight work?
 @ Sopii, se vuoro on vapaa. = That's fine, that slot is free. || That's fine, that slot is taken. || That's fine, the whole evening is free.
 - se | se | that
 - vuoro | slot / turn
@@ -73,7 +76,7 @@ ph 2-3 neg I can't make it
 @ Täytyykö mun maksaa heti? = Do I have to pay straight away? || Do you have to pay straight away? || Do I have to pay next month?
 -! Täytyykö | täytyä | do (I) have to | Täytyy|kö:ko
 ~ Täytyykö minun maksaa heti?
-- mun | minä | I | mu:sp:minu → mu|n:gen
+- mun | minä | I | mu:sp:minu → mu|n:gen::(must)
 - maksaa | to pay
 ph 0-1 must do I have to
 ! mun :: Spoken mun is written minun. Minun täytyy means I have to.

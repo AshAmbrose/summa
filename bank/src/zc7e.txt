@@ -52,7 +52,7 @@ ph 0-1 exist there is
 - suoraan | straight on
 @ Käänny siitä vasemmalle. = Turn left there. || Turn right there. || Go straight on there.
 - Käänny | kääntyä | turn
--! siitä | se | there | sii|tä:ela::from
+-! siitä | se | there | sii:st:se → sii|tä:ela::from
 - vasemmalle | vasen | to the left | vasem|ma:st:n → ma|lle:all::to
 ! siitä :: Directions often use the from-form for the spot where you turn: käänny siitä, turn there.
 @ Älä jätä pyörää tuohon. = Don't leave the bike there. || Leave the bike there. || Don't leave the car there.

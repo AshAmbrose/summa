@@ -66,7 +66,7 @@ ph 0-1 neg don't open
 - yksin | on your own
 ph 0-1 neg don't lift
 @ Ville, älä istu siinä, tule auttamaan! = Ville, don't sit there, come and help! || Ville, don't stand there, come and help! || Ville, sit there, don't come and help!
-- Ville | Ville
+- Ville | Ville | Ville
 - istu | istua | sit
 ph 1-2 neg don't sit
 - siinä | se | there
@@ -86,6 +86,7 @@ ph 0-1 neg don't let
 - nukkuu | nukkua | is asleep | nukku|u:p3
 @ Odota vähän, etsin avainta. = Wait a moment, I'm looking for the key. || Wait a moment, she's looking for the key. || Wait a moment, I'm looking for the cat.
 - etsin | etsiä | I'm looking for | etsi|n:p1
+-! avainta | avain | key | avain|ta:par::(object of etsiä)
 - Odota | odottaa | wait
 - vähän | a moment
 ? Voinko auttaa? = Can I help?

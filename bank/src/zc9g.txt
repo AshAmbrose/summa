@@ -60,7 +60,7 @@ ph 0-1 neg I don't trust
 - Kerron | kertoa | I'll tell | Ker|r:gr:rt → rr:softened|o|n:p1
 -! sinulle | sinä | you | sin|u:st:ä → u|lle:all::to
 - hänestä | hän | about him | häne:st:hän → häne|stä:ela::about
--! illalla | ilta | this evening | il|l:gr:lt → ll|a|lla:ade::in (time of day)
+-! illalla | ilta | this evening | i|ll:gr:lt → ll|a|lla:ade::in (time of day)
 @ Tykkääkö Mikko minusta? = Does Mikko like me? || Do I like Mikko? || Does Mikko like you?
 -! minusta | minä | me | min|u:st:ä → u|sta:ela::(after tykätä)
 - Tykkääkö | tykätä | does (he) like | Ty|kk:gr:k → kk:strengthened|ää:st:ätä → ää|kö:ko

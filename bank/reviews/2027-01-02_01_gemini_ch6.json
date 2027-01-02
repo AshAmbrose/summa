@@ -1,0 +1,1183 @@
+[
+ {
+  "id": "c6a1-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6a1-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6a1-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6a1-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6a1-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6a2-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6a2-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6a2-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6a2-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6a2-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6a3-1",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "In \"sängyssä\", the change piece is \"g\" while its label says \"nk → ng\"; split as \"sä\" + \"ng\" (nk → ng, softened) + \"y\" + \"ssä\" to match \"kengät\" in c6f3-5."
+  ],
+  "reviewer": "Gemini, 2027-01-01",
+  "corrected_pieces": "sängyssä: sä (stem) + ng (change, nk → ng, softened) + y (stem) + ssä (role, -ssä, in)"
+ },
+ {
+  "id": "c6a3-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6a3-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6a3-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6a3-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6a4-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6a4-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6a4-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6a4-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6a4-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6b1-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6b1-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6b1-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6b1-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6b1-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6b2-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6b2-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6b2-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6b2-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6b2-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6b3-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6b3-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6b3-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6b3-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6b3-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6b4-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6b4-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6b4-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6b4-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6b4-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6c1-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6c1-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6c1-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6c1-4",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "In notes_on_meaning (\"-hVn\"), stating that a one-syllable word takes \"h, the same vowel again and n\" is slightly imprecise for one-syllable diphthong words like \"tie → tiehen\" or \"yö → yöhön\" (it repeats the last vowel, not the whole vowel)."
+  ],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6c1-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6c1-6",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6c2-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6c2-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6c2-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6c2-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6c2-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6c2-6",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6c3-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6c3-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6c3-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6c3-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6c3-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6c4-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6c4-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6c4-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6c4-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6c4-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6d1-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6d1-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6d1-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6d1-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6d1-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6d2-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6d2-2",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "In \"hyppää\" (dictionary form \"hypätä\"), the pieces skip the stem vowel \"ä\" of \"hypä-\" and mislabel the first \"ä\" as \"tä → ä\" and the second \"ä\" as 3rd-sg \"-ä\". In type 4 \"-ata/-ätä\" verbs, the stem is \"hyppää-\" (\"hy\" + \"pp\" + \"ä\" + \"ä\" from \"tä → ä\"), and no extra vowel is added in 3rd singular."
+  ],
+  "reviewer": "Gemini, 2027-01-01",
+  "corrected_pieces": "hyppää: hy (stem) + pp (change, p → pp, strengthened) + ä (stem) + ä (change, tä → ä, stem / he/she/it)"
+ },
+ {
+  "id": "c6d2-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6d2-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6d2-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6d3-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6d3-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6d3-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6d3-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6d3-5",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "In \"ole\", both \"ol\" and \"e\" are marked type \"stem\" with null labels; \"e\" should be type \"change\" with label \"la → e\" and means \"stem\" (or \"ole\" shown whole as \"plain\")."
+  ],
+  "reviewer": "Gemini, 2027-01-01",
+  "corrected_pieces": "ole: ol (stem) + e (change, la → e, stem)"
+ },
+ {
+  "id": "c6d4-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6d4-2",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "In \"illalla\", the change piece is \"l\" while its label says \"lt → ll\"; split as \"i\" + \"ll\" (lt → ll, softened) + \"a\" + \"lla\"."
+  ],
+  "reviewer": "Gemini, 2027-01-01",
+  "corrected_pieces": "illalla: i (stem) + ll (change, lt → ll, softened) + a (stem) + lla (role, -lla, in (time of day))"
+ },
+ {
+  "id": "c6d4-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6d4-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6d4-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6e1-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6e1-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6e1-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6e1-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6e1-5",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "Wrong phrase span: \"ja kaksi\" is labeled \"two chairs\"; the span should be \"kaksi tuolia\"."
+  ],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6e2-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6e2-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6e2-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6e2-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6e2-5",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "Dictionary form of \"mitään\" is listed as \"mitään\" instead of \"mikään\" (inconsistent with \"ketään\" having dictionary_form \"kukaan\" in c6e3-5)."
+  ],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6e3-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6e3-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6e3-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6e3-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6e3-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6e4-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6e4-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6e4-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6e4-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6e4-5",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "In \"Sängyssä\", the change piece is \"g\" while its label says \"nk → ng\"; split as \"Sä\" + \"ng\" (nk → ng, softened) + \"y\" + \"ssä\"."
+  ],
+  "reviewer": "Gemini, 2027-01-01",
+  "corrected_pieces": "Sängyssä: Sä (stem) + ng (change, nk → ng, softened) + y (stem) + ssä (role, -ssä, in)"
+ },
+ {
+  "id": "c6f1-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6f1-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6f1-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6f1-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6f1-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6f2-1",
+  "verdict": "ok",
+  "naturalness": 4,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6f2-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6f2-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6f2-4",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "In \"siitä\" (dictionary form \"se\"), \"sii\" is marked type \"stem\" with no label instead of type \"change\" with label \"se → sii\"."
+  ],
+  "reviewer": "Gemini, 2027-01-01",
+  "corrected_pieces": "siitä: sii (change, se → sii, stem) + tä (role, -tä, from)"
+ },
+ {
+  "id": "c6f2-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6f3-1",
+  "verdict": "ok",
+  "naturalness": 4,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6f3-2",
+  "verdict": "fix",
+  "naturalness": 4,
+  "issues": [
+   "Dictionary form of \"Nuo\" is listed as \"nuo\", inconsistent with \"Nämä\" having dictionary_form \"tämä\" in c6f3-1, c6f3-3, and c6f4-5."
+  ],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6f3-3",
+  "verdict": "unsure",
+  "naturalness": 3,
+  "issues": [
+   "With a negative verb and plural subject, partitive \"Nämä lasit eivät ole puhtaita\" is much more idiomatic in Finnish than nominative \"puhtaat\" (though \"puhtaat\" is pedagogically motivated by lesson c6f deferring plural partitive predicatives)."
+  ],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6f3-4",
+  "verdict": "fix",
+  "naturalness": 4,
+  "issues": [
+   "Dictionary form of \"ne\" is listed as \"ne\", inconsistent with \"Nämä\" having dictionary_form \"tämä\"."
+  ],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6f3-5",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "Dictionary forms of \"Nuo\" (\"nuo\") and \"ne\" (\"ne\") are inconsistent with \"Nämä\" having dictionary_form \"tämä\"."
+  ],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6f4-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6f4-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6f4-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6f4-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6f4-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6g1-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6g1-2",
+  "verdict": "ok",
+  "naturalness": 3,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6g1-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6g1-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6g1-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6g2-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6g2-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6g2-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6g2-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6g2-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6g3-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6g3-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6g3-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6g3-4",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "Proper name \"Ville\" has lowercase dictionary_form \"ville\" instead of \"Ville\"."
+  ],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6g3-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6g4-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6g4-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6g4-3",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "In \"avainta\", the \"-ta\" piece has means \"(after not)\", which is wrong: there is no negation here; it is partitive because \"etsiä\" takes a partitive object."
+  ],
+  "reviewer": "Gemini, 2027-01-01",
+  "corrected_pieces": "avainta: avain (stem) + ta (role, -ta, (object of etsiä))"
+ },
+ {
+  "id": "c6g4-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6g4-5",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "In \"illalla\", the change piece is \"l\" while its label says \"lt → ll\"; split as \"i\" + \"ll\" (lt → ll, softened) + \"a\" + \"lla\"."
+  ],
+  "reviewer": "Gemini, 2027-01-01",
+  "corrected_pieces": "illalla: i (stem) + ll (change, lt → ll, softened) + a (stem) + lla (role, -lla, in (time of day))"
+ },
+ {
+  "id": "c6h1-1",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "Proper surname \"Virtanen\" has lowercase dictionary_form \"virtanen\" instead of \"Virtanen\"."
+  ],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6h1-2",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "Proper surname \"Nieminen\" has lowercase dictionary_form \"nieminen\" instead of \"Nieminen\" (right next to capitalized \"Liisa\")."
+  ],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6h1-3",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "Uses an -n object (\"saunavuoron\") even though chapter 6 does not teach -n objects yet, with no teaching note explaining it.",
+   "In \"Haluaisin\" (dictionary form \"haluta\"), \"Halua\" is marked plain \"stem\" without showing the \"ta → a\" stem change (compare \"Haluamme\" in c6b4-5)."
+  ],
+  "reviewer": "Gemini, 2027-01-01",
+  "corrected_pieces": "Haluaisin: Halu (stem) + a (change, ta → a, stem) + isi (gram, -isi, would) + n (gram, -n, I)"
+ },
+ {
+  "id": "c6h1-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6h1-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6h1-6",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "\"teidän asunnon\" omits the possessive suffix \"-nne\" (\"teidän asuntonne\"), making it spoken/colloquial Finnish rather than standard written Finnish, yet \"spoken_finnish\" is not set. Either mark it as spoken_finnish with written_equivalent \"Mikä teidän asuntonne numero on?\" (or \"Mikä asuntonne numero on?\"), or use \"asuntonne\"."
+  ],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6h2-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6h2-2",
+  "verdict": "fix",
+  "naturalness": 4,
+  "issues": [
+   "Spoken Finnish sounds slightly mixed: with \"mä\", native speakers almost always say \"katon\" rather than \"katson\"."
+  ],
+  "reviewer": "Gemini, 2027-01-01",
+  "corrected_finnish": "Hetkinen, mä katon."
+ },
+ {
+  "id": "c6h2-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6h2-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6h2-5",
+  "verdict": "fix",
+  "naturalness": 4,
+  "issues": [
+   "Comma splice between a declarative clause and a question (\"Kuudelta mä en ehdi, käykö kahdeksalta?\"); use a period: \"Kuudelta mä en ehdi. Käykö kahdeksalta?\" (same in written_equivalent).",
+   "In spoken Finnish alongside \"mä\", \"kaheksalta\" is more natural than \"kahdeksalta\"."
+  ],
+  "reviewer": "Gemini, 2027-01-01",
+  "corrected_finnish": "Kuudelta mä en ehdi. Käykö kaheksalta?"
+ },
+ {
+  "id": "c6h2-6",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6h3-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6h3-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6h3-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6h3-4",
+  "verdict": "fix",
+  "naturalness": 4,
+  "issues": [
+   "In \"mun\", the \"-n\" piece has means \"'s / of\", which is wrong here: \"mun\" is the genitive subject of \"täytyy\", not possessive (compare \"Minun\" in c6b3-4 labeled \"(must)\").",
+   "In spoken Finnish with \"mun\", \"Täytyyks mun\" or \"Pitääks mun\" is more natural than \"Täytyykö mun\"."
+  ],
+  "reviewer": "Gemini, 2027-01-01",
+  "corrected_pieces": "mun: mu (change, minu → mu, spoken) + n (role, -n, (must))"
+ },
+ {
+  "id": "c6h3-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c6h3-6",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ }
+]

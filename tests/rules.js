@@ -69,7 +69,7 @@ module.exports = [
     what: 'A chapter only uses grammar its learners have met. Edit FROM below when a chapter teaches something new.',
     // the first chapter that may use each form (order of Suomen mestari 1); set phrases are listed in allow
     FROM: {imperative: 6, past: 7, conditional: 99, participle: 99, comparative: 99, superlative: 99, passive: 99, 'plural partitive': 8, accusative: 9},
-    allow: /^(ole|oli|mennään|mennäänkö|nähdään|lapsia|haluaisin|saunavuoron|saisinko|ottaisin|saisi)$/,
+    allow: /^(ole|oli|mennään|mennäänkö|nähdään|lapsia|haluaisin|saunavuoron|puhtaita|saisinko|ottaisin|saisi)$/,
     check(ctx) {
       return ctx.items.flatMap(i => i.words.flatMap(w => {
         if (this.allow.test(lc(w.text))) return [];

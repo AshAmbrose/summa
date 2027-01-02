@@ -3,14 +3,14 @@
 ## g1a | home
 @ Asun Helsingissä. = I live in Helsinki. || You live in Helsinki. || I'm moving to Helsinki.
 - Asun | asua | I live | Asu|n:p1
-- Helsingissä | Helsinki | in Helsinki | Helsin|g:gr:nk → ng|i|ssä:ine
+- Helsingissä | Helsinki | in Helsinki | Helsi|ng:gr:nk → ng|i|ssä:ine
 @ Asun pienessä asunnossa Helsingissä. = I live in a small flat in Helsinki. || You live in a small flat in Helsinki. || I live in a big house in Helsinki.
 - pienessä | pieni | in a small | pien|e:st:i → e|ssä:ine
 - asunnossa | asunto | in a flat | asun|n:gr:nt → nn|o|ssa:ine
 @ Asun perheeni kanssa pienessä asunnossa Helsingin keskustassa. = I live with my family in a small flat in central Helsinki. || I live with your family in a small flat in central Helsinki. || I live with my family in a small flat outside Helsinki.
 - perheeni | perhe | my family | perhe|e:st:e → ee:long stem|ni:px1
 - kanssa | with
-- Helsingin | Helsinki | Helsinki's | Helsin|g:gr:nk → ng|i|n:gen
+- Helsingin | Helsinki | Helsinki's | Helsi|ng:gr:nk → ng|i|n:gen
 - keskustassa | keskusta | in the city centre | keskusta|ssa:ine
 ! "Central Helsinki" :: Finnish says Helsingin keskustassa, literally "in Helsinki's centre", using the genitive -n.
 

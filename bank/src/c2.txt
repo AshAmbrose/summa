@@ -122,7 +122,7 @@ ph 0-1 neg I don't speak
 @ Hän ei asu Helsingissä. = She doesn't live in Helsinki. || She lives in Helsinki. || I don't live in Helsinki.
 - ei | ei | doesn't
 - asu | asua | live (stem)
-- Helsingissä | Helsinki | in Helsinki | Helsin|g:gr:nk → ng|i|ssä:ine::in
+- Helsingissä | Helsinki | in Helsinki | Helsi|ng:gr:nk → ng|i|ssä:ine::in
 ph 1-2 neg doesn't live
 @ Hän ei asu Helsingissä, mutta hän on siellä töissä. = She doesn't live in Helsinki, but she works there. || She lives in Helsinki, but she doesn't work there. || She doesn't live in Helsinki, and she doesn't work there.
 - siellä | there

@@ -24,7 +24,7 @@ ph 0-1 neg we're not going
 - nukkuu | nukkua | is sleeping | nukku|u:p3
 - tuolilla | tuoli | on the chair | tuoli|lla:ade::on
 @ Kissa hyppää pöydälle. = The cat jumps onto the table. || The cat jumps off the table. || The cat is sleeping on the table.
-- hyppää | hypätä | jumps | hy|pp:gr:p → pp:strengthened|ä:st:tä → ä|ä:p3
+- hyppää | hypätä | jumps | hy|pp:gr:p → pp:strengthened|ä|ä:st:tä → ä
 - pöydälle | pöytä | onto the table | pöy|d:gr:t → d:softened|ä|lle:all::onto
 @ Lusikka putoaa pöydältä lattialle. = The spoon falls off the table onto the floor. || The spoon falls off the chair onto the floor. || The knife falls off the table onto the floor.
 - Lusikka | lusikka | the spoon
@@ -61,7 +61,7 @@ ph 0-1 neg we're not going
 -! Oletko | olla | are you | Ol|e:st:la → e|t:p2|ko:ko
 -! jo | jo | already / yet
 -! En | ei | I'm not | E|n:p1
-- ole | olla | be | ol|e
+- ole | olla | be | ol|e:st:la → e
 -! vielä | vielä | still
 - asemalla | asema | at the station | asema|lla:ade::at
 ph 0-1 neg I'm not

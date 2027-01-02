@@ -15,7 +15,7 @@
 - oven | ovi | the door | ov|e:st:i → e|n:gen::(in front of)
 - edessä | in front of
 @ Kissa nukkuu sängyn alla. = The cat is sleeping under the bed. || The cat is sleeping on the bed. || The dog is sleeping under the bed.
-- sängyn | sänky | the bed | sän|g:gr:nk → ng:softened|y|n:gen::(under)
+- sängyn | sänky | the bed | sä|ng:gr:nk → ng:softened|y|n:gen::(under)
 - alla | under
 -! nukkuu | nukkua | is sleeping | nukku|u:p3
 @ Avaimet ovat pöydän päällä. = The keys are on top of the table. || The keys are under the table. || The keys are next to the table.
@@ -50,9 +50,9 @@ ph 0-1 neg I don't see
 ? Missä Villen lelut ovat? = Where are Ville's toys?
 @ Ne ovat kaikki sängyn alla. = They're all under the bed. || They're all on top of the bed. || They're all under the table.
 - lelut | lelu | toys | lelu|t:pl
-- Ne | ne | they
+- Ne | se | they
 - kaikki | all
--! sängyn | sänky | the bed | sän|g:gr:nk → ng:softened|y|n:gen::(under)
+-! sängyn | sänky | the bed | sä|ng:gr:nk → ng:softened|y|n:gen::(under)
 
 ## c8e3 | around town
 @ Asun kaupan lähellä. = I live near the shop. || I work near the shop. || I live near the school.

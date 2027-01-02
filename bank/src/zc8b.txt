@@ -75,7 +75,7 @@ ph 0-2 poss I don't have
 - koska | because
 -! en | ei | I don't | e|n:p1
 - pidä | pitää | like | pi|d:gr:t → d:softened|ä
-- siitä | se | it | sii|tä:ela::(with pitää)
+- siitä | se | it | sii:st:se → sii|tä:ela::(with pitää)
 ph 0-1 neg I don't drink
 ph 4-5 neg I don't like
 @ Mitä haluat juoda, mehua vai vettä? = What would you like to drink, juice or water? || What would you like to drink, juice or milk? || What would she like to drink, juice or water?

@@ -56,7 +56,7 @@ ph 0-1 neg you don't need
 
 ## c8f3 | birthdays
 @ Illalla juhlimme Pekkaa, koska hän täyttää viisikymmentä. = This evening we're celebrating Pekka, because he's turning fifty. || This evening we're celebrating Pekka, because he's turning fifteen. || Tomorrow morning we're celebrating Pekka, because he's turning fifty.
-- Illalla | ilta | in the evening | Il|l:gr:lt → ll|a|lla:ade::in (time of day)
+- Illalla | ilta | in the evening | I|ll:gr:lt → ll|a|lla:ade::in (time of day)
 - täyttää | täyttää | is turning | täyttä|ä:p3
 ! täyttää :: Täyttää means to fill, and it is also how you say someone is turning an age.
 ? Kuinka monta vuotta Aino täyttää? = How old is Aino going to be?

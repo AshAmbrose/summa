@@ -118,7 +118,7 @@ ph 0-1 neg don't turn
 @ En mä näe mitään apteekkia! = I can't see any pharmacy! || I can see the pharmacy now! || I can't see any yellow house!
 ~ En näe mitään apteekkia!
 - näe | nähdä | see | nä|e:st:hdä → e
--! mitään | mitään | any
+-! mitään | mikään | any
 -! apteekkia | apteekki | pharmacy | apteekki|a:par::(negative)
 ph 0-2 neg I can't see
 @ Odota siinä, mä tuun sua vastaan. = Wait there, I'll come and meet you. || Wait there, we'll come and meet you. || Don't wait there, I'll come and meet you.

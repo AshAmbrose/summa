@@ -11,7 +11,7 @@
 - torilla | tori | at the market square | tori|lla:ade::at
 @ Koira hyppää järveen. = The dog jumps into the lake. || The cat jumps into the lake. || The dog jumps into the sea.
 - Koira | dog
--! hyppää | hypätä | jumps | hy|pp:gr:p → pp:strengthened|ä:st:tä → ä|ä:p3
+-! hyppää | hypätä | jumps | hy|pp:gr:p → pp:strengthened|ä|ä:st:tä → ä
 -! järveen | järvi | into the lake | järv|e:st:i → e|en:ill::into
 ! hypätä, hyppää :: Here one p becomes two: hypätä, but hyppään, hyppäät, hän hyppää.
 @ Hyppään bussiin, koska olen myöhässä. = I'm hopping on the bus because I'm late. || I'm hopping on the train because I'm late. || I'm hopping on the bus because I'm tired.
@@ -30,7 +30,7 @@ ph 0-1 neg I'm not meeting
 - Lepään | levätä | I'm resting | Le|p:gr:v → p:strengthened|ä|ä:st:tä → ä|n:p1
 - sohvalla | sohva | on the sofa | sohva|lla:ade::on
 @ Isä lepää, koska hän on väsynyt. = Dad is resting because he's tired. || Dad is resting because he's ill. || Mum is resting because she's tired.
-- lepää | levätä | is resting | le|p:gr:v → p:strengthened|ä:st:tä → ä|ä:p3
+- lepää | levätä | is resting | le|p:gr:v → p:strengthened|ä|ä:st:tä → ä
 - hän | he / she
 -! on | olla | is
 ! hän lepää :: Verbs like levätä and tavata already end in a long vowel in the hän form, so nothing more is added: hän lepää, hän tapaa.

@@ -16,7 +16,7 @@
 - Avain | key
 - putoaa | pudota | falls | pu|t:gr:d → t:strengthened|o|a:st:ta → a|a:p3
 - maahan | maa | to the ground | maa|han:ill::to
-! -hVn :: A word of one syllable takes h, the same vowel again and n: maa, maahan; puu, puuhun.
+! -hVn :: A word of one syllable takes h, its last vowel again and n: maa, maahan; puu, puuhun; tie, tiehen.
 @ Lintu lentää puuhun. = The bird is flying into the tree. || The bird is flying out of the tree. || The bird is singing in the tree.
 - Lintu | lintu | bird
 - lentää | lentää | is flying | lentä|ä:p3

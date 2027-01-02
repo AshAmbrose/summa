@@ -16,7 +16,7 @@ ph 1-2 neg not allowed
 @ Sinun ei tarvitse tuoda mitään, mutta voit ottaa mukaan juotavaa, jos haluat. = You don't need to bring anything, but you can bring something to drink if you like. || You need to bring food, and you can bring something to drink if you like. || You don't need to bring anything, and you mustn't bring anything to drink.
 - Sinun | sinä | you | Sin|u:st:ä → u|n:gen::(must)
 - tarvitse | tarvita | need | tarvi|tse:st:ta → tse
-- mitään | anything
+- mitään | mikään | anything
 - voit | voida | you can | voi|t:p2
 - juotavaa | juoda | something to drink | juo|tava:pva:-tava:to be drunk|a:par::some
 - haluat | haluta | you want | halua|t:p2
