@@ -3,6 +3,7 @@
 What's planned for Summa, roughly in order. Feedback from real learners turns into work here.
 
 ## Next
+- End-of-chapter pages for chapters 3 to 9, with a slightly harder walk
 - **Penalise extra content words in translation check.** Extra words that aren't in the Finnish (beyond the wrong-person and wrong-option checks now in place) can still slip past word-by-word matching.
 
 ## Exercises
@@ -22,6 +23,7 @@ What's planned for Summa, roughly in order. Feedback from real learners turns in
 - Progress that syncs between devices
 
 ## Recently finished
+- End-of-chapter pages for chapters 1 and 2: a walk past every unit, a word board and a story. Each lights a lantern, and all three open the next chapter
 - Nothing goes live until every check passes: GitHub tests each push to main before publishing
 - One-command check (tools/check.sh) with a rule for every recurring content mistake, and a writing guide for new chapters
 - Translation check accepts far more everyday wordings (synonyms, clock times like 4:30, have to / must), and catches wrong numbers and swapped halves. tests/answers.json holds over 400 fair answers that must pass

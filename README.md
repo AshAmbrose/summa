@@ -48,6 +48,7 @@ cd bank && python3 build.py
 | --- | --- |
 | `index.html` | Page layout and styles |
 | `app.js` | The app |
+| `ends/` | The end-of-chapter pages (the walk, the board and the story): one engine, and one file for each chapter |
 | `config.js` | Settings for running outside claude.ai (feedback email, links) |
 | `chapters.js`, `curriculum.js`, `data.js` | Units, rules and the path |
 | `bank.js` | Built sentence bank (generated, don't edit by hand) |
@@ -67,6 +68,7 @@ sh tools/check.sh draft   # the same without the publish check, while writing a 
 
 GitHub runs the same check on every push to `main` and only publishes the site if it passes (`.github/workflows/publish.yml`). If something fails, the live site stays as it was.
 
+- `tests/test_ends.js`: the end-of-chapter pages, and what they open. `python3 tools/play_ends.py` also plays them in a real browser (needs Playwright).
 - `tests/rules.js`: one rule for each kind of mistake found in reviews so far (commas, word breakdowns, wrong options, labels, untaught grammar). Each rule is also tested on a planted mistake, to prove it works.
 - `tests/answers.json`: natural answers that must be accepted and wrong ones that must not.
 - `bank/AUTHORING.md`: how to write a new unit.
