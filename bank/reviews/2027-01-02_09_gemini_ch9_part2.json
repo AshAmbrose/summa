@@ -1,0 +1,431 @@
+[
+ {
+  "id": "c9d1-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9d1-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9d1-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9d1-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9d1-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9d2-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9d2-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9d2-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9d2-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9d2-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9d3-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9d3-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9d3-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9d3-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9d3-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9d4-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9d4-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9d4-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9d4-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9d4-5",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "Pieces for \"tätä\" (dictionary form \"tämä\") mark \"tä\" as a plain \"stem\" with no label, omitting the stem change \"tämä → tä\" (compare \"mikä → mi\" on \"Mitä\" in c9a2-1 and c9g3-1)."
+  ],
+  "corrected_pieces": "tä (change, label: \"tämä → tä\", means: \"stem\") + tä (role, label: \"-tä\", means: \"(matching)\")",
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9e1-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9e1-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9e1-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9e1-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9e1-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9e2-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9e2-2",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "Piece split mismatch in \"hänelle\": \"hän\" (stem) + \"e\" (change, label \"n → ne\") puts the \"n\" in the preceding piece so the highlighted piece is only \"e\", and is inconsistent with other \"hän\" forms (c9e2-1, c9e3-1, c9e3-3, c9e3-4) which use \"häne\" (label \"hän → häne\")."
+  ],
+  "corrected_pieces": "häne (change, label: \"hän → häne\", means: \"stem\") + lle (role, label: \"-lle\", means: \"to\")",
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9e2-3",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "Piece split mismatch in \"Kerron\": \"Ker\" + \"r\" (label \"rt → rr\") splits the geminate \"rr\" across two pieces so the highlighted piece is only \"r\"."
+  ],
+  "corrected_pieces": "Ke (stem) + rr (change, label: \"rt → rr\", means: \"softened\") + o (stem) + n (gram, label: \"-n\", means: \"I\")",
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9e2-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9e2-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9e3-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9e3-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9e3-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9e3-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9e3-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9e4-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9e4-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9e4-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9e4-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9e4-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9f1-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9f1-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9f1-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9f1-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9f1-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9f2-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9f2-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9f2-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9f2-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9f2-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9f3-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9f3-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9f3-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9f3-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9f3-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9f4-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9f4-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9f4-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9f4-4",
+  "verdict": "ok",
+  "naturalness": 4,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c9f4-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ }
+]

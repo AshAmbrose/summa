@@ -1,0 +1,94 @@
+// Chapter 9, unit c9d: nouns ending in -us, -ys, -os, -es (kokous, kysymys). Our own sentences.
+# c9d | Words like kokous and kysymys
+
+## c9d1 | kokous, a meeting | flat
+@ Kokous alkaa kello yhdeksän. = The meeting starts at nine o'clock. || The meeting ends at nine o'clock. || The meeting starts at ten o'clock.
+- Kokous | kokous | the meeting
+-! kello | kello | at (o'clock)
+@ Tänään ei ole kokousta. = There's no meeting today. || There's no meeting tomorrow. || There's no lesson today.
+-! ei | ei | there isn't
+-! ole | olla | be | ol|e:st:la → e
+-! kokousta | kokous | a meeting | kokous|ta:par::(negative)
+ph 1-2 neg there isn't
+! kokousta :: Words like kokous keep the s in the partitive and add -ta or -tä: kokousta.
+@ Pomo on vielä kokouksessa. = The boss is still in a meeting. || The boss is still at lunch. || The teacher is still in a meeting.
+- Pomo | the boss
+-! on | olla | is
+-! vielä | vielä | still
+- kokouksessa | kokous | in a meeting | kokou|kse:st:s → kse|ssa:ine::in
+! -s becomes -kse- :: In words like this, the final s usually changes to kse before an ending: kokous, kokouksessa (in a meeting). Some, such as rakkaus (love), change differently.
+@ Kokouksen jälkeen juomme kahvia. = After the meeting we'll have coffee. || Before the meeting we'll have coffee. || After the meeting we'll have tea.
+- Kokouksen | kokous | the meeting | Kokou|kse:st:s → kse|n:gen::(after)
+-! juomme | juoda | we'll have (a drink) | juo|mme:p4
+-! kahvia | kahvi | coffee | kahvi|a:par::some
+! jälkeen :: Jälkeen (after) comes after its noun, and the noun takes -n: kokouksen jälkeen.
+
+@ Kokouksessa on viisi ihmistä. = There are five people in the meeting. || There are six people in the meeting. || There are five people in the lift.
+-! on | olla | there are
+- ihmistä | ihminen | people | ihmi|s:st:nen → s|tä:par::(after a number, not 1)
+
+## c9d2 | questions and answers
+@ Kysymys on helppo, mutta vastaus on vaikea. = The question is easy, but the answer is difficult. || The question is difficult, but the answer is easy. || The exercise is easy, but the answer is difficult.
+- Kysymys | kysymys | the question
+- vastaus | the answer
+- vaikea | difficult
+@ En ymmärrä kysymystä. = I don't understand the question. || I don't understand the answer. || You don't understand the question.
+- kysymystä | kysymys | the question | kysymys|tä:par::(negative)
+ph 0-1 neg I don't understand
+@ Tiedätkö vastauksen? = Do you know the answer? || Do you know the question? || Does she know the answer?
+- vastauksen | vastaus | the answer | vastau|kse:st:s → kse|n:acc::(whole thing)
+! vastauksen :: The answer is one whole thing, so as the object it takes -n, and the final s changes to kse before it.
+@ Odotan vielä vastausta. = I'm still waiting for an answer. || I'm still waiting for the bus. || We're still waiting for an answer.
+-! vielä | vielä | still
+- vastausta | vastaus | an answer | vastaus|ta:par::(object)
+? Onko sinulla kysymys? = Do you have a question?
+@ Kyllä, minulla on kysymys kokouksesta. = Yes, I have a question about the meeting. || Yes, I have a question about the exercise. || Yes, she has a question about the meeting.
+-! Onko | olla | do (you) have | On|ko:ko
+-! sinulla | sinä | you have | sin|u:st:ä → u|lla:ade::(owner)
+-! kysymys | kysymys | a question
+- Kyllä | yes
+-! minulla | minä | I | min|u:st:ä → u|lla:ade::(owner)
+-! on | olla | have
+- kokouksesta | kokous | about the meeting | kokou|kse:st:s → kse|sta:ela::about
+ph 1-2 poss I have
+
+## c9d3 | practice and bookings
+@ Tämä harjoitus on pitkä. = This exercise is long. || This exercise is short. || This meeting is long.
+- harjoitus | exercise
+-! on | olla | is
+- pitkä | long
+@ Teen harjoituksen illalla. = I'll do the exercise in the evening. || I'll do the exercise in the morning. || She'll do the exercise in the evening.
+-! Teen | tehdä | I'll do | Te|e:st:hdä → e|n:p1
+- harjoituksen | harjoitus | the exercise | harjoitu|kse:st:s → kse|n:acc::(whole thing)
+? Milloin harjoitukset alkavat? = When does practice start?
+@ Harjoitukset alkavat kuudelta. = Practice starts at six. || Practice ends at six. || Practice starts at seven.
+- Harjoitukset | harjoitus | practice | Harjoitu|kse:st:s → kse|t:pl
+- alkavat | alkaa | starts | alka|vat:p6
+! harjoitukset :: A team or choir practice is often plural in Finnish: harjoitukset. The verb is then plural too.
+@ En löydä varausta. = I can't find the booking. || I can't find the key. || She can't find the booking.
+-! En | ei | I don't | E|n:p1
+- varausta | varaus | the booking | varaus|ta:par::(negative)
+ph 0-1 neg I can't find
+@ Haluan perua varauksen. = I want to cancel the booking. || I want to change the booking. || He wants to cancel the booking.
+- perua | cancel
+- varauksen | varaus | the booking | varau|kse:st:s → kse|n:acc::(whole thing)
+
+## c9d4 | companies, contracts and shopping
+@ Olen töissä pienessä yrityksessä. = I work at a small company. || I work at a big company. || She works at a small company.
+- yrityksessä | yritys | company | yrity|kse:st:s → kse|ssä:ine::at
+@ Allekirjoitan sopimuksen huomenna. = I'll sign the contract tomorrow. || I'll sign the contract today. || I'll read the contract tomorrow.
+- Allekirjoitan | allekirjoittaa | I'll sign | Allekirjoi|t:gr:tt → t:softened|a|n:p1
+- sopimuksen | sopimus | the contract | sopimu|kse:st:s → kse|n:acc::(whole thing)
+@ Mikko maksaa ostokset kortilla. = Mikko pays for the shopping by card. || Mikko pays for the shopping in cash. || Mikko carries the shopping home.
+-! maksaa | maksaa | pays for | maksa|a:p3
+- ostokset | ostos | the shopping | osto|kse:st:s → kse|t:pl
+! ostokset :: One ostos is one thing you buy. The plural ostokset means your shopping.
+@ Vihannekset ovat jääkaapissa. = The vegetables are in the fridge. || The vegetables are in the freezer. || The fruit is in the fridge.
+- Vihannekset | vihannes | the vegetables | Vihanne|kse:st:s → kse|t:pl
+-! ovat | olla | are | o|vat:p6
+! vihannes :: Vihannes ends in -es and changes in the same way: vihannes, vihannekset (vegetables).
+@ En tunne tätä vihannesta. = I don't know this vegetable. || I don't know this fruit. || He doesn't know this vegetable.
+-! tätä | tämä | this | tä:st:tämä → tä|tä:par::(matching)
+-! En | ei | I don't | E|n:p1
+- vihannesta | vihannes | vegetable | vihannes|ta:par::(object)
+ph 0-1 neg I don't know

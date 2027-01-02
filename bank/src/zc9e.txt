@@ -1,0 +1,108 @@
+// Chapter 9, unit c9e: to whom (-lle) and from whom (-lta). Our own sentences.
+# c9e | To whom, from whom
+
+## c9e1 | giving and showing | flat
+@ Voin antaa sinulle avaimen. = I can give you the key. || I can give him the key. || I can give you the ticket.
+- Voin | voida | I can | Voi|n:p1
+- antaa | antaa | give
+- sinulle | sinä | you | sin|u:st:ä → u|lle:all::to
+- avaimen | avain | the key | avai|me:st:n → me|n:acc::(whole thing)
+! To someone :: The person who gets something takes -lle: sinulle, to you. English often leaves out the "to": I'll give you the key.
+@ Annatko minulle kynän? = Will you give me a pen? || Will you give her a pen? || Will you give me a knife?
+- Annatko | antaa | will you give | A|nn:gr:nt → nn:softened|a|t:p2|ko:ko
+- minulle | minä | me | min|u:st:ä → u|lle:all::to
+- kynän | kynä | a pen | kynä|n:acc::(whole thing)
+@ Hän antaa minulle omenan. = She's giving me an apple. || I'm giving her an apple. || She's giving me a banana.
+-! antaa | antaa | is giving | anta|a:p3
+- omenan | omena | an apple | omena|n:acc::(whole thing)
+@ Näytän sinulle kuvan. = I'll show you a picture. || I'll show you a map. || I'll show them a picture.
+- Näytän | näyttää | I'll show | Näy|t:gr:tt → t:softened|ä|n:p1
+- kuvan | kuva | a picture | kuva|n:acc::(whole thing)
+@ Liisa näyttää meille uuden pyörän. = Liisa is showing us a new bike. || Liisa is showing them a new bike. || Liisa is showing us a new car.
+-! näyttää | näyttää | is showing | näyttä|ä:p3
+- meille | me | us | mei:st:me → mei|lle:all::to
+- uuden | uusi | new | uu|de:st:si → de|n:acc::(matching)
+- pyörän | pyörä | bike | pyörä|n:acc::(whole thing)
+! meille :: Me (we) becomes mei- before an ending: meille, to us. In the same way te (you) gives teille and he (they) gives heille.
+
+## c9e2 | calling, telling and sending
+@ Soitan hänelle illalla. = I'll ring her in the evening. || I'll ring her in the morning. || She'll ring me in the evening.
+- Soitan | soittaa | I'll ring | Soi|t:gr:tt → t:softened|a|n:p1
+- hänelle | hän | him / her | häne:st:hän → häne|lle:all::to
+- illalla | ilta | in the evening | i|ll:gr:lt → ll:softened|a|lla:ade::in (time of day)
+! soittaa + -lle :: You ring "to" someone in Finnish: soitan hänelle, I'll ring her.
+@ En soita hänelle tänään. = I'm not ringing him today. || I'm not ringing him tomorrow. || I'm not ringing you today.
+-! hänelle | hän | him / her | häne:st:hän → häne|lle:all::to
+-! En | ei | I'm not | E|n:p1
+- soita | soittaa | ring | soi|t:gr:tt → t:softened|a
+ph 0-1 neg I'm not ringing
+@ Kerron teille salaisuuden. = I'll tell you all a secret. || I'll tell them a secret. || I'll tell you all a story.
+- Kerron | kertoa | I'll tell | Ke|rr:gr:rt → rr:softened|o|n:p1
+- teille | te | you all | tei:st:te → tei|lle:all::to
+- salaisuuden | salaisuus | a secret | salaisuu|de:st:s → de|n:acc::(whole thing)
+@ Lähetän heille joulukortin. = I'll send them a Christmas card. || I'll send them a birthday card. || They'll send me a Christmas card.
+- Lähetän | lähettää | I'll send | Lähe|t:gr:tt → t:softened|ä|n:p1
+- heille | he | them | hei:st:he → hei|lle:all::to
+- joulukortin | joulukortti | a Christmas card | joulukor|t:gr:tt → t:softened|i|n:acc::(whole thing)
+@ Lähetätkö minulle osoitteen? = Will you send me the address? || Will you send him the address? || Will you send me the photo?
+- Lähetätkö | lähettää | will you send | Lähe|t:gr:tt → t:softened|ä|t:p2|kö:ko
+- osoitteen | osoite | the address | osoi|tt:gr:t → tt:strengthened|ee:st:e → ee|n:acc::(whole thing)
+
+## c9e3 | asking and getting
+? Kenelle soitat? = Who are you ringing?
+@ Soitan mummolle, koska hänellä on syntymäpäivä. = I'm ringing Granny, because it's her birthday. || I'm ringing Grandad, because it's his birthday. || Granny is ringing me, because it's my birthday.
+- Kenelle | kuka | to whom | Kene:st:kuka → kene|lle:all::to
+- soitat | soittaa | are ringing | soi|t:gr:tt → t:softened|a|t:p2
+-! Soitan | soittaa | I'm ringing | Soi|t:gr:tt → t:softened|a|n:p1
+- mummolle | mummo | Granny | mummo|lle:all::to
+- hänellä | hän | she has | häne:st:hän → häne|llä:ade::(owner)
+-! on | olla | has
+ph 3-4 poss she has
+! Kenelle? :: Kenelle asks "to whom?". The answer takes -lle too: mummolle.
+@ Minun täytyy kysyä opettajalta. = I have to ask the teacher. || I have to ask the doctor. || You have to ask the teacher.
+-! Minun | minä | I | Min|u:st:ä → u|n:gen::(must)
+-! täytyy | täytyä | have to
+- kysyä | kysyä | ask
+- opettajalta | opettaja | from the teacher | opettaja|lta:abl::from
+ph 0-1 must I have to
+! kysyä + -lta :: In Finnish you ask "from" someone, so the person takes -lta or -ltä: kysyn opettajalta, I ask the teacher.
+@ Voit kysyä häneltä huomenna. = You can ask her tomorrow. || You can ask her today. || You can ask me tomorrow.
+-! kysyä | kysyä | ask
+- häneltä | hän | from him / her | häne:st:hän → häne|ltä:abl::from
+@ Saan häneltä lahjan joka vuosi. = I get a present from him every year. || I give him a present every year. || I get a card from him every year.
+- Saan | saada | I get | Saa|n:p1
+- lahjan | lahja | a present | lahja|n:acc::(whole thing)
+-! joka | joka | every
+@ En saa heiltä vastausta. = I'm not getting an answer from them. || I'm not getting an answer from you. || I'm not getting a present from them.
+- saa | saada | get
+- heiltä | he | from them | hei:st:he → hei|ltä:abl::from
+- vastausta | vastaus | an answer | vastaus|ta:par::(negative)
+ph 0-1 neg I'm not getting
+
+## c9e4 | borrowing and buying
+? Keneltä tuo kortti on? = Who is that card from?
+@ Se on Annalta. = It's from Anna. || It's for Anna. || It's from Liisa.
+- Keneltä | kuka | from whom | Kene:st:kuka → kene|ltä:abl::from
+- tuo | that
+- kortti | card
+-! Se | se | it
+-! on | olla | is
+- Annalta | Anna | from Anna | Anna|lta:abl::from
+! -lta and -lle :: Annalta means from Anna, and Annalle means to or for Anna.
+@ Lainaan Pekalta auton. = I'll borrow a car from Pekka. || I'll lend Pekka a car. || I'll borrow a bike from Pekka.
+- Lainaan | lainata | I'll borrow | Laina|a:st:ta → a|n:p1
+- Pekalta | Pekka | from Pekka | Pe|k:gr:kk → k:softened|a|lta:abl::from
+- auton | auto | a car | auto|n:acc::(whole thing)
+@ Voinko lainata sinulta sateenvarjon? = Can I borrow an umbrella from you? || Can you borrow an umbrella from me? || Can I borrow a charger from you?
+- lainata | lainata | borrow
+- sinulta | sinä | from you | sin|u:st:ä → u|lta:abl::from
+- sateenvarjon | sateenvarjo | an umbrella | sateenvarjo|n:acc::(whole thing)
+@ Ostamme naapurilta vanhan sohvan. = We're buying an old sofa from the neighbour. || We're selling the neighbour an old sofa. || We're buying an old table from the neighbour.
+-! Ostamme | ostaa | we're buying | Osta|mme:p4
+- naapurilta | naapuri | from the neighbour | naapuri|lta:abl::from
+- vanhan | vanha | old | vanha|n:acc::(matching)
+- sohvan | sohva | sofa | sohva|n:acc::(whole thing)
+@ Anna ostaa meiltä pöydän. = Anna is buying a table from us. || Anna is buying a table from them. || We're buying a table from Anna.
+-! ostaa | ostaa | is buying | osta|a:p3
+- meiltä | me | from us | mei:st:me → mei|ltä:abl::from
+-! pöydän | pöytä | a table | pöy|d:gr:t → d:softened|ä|n:acc::(whole thing)

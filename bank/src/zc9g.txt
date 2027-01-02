@@ -1,0 +1,108 @@
+// Chapter 9, unit c9g: me, you, him and us with the verbs and words that fix their endings. Our own sentences.
+# c9g | With me, about you
+
+## c9g1 | loving, liking, waiting | flat
+@ Äiti rakastaa minua. = Mum loves me. || I love Mum. || Mum loves you.
+- Äiti | äiti | Mum
+- rakastaa | rakastaa | loves | rakasta|a:p3
+-! minua | minä | me | min|u:st:ä → u|a:par::(object)
+! One word, many forms :: Minä changes its ending with the job it does: minua, minun, minusta, minulla, minuun. Sinä works the same way: sinua, sinun, sinusta.
+@ Mummo pitää sinusta. = Grandma likes you. || You like Grandma. || Grandma likes me.
+- Mummo | mummo | Grandma
+- pitää | pitää | likes | pitä|ä:p3
+- sinusta | sinä | you | sin|u:st:ä → u|sta:ela::(after pitää)
+! pitää + -sta :: With pitää, the person or thing you like takes -sta or -stä: pidän sinusta, I like you.
+@ Odotatko minua? = Are you waiting for me? || Are you helping me? || Am I waiting for you?
+-! minua | minä | me | min|u:st:ä → u|a:par::(object)
+- Odotatko | odottaa | are you waiting for | Odo|t:gr:tt → t:softened|a|t:p2|ko:ko
+@ Koira pitää minusta, mutta kissa ei. = The dog likes me, but the cat doesn't. || The cat likes me, but the dog doesn't. || The dog likes you, but the cat doesn't.
+-! pitää | pitää | likes | pitä|ä:p3
+- Koira | koira | the dog
+-! minusta | minä | me | min|u:st:ä → u|sta:ela::(after pitää)
+- kissa | kissa | the cat
+-! ei | ei | doesn't
+
+## c9g2 | help and trust
+@ Uusi työkaveri auttaa minua tänään. = A new colleague is helping me today. || I'm helping a new colleague today. || A new colleague is helping you today.
+-! minua | minä | me | min|u:st:ä → u|a:par::(object)
+- Uusi | new
+- työkaveri | colleague
+-! auttaa | auttaa | is helping | autta|a:p3
+! auttaa, odottaa, rakastaa :: With these verbs the person takes the partitive: minua, sinua, häntä, meitä.
+@ Odotamme sinua kahvihuoneessa. = We're waiting for you in the coffee room. || You're waiting for us in the coffee room. || We're waiting for him in the coffee room.
+- Odotamme | odottaa | we're waiting for | Odo|t:gr:tt → t:softened|a|mme:p4
+-! sinua | sinä | you | sin|u:st:ä → u|a:par::(object)
+- kahvihuoneessa | kahvihuone | in the coffee room | kahvihuon|ee:st:e → ee|ssa:ine::in
+@ Pomo luottaa minuun. = The boss trusts me. || I trust the boss. || The boss trusts you.
+- Pomo | pomo | the boss
+- luottaa | luottaa | trusts | luotta|a:p3
+- minuun | minä | me | min|u:st:ä → u|un:ill::(trust in)
+! luottaa + into :: Luottaa takes the "into" form of the person you trust: minuun, sinuun, häneen.
+@ En luota häneen. = I don't trust him. || He doesn't trust me. || I don't know him.
+-! En | ei | I don't | E|n:p1
+- luota | luottaa | trust | luo|t:gr:tt → t:softened|a
+- häneen | hän | him | häne:st:hän → häne|en:ill::(trust in)
+ph 0-1 neg I don't trust
+@ Voit luottaa minuun, koska olen ystäväsi. = You can trust me, because I'm your friend. || I can trust you, because you're my friend. || You can trust me, because I'm your boss.
+-! Voit | voida | you can | Voi|t:p2
+-! luottaa | luottaa | trust
+- koska | because
+- olen | olla | I'm | ol|e:st:la → e|n:p1
+- ystäväsi | ystävä | your friend | ystävä|si:px2::your
+
+## c9g3 | about me, about you
+@ Mitä Anna kertoo minusta? = What is Anna saying about me? || What is Anna saying to me? || What is Anna saying about you?
+- Mitä | mikä | what | Mi:st:mikä → mi|tä:par::(object)
+-! kertoo | kertoa | is saying | kerto|o:p3
+-! minusta | minä | about me | min|u:st:ä → u|sta:ela::about
+! -sta also means about :: Kertoa minusta is to tell about me. The same ending is used after pitää.
+@ Kerron sinulle hänestä illalla. = I'll tell you about him this evening. || I'll ask you about him this evening. || I'll tell you about him tomorrow.
+- Kerron | kertoa | I'll tell | Ke|rr:gr:rt → rr:softened|o|n:p1
+-! sinulle | sinä | you | sin|u:st:ä → u|lle:all::to
+- hänestä | hän | about him | häne:st:hän → häne|stä:ela::about
+-! illalla | ilta | this evening | i|ll:gr:lt → ll|a|lla:ade::in (time of day)
+@ Tykkääkö Mikko minusta? = Does Mikko like me? || Do I like Mikko? || Does Mikko like you?
+-! minusta | minä | me | min|u:st:ä → u|sta:ela::(after tykätä)
+- Tykkääkö | tykätä | does (he) like | Ty|kk:gr:k → kk:strengthened|ää:st:ätä → ää|kö:ko
+! tykätä :: Tykätä means the same as pitää and also takes -sta. It is very common in everyday speech.
+? Pidätkö uudesta pomosta? = Do you like the new boss?
+@ Pidän, koska hän luottaa meihin. = Yes, I do, because she trusts us. || Yes, I do, because she helps us. || Yes, I do, because she trusts you.
+- Pidätkö | pitää | do you like | Pi|d:gr:t → d:softened|ä|t:p2|kö:ko
+- uudesta | uusi | the new | uu|de:st:si → de|sta:ela::(matching)
+- pomosta | pomo | boss | pomo|sta:ela::(after pitää)
+-! Pidän | pitää | yes, I do | Pi|d:gr:t → d:softened|ä|n:p1
+- hän | she
+-! luottaa | luottaa | trusts | luotta|a:p3
+- meihin | me | us | mei:st:me → mei|hin:ill::(trust in)
+! Yes without a word for yes :: To say yes, Finns often repeat the verb of the question: Pidätkö? Pidän.
+@ Minusta olet hyvä opettaja. = I think you're a good teacher. || I think you're a strict teacher. || I think you're a good doctor.
+-! Minusta | minä | I think | Min|u:st:ä → u|sta:ela::(in my opinion)
+-! olet | olla | you're | ol|e:st:la → e|t:p2
+- hyvä | good
+- opettaja | teacher
+
+## c9g4 | with me, with us
+@ Tuletko minun kanssani lounaalle? = Are you coming to lunch with me? || Are you coming to lunch with us? || Are you coming for coffee with me?
+-! minun | minä | me | min|u:st:ä → u|n:gen::(with)
+- kanssani | kanssa | with | kanssa|ni:px1
+- lounaalle | lounas | to lunch | louna|a:st:s → a|lle:all::to
+! kanssa :: With me is minun kanssani in standard Finnish. In everyday speech people usually say mun kanssa.
+? Tuletko kahville? = Are you coming for coffee?
+@ En voi. Minulla on kokous. = I can't. I have a meeting. || I can't. You have a meeting. || I can't. I have a lesson.
+- voi | voida | can
+-! minulla | minä | I have | min|u:st:ä → u|lla:ade::(owner)
+-! on | olla | have
+- kokous | a meeting
+ph 0-1 neg I can't
+ph 2-3 poss I have
+@ Liisa syö lounasta meidän kanssamme. = Liisa is having lunch with us. || Liisa is having lunch with them. || Liisa is having coffee with us.
+-! syö | syödä | is having
+- lounasta | lounas | lunch | lounas|ta:par::(object)
+-! meidän | me | us | mei:st:me → mei|dän:gen::(with)
+- kanssamme | kanssa | with | kanssa|mme:px4
+@ Onko sinulla minun numeroni? = Have you got my number? || Have you got my key? || Have you got my address?
+-! Onko | olla | have (you) got | On|ko:ko
+-! sinulla | sinä | you | sin|u:st:ä → u|lla:ade::(owner)
+-! minun | minä | my | min|u:st:ä → u|n:gen
+- numeroni | numero | number | numero|ni:px1::my
+ph 0-1 poss have you got

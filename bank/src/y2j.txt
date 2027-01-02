@@ -51,7 +51,7 @@ ph 4-5 poss I have
 - Lääkäri | doctor
 - sanoi | sanoa | said | sano|i:past
 - pitää | pitää | has to
-- tätä | tämä | this | tä|tä:par::(matching)
+- tätä | tämä | this | tä:st:tämä → tä|tä:par::(matching)
 - lääkettä | lääke | medicine | lääke|ttä:par::some
 - kertaa | kerta | times | kerta|a:par::(after a number, not 1)
 - päivässä | päivä | a day | päivä|ssä:ine::per

@@ -1,0 +1,23 @@
+[
+ {
+  "id": "c9d4-5",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini's correction, applied as it gave it."
+ },
+ {
+  "id": "c9e2-2",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini's correction, applied as it gave it."
+ },
+ {
+  "id": "c9e2-3",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini's correction, applied as it gave it."
+ }
+]

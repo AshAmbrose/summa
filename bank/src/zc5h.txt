@@ -9,7 +9,7 @@
 ? Mennäänkö tänään kahville? = Shall we go for a coffee today?
 @ Joo, mennään vaan! = Yes, let's go! || No, let's not go. || Yes, I'll go on my own.
 ~ Kyllä, mennään vain!
-- vaan | vaan | just / sure
+-! vaan | vain | just / sure | vaan:sp:vain → vaan
 ! vaan :: In speech vaan is often used for vain. After a suggestion it adds an easy "sure": mennään vaan.
 @ Tuutko sä huomenna lenkille? = Are you coming for a run tomorrow? || Are you coming for a run today? || Is she coming for a run tomorrow?
 ~ Tuletko sinä huomenna lenkille?

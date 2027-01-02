@@ -1,0 +1,128 @@
+// Chapter 9, unit c9c: the object that is a whole thing (-n, plural -t, minut and the others). Our own sentences.
+# c9c | The whole thing: -n
+
+## c9c1 | one whole thing | flat
+@ Ostan auton. = I'm buying a car. || I'm selling a car. || I'm buying a bike.
+- Ostan | ostaa | I'm buying | Osta|n:p1
+- auton | auto | a car | auto|n:acc::(whole thing)
+! The whole thing :: The object takes -n when it is one whole thing and the action gets finished: ostan auton. This -n looks the same as the one in talon ovi, the door of the house.
+@ Avaan oven. = I'll open the door. || I'll shut the door. || I'll open the window.
+- Avaan | avata | I'll open | Ava|a:st:ta → a|n:p1
+- oven | ovi | the door | ov|e:st:i → e|n:acc::(whole thing)
+@ Luen kirjan. = I'll read the book. || I'll read the newspaper. || You'll read the book.
+- Luen | lukea | I'll read | Lue:gr:luke → lue:softened|n:p1
+- kirjan | kirja | the book | kirja|n:acc::(whole thing)
+! kirjan or kirjaa? :: Luen kirjan means you will read the book to the end. Luen kirjaa means you are busy reading it.
+@ Pekka maksaa laskun. = Pekka will pay the bill. || Pekka will pay the rent. || Pekka will send the bill.
+-! maksaa | maksaa | will pay | maksa|a:p3
+- laskun | lasku | the bill | lasku|n:acc::(whole thing)
+
+## c9c2 | some or the whole thing
+@ Ensin keitän kahvin ja sitten luen lehden. = First I'll make the coffee and then I'll read the paper. || First I'll make the tea and then I'll read the paper. || First I'll make the coffee and then I'll read a book.
+- Ensin | first
+- keitän | keittää | I'll make | kei|t:gr:tt → t:softened|ä|n:p1
+- kahvin | kahvi | the coffee | kahvi|n:acc::(whole thing)
+- ja | and
+- sitten | then
+- luen | lukea | I'll read | lue:gr:luke → lue:softened|n:p1
+- lehden | lehti | the paper | leh|d:gr:t → d:softened|e:st:i → e|n:acc::(whole thing)
+@ Illalla katsomme elokuvan. = This evening we'll watch a film. || Tomorrow morning we'll watch a film. || This evening we'll watch the news.
+- katsomme | katsoa | we'll watch | katso|mme:p4
+- elokuvan | elokuva | a film | elokuva|n:acc::(whole thing)
+@ Anna syö omenan, ja Mikko juo mehua. = Anna will eat an apple, and Mikko will drink some juice. || Anna will eat a banana, and Mikko will drink some juice. || Anna will eat an apple, and Mikko will drink some milk.
+-! syö | syödä | will eat
+- omenan | omena | an apple | omena|n:acc::(whole thing)
+-! juo | juoda | will drink
+- mehua | mehu | juice | mehu|a:par::some
+! omenan, mehua :: An apple is one whole thing, so it takes -n. Juice is some of a drink, so it takes the partitive.
+@ Ostan maitoa ja pienen kakun. = I'm buying some milk and a small cake. || I'm buying some milk and a big cake. || I'm buying some juice and a small cake.
+- Ostan | ostaa | I'm buying | Osta|n:p1
+- maitoa | maito | some milk | maito|a:par::some
+- pienen | pieni | small | pien|e:st:i → e|n:acc::(matching)
+- kakun | kakku | a cake | ka|k:gr:kk → k:softened|u|n:acc::(whole thing)
+
+## c9c3 | not: back to the partitive
+@ En osta autoa, koska asun keskustassa. = I'm not buying a car, because I live in the city centre. || I'm not buying a bike, because I live in the city centre. || I'm not buying a car, because I work in the city centre.
+-! En | ei | I'm not | E|n:p1
+- osta | ostaa | buying
+- autoa | auto | a car | auto|a:par::(negative)
+- koska | because
+- asun | asua | I live | asu|n:p1
+- keskustassa | keskusta | in the city centre | keskusta|ssa:ine::in
+ph 0-1 neg I'm not buying
+! Not: partitive :: After a negative the object is in the partitive, even if it is one whole thing: ostan auton, but en osta autoa.
+@ Mikko ei avaa ikkunaa, koska ulkona on kylmä. = Mikko won't open the window, because it's cold outside. || Mikko won't open the door, because it's cold outside. || Mikko won't open the window, because it's hot outside.
+-! ei | ei | won't
+- avaa | avata | open
+- ikkunaa | ikkuna | the window | ikkuna|a:par::(negative)
+- ulkona | outside
+-! on | olla | it is
+- kylmä | cold
+ph 1-2 neg won't open
+@ En lue koko kirjaa, koska se on tylsä. = I'm not reading the whole book, because it's boring. || I'm not reading the whole newspaper, because it's boring. || I'm not reading the whole book, because it's long.
+-! En | ei | I'm not | E|n:p1
+- lue | lukea | reading
+- koko | whole
+- kirjaa | kirja | the book | kirja|a:par::(negative)
+- se | se | it
+-! on | olla | is
+- tylsä | boring
+ph 0-1 neg I'm not reading
+
+## c9c4 | plurals, musts and commands
+@ Avaamme ikkunat, koska sisällä on kuuma. = We'll open the windows, because it's hot inside. || We'll shut the windows, because it's hot inside. || We'll open the windows, because it's cold inside.
+- Avaamme | avata | we'll open | Ava|a:st:ta → a|mme:p4
+- ikkunat | ikkuna | the windows | ikkuna|t:pl
+- sisällä | inside
+-! on | olla | it is
+- kuuma | hot
+! Plural -t :: When the object is several whole things, it takes -t, not -n: avaan ikkunan, avaan ikkunat.
+@ Lauantaina pesen ikkunat. = I'll wash the windows on Saturday. || I'll wash the windows on Sunday. || I'll wash the curtains on Saturday.
+- Lauantaina | lauantai | on Saturday | Lauantai|na:ess::on (day)
+- pesen | pestä | I'll wash | pes|e:st:tä → e|n:p1
+- ikkunat | ikkuna | the windows | ikkuna|t:pl
+@ Minun täytyy pestä auto huomenna. = I have to wash the car tomorrow. || I have to wash the car today. || You have to wash the car tomorrow.
+- Minun | minä | I | Min|u:st:ä → u|n:gen::(must)
+-! täytyy | täytyä | have to
+- pestä | wash
+- auto | the car
+- huomenna | tomorrow
+ph 0-1 must I have to
+! No ending after täytyy :: After täytyy a whole thing takes no -n: minun täytyy pestä auto.
+@ Sulje ikkuna, kun lähdet. = Shut the window when you leave. || Open the window when you leave. || Shut the door when you leave.
+- Sulje | sulkea | shut | Sul|j:gr:k → j:softened|e
+- ikkuna | the window
+- kun | when
+- lähdet | lähteä | you leave | läh|d:gr:t → d:softened|e|t:p2
+! Commands :: In a command, a whole thing takes no -n either: sulje ikkuna.
+
+## c9c5 | me, you, him, whom
+@ Näetkö minut? = Can you see me? || Can you hear me? || Can you see us?
+- Näetkö | nähdä | can you see | Nä|e:st:hdä → e|t:p2|kö:ko
+- minut | minä | me
+! minut, sinut, hänet :: When the whole person is the object, the words for I, you, he, she, we and they take -t: minut, sinut, hänet, meidät, teidät, heidät. After not, and with verbs like odottaa, they are in the partitive: minua, sinua, häntä.
+@ Tunnetko hänet? = Do you know him? || Do you hear him? || Do you remember him?
+- Tunnetko | tuntea | do you know | Tu|nn:gr:nt → nn:softened|e|t:p2|ko:ko
+- hänet | hän | him / her
+@ Vien sinut asemalle. = I'll take you to the station. || You'll take me to the station. || I'll take you to the airport.
+- Vien | viedä | I'll take | Vie|n:p1
+- sinut | sinä | you
+- asemalle | asema | to the station | asema|lle:all::to
+@ Isä hakee meidät asemalta. = Dad will pick us up from the station. || Dad will pick them up from the station. || Dad will pick us up from the airport.
+- Isä | dad
+- hakee | hakea | will pick up | hake|e:p3
+- meidät | me | us
+- asemalta | asema | from the station | asema|lta:abl::from
+@ Tapaan heidät huomenna. = I'll meet them tomorrow. || I'll meet them today. || We'll meet them tomorrow.
+- Tapaan | tavata | I'll meet | Ta|p:gr:v → p:strengthened|a|a:st:ta → a|n:p1
+- heidät | he | them
+@ Kenet kutsut juhliin? = Who are you inviting to the party? || Who are you meeting at the party? || Who are you inviting to the wedding?
+- Kenet | kuka | who
+- kutsut | kutsua | are you inviting | kutsu|t:p2
+- juhliin | juhlat | to the party | juhl|i:pl|in:ill::to
+! Kenet? :: Kuka is "who" doing something. When "who" is the whole object, it is kenet. With verbs that take the partitive, it is ketä: ketä odotat?
+? Kenet kutsut juhliin? = Who are you inviting to the party?
+@ Kutsun teidät kaikki. = I'm inviting all of you. || I'm inviting all of them. || You're inviting all of us.
+- Kutsun | kutsua | I'm inviting | Kutsu|n:p1
+- teidät | te | you (all)
+- kaikki | all

@@ -1,0 +1,115 @@
+// Chapter 9, unit c9h: lunch with colleagues. Our own sentences.
+# c9h | Lunch with colleagues
+
+## c9h1 | the lunch menu | flat
+@ Lounaslista on tuossa oven vieressä. = The lunch menu is there by the door. || The lunch menu is there by the window. || The coffee machine is there by the door.
+- Lounaslista | the lunch menu
+- tuossa | tuo | just there | tuo|ssa:ine
+- oven | ovi | the door | ov|e:st:i → e|n:gen::(next to)
+- vieressä | next to
+! lounaslista :: A lounaslista is the list of what a place serves for lunch. It often changes every day.
+@ Tänään on lohikeittoa. = There's salmon soup today. || There's pea soup today. || There's salmon soup tomorrow.
+- on | olla | there is
+- lohikeittoa | lohikeitto | salmon soup | lohikeitto|a:par::some
+! lohikeitto :: Lohikeitto is a salmon soup, usually creamy, with potatoes. Lohi is salmon and keitto is soup.
+@ En syö kalaa. Otan salaatin. = I don't eat fish. I'll have a salad. || I don't eat meat. I'll have a salad. || I don't eat fish. I'll have a sandwich.
+-! En | ei | I don't | E|n:p1
+- syö | syödä | eat
+- Otan | ottaa | I'll have | O|t:gr:tt → t:softened|a|n:p1
+- salaatin | salaatti | a salad | salaa|t:gr:tt → t:softened|i|n:acc::(whole thing)
+ph 0-1 neg I don't eat
+@ Paljonko lounas maksaa? = How much is lunch? || How much is coffee? || How much is dinner?
+- lounas | lunch
+- maksaa | maksaa | costs | maksa|a:p3
+? Paljonko lounas maksaa? = How much is lunch?
+@ Se maksaa kolmetoista euroa. = It's thirteen euros. || It's three euros. || It's fourteen euros.
+- Se | se | it
+- kolmetoista | thirteen
+- euroa | euro | euros | euro|a:par::(after a number, not 1)
+
+## c9h2 | at the counter
+@ Hei, mitä saisi olla? = Hi, what can I get you? || Hi, what are you eating? || Hi, how much is it?
+- Hei | hei | hi
+- mitä | mikä | what | mi:st:mikä → mi|tä:par::(object)
+- saisi | saada | may it | sa:st:saa → sa|isi:cond
+- olla | olla | be
+! Mitä saisi olla? :: A set phrase used by people serving you, literally what may it be.
+? Hei, mitä saisi olla? = Hi, what can I get you?
+@ Ottaisin lohikeiton, kiitos. = I'll have the salmon soup, please. || I'll have the pea soup, please. || We'll have the salmon soup, please.
+- Ottaisin | ottaa | I'd like to have | Otta|isi:cond|n:p1
+- lohikeiton | lohikeitto | the salmon soup | lohikei|t:gr:tt → t:softened|o|n:acc::(whole thing)
+- kiitos | please
+! Ottaisin :: Ottaisin, literally I would take, is a polite and very common way to order.
+@ Syöttekö täällä vai otatteko mukaan? = Are you eating here or taking it away? || Are you eating here or at the office? || Are they eating here or taking it away?
+- Syöttekö | syödä | are you eating | Syö|tte:p5|kö:ko
+- täällä | here
+- vai | or
+- otatteko | ottaa | are you taking | o|t:gr:tt → t:softened|a|tte:p5|ko:ko
+- mukaan | with you
+! ottaa mukaan :: Ottaa mukaan means to take something with you, so with food it means to take it away.
+? Syöttekö täällä vai otatteko mukaan? = Are you eating here or taking it away?
+@ Syömme täällä, kiitos. = We're eating here, thanks. || We're taking it away, thanks. || I'm eating here, thanks.
+- Syömme | syödä | we're eating | Syö|mme:p4
+- täällä | here
+- kiitos | thanks
+@ Saanko vain pienen annoksen? = Could I have just a small portion? || Could I have just a big portion? || Could we have just a small portion?
+- Saanko | saada | may I have | Saa|n:p1|ko:ko
+- vain | just
+- pienen | pieni | a small | pien|e:st:i → e|n:gen::(matching)
+- annoksen | annos | portion | anno|kse:st:s → kse|n:acc::(whole thing)
+! annos :: Annos is a portion or helping. It changes to annokse- before most endings.
+
+## c9h3 | coffee and paying
+@ Kuuluuko kahvi hintaan? = Is coffee included in the price? || Is bread included in the price? || Is dessert included in the price?
+- Kuuluuko | kuulua | is it included | Kuulu|u:p3|ko:ko
+- kahvi | coffee
+- hintaan | hinta | in the price | hinta|an:ill::in
+! kuulua hintaan :: Kuulua hintaan means to be included in the price. Finnish uses the into ending here: hintaan.
+? Kuuluuko kahvi hintaan? = Is coffee included in the price?
+@ Kuuluu. Kahvi on tuolla. = Yes, it is. The coffee is over there. || No, it isn't, but the coffee is over there. || Yes, it is. The tea is over there.
+-! Kuuluu | kuulua | yes, it's included | Kuulu|u:p3
+- on | olla | is
+- tuolla | over there
+! Saying yes :: Finns often say yes by repeating the verb of the question: Kuuluuko? Kuuluu.
+@ Tuleeko samasta vai erikseen? = Is that all on one bill or separate? || Are you paying by card or in cash? || Are you paying now or later?
+- Tuleeko | tulla | is it going | Tul|e:st:la → e|e:p3|ko:ko
+- samasta | sama | on the same bill | sama|sta:ela
+- vai | or
+- erikseen | separately
+! samasta vai erikseen :: A set question at the till: samasta means from the same one, so one payment for everything.
+? Tuleeko samasta vai erikseen? = Is that all on one bill or separate?
+@ Erikseen. Mä maksan vaan keiton. = Separately. I'm only paying for the soup. || Separately. I'm only paying for the coffee. || Separately. She's only paying for the soup.
+~ Erikseen. Minä maksan vain keiton.
+- mä | minä | I | mä:sp:minä → mä
+- maksan | maksaa | I'm paying for | maksa|n:p1
+-! vaan | vain | only | vaan:sp:vain → vaan
+- keiton | keitto | the soup | kei|t:gr:tt → t:softened|o|n:acc::(whole thing)
+
+## c9h4 | at the table
+@ Onko tämä paikka vapaa? = Is this seat free? || Is this table free? || Is this seat yours?
+- Onko | olla | is | On|ko:ko
+- paikka | seat
+- vapaa | free
+? Onko tämä paikka vapaa? = Is this seat free?
+@ On. Istu vaan. = Yes, it is. Go ahead and sit down. || Yes, it is. Go ahead and eat. || No, don't sit there.
+~ On. Istu vain.
+- On | olla | yes, it is
+- istu | istua | sit down
+-! vaan | vain | just, go ahead | vaan:sp:vain → vaan
+! istu vaan :: Adding vaan, the spoken partner of vain, makes an invitation relaxed and friendly: go ahead.
+@ En ota jälkiruokaa. Mulla on kohta kokous. = I won't have dessert. I have a meeting soon. || I won't have coffee. I have a meeting soon. || I won't have dessert. She has a meeting soon.
+~ En ota jälkiruokaa. Minulla on kohta kokous.
+-! En | ei | I won't | E|n:p1
+- ota | ottaa | have
+- jälkiruokaa | jälkiruoka | dessert | jälkiruoka|a:par::(negative)
+- mulla | minä | I have | mu:sp:minu → mu|lla:ade::(owner)
+- on | olla | have
+- kohta | soon
+- kokous | a meeting
+ph 0-1 neg I won't have
+ph 3-4 poss I have
+@ Saisinko laskun, kiitos? = Could I have the bill, please? || Could we have the bill, please? || Could I have the menu, please?
+- Saisinko | saada | could I have | Sa:st:saa → sa|isi:cond|n:p1|ko:ko
+- laskun | lasku | the bill | lasku|n:acc::(whole thing)
+- kiitos | please
+! Saisinko :: Saisinko, literally would I get, is a little more polite than saanko.

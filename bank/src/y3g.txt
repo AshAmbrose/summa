@@ -78,7 +78,7 @@ ph 6-9 neg don't eat
 ? Onko tämä vuokra-asunto? = Is this a rented flat?
 @ Ei ole, tämä on omistusasunto, mutta yläkerrassa asuva perhe asuu vuokralla. = No, we own this one, but the family living upstairs rents. || Yes, it's rented, like the flat upstairs. || No, we own it, and so does the family upstairs.
 - omistusasunto | owned home
-- yläkerrassa | yläkerta | upstairs | yläker|r:gr:t → r|a|ssa:ine
+- yläkerrassa | yläkerta | upstairs | yläke|rr:gr:rt → rr|a|ssa:ine
 - asuva | asua | living | asu|va:pva:-va
 - perhe | family
 - asuu | asua | lives | asu|u:p3:-V:he/she/it

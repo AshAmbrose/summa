@@ -117,7 +117,7 @@ module.exports = [
   {
     id: 'same-word-same-dictionary-form', from: 'Gemini: täytyy listed under itself; monelta under moni',
     what: 'The same word has one dictionary form, unless it is a true homograph listed here.',
-    allow: {voi: 1, tuli: 1, kuusi: 1, on: 1, tee: 1, teetä: 1, ajan: 1, se: 1, maksaa: 1, aika: 1, kun: 1, kuulla: 1},
+    allow: {voi: 1, tuli: 1, kuusi: 1, on: 1, tee: 1, teetä: 1, ajan: 1, se: 1, maksaa: 1, aika: 1, kun: 1, kuulla: 1, vaan: 1},
     check(ctx) {
       const seen = {}, out = [];
       ctx.items.forEach(i => i.words.forEach(w => { const k = lc(w.text), l = lc(w.lemma); if (this.allow[k]) return; if (!seen[k]) seen[k] = {l, i}; else if (seen[k].l !== l) out.push(at(i, `${w.text} comes from "${w.lemma}", but from "${seen[k].l}" in ${seen[k].i.id}`)); }));
