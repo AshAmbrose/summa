@@ -1,0 +1,103 @@
+// Chapter 7, unit c7h: checking in at a hotel. Our own sentences.
+# c7h | At the hotel
+
+## c7h1 | checking in | flat
+@ Hyvää iltaa ja tervetuloa! = Good evening and welcome! || Good morning and welcome! || Good evening and goodbye!
+- Hyvää | hyvä | good | Hyvä|ä:par::(greeting)
+- iltaa | ilta | evening | ilta|a:par::(greeting)
+? Hyvää iltaa ja tervetuloa! = Good evening and welcome!
+@ Hei, mulla on varaus. = Hi, I have a booking. || Hi, we have a booking. || Hi, I have a question.
+~ Hei, minulla on varaus.
+- Hei | hei | hello
+- mulla | minä | I have | mu:sp:minu → mu|lla:ade::(owner)
+- on | olla | have
+- varaus | booking
+ph 1-2 poss I have
+! mulla on :: Spoken mulla is written minulla. Minulla on means I have.
+@ Millä nimellä varaus on? = What name is the booking under? || What day is the booking for? || What number is the room?
+- Millä | mikä | what | Mi:st:mikä → mi|llä:ade::under
+- nimellä | nimi | name | nim|e:st:i → e|llä:ade::under (the name)
+- on | olla | is
+? Millä nimellä varaus on? = What name is the booking under?
+@ Mikko Korhosen nimellä. = It's under the name Mikko Korhonen. || It's under the name Mikko Virtanen. || My name isn't Mikko Korhonen.
+- nimellä | nimi | under the name | nim|e:st:i → e|llä:ade::under (the name)
+- Korhosen | Korhonen | Korhonen (surname) | Korho|se:st:nen → se|n:gen
+! nimellä :: The booking is in someone's name, so the surname takes -n: Mikko Korhosen nimellä. Nimi (name) changes to nime- before most endings.
+@ Onks se yhden hengen huone? = Is it a single room? || Is it a double room? || Is there a room for one more person?
+~ Onko se yhden hengen huone?
+- Onks | olla | is | On|ks:ko
+- yhden | yksi | one | yh|de:st:ksi → de|n:gen
+- hengen | henki | person's | he|ng:gr:nk → ng:softened|e:st:i → e|n:gen
+- huone | room
+! yhden hengen huone :: A single room is literally a room of one person. A double room is kahden hengen huone.
+? Onks se yhden hengen huone? = Is it a single room?
+@ Ei ole, se on kahden hengen huone. = No, it's a double room. || Yes, it's a single room. || No, it's a room for three.
+-! Ei | ei | it isn't
+- ole | olla | is | ol|e:st:la → e
+- se | se | it
+- kahden | kaksi | two | kah|de:st:ksi → de|n:gen
+ph 0-1 neg it isn't
+
+## c7h2 | the key and breakfast
+@ Tässä on avain, olkaa hyvä. = Here's the key, there you are. || Here's the bill, there you are. || Where's the key, please?
+- Tässä | tämä | here | Tä:st:tämä → tä|ssä:ine
+- avain | key
+- olkaa | olla | be
+- hyvä | good
+! olkaa hyvä :: Olkaa hyvä, literally be good, is said when handing something over. It is polite, or meant for several people.
+@ Huone on kolmannessa kerroksessa. = The room is on the third floor. || The room is on the second floor. || The sauna is on the third floor.
+- Huone | huone | the room
+- kolmannessa | kolmas | third | kolma|nne:st:s → nne|ssa:ine::on
+- kerroksessa | kerros | floor | kerro|kse:st:s → kse|ssa:ine::on
+@ Onks täällä hissi? = Is there a lift here? || Is there a sauna here? || Where is the lift?
+~ Onko täällä hissi?
+- täällä | here
+- hissi | a lift
+? Onks täällä hissi? = Is there a lift here?
+@ Kyllä, hissi on tuolla. = Yes, the lift is over there. || No, there's no lift here. || Yes, the stairs are over there.
+- Kyllä | yes
+- hissi | hissi | the lift
+- on | olla | is
+- tuolla | over there
+@ Mihin aikaan aamiainen alkaa? = What time does breakfast start? || What time does breakfast end? || What time does the sauna start?
+-! Mihin | mikä | what | Mi:st:mikä → mi|hin:ill::at
+- aamiainen | breakfast
+! mihin aikaan :: Mihin aikaan asks at what time. Breakfast is aamiainen or aamupala.
+? Mihin aikaan aamiainen alkaa? = What time does breakfast start?
+@ Se alkaa seitsemältä ja loppuu kymmeneltä. = It starts at seven and ends at ten. || It starts at six and ends at ten. || It starts at seven and ends at nine.
+- Se | se | it
+- alkaa | alkaa | starts | alka|a:p3
+
+## c7h3 | sauna and paying
+@ Onks hotellissa sauna? = Is there a sauna in the hotel? || Is there a restaurant in the hotel? || Is the sauna in the hotel open?
+~ Onko hotellissa sauna?
+- hotellissa | hotelli | in the hotel | hotelli|ssa:ine::in
+- sauna | a sauna
+? Onks hotellissa sauna? = Is there a sauna in the hotel?
+@ Kyllä, se on auki iltaisin. = Yes, it's open in the evenings. || Yes, it's open in the mornings. || No, it's closed in the evenings.
+- Kyllä | yes
+- se | se | it
+- on | olla | is
+@ Aamulla sauna ei ole auki. = The sauna isn't open in the morning. || The sauna isn't open in the evening. || The sauna is open in the morning.
+- sauna | sauna | the sauna
+- ei | ei | not
+- ole | olla | is | ol|e:st:la → e
+ph 2-3 neg isn't
+@ Paljonko kaksi yötä maksaa yhteensä? = How much do two nights cost altogether? || How much does one night cost? || How much do three nights cost altogether?
+- yötä | yö | nights | yö|tä:par::(after a number, not 1)
+- maksaa | maksaa | cost | maksa|a:p3
+- yhteensä | altogether
+! kaksi yötä :: After a number other than one, the noun is in the partitive: yksi yö, but kaksi yötä.
+? Paljonko kaksi yötä maksaa yhteensä? = How much do two nights cost altogether?
+@ Se maksaa yhteensä kaksisataa euroa. = It costs two hundred euros altogether. || It costs three hundred euros altogether. || It costs two hundred euros per night.
+- Se | se | it
+- maksaa | maksaa | costs | maksa|a:p3
+- kaksisataa | two hundred
+- euroa | euro | euros | euro|a:par::(after a number, not 1)
+? Se maksaa yhteensä kaksisataa euroa. = It costs two hundred euros altogether.
+@ Selvä, mä maksan heti kortilla. = Right, I'll pay by card straight away. || Right, I'll pay in cash straight away. || Right, I'll pay by card tomorrow.
+~ Selvä, maksan heti kortilla.
+- mä | minä | I | mä:sp:minä → mä
+- maksan | maksaa | I'll pay | maksa|n:p1
+- heti | straight away
+- kortilla | kortti | by card | kor|t:gr:tt → t:softened|i|lla:ade::by

@@ -1,0 +1,90 @@
+// Chapter 7, unit c7g: was, came, went, had (olla, tulla, mennä in the past). Our own sentences.
+# c7g | Was, came, went
+
+## c7g1 | was and were | flat
+@ Olin eilen töissä. = I was at work yesterday. || I'm at work today. || I was at home yesterday.
+- Olin | olla | I was | Ol|i:past|n:p1
+- eilen | yesterday
+! The past -i- :: For the past, -i- comes before the person ending: olen, I am, becomes olin, I was.
+@ Lapset olivat viikonloppuna mummolassa. = The children were at their grandparents' at the weekend. || The children were at home at the weekend. || The children are at their grandparents' this weekend.
+- olivat | olla | were | ol|i:past|vat:p6
+- mummolassa | mummola | at their grandparents' | mummola|ssa:ine
+! mummola :: A mummola is the home of your grandma, or of both grandparents.
+@ Olimme viime viikolla mökillä. = We were at the cottage last week. || We're at the cottage this week. || They were at the cottage last week.
+- Olimme | olla | we were | Ol|i:past|mme:p4
+- mökillä | mökki | at the cottage | mö|k:gr:kk → k:softened|i|llä:ade::at
+@ Olitteko kesällä Turussa? = Were you all in Turku in the summer? || Were you all in Turku in the winter? || Are you all in Turku now?
+- Olitteko | olla | were you | Ol|i:past|tte:p5|ko:ko
+! Asking about the past :: To ask a question, add -ko or -kö after the person ending: olitte, you were, becomes olitteko, were you.
+? Olitko eilen saunassa? = Were you in the sauna yesterday?
+@ Olin, ja sauna oli ihanan lämmin. = Yes, I was, and the sauna was lovely and warm. || Yes, I was, but the sauna was cold. || Yes, he was, and the sauna was lovely and warm.
+- ihanan | ihana | lovely | ihana|n:gen
+! Yes in the past :: Finnish often says yes by repeating the verb: Olitko? Olin.
+
+## c7g2 | came
+@ Juna tuli taas myöhässä. = The train came late again. || The train came early again. || The bus came late again.
+-! tuli | tulla | came | tul|i:past
+- myöhässä | late
+! hän tuli :: In the past, the he, she or it form has no person ending: tuli, came; oli, was; meni, went.
+@ Vieraat tulivat kello kuusi. = The guests came at six. || The guests left at six. || The guests came at nine.
+- Vieraat | vieras | the guests | Viera|a:st:s → a|t:pl
+- tulivat | tulla | came | tul|i:past|vat:p6
+-! kello | kello | at (o'clock)
+@ Tulitko bussilla? = Did you come by bus? || Did you come by train? || Are you coming by bus?
+- Tulitko | tulla | did you come | Tul|i:past|t:p2|ko:ko
+- bussilla | bussi | by bus | bussi|lla:ade::by
+? Tulitteko junalla? = Did you come by train?
+@ Tulimme, ja juna oli ajoissa. = Yes, we did, and the train was on time. || Yes, we did, but the train was late. || Yes, they did, and the train was on time.
+- Tulimme | tulla | we came | Tul|i:past|mme:p4
+- ajoissa | on time
+@ En mene tänään töihin, koska tulin kotiin vasta aamulla. = I'm not going to work today, because I didn't get home until this morning. || I'm not going to school today, because I didn't get home until this morning. || I'm going to work today, although I didn't get home until this morning.
+-! En | ei | I'm not | E|n:p1
+- mene | mennä | going
+- tulin | tulla | I came | tul|i:past|n:p1
+- kotiin | koti | home | koti|in:ill::to
+- vasta | not until
+ph 0-1 neg I'm not going
+
+## c7g3 | went
+@ Menin aamulla pyörällä töihin. = I cycled to work in the morning. || I went to work by bus in the morning. || I cycled home in the morning.
+- Menin | mennä | I went | Men|i:past|n:p1
+@ Menitkö eilen myöhään nukkumaan? = Did you go to bed late yesterday? || Did you get up late yesterday? || Are you going to bed late today?
+- Menitkö | mennä | did you go | Men|i:past|t:p2|kö:ko
+- nukkumaan | nukkua | to sleep | nukku|ma:inf|an:ill::to (do)
+@ Pekka meni kauppaan, mutta se oli jo kiinni. = Pekka went to the shop, but it was already closed. || Pekka went to the shop, but it was still open. || Pekka went to the library, but it was already closed.
+- meni | mennä | went | men|i:past
+- se | se | it
+-! jo | jo | already
+@ Menimme viikonloppuna elokuviin. = We went to the cinema at the weekend. || We went to the theatre at the weekend. || They went to the cinema at the weekend.
+- Menimme | mennä | we went | Men|i:past|mme:p4
+- elokuviin | elokuva | to the cinema | elokuv|i:pl|in:ill
+@ Menittekö sunnuntaina rannalle? = Did you all go to the beach on Sunday? || Did you all go to the beach on Saturday? || Did you all go to the park on Sunday?
+- Menittekö | mennä | did you go | Men|i:past|tte:p5|kö:ko
+- sunnuntaina | sunnuntai | on Sunday | sunnuntai|na:ess::on (day)
+- rannalle | ranta | to the beach | ra|nn:gr:nt → nn:softened|a|lle:all::to
+@ Anna ja Mikko menivät kesällä naimisiin. = Anna and Mikko got married in the summer. || Anna and Mikko got married in the winter. || Anna and Mikko are getting married in the summer.
+- menivät | mennä | went | men|i:past|vät:p6
+- naimisiin | married
+! mennä naimisiin :: To get married is mennä naimisiin in Finnish. Learn the two words together.
+
+## c7g4 | I had
+@ Minulla oli eilen syntymäpäivä. = It was my birthday yesterday. || It's my birthday today. || It was his birthday yesterday.
+- Minulla | minä | I had | Min|u:st:ä → u|lla:ade::(owner)
+- oli | olla | was | ol|i:past
+ph 0-1 poss I had
+! minulla oli :: I had is minulla oli. Only the verb changes from minulla on, I have.
+@ Meillä oli kiva viikonloppu. = We had a nice weekend. || We had a boring weekend. || They had a nice weekend.
+- Meillä | me | we had | Mei:st:me → mei|llä:ade::(owner)
+- viikonloppu | weekend
+ph 0-1 poss we had
+@ Oliko sinulla hauska loma? = Did you have a fun holiday? || Did you have a long holiday? || Did he have a fun holiday?
+- Oliko | olla | was | Ol|i:past|ko:ko
+- sinulla | sinä | you had | sin|u:st:ä → u|lla:ade::(owner)
+- hauska | fun
+@ Minulla ei ole nyt kiire, mutta aamulla oli. = I'm not in a hurry now, but I was in the morning. || I'm in a hurry now, but I wasn't in the morning. || I'm not hungry now, but I was in the morning.
+- Minulla | minä | I have | Min|u:st:ä → u|lla:ade::(owner)
+-! ei | ei | not
+- ole | olla | have | ol|e:st:la → e
+- kiire | a hurry
+- oli | olla | was | ol|i:past
+ph 0-2 poss I don't have

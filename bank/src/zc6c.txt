@@ -23,7 +23,7 @@
 - puuhun | puu | into the tree | puu|hun:ill::into
 ? Mihin menet? = Where are you going?
 @ Menen kirjastoon. = I'm going to the library. || I'm at the library. || I'm coming from the library.
-- Mihin | mikä | where to | Mi|hin:ill::to
+- Mihin | mikä | where to | Mi:st:mikä → mi|hin:ill::to
 
 ## c6c2 | missä: in
 @ Juusto on jääkaapissa. = The cheese is in the fridge. || The cheese goes into the fridge. || The juice is in the fridge.

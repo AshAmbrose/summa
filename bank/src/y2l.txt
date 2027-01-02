@@ -37,13 +37,13 @@
 ## y2l-b | people
 @ Mennäänkö leffaan? = Shall we go to the movies? || Are we going to a café? || We went to the movies.
 ~ Menemmekö elokuviin?
-- Mennäänkö | mennä | shall we go | Men|nään:pass:-nään:we (spoken)|kö:ko
+- Mennäänkö | mennä | shall we go | Men|nään:pass:-nään:let's / shall we|kö:ko
 - leffaan | leffa | to the movies | leffa|an:ill
 ! Shall we :: Spoken Finnish uses the passive for we: mennään, let's go; mennäänkö, shall we go?
 ! Leffa :: leffa is the spoken word for elokuva, a film.
 @ Mennään leffaan huomenna, mulla on vapaapäivä. = Let's go to the movies tomorrow, I've got a day off. || Let's go to the movies tomorrow, I've got work. || Let's go to a café tomorrow, I've got a day off.
 ~ Mennään elokuviin huomenna, minulla on vapaapäivä.
-- Mennään | mennä | let's go | Men|nään:pass:-nään:we (spoken)
+- Mennään | mennä | let's go | Men|nään:pass:-nään:let's / shall we
 - mulla | minä | at me | mu:sp:minu → mu|lla:ade::(owner)
 - vapaapäivä | day off
 ph 3-4 poss I've got
@@ -57,7 +57,7 @@ ph 1-2 neg I don't know
 @ Me ollaan mökillä koko viikonlopun. = We're at the cottage all weekend. || We're at home all weekend. || We were at the cottage all weekend.
 ~ Olemme mökillä koko viikonlopun.
 - Me | we
-- ollaan | olla | we are | ol|laan:pass:-laan:we (spoken)
+- ollaan | olla | we are | ol|laan:pass:-laan:let's / shall we
 ! Me ollaan :: In speech, me + the passive replaces the we-form: me ollaan, me mennään.
 
 ## y2l-c | people
@@ -85,5 +85,5 @@ ph 0-1 neg not yet
 ! Spoken verbs :: haluan → haluun, nähdä → nähä. A d between vowels often disappears in speech.
 @ Nähään huomenna! = See you tomorrow! || See you next week! || We saw each other yesterday!
 ~ Nähdään huomenna!
-- Nähään | nähdä | see you | Nähää:sp:nähdää → nähää|n:pass:-n:we (spoken)
+- Nähään | nähdä | see you | Nähää:sp:nähdää → nähää|n:pass:-n:let's / shall we
 ! See you :: nähdään (spoken nähään), literally we'll see each other, is the usual see you.

@@ -1,0 +1,107 @@
+// Chapter 7, unit c7b: getting there (vehicles, leaving and arriving, tickets). Our own sentences.
+# c7b | Getting there
+
+## c7b1 | going by | flat
+@ Menen töihin junalla. = I go to work by train. || I go to work by bus. || I go home by train.
+- Menen | mennä | I go | Men|e:st:nä → e|n:p1
+- junalla | juna | by train | juna|lla:ade::by
+! By train :: To say how you travel, add -lla or -llä to the vehicle: junalla (by train), bussilla (by bus).
+@ Liisa menee kotiin taksilla. = Liisa is going home by taxi. || Liisa is going to work by taxi. || Liisa is going home by bus.
+- menee | mennä | is going | men|e:st:nä → e|e:p3
+- kotiin | koti | home | koti|in:ill::to
+- taksilla | taksi | by taxi | taksi|lla:ade::by
+@ Mikko menee kouluun metrolla. = Mikko goes to school by metro. || Mikko goes to work by metro. || Mikko goes to school by tram.
+- menee | mennä | goes | men|e:st:nä → e|e:p3
+- metrolla | metro | by metro | metro|lla:ade::by
+@ Menemme saareen veneellä. = We're going to the island by boat. || We're going to the island by plane. || We're coming from the island by boat.
+- Menemme | mennä | we are going | Men|e:st:nä → e|mme:p4
+- saareen | saari | to the island | saar|e:st:i → e|en:ill::to
+- veneellä | vene | by boat | ven|ee:st:e → ee|llä:ade::by
+! veneellä :: Most words that end in -e, such as vene, get a second e before the ending: veneellä.
+@ Anna menee keskustaan ratikalla. = Anna is going to the city centre by tram. || Anna is going to the city centre by train. || Anna is coming from the city centre by tram.
+- menee | mennä | is going | men|e:st:nä → e|e:p3
+- keskustaan | keskusta | to the city centre | keskusta|an:ill::to
+- ratikalla | ratikka | by tram | rati|k:gr:kk → k:softened|a|lla:ade::by
+! ratikka :: Ratikka is the everyday word for a tram. The longer, more formal word is raitiovaunu.
+
+## c7b2 | leaving and arriving
+@ Juna lähtee kohta. = The train is leaving soon. || The train is arriving soon. || The bus is leaving soon.
+- lähtee | lähteä | is leaving | lähte|e:p3
+- kohta | soon
+@ Laiva saapuu satamaan illalla. = The ship arrives in the harbour in the evening. || The ship leaves the harbour in the evening. || The ship arrives in the harbour in the morning.
+- Laiva | laiva | ship
+- saapuu | saapua | arrives | saapu|u:p3
+- satamaan | satama | in the harbour | satama|an:ill::into
+! saapua :: With saapua (to arrive), you say where to, not where: satamaan (to the harbour), asemalle (to the station).
+@ Lentokone lähtee kello kuusi. = The plane leaves at six. || The plane arrives at six. || The plane leaves at five.
+- Lentokone | lentokone | plane
+-! lähtee | lähteä | leaves | lähte|e:p3
+-! kello | kello | at (o'clock)
+@ Kesällä lennämme Italiaan. = In the summer we're flying to Italy. || In the winter we're flying to Italy. || In the summer we're flying to Spain.
+- lennämme | lentää | we are flying | le|nn:gr:nt → nn:softened|ä|mme:p4
+- Italiaan | Italia | to Italy | Italia|an:ill::to
+! lennämme :: The nt of lentää softens to nn in the me form: lennämme.
+@ Bussi ei lähde vielä. = The bus isn't leaving yet. || The bus is already leaving. || The bus isn't arriving yet.
+-! ei | ei | isn't
+- lähde | lähteä | leaving
+- vielä | yet
+ph 1-2 neg isn't leaving
+
+## c7b3 | tickets and trips
+@ Minulla ei ole lippua. = I don't have a ticket. || I have a ticket. || I don't have a car.
+-! Minulla | minä | I have | Min|u:st:ä → u|lla:ade::(owner)
+-! ei | ei | don't
+-! ole | olla | have | ol|e:st:la → e
+- lippua | lippu | a ticket | lippu|a:par::(negative)
+ph 0-2 poss I don't have
+@ Minun täytyy ostaa lippu. = I have to buy a ticket. || You have to buy a ticket. || I have to show a ticket.
+-! Minun | minä | I | Min|u:st:ä → u|n:gen::(must)
+-! täytyy | täytyä | have to
+-! ostaa | ostaa | buy
+- lippu | ticket
+ph 0-1 must I have to
+? Täytyykö sinun vaihtaa junaa? = Do you have to change trains?
+@ Täytyy, vaihdan Tampereella. = Yes, I change in Tampere. || No, I don't change in Tampere. || Yes, I get off in Tampere.
+-! Täytyykö | täytyä | do (you) have to | Täytyy|kö:ko
+-! sinun | sinä | you | sin|u:st:ä → u|n:gen::(must)
+- vaihtaa | to change
+- junaa | juna | trains | juna|a:par::(object)
+-! Täytyy | täytyä | yes, I have to
+- vaihdan | vaihtaa | I change | vaih|d:gr:t → d:softened|a|n:p1
+- Tampereella | Tampere | in Tampere | Tamper|ee:st:e → ee|lla:ade::in
+! Täytyy :: Finnish often says yes by repeating the verb from the question: Täytyykö? Täytyy.
+@ Matka kestää kolme tuntia. = The journey takes three hours. || The journey takes two hours. || The journey takes three days.
+- Matka | matka | journey
+- kestää | kestää | takes | kestä|ä:p3
+- tuntia | tunti | hours | tunti|a:par::(after a number, not 1)
+? Miksi olet vielä pysäkillä? = Why are you still at the stop?
+@ Bussi on myöhässä. = The bus is late. || The bus is early. || The train is late.
+-! vielä | vielä | still
+- on | olla | is
+- myöhässä | late
+
+## c7b4 | on the way
+@ Isä ajaa töihin, mutta äiti menee bussilla. = Dad drives to work, but Mum goes by bus. || Mum drives to work, but Dad goes by bus. || Dad drives to work, but Mum goes by train.
+- ajaa | ajaa | drives | aja|a:p3
+- menee | mennä | goes | men|e:st:nä → e|e:p3
+@ En mene bussilla. Menen kävellen. = I'm not going by bus. I'm walking. || I'm not walking. I'm going by bus. || We're not going by bus. We're walking.
+-! En | ei | I'm not | E|n:p1
+- mene | mennä | going
+- Menen | mennä | I'm going | Men|e:st:nä → e|n:p1
+- kävellen | kävellä | on foot
+ph 0-1 neg I'm not going
+! kävellen :: Kävellen means on foot. It comes from the verb kävellä, to walk, and does not take -lla.
+@ Pekka matkustaa Ouluun lentokoneella, koska matka on pitkä. = Pekka is going to Oulu by plane because it's a long way. || Pekka is going to Oulu by train because it's a long way. || Pekka is going to Oulu by plane because it's cheap.
+- matkustaa | matkustaa | is travelling | matkusta|a:p3
+- Ouluun | Oulu | to Oulu | Oulu|un:ill::to
+- lentokoneella | lentokone | by plane | lentokon|ee:st:e → ee|lla:ade::by
+- on | olla | is
+- pitkä | long
+! lentokone :: Words ending in -kone (machine) change to -konee- before most endings: lentokone, lentokoneella.
+@ Ville juoksee pysäkille, koska hän on myöhässä. = Ville is running to the stop because he's late. || Ville is walking to the stop because he's late. || Ville is running to the shop because he's late.
+- juoksee | juosta | is running | juo|kse:st:sta → kse|e:p3
+- pysäkille | pysäkki | to the stop | pysä|k:gr:kk → k:softened|i|lle:all::to
+- hän | he / she
+@ Matkustatko usein junalla? = Do you often travel by train? || Do you often travel by bus? || Does she often travel by train?
+- Matkustatko | matkustaa | do you travel | Matkusta|t:p2|ko:ko
+- usein | often

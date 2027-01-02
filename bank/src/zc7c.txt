@@ -1,0 +1,94 @@
+// Chapter 7, unit c7c: words ending in -e and -nen. Our own sentences.
+# c7c | Words like huone and nainen
+
+## c7c1 | words ending in -e | flat
+@ Huoneen seinät ovat valkoiset. = The walls of the room are white. || The walls of the room are yellow. || The doors of the room are white.
+- Huoneen | huone | of the room | Huon|ee:st:e → ee|n:gen
+! Words ending in -e :: Before most endings the final e becomes ee: huone, huoneen (of the room). Perhe, vene and kone work the same way.
+@ Huoneessa on kaksi sänkyä. = There are two beds in the room. || There are three beds in the room. || There are two chairs in the room.
+- Huoneessa | huone | in the room | Huon|ee:st:e → ee|ssa:ine::in
+- sänkyä | sänky | beds | sänky|ä:par::(after a number, not 1)
+@ Koira istuu veneessä. = The dog is sitting in the boat. || The cat is sitting in the boat. || The dog is sleeping in the boat.
+- istuu | istua | is sitting | istu|u:p3
+- veneessä | vene | in the boat | ven|ee:st:e → ee|ssä:ine::in
+@ Laita sukat koneeseen. = Put the socks in the machine. || Take the socks out of the machine. || Put the shirts in the machine.
+- koneeseen | kone | into the machine | kon|ee:st:e → ee|seen:ill::into
+! kone :: Kone is a machine, and in everyday speech it can also mean a plane or a computer.
+@ Liisa kirjoittaa kirjettä. = Liisa is writing a letter. || Liisa is reading a letter. || I'm writing a letter.
+- kirjoittaa | kirjoittaa | is writing | kirjoitta|a:p3
+- kirjettä | kirje | a letter | kirje|ttä:par::(object)
+! -tta and -ttä :: In the partitive, words ending in -e usually add -tta or -ttä straight after the e: kirje, kirjettä.
+? Mikä sinun osoitteesi on? = What's your address?
+@ En muista osoitetta. = I don't remember the address. || I remember the address. || I don't remember the number.
+-! En | ei | I don't | E|n:p1
+- muista | muistaa | remember
+- osoitetta | osoite | the address | osoite|tta:par::(negative)
+- osoitteesi | osoite | your address | osoi|tt:gr:t → tt:strengthened|ee:st:e → ee|si:px2
+ph 0-1 neg I don't remember
+! osoite :: Osoite gets a second t before most endings (osoitteesi, your address), but not in the partitive: osoitetta.
+
+## c7c2 | perhe, family
+@ Perheen auto on pihalla. = The family's car is in the yard. || The family's car is in the street. || The family's bike is in the yard.
+- Perheen | perhe | the family's | Perh|ee:st:e → ee|n:gen
+@ Meidän perheessämme on viisi ihmistä. = There are five people in our family. || There are four people in our family. || There are five people in their family.
+- Meidän | me | our | Mei:st:me → mei|dän:gen
+- perheessämme | perhe | in our family | perh|ee:st:e → ee|ssä:ine::in|mme:px4
+! Meidän perheessämme :: With meidän (our), the word also takes -mme in written Finnish. In speech people often leave it out: meidän perheessä.
+@ Mikko soittaa illalla perheelle. = Mikko is ringing his family in the evening. || Mikko is ringing his family in the morning. || Mikko is ringing a friend in the evening.
+- soittaa | soittaa | is ringing | soitta|a:p3
+- perheelle | perhe | his family | perh|ee:st:e → ee|lle:all::to
+! soittaa :: Soittaa means to play an instrument, and also to phone. The person you phone takes -lle.
+@ Autamme naapurin perhettä. = We're helping the neighbour's family. || The neighbour's family is helping us. || We're helping the neighbour's child.
+- Autamme | auttaa | we're helping | Au|t:gr:tt → t:softened|a|mme:p4
+- naapurin | naapuri | the neighbour's | naapuri|n:gen
+- perhettä | perhe | family | perhe|ttä:par::(object)
+? Onko naapurin perheellä koira? = Does the neighbour's family have a dog?
+@ Ei ole, mutta heillä on hevonen. = No, but they have a horse. || Yes, and they have a horse too. || No, but they have a cat.
+-! Ei | ei | no
+-! ole | olla | does | ol|e:st:la → e
+- hevonen | horse
+- perheellä | perhe | family | perh|ee:st:e → ee|llä:ade::(owner)
+ph 0-1 neg no, they don't
+
+## c7c3 | words ending in -nen
+@ Tuo nainen on lääkäri. = That woman is a doctor. || That man is a doctor. || That woman is a teacher.
+- nainen | woman
+@ Naisen takki on punainen. = The woman's coat is red. || The man's coat is red. || The woman's coat is blue.
+- Naisen | nainen | the woman's | Nai|se:st:nen → se|n:gen
+! -nen words :: Before most endings -nen changes to -se-: nainen, naisen (the woman's).
+? Kuka tuo on? = Who's that?
+@ En tiedä. En tunne tuota naista. = I don't know. I don't know that woman. || I know. I know that woman. || I don't know. I don't know that man.
+-! En | ei | I don't | E|n:p1
+- tunne | tuntea | know
+-! tiedä | tietää | know | tie|d:gr:t → d|ä
+-! tuota | tuo | that | tuo|ta:par::(object)
+- naista | nainen | woman | nai|s:st:nen → s|ta:par::(object)
+ph 0-1 neg I don't know
+ph 2-3 neg I don't know
+! tietää and tuntea :: Tietää is to know a fact, and tuntea is to know a person.
+@ Tyttö silittää hevosta. = The girl is stroking the horse. || The boy is stroking the horse. || The girl is stroking the dog.
+- silittää | silittää | is stroking | silittä|ä:p3
+- hevosta | hevonen | the horse | hevo|s:st:nen → s|ta:par::(object)
+! hevosta :: In the partitive -nen changes to -s-, and then comes -ta or -tä: hevonen, hevosta.
+@ Sari on todella mukava ihminen. = Sari is a really nice person. || Sari is a really quiet person. || Sari isn't a very nice person.
+- Sari | Sari | Sari
+- ihminen | person
+@ Kaupassa on vain kaksi ihmistä. = There are only two people in the shop. || There are only ten people in the shop. || There are only two people in the café.
+
+## c7c4 | describing word and noun
+@ Asumme punaisessa talossa. = We live in a red house. || We live in a white house. || They live in a red house.
+- punaisessa | punainen | red | punai|se:st:nen → se|ssa:ine::(matching)
+! Matching endings :: A describing word takes the same case as its noun: punainen talo, punaisessa talossa.
+@ Pienessä huoneessa on iso ikkuna. = There is a big window in the small room. || There is a small window in the big room. || There is a big door in the small room.
+@ Anna asuu suomalaisessa perheessä. = Anna lives with a Finnish family. || Anna lives with a Swedish family. || Anna works for a Finnish family.
+- suomalaisessa | suomalainen | Finnish | suomalai|se:st:nen → se|ssa:ine::(matching)
+- perheessä | perhe | a family | perh|ee:st:e → ee|ssä:ine::in
+@ Hae tuoli toisesta huoneesta. = Fetch a chair from the other room. || Take a chair to the other room. || Fetch a table from the other room.
+- Hae | hakea | fetch
+- toisesta | toinen | the other | toi|se:st:nen → se|sta:ela::(matching)
+- huoneesta | huone | room | huon|ee:st:e → ee|sta:ela::from
+! toinen :: Toinen means second, and also other. It follows the -nen pattern: toisesta.
+@ Mikko puhuu suomalaisen naisen kanssa. = Mikko is talking with a Finnish woman. || Mikko is talking with a Finnish man. || Mikko is talking with a Swedish woman.
+- suomalaisen | suomalainen | Finnish | suomalai|se:st:nen → se|n:gen::(matching)
+- naisen | nainen | woman | nai|se:st:nen → se|n:gen
+-! puhuu | puhua | is talking | puhu|u:p3

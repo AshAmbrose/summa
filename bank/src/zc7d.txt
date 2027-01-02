@@ -1,0 +1,106 @@
+// Chapter 7, unit c7d: words that end in -i. Our own sentences.
+# c7d | Words that end in -i
+
+## c7d1 | newer words keep i | flat
+@ Hotelli on keskustassa. = The hotel is in the town centre. || The bank is in the town centre. || The hotel is outside the town centre.
+- Hotelli | hotel
+- keskustassa | keskusta | in the town centre | keskusta|ssa:ine::in
+! Newer words keep i :: Many newer words keep their i before an ending: hotelli, hotellin, hotellissa.
+@ Juomme kahvia torilla. = We're drinking coffee at the market square. || We're drinking tea at the market square. || We're buying coffee at the market square.
+- Juomme | juoda | we're drinking | Juo|mme:p4
+- torilla | tori | at the market square | tori|lla:ade::at
+@ Hotellin aamiainen on hyvä. = The hotel's breakfast is good. || The hotel's breakfast is expensive. || The café's breakfast is good.
+- Hotellin | hotelli | the hotel's | Hotelli|n:gen
+- aamiainen | breakfast
+@ Pankissa on pitkä jono. = There's a long queue at the bank. || There's a short queue at the bank. || There's a long queue at the post office.
+- Pankissa | pankki | at the bank | Pan|k:gr:kk → k:softened|i|ssa:ine::in
+- jono | queue
+ph 0-1 exist there is
+! pankissa :: The word keeps its i, but kk still becomes a single k: pankki, pankissa.
+@ Kaupungissa on kaksi hotellia. = There are two hotels in the town. || There are two banks in the town. || There are three hotels in the town.
+- Kaupungissa | kaupunki | in the town | Kaupu|ng:gr:nk → ng:softened|i|ssa:ine::in
+- hotellia | hotelli | hotels | hotelli|a:par::(after a number, not 1)
+ph 0-1 exist there are
+ph 2-3 num two hotels
+
+## c7d2 | i changes to e
+@ Sauna on järven rannalla. = The sauna is by the lake. || The sauna is by the sea. || The cottage is by the lake.
+- järven | järvi | the lake's | järv|e:st:i → e|n:gen
+- rannalla | ranta | on the shore | ra|nn:gr:nt → nn:softened|a|lla:ade::on
+! järvi, järven :: Many older Finnish words change the final i to e before an ending: järvi, järven. It helps to learn the two forms together.
+@ Saarella on pieni mökki. = There is a small cottage on the island. || There is a big cottage on the island. || There is a small sauna on the island.
+- Saarella | saari | on the island | Saar|e:st:i → e|lla:ade::on
+- mökki | cottage
+ph 0-1 exist there is
+@ En ui meressä talvella. = I don't swim in the sea in winter. || I don't swim in the sea in summer. || I don't swim in the lake in winter.
+-! En | ei | I don't | E|n:p1
+- ui | uida | swim
+- meressä | meri | in the sea | mer|e:st:i → e|ssä:ine::in
+ph 0-1 neg I don't swim
+? Mikä tuon saaren nimi on? = What's the name of that island?
+@ En tiedä saaren nimeä. = I don't know the name of the island. || I know the name of the island. || I don't know the name of the lake.
+- tuon | tuo | that | tuo|n:gen::(matching)
+- saaren | saari | island's | saar|e:st:i → e|n:gen
+-! En | ei | I don't | E|n:p1
+- tiedä | tietää | know | tie|d:gr:t → d:softened|ä
+- nimeä | nimi | name | nim|e:st:i → e|ä:par::(negative)
+ph 0-1 neg I don't know
+
+## c7d3 | kieli, lehti, pieni, suuri
+@ Suomen kieli on todella kaunis. = The Finnish language is really beautiful. || The Finnish language is really difficult. || The Swedish language is really beautiful.
+- Suomen | Suomi | Finland's | Suom|e:st:i → e|n:gen
+@ Pekka lukee lehteä parvekkeella. = Pekka is reading the paper on the balcony. || Pekka is reading a book on the balcony. || Pekka is reading the paper in the kitchen.
+- lehteä | lehti | the paper | leht|e:st:i → e|ä:par::(object)
+! lehti :: Lehti is a newspaper or magazine, and also a leaf on a tree.
+@ Pienen mökin ovi on auki. = The door of the small cottage is open. || The door of the small cottage is closed. || The window of the small cottage is open.
+- Pienen | pieni | small | Pien|e:st:i → e|n:gen::(matching)
+- mökin | mökki | cottage's | mö|k:gr:kk → k:softened|i|n:gen
+- ovi | door
+! pienen mökin :: A describing word takes the same ending as its noun. Here pieni changes its i to e, but mökki keeps it.
+@ En halua asua suuressa kaupungissa. = I don't want to live in a big city. || I want to live in a big city. || I don't want to live in a small town.
+-! En | ei | I don't | E|n:p1
+- halua | haluta | want
+- asua | to live
+- suuressa | suuri | big | suur|e:st:i → e|ssa:ine::(matching)
+- kaupungissa | kaupunki | city | kaupu|ng:gr:nk → ng:softened|i|ssa:ine::in
+ph 0-1 neg I don't want
+
+## c7d4 | uusi, vesi, käsi, vuosi
+@ Uuden hotellin sauna on iso. = The new hotel's sauna is big. || The old hotel's sauna is big. || The new hotel's sauna is small.
+- Uuden | uusi | new | Uu|de:st:si → de|n:gen::(matching)
+- hotellin | hotelli | hotel's | hotelli|n:gen
+! uusi, uuden :: Some words ending in -si change more: si becomes de before -n, as in uusi, uuden. Vesi, veden and käsi, käden work the same way.
+@ Aino opiskelee uutta kieltä. = Aino is studying a new language. || Aino is teaching a new language. || Aino is studying an old language.
+- opiskelee | opiskella | is studying | opiskel|e:st:la → e|e:p3
+- uutta | uusi | new | uu|t:st:si → t|ta:par::(matching)
+- kieltä | kieli | language | kiel:st:kieli → kiel|tä:par::(object)
+! uutta kieltä :: In the partitive uusi becomes uutta, and kieli drops its i: kieltä.
+@ Lasissa ei ole vettä. = There's no water in the glass. || There's water in the glass. || There's no milk in the glass.
+- Lasissa | lasi | in the glass | Lasi|ssa:ine::in
+-! ei | ei | there isn't
+- ole | olla | be | ol|e:st:la → e
+- vettä | vesi | water | ve|t:st:si → t|tä:par::(negative)
+ph 1-2 neg there isn't
+? Mitä sinulla on kädessä? = What have you got in your hand?
+@ Uuden mökin avain. = The key to the new cottage. || The key to the old cottage. || The door of the new cottage.
+-! Mitä | mikä | what | Mi:st:mikä → mi|tä:par::(object)
+- kädessä | käsi | in your hand | kä|de:st:si → de|ssä:ine::in
+- avain | key
+@ Uusi vuosi alkaa tänään. = The new year starts today. || The new year starts tomorrow. || The new week starts today.
+- vuosi | year
+
+## c7d5 | all mixed
+@ Ostan kahvia ja kaksi banaania. = I'm buying some coffee and two bananas. || I'm buying some tea and two bananas. || I'm buying some coffee and three bananas.
+- banaania | banaani | bananas | banaani|a:par::(after a number, not 1)
+ph 3-4 num two bananas
+@ Pidän talvesta, mutta Mikko pitää kesästä. = I like winter, but Mikko likes summer. || I like summer, but Mikko likes winter. || I like winter, but Mikko likes spring.
+- talvesta | talvi | winter | talv|e:st:i → e|sta:ela::(after pitää)
+- pitää | pitää | likes | pitä|ä:p3
+- kesästä | kesä | summer | kesä|stä:ela::(after pitää)
+! talvesta :: Talvi is an older word, so it changes to talve- before endings: talvesta, talvella.
+@ Kesällä olemme mökillä järven rannalla. = In summer we're at the cottage by the lake. || In winter we're at the cottage by the lake. || In summer we're at the cottage by the sea.
+- olemme | olla | we are | ol|e:st:la → e|mme:p4
+- mökillä | mökki | at the cottage | mö|k:gr:kk → k:softened|i|llä:ade::at
+@ Tuletko kaupunkiin ensi viikolla? = Are you coming to town next week? || Are you coming to town this week? || Are you coming to the cottage next week?
+- kaupunkiin | kaupunki | to town | kaupunki|in:ill::to
+! kaupunkiin :: Before the "into" ending nk stays as it is: kaupunkiin, but kaupungissa.

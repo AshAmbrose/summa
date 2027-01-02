@@ -18,7 +18,7 @@
 
 ## c5e2 | half hours and asking
 @ Mihin aikaan olet kotona? = What time will you be at home? || What time will you be at work? || What time will she be at home?
-- Mihin | mikä | what | Mi|hin:ill::at
+- Mihin | mikä | what | Mi:st:mikä → mi|hin:ill::at
 - aikaan | aika | time | aika|an:ill::at (time)
 - olet | olla | you are / will you be | ol|e:st:la → e|t:p2
 ! Mihin aikaan? :: Mihin aikaan is a neutral way to ask at what time something happens.
