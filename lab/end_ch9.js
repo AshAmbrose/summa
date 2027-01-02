@@ -10,7 +10,7 @@ const WORDS = [w('kampaaja', 'hairdresser', 'a2-2', 'kampaaja', 0), w('kokki', '
  w('tavata', "I'm meeting", 'f1-1', 'tapaan'), w('levätä', 'is resting', 'f2-2', 'lepää'), w('ajatella', 'I think of', 'f4-1', 'ajattelen', 0), w('kuunnella', 'I listen to', 'f3-1', 'kuuntelen'),
  w('luottaa', 'trusts', 'g2-3', 'luottaa'), w('sinä', 'you (after like)', 'g1-2', 'sinusta'), w('kanssa', 'with me', 'g4-1', 'kanssani'),
  w('hinta', 'in the price', 'h3-1', 'hintaan'), w('erikseen', 'separately', 'h3-3', 'erikseen')];
-const REPLY = A.replies(9, [['h1-5', 'On, istu vaan.', 'Kuuluu, kahvi on tuolla.'], ['h2-2', 'Se maksaa kolmetoista euroa.', 'Erikseen, kiitos.'], ['h2-4', 'Kuuluu, kahvi on tuolla.', 'Ottaisin lohikeiton, kiitos.'], ['h3-2', 'On, istu vaan.', 'Syömme täällä, kiitos.'], ['h3-4', 'Syömme täällä, kiitos.', 'On, istu vaan.'], ['h4-2', 'Kuuluu, kahvi on tuolla.', 'Se maksaa kolmetoista euroa.']]);
+const REPLY = A.replies(9, [['h1-5', 'On. Istu vaan.', 'Kuuluu. Kahvi on tuolla.'], ['h2-2', 'Se maksaa kolmetoista euroa.', 'Erikseen, kiitos.'], ['h2-4', 'Kuuluu. Kahvi on tuolla.', 'Ottaisin lohikeiton, kiitos.'], ['h3-2', 'On. Istu vaan.', 'Syömme täällä, kiitos.'], ['h3-4', 'Syömme täällä, kiitos.', 'On. Istu vaan.'], ['h4-2', 'Kuuluu. Kahvi on tuolla.', 'Se maksaa kolmetoista euroa.']]);
 const off = (win = 1) => A.room('#DCE5EA', '#8A97A0', win), desk = (x, y = 172, k = 120) => A.table(x, y, k, '#A8794F'), LUN = A.room('#F4E6CF', '#A8693F', 0);
 const KOK = (x, y, o) => base.P(x, y, '#fff', '#fff', o) + `<path fill="#fff" d="M${x - 16} ${y - 38}q0-14 16-14t16 14v10h-32z"/>`;
 const PIC = [

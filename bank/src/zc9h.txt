@@ -66,7 +66,7 @@ ph 0-1 neg I don't eat
 - hintaan | hinta | in the price | hinta|an:ill::in
 ! kuulua hintaan :: Kuulua hintaan means to be included in the price. Finnish uses the into ending here: hintaan.
 ? Kuuluuko kahvi hintaan? = Is coffee included in the price?
-@ Kuuluu, kahvi on tuolla. = Yes, it is, the coffee is over there. || No, it isn't, but the coffee is over there. || Yes, it is, the tea is over there.
+@ Kuuluu. Kahvi on tuolla. = Yes, it is. The coffee is over there. || No, it isn't, but the coffee is over there. || Yes, it is. The tea is over there.
 -! Kuuluu | kuulua | yes, it's included | Kuulu|u:p3
 - on | olla | is
 - tuolla | over there
@@ -91,7 +91,7 @@ ph 0-1 neg I don't eat
 - paikka | seat
 - vapaa | free
 ? Onko tämä paikka vapaa? = Is this seat free?
-@ On, istu vaan. = Yes, go ahead and sit down. || Yes, go ahead and eat. || No, don't sit there.
+@ On. Istu vaan. = Yes, it is. Go ahead and sit down. || Yes, it is. Go ahead and eat. || No, don't sit there.
 ~ On, istu vain.
 - On | olla | yes, it is
 - istu | istua | sit down

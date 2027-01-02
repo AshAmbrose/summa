@@ -59,6 +59,7 @@ ph 0-2 poss I don't have
 
 ## c8b3 | what will you drink?
 @ Lapset juovat mehua, mutta aikuiset juovat viiniä. = The children are drinking juice, but the adults are drinking wine. || The children are drinking milk, but the adults are drinking wine. || The adults are drinking juice, but the children are drinking water.
+-! viiniä | viini | wine | viini|ä:par::some
 - Lapset | lapsi | the children | Lap|se:st:si → se|t:pl
 - juovat | juoda | are drinking | juo|vat:p6
 - mehua | mehu | juice | mehu|a:par::some
@@ -80,7 +81,7 @@ ph 0-1 neg I don't drink
 ph 4-5 neg I don't like
 @ Mitä haluat juoda, mehua vai vettä? = What would you like to drink, juice or water? || What would you like to drink, juice or milk? || What would she like to drink, juice or water?
 - Mitä | mikä | what | Mi:st:mikä → mi|tä:par::(object)
-- haluat | haluta | you want | halua|t:p2
+- haluat | haluta | you want | halu|a:st:ta → a|t:p2
 - juoda | to drink
 - vai | or
 - vettä | vesi | water | ve|t:st:si → t|tä:par::some

@@ -9,7 +9,7 @@ Summa teaches beginner Finnish (A1) to an English-speaking adult. Each sentence 
 - Write your own. Don't reproduce Suomen mestari 1 or any other textbook, and don't use its characters (Lauri, Tuula, Kalle, Emma, Pedro, Hanna, Olga, Alex). Use names such as Liisa, Mikko, Anna, Pekka, or none.
 - 3 to 8 words. Present tense. Use only grammar from earlier chapters plus what the unit teaches. `grammar-already-taught` in tests/rules.js lists when each form may first be used.
 - Three levels: the first family is easiest (marked `flat`); later ones add time words, mutta, koska, questions.
-- Comma before ja when it joins two complete clauses with their own subjects (Äiti on opettaja, ja isä on lääkäri), none when they share one (Syön ja juon). Source: kielitoimistonohjepankki.fi, "Pilkku päälauseiden välissä". Comma before mutta, koska, kun, että.
+- Comma before ja when it joins two complete clauses with their own subjects (Äiti on opettaja, ja isä on lääkäri), none when they share one (Syön ja juon). Source: kielitoimistonohjepankki.fi, "Pilkku päälauseiden välissä". Comma before koska, kun, että. mutta always gets one too: the older rule, which the ohjepankki ("Pilkku ja mutta, vaan") still allows, even between two words (hyvää, mutta kallista).
 - Don't repeat a sentence that is in the bank: `python3 tools/lookup.py --text "herään"`.
 - British English. Natural translation, not word for word. Clock times and numbers in words.
 

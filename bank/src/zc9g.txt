@@ -88,7 +88,7 @@ ph 0-1 neg I don't trust
 - lounaalle | lounas | to lunch | louna|a:st:s → a|lle:all::to
 ! kanssa :: With me is minun kanssani in standard Finnish. In everyday speech people usually say mun kanssa.
 ? Tuletko kahville? = Are you coming for coffee?
-@ En voi, minulla on kokous. = I can't, I have a meeting. || I can't, you have a meeting. || I can't, I have a lesson.
+@ En voi. Minulla on kokous. = I can't. I have a meeting. || I can't. You have a meeting. || I can't. I have a lesson.
 - voi | voida | can
 -! minulla | minä | I have | min|u:st:ä → u|lla:ade::(owner)
 -! on | olla | have

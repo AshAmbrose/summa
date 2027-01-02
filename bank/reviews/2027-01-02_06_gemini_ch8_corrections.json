@@ -1,0 +1,184 @@
+[
+ {
+  "id": "c8a2-1",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini's correction, applied as it gave it."
+ },
+ {
+  "id": "c8a2-5",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini's correction, applied as it gave it."
+ },
+ {
+  "id": "c8a4-1",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini's correction, applied as it gave it."
+ },
+ {
+  "id": "c8b3-1",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini's correction, applied as it gave it."
+ },
+ {
+  "id": "c8b3-4",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini's correction, applied as it gave it."
+ },
+ {
+  "id": "c8c4-2",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01",
+  "note": "Gemini passed the Finnish apart from the comma before mutta, which it would leave out. Kept: the ohjepankki page Pilkku ja mutta, vaan (kielitoimistonohjepankki.fi/ohje/pilkku-ja-mutta-vaan) says the older rule, always a comma, is still possible, and Summa uses it throughout."
+ },
+ {
+  "id": "c8c4-3",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01",
+  "note": "Gemini passed the Finnish apart from the comma before mutta, which it would leave out. Kept: the ohjepankki page Pilkku ja mutta, vaan (kielitoimistonohjepankki.fi/ohje/pilkku-ja-mutta-vaan) says the older rule, always a comma, is still possible, and Summa uses it throughout."
+ },
+ {
+  "id": "c8d2-2",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini's correction, applied as it gave it."
+ },
+ {
+  "id": "c8d3-2",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini's correction, applied as it gave it."
+ },
+ {
+  "id": "c8d3-3",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini's correction, applied as it gave it."
+ },
+ {
+  "id": "c8e3-3",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini's correction, applied as it gave it."
+ },
+ {
+  "id": "c8e3-5",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini's correction, applied as it gave it."
+ },
+ {
+  "id": "c8f2-1",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini's correction, applied as it gave it."
+ },
+ {
+  "id": "c8f2-5",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini's correction, applied as it gave it."
+ },
+ {
+  "id": "c8g1-2",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini's correction, applied as it gave it."
+ },
+ {
+  "id": "c8g2-1",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini's correction, applied as it gave it."
+ },
+ {
+  "id": "c8g2-5",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini's correction, applied as it gave it."
+ },
+ {
+  "id": "c8g3-1",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini's correction, applied as it gave it."
+ },
+ {
+  "id": "c8g3-4",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini's correction, applied as it gave it."
+ },
+ {
+  "id": "c8g3-5",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini's correction, applied as it gave it."
+ },
+ {
+  "id": "c8g4-3",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini's correction, applied as it gave it."
+ },
+ {
+  "id": "c8h1-2",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini's correction, applied as it gave it."
+ },
+ {
+  "id": "c8h2-4",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini's correction, applied as it gave it."
+ },
+ {
+  "id": "c8h2-5",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini said Kävele or Mene would be more natural here than Kulje; changed to Kävele."
+ },
+ {
+  "id": "c8h3-3",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini's correction, applied as it gave it."
+ },
+ {
+  "id": "c8h4-3",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini's correction, applied as it gave it."
+ }
+]

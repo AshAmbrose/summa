@@ -33,7 +33,7 @@ ph 4-5 num two bananas
 
 ## c8a2 | meat, fish and eggs
 @ Pekka ostaa lihaa ja makkaraa. = Pekka is buying meat and sausage. || Pekka is buying meat and cheese. || I'm buying meat and sausage.
-- Pekka | Pekka
+- Pekka | Pekka | Pekka
 - ostaa | ostaa | is buying | osta|a:p3
 - lihaa | liha | meat | liha|a:par::some
 - makkaraa | makkara | sausage | makkara|a:par::some
@@ -63,7 +63,7 @@ ph 3-4 num six eggs
 - ole | olla | have | ol|e:st:la → e
 - yhtään | yhtään | at all
 -! leipää | leipä | bread | leipä|ä:par::(negative)
-ph 1-2 neg don't
+ph 0-2 poss we don't have
 
 ## c8a3 | kilos and prices
 @ Minun täytyy ostaa kilo perunoita. = I have to buy a kilo of potatoes. || I have to buy a kilo of carrots. || You have to buy a kilo of potatoes.
@@ -95,8 +95,8 @@ ph 0-1 must I have to
 
 ## c8a4 | have we got everything?
 ? Onko meillä maitoa? = Have we got any milk?
-@ Ei ole, minun täytyy käydä kaupassa. = No, I have to go to the shop. || Yes, but I have to go to the shop. || No, you have to go to the shop.
--! minun | minä | I | min|u:st:ä → u|n:gen::(must)
+@ Ei ole. Minun täytyy käydä kaupassa. = No, we don't. I have to go to the shop. || Yes, we do. I have to go to the shop. || No, we don't. You have to go to the shop.
+-! Minun | minä | I | Min|u:st:ä → u|n:gen::(must)
 -! täytyy | täytyä | have to
 -! Onko | olla | do (we) have | On|ko:ko
 - maitoa | maito | any milk | maito|a:par::some

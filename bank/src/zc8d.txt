@@ -27,7 +27,7 @@
 - kuudennessa | kuudes | sixth | kuude|nne:st:s → nne|ssa:ine::on
 ! Counting floors :: Finns count the ground floor as the first floor. A Finnish floor number is therefore one higher than the usual British one.
 ? Onko tämä seitsemäs kerros? = Is this the seventh floor?
-@ Ei ole, tämä on vasta viides. = No, this is only the fifth. || Yes, this is the seventh. || No, this is only the third.
+@ Ei ole. Tämä on vasta viides. = No, it isn't. This is only the fifth. || Yes, it is. This is the seventh. || No, it isn't. This is only the third.
 - seitsemäs | seventh
 - kerros | floor
 -! Ei | ei | it isn't
@@ -52,10 +52,11 @@ ph 1-2 neg isn't
 - toukokuuta | toukokuu | of May | toukokuu|ta:par::(of the month)
 ! Dates :: In a date the day comes first and the month is in the partitive: viides toukokuuta, the fifth of May.
 @ Huomenna on kuudes kesäkuuta. = Tomorrow is the sixth of June. || Today is the sixth of June. || Tomorrow is the sixth of July.
+-! kuudes | kuudes | the sixth
 - kesäkuuta | kesäkuu | of June | kesäkuu|ta:par::(of the month)
 ! Writing dates :: In writing, an ordinal is usually a number with a full stop: 6. kesäkuuta is read kuudes kesäkuuta.
 ? Onko tänään kolmas maaliskuuta? = Is it the third of March today?
-@ Ei ole, tänään on neljäs. = No, today is the fourth. || Yes, today is the third. || No, tomorrow is the fourth.
+@ Ei ole. Tänään on neljäs. = No, it isn't. Today is the fourth. || Yes, it is. Today is the third. || No, it isn't. Tomorrow is the fourth.
 -! Ei | ei | it isn't
 - ole | olla | is | ol|e:st:la → e
 - maaliskuuta | maaliskuu | of March | maaliskuu|ta:par::(of the month)

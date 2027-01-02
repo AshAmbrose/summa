@@ -27,6 +27,7 @@
 
 ## c8f2 | guests and presents
 @ Vieraat tulevat pian, ja minun täytyy siivota. = The guests are coming soon, and I have to tidy up. || The guests are leaving soon, and I have to tidy up. || The guests are coming soon, and I have to cook.
+-! minun | minä | I | min|u:st:ä → u|n:gen::(must)
 - Vieraat | vieras | the guests | Viera|a:st:s → a|t:pl
 - tulevat | tulla | are coming | tul|e:st:la → e|vat:p6
 -! täytyy | täytyä | have to
@@ -45,12 +46,12 @@ ph 0-1 poss I have
 @ Avaa ensin tämä lahja. = Open this present first. || Don't open this present yet. || Open this card first.
 - Avaa | avata | open
 - tämä | this
-@ Ei tarvitse tuoda lahjaa, tule vain! = You don't need to bring a present, just come! || You don't need to bring a cake, just come! || You need to bring a present when you come!
+@ Ei tarvitse tuoda lahjaa. Tule vain! = You don't need to bring a present. Just come! || You don't need to bring a cake. Just come! || You need to bring a present when you come!
 -! Ei | ei | you don't
 - tarvitse | tarvita | need
 - tuoda | to bring
 - lahjaa | lahja | a present | lahja|a:par::(negative)
-- tule | tulla | come
+- Tule | tulla | come
 - vain | just
 ph 0-1 neg you don't need
 

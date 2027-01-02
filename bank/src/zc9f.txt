@@ -38,7 +38,7 @@ ph 0-1 neg I'm not meeting
 - Pakkaan | pakata | I'm packing | Pa|kk:gr:k → kk:strengthened|a|a:st:ta → a|n:p1
 - laukkua | laukku | my bag | laukku|a:par::(object)
 ? Pakkaatko jo? = Are you packing already?
-@ En vielä, lepään ensin. = Not yet, I'm going to rest first. || Not yet, I'm going to eat first. || Yes, but I'm going to rest first.
+@ En vielä. Lepään ensin. = Not yet. I'm going to rest first. || Not yet. I'm going to eat first. || Yes, but I'm going to rest first.
 - Pakkaatko | pakata | are you packing | Pa|kk:gr:k → kk:strengthened|a|a:st:ta → a|t:p2|ko:ko
 -! jo | jo | already
 -! En | ei | no, I'm not | E|n:p1
@@ -76,7 +76,7 @@ ph 1-2 neg isn't resting
 -! Et | ei | you're not | E|t:p2
 - kuuntele | kuunnella | listening to
 - minua | minä | me | min|u:st:ä → u|a:par::(object)
-ph 0-1 neg you're not
+ph 0-1 neg you're not listening to
 
 ## c9f4 | thinking, working, kissing
 @ Ajattelen sinua usein. = I often think of you. || I often think of her. || You often think of me.

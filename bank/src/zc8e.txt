@@ -67,7 +67,7 @@ ph 0-1 neg I don't see
 - Kirkkoa | kirkko | the church | Kirkko|a:par::(opposite)
 - on | olla | there is
 - kahvila | café
-ph 1-2 exist there is
+ph 1-2 exist opposite … there is
 ? Onko koulun lähellä puistoa? = Is there a park near the school?
 @ Ei ole, mutta kirjaston takana on pieni metsä. = No, but there's a small forest behind the library. || Yes, there's a small park behind the library. || No, but there's a small forest behind the museum.
 - Onko | olla | is there | On|ko:ko
@@ -83,7 +83,7 @@ ph 0-1 neg no, there isn't
 - Torin | tori | the market square | Tori|n:gen::(in the middle of)
 - keskellä | in the middle of
 - puu | tree
-ph 1-2 exist there is
+ph 1-2 exist in the middle of … there is
 
 ## c8e4 | everyday life
 @ Kesällä istumme usein talon takana. = In summer we often sit behind the house. || In winter we often sit behind the house. || In summer we often sit in front of the house.

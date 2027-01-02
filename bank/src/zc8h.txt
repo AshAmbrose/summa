@@ -11,7 +11,7 @@
 ! Phone Finnish :: Friends say sä oot for sinä olet (you are) and mä oon for minä olen (I am).
 ? Moi, missä sä oot nyt? = Hi, where are you now?
 @ En mä tiedä. Mä oon ihan eksyksissä. = I don't know. I'm completely lost. || I don't know. She's completely lost. || I know exactly where I am.
-~ En tiedä, olen aivan eksyksissä.
+~ En tiedä. Olen aivan eksyksissä.
 -! En | ei | I don't | E|n:p1
 - mä | minä | I | mä:sp:minä → mä
 - tiedä | tietää | know | tie|d:gr:t → d:softened|ä
@@ -61,16 +61,16 @@ ph 0-1 neg there isn't
 - tässä | tämä | here | tä:st:tämä → tä|ssä:ine
 - vasemmalle | vasen | to the left | vase|mma:st:n → mma|lle:all::to
 ? Käännynks mä tässä vasemmalle? = Do I turn left here?
-@ Älä käänny vielä, mene ensin suoraan. = Don't turn yet, go straight on first. || Turn now, and then go straight on. || Don't turn yet, go back first.
+@ Älä käänny vielä. Mene ensin suoraan. = Don't turn yet. Go straight on first. || Turn now, and then go straight on. || Don't turn yet. Go back first.
 - Älä | don't
 - käänny | kääntyä | turn
 - vielä | yet
-- mene | mennä | go
+- Mene | mennä | go
 - ensin | first
 - suoraan | straight on
 ph 0-1 neg don't turn
-@ Kulje sitten sillan yli. = Then cross the bridge. || Then walk past the bridge. || Then cross the street.
-- Kulje | kulkea | go
+@ Kävele sitten sillan yli. = Then cross the bridge. || Then walk past the bridge. || Then cross the street.
+- Kävele | kävellä | walk
 - sillan | silta | the bridge | si|ll:gr:lt → ll:softened|a|n:gen
 -! yli | yli | over
 
@@ -91,7 +91,7 @@ ph 0-1 neg don't turn
 - tossa | tuo | there | to:sp:tuo → to|ssa:ine
 -! edessä | edessä | ahead
 @ Okei, nyt mä oon sillalla. = Okay, now I'm on the bridge. || Okay, now I'm at the church. || Okay, now she's on the bridge.
-~ Okei, nyt olen sillalla.
+~ Selvä, nyt olen sillalla.
 - Okei | okay
 - nyt | now
 - sillalla | silta | on the bridge | si|ll:gr:lt → ll:softened|a|lla:ade::on
@@ -121,10 +121,10 @@ ph 0-1 neg don't turn
 -! mitään | mikään | any
 -! apteekkia | apteekki | pharmacy | apteekki|a:par::(negative)
 ph 0-2 neg I can't see
-@ Odota siinä, mä tuun sua vastaan. = Wait there, I'll come and meet you. || Wait there, we'll come and meet you. || Don't wait there, I'll come and meet you.
-~ Odota siinä, minä tulen sinua vastaan.
+@ Odota siinä. Mä tuun sua vastaan. = Wait there. I'll come and meet you. || Wait there. We'll come and meet you. || Don't wait there. I'll come and meet you.
+~ Odota siinä. Minä tulen sinua vastaan.
 - Odota | odottaa | wait
 - tuun | tulla | I'll come | tuu:sp:tule → tuu|n:p1
-- sua | sinä | you | su:sp:sinu → su|a:par
+- sua | sinä | you | su:sp:sinu → su|a:par::(with vastaan)
 -! vastaan | vastaan | to meet
 ! tulla vastaan :: Tulla jotakuta vastaan means to come and meet someone on the way. Sua is spoken for sinua.
