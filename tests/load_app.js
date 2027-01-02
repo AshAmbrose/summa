@@ -97,7 +97,7 @@ function loadApp(hostname = 'localhost', search = '') {
   ctx.window = ctx;
   ctx.globalThis = ctx;
   vm.createContext(ctx);
-  for (const file of ['config.js', 'data.js', 'curriculum.js', 'chapters.js', 'bank.js', 'lemma_en.js', 'app.js']) {
+  for (const file of ['config.js', 'data.js', 'curriculum.js', 'chapters.js', 'bank.js', 'lemma_en.js', 'ends/engine.js', 'ends/art.js', 'ends/style.js', 'ends/ch1.js', 'ends/ch2.js', 'app.js']) {
     const code = fs.readFileSync(path.join(ROOT, file), 'utf8');
     vm.runInContext(code, ctx, { filename: file });
   }

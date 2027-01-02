@@ -12,6 +12,6 @@ if ! cmp -s bank.js "$out.bank"; then
 fi
 python3 -m unittest discover -s tests > "$out" 2>&1 || { grep -E "^(FAIL|ERROR|AssertionError)" "$out"; echo "Build tests failed."; exit 1; }
 echo "Build tests pass."
-node --test tests/test_app.js tests/test_content.js > "$out" 2>&1 || { grep -E "^ *not ok|^ +(c[0-9]|rejects|.*to fix)|planted" "$out" | head -60; echo "App or content tests failed."; exit 1; }
+node --test tests/test_app.js tests/test_content.js tests/test_ends.js > "$out" 2>&1 || { grep -E "^ *not ok|^ +(c[0-9]|rejects|.*to fix)|planted" "$out" | head -60; echo "App or content tests failed."; exit 1; }
 echo "App and content tests pass."
 [ "$1" = draft ] || node tools/ready.js ${SUMMA_LIVE:+"$SUMMA_LIVE"}

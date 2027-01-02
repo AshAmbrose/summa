@@ -12,7 +12,7 @@ const hexId = s => Array.from(new TextEncoder().encode(s)).map(b => b.toString(1
 const shuffle = arr => { const a = arr.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const clone = x => JSON.parse(JSON.stringify(x));
 
-let profile = {vocab:{}, topics:{}, rules:{}, gloss:true, flags:[], tested:0, tier:1, path:{}, daily:{}, days:{}, placed:null, english:'uk', at:0};
+let profile = {vocab:{}, topics:{}, rules:{}, gloss:true, flags:[], tested:0, tier:1, path:{free:1}, daily:{}, days:{}, placed:null, english:'uk', at:0};
 const UKUS = [[/\bflats\b/g,'apartments'],[/\bflat\b/g,'apartment'],[/\bMum\b/g,'Mom'],[/\bmum\b/g,'mom'],[/\bcentre\b/g,'center'],[/\bneighbour/g,'neighbor'],[/\btravelling\b/g,'traveling'],[/\bTravelling\b/g,'Traveling'],[/\bcolour/g,'color'],[/\bColour/g,'Color'],[/\bgrey\b/g,'gray'],[/\bthe cinema\b/g,'the movies'],[/\bcinema\b/g,'movie theater'],[/\bshops\b/g,'stores'],[/\bshop\b/g,'store'],[/\bthe bill\b/g,'the check'],[/\ba holiday\b/g,'vacation'],[/\bholiday\b/g,'vacation'],[/\brailway station\b/g,'train station'],[/\bat the weekend\b/g,'on the weekend'],[/\bfavourite/g,'favorite']];
 const enV = s => (profile.english === 'us' && typeof s === 'string') ? UKUS.reduce((a, [r, t]) => a.replace(r, t), s) : s;
 function localize(it){ it.en = enV(it.en); it.alts = (it.alts || []).map(enV); it.literal = enV(it.literal); it.words.forEach(w => { w.gloss = enV(w.gloss); w.rule = enV(w.rule); }); (it.misses || []).forEach(m => { m.title = enV(m.title); m.text = enV(m.text); }); (it.phrases || []).forEach(f => { f.label = enV(f.label); }); if (it.pick && it.pick.meanings) it.pick.meanings = it.pick.meanings.map(enV); return it; }
@@ -399,11 +399,74 @@ function unitState(us){
     const g = u.chapter ? 'ch' : 'y'; if (grp && g !== grp) prevDone = true; grp = g;
     const d = stepsDone(u.id);
     const out = (suIdx >= 0 ? i < suIdx : (u.chapter ? u.chapter < chs : i < sp)) && d < USTEPS.length;
+    // a new chapter also needs the lanterns of the one before
+    const pu = us[i - 1], gate = prevDone && u.chapter && pu && pu.chapter && pu.chapter !== u.chapter && endShut(pu.chapter) ? pu.chapter : 0; if (gate) prevDone = false;
     const open = prevDone || out || d > 0;
-    const st = {u, i, d, open, out, done: d >= USTEPS.length};
+    const st = {u, i, d, open, out, gate: open ? 0 : gate, done: d >= USTEPS.length};
     prevDone = st.done || out; return st;
   });
 }
+
+/* --- the end of a chapter: three lanterns, in ends/ --- */
+const ENDS = {};
+// the page for a chapter, or null if it doesn't have one yet
+function endOf(no){
+  if (!(window.END_CHAPTERS || {})[no]) return null; if (ENDS[no] && ENDS[no].pool === pool) return ENDS[no];
+  window['CH' + no] = window.endData(pool, no); ENDS[no] = window.endOfChapter(no, endApi(no)); ENDS[no].pool = pool; return ENDS[no];
+}
+const endLit = no => ((profile.path && profile.path.ends) || {})[no] || {};
+const endDone = no => { const e = endLit(no); return !!(e.course && e.board && e.story); };
+// path.free: the last chapter that was already open when the lanterns arrived. It stays open, and so does anything before the starting point.
+const endShut = no => { const p = profile.path || {}; return !!(window.END_CHAPTERS || {})[no] && !endDone(no) && no + 1 > Math.max(p.free || 1, p.chStart || 1); };
+function freeUpTo(path){
+  const steps = path.steps || {}, su = CH_UNITS.find(u => u.id === path.startUnit); let n = Math.max(1, path.chStart || 1, (su && su.chapter) || 1);
+  const by = {}; CH_UNITS.forEach(u => (by[u.chapter] = by[u.chapter] || []).push(steps[u.id] || 0));
+  Object.entries(by).forEach(([c, d]) => { if (d.some(x => x > 0)) n = Math.max(n, +c); if (d.every(x => x >= USTEPS.length)) n = Math.max(n, +c + 1); });
+  return n;
+}
+// where you are on the path: a unit, or the end of a chapter
+function nowAt(us){
+  const cur = us.find(s => s.open && !s.done && !s.out), g = us.find(s => s.gate);
+  return g && (!cur || cur.i > g.i) ? {end: g.gate} : {s: cur || us.find(s => s.open && !s.done)};
+}
+const SCORE_W = [0, 1, 1, 2, 3]; // the checkpoint says most about a unit, the new words least
+function unitStrength(uid){
+  let n = 0, t = 0; SCORE_W.forEach((w, k) => { const s = scoreOf(uid, k); if (w && s && s.t) { n += w; t += w * s.best; } });
+  return n ? Math.max(0, Math.min(2, (t / n - .5) * 4)) : 1;
+}
+let endNow = null, endBack = false;
+function endApi(no){
+  return {esc, shuffle, hasVoice: () => canListen(), strength: unitStrength,
+    get app(){ return endHost().shadowRoot.getElementById('app'); },
+    say: (t, rate, tapped) => { if (tapped || !noListen()) speak(t, rate); },
+    toTop: () => { endHost().scrollTop = 0; },
+    lit: () => JSON.parse(JSON.stringify(endLit(no))),
+    save: (st, done) => { const p = P(); p.ends = {...(p.ends || {}), [no]: JSON.parse(JSON.stringify(st))}; if (done) recordLesson(); else saveProfile(); },
+    gate: () => { const u = CH_UNITS.find(x => x.chapter === no + 1); return u && {open: unitState(MERGED).find(s => s.u.id === u.id).open, title: ((window.FWW_DATA.CHAPTERS || {})[no + 1] || {}).fi || u.title}; },
+    next: () => { closeEnd(); const u = CH_UNITS.find(x => x.chapter === no + 1), d = stepsDone(u.id); if (d) { ph = {view: 'path', unit: null}; renderPHome(); } else openStep(u.id, 0); },
+    at: (screen, text) => { endNow = {no, screen, text}; }, close: () => { closeEnd(); ph = {view: 'path', unit: null}; renderPHome(); }};
+}
+// It fills the screen in its own shadow root, so neither side's styles reach the other
+function endHost(){
+  let h = $('endhost'); if (h) return h;
+  h = document.createElement('div'); h.id = 'endhost'; h.setAttribute('role', 'region'); h.setAttribute('aria-label', 'End of chapter');
+  h.attachShadow({mode: 'open'}).innerHTML = `<style>${window.END_CSS}</style><div id="app"></div>`; document.body.appendChild(h);
+  document.documentElement.classList.add('ending'); document.querySelectorAll('header.top,.view').forEach(x => { x.inert = true; });
+  try { history.pushState({end: 1}, ''); endBack = true; } catch (e) { endBack = false; }
+  return h;
+}
+function closeEnd(popped){
+  const h = $('endhost'); if (!h) return; h.remove(); endNow = null; navEpoch++;
+  document.documentElement.classList.remove('ending'); document.querySelectorAll('header.top,.view').forEach(x => { x.inert = false; });
+  if (endBack && !popped) try { history.back(); } catch (e) {} endBack = false;
+}
+function openEnd(no){ const E = endOf(no); if (!E) return; L = null; here = null; E.hub(); }
+// the phone's back button goes to the lanterns first, then to the path
+window.addEventListener('popstate', () => {
+  if (!$('endhost')) return;
+  if (endNow && endNow.screen !== 'hub') { try { history.pushState({end: 1}, ''); } catch (e) {} ENDS[endNow.no].hub(); return; }
+  closeEnd(true); ph = {view: 'path', unit: null}; renderPHome();
+});
 
 /* --- daily goal and streak --- */
 const today = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
@@ -526,15 +589,16 @@ const LM = {
 const YEARS = {1: {place: 'The south coast', level: 'Beginner (A1)'}, 2: {place: 'Lakeland', level: 'Elementary (A2)'}, 3: {place: 'Lapland', level: 'Intermediate (B1)'}};
 const LM_CYCLE = ['lake', 'sauna', 'berries', 'mushrooms', 'moose', 'owl', 'bonfire', 'mokki', 'cat', 'dog', 'train', 'skier', 'snowman'];
 const UNIT_LM = {g1: 'mokki', 't-home': 'dog', g2: 'sauna', 't-people': 'bonfire', g3: 'lake', 't-travel': 'train', g4: 'cat', 't-food': 'berries', g5: 'mushrooms', g6: 'moose', g7: 'owl', g8: 'skier', 't-weather': 'snowman'};
+const u_end = (us, i) => us[i].u.chapter && (us[i + 1] || {u: {}}).u.chapter !== us[i].u.chapter && endOf(us[i].u.chapter);
 function renderPath(v){
-  const us = unitState(unitsFor()), curU = us.find(s => s.open && !s.done && !s.out) || us.find(s => s.open && !s.done);
+  const us = unitState(unitsFor()), now = nowAt(us), curU = now.s;
   v.innerHTML = goalBar() + `<div class="forest" id="forest"></div>`;
   wireGoalBar();
   const f = $('forest'), W = Math.min(f.clientWidth || 360, 520), SIGN = 92, STEP = 86, TOP = 30;
   const nU = us.length, pts = [], signs = [];
   let y = TOP, k = 0;
   const inYear = {}, yearN = {}; us.forEach(s => { yearN[s.u.year] = (yearN[s.u.year] || 0) + 1; });
-  const banners = []; let lastKey = null;
+  const banners = [], ends = []; let lastKey = null;
   us.forEach((s, i) => {
     const yr = s.u.year || 1, iy = inYear[yr] = (inYear[yr] ?? -1) + 1, key = s.u.chapter ? 'c' + s.u.chapter : 'y' + yr;
     if (key !== lastKey) { banners.push({yr, ch: s.u.chapter, extra: !s.u.chapter && yr === 1 && us.some(x => x.u.chapter), y}); y += 96; lastKey = key; }
@@ -542,6 +606,8 @@ function renderPath(v){
     signs.push({s, y, se});
     y += SIGN;
     USTEPS.forEach((st, j) => { const x = W / 2 + W * .26 * Math.sin(k * .85 + .4); pts.push({x, y, s, j, se, st}); y += STEP; k++; });
+    // the last unit of a chapter leads to its lanterns
+    if (u_end(us, i)) { const h = W * 258 / 400; ends.push({no: s.u.chapter, y: y - 14, h, avail: us.filter(x => x.u.chapter === s.u.chapter).every(x => x.done || x.out) || (us[i + 1] || {}).open}); y += h + 30; }
   });
   const H = y + 30, r = rng(7 + nU);
   // season bands with soft transitions
@@ -581,7 +647,7 @@ function renderPath(v){
       : `<div class="yearb" style="top:${b.y + 6}px"><b>Year ${b.yr}</b><span>${esc(Y.place || '')} · ${esc(Y.level || '')}</span></div>`); });
   signs.forEach(g => {
     const s = g.s, sc = USTEPS.map((_, k) => scoreOf(s.u.id, k)).filter(x => x && x.t), avg = sc.length ? Math.round(sc.reduce((a, x) => a + x.best, 0) / sc.length * 100) : null;
-    const status = s.done ? `Complete${avg !== null ? ` · ${avg}% average` : ''}` : s.out ? 'Tested out · open any time' : !s.open ? 'Locked · finish the unit before' : s === curU ? `You're here · step ${s.d + 1} of ${USTEPS.length}` : `${s.d} of ${USTEPS.length} steps done`;
+    const status = s.done ? `Complete${avg !== null ? ` · ${avg}% average` : ''}` : s.out ? 'Tested out · open any time' : s.gate ? 'Locked · light the lanterns first' : !s.open ? 'Locked · finish the unit before' : s === curU ? `You're here · step ${s.d + 1} of ${USTEPS.length}` : `${s.d} of ${USTEPS.length} steps done`;
     html.push(`<div class="sign${s.open ? '' : ' locked'}" style="top:${g.y}px"><span class="sn">${s.done || s.out ? '✓' : s.i + 1}</span><span><b>${esc(s.u.title)}</b><small>${SEASONS[g.se].n} · ${status}</small></span></div>`);
   });
   pts.forEach(p => {
@@ -591,14 +657,18 @@ function renderPath(v){
     const sc = scoreOf(s.u.id, p.j), res = done && sc && sc.t ? `<em class="${sc.best >= .7 ? 'good' : 'meh'}">${sc.r}/${sc.t}</em>` : done && p.j <= 1 && !s.out ? '<em class="good">done</em>' : s.out && !done ? '' : '';
     html.push(`<span class="slabel${nowS ? ' now' : ''}${avail ? '' : ' locked'}" style="top:${p.y - 12}px;${right ? `left:${p.x + 36}px` : `right:${W - p.x + 36}px`}">${esc(stepN(s.u, p.j))}${nowS ? ' · start here' : ''}${res}</span>`);
   });
+  ends.forEach(e => {
+    const E = endOf(e.no), st = endLit(e.no), n = ['course', 'board', 'story'].filter(x => st[x]).length, nowE = now.end === e.no;
+    html.push(`<button class="endc${st.course ? ' lit-c' : ''}${st.board ? ' lit-b' : ''}${st.story ? ' lit-s' : ''}${n === 3 ? ' all' : ''}${nowE ? ' now' : ''}${e.avail ? '' : ' locked'}" style="top:${e.y}px;height:${e.h}px" data-end="${e.no}" ${e.avail ? '' : 'disabled'}>${E.SCENE}<span><b>End of chapter ${e.no}</b><small>${E.card}</small><em>${!e.avail ? 'Finish the units first' : n === 3 ? 'All three lanterns are lit' : n ? `${n} of 3 lanterns lit` : nowE ? 'Light the lanterns · start here' : 'Light the lanterns'}</em></span></button>`);
+  });
   f.style.height = H + 'px'; f.style.width = W + 'px';
   f.innerHTML = `<svg class="scene" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" aria-hidden="true">${svg}</svg>${html.join('')}`;
-  f.onclick = e => { const b = e.target.closest('.stone'); if (!b || b.disabled) return; openStep(b.dataset.u, +b.dataset.k); };
-  const el = f.querySelector('.stone.now'); if (el) setTimeout(() => el.scrollIntoView({block: 'center'}), 60);
+  f.onclick = e => { const c = e.target.closest('.endc'); if (c && !c.disabled) { openEnd(+c.dataset.end); return; } const b = e.target.closest('.stone'); if (!b || b.disabled) return; openStep(b.dataset.u, +b.dataset.k); };
+  const el = f.querySelector('.stone.now,.endc.now'); if (el) setTimeout(() => el.scrollIntoView({block: 'center'}), 60);
 }
 const unitById = id => MERGED.find(x => x.id === id);
 if (typeof location === 'undefined' || ['localhost', '127.0.0.1', ''].includes(location.hostname) || location.search.includes('test=1')) {
-  window.__summaTest = {tables: () => ({verbs: VERB_TABLES, drills: Object.keys(DRILL_NAME)}), queue: () => L ? L.queue.map(i => (i.unit || "") + ":" + i.fi.slice(0, 22)) : [], markSeen: () => L.queue.forEach(i => seen.add(keyOf(i.fi))), openStep: (u, k) => openStep(u, k), pool: () => pool, ace: () => { if (!L) return; L.results = L.queue.slice(0, L.n).map(it => ({it, type: 'read', good: true})); L.i = L.n; nextInLesson(); }, prof: () => JSON.parse(JSON.stringify(profile)), merge: (a, b) => mergeProfiles(normProfile(a), normProfile(b)), normProfile: p => normProfile(p), clean, targetsOf, expandContractions, checkTranslation, unitState: () => unitState(MERGED), unitWordList: id => unitWordList(unitById(id)), paginateWords, wordFormats, pickWordFormat, newPlacement, plQuestion, plAnswer, plFinish, vgap: fi => { const it = pool.find(x => x.fi === fi); return it ? verbGap(it) : null; }, newin: () => CH_UNITS.map(u => u.id + ': ' + newInUnit(u.id).map(x => x.fi + '=' + x.en).join('; ')), vcount: () => pool.filter(i => verbGap(i)).length, check: (fi, a) => { const it = pool.find(x => x.fi === fi); return it ? checkTranslation(it, a).good : null; }};
+  window.__summaTest = {tables: () => ({verbs: VERB_TABLES, drills: Object.keys(DRILL_NAME)}), queue: () => L ? L.queue.map(i => (i.unit || "") + ":" + i.fi.slice(0, 22)) : [], markSeen: () => L.queue.forEach(i => seen.add(keyOf(i.fi))), openStep: (u, k) => openStep(u, k), pool: () => pool, ace: () => { if (!L) return; L.results = L.queue.slice(0, L.n).map(it => ({it, type: 'read', good: true})); L.i = L.n; nextInLesson(); }, prof: () => JSON.parse(JSON.stringify(profile)), merge: (a, b) => mergeProfiles(normProfile(a), normProfile(b)), normProfile: p => normProfile(p), clean, targetsOf, expandContractions, checkTranslation, unitState: () => unitState(MERGED), now: () => nowAt(unitState(MERGED)), setPath: p => { profile.path = p; }, strength: unitStrength, openEnd, end: no => { const E = endOf(no); return E && {W: E.C.WORDS, S: E.C.STORY, R: E.C.REPLY, D: E.DATA, U: E.C.UNITS}; }, unitWordList: id => unitWordList(unitById(id)), paginateWords, wordFormats, pickWordFormat, newPlacement, plQuestion, plAnswer, plFinish, vgap: fi => { const it = pool.find(x => x.fi === fi); return it ? verbGap(it) : null; }, newin: () => CH_UNITS.map(u => u.id + ': ' + newInUnit(u.id).map(x => x.fi + '=' + x.en).join('; ')), vcount: () => pool.filter(i => verbGap(i)).length, check: (fi, a) => { const it = pool.find(x => x.fi === fi); return it ? checkTranslation(it, a).good : null; }};
 }
 function saveScore(uid, k, right, total){ const p = P(); p.scores = p.scores || {}; p.scores[uid] = p.scores[uid] || {}; const old = p.scores[uid][k]; const pct = total ? right / total : 1; if (!old || pct >= old.best) p.scores[uid][k] = {best: pct, r: right, t: total, at: Date.now()}; else p.scores[uid][k] = {...old, at: Date.now()}; saveProfile(); }
 const scoreOf = (uid, k) => profile.path && profile.path.scores && profile.path.scores[uid] && profile.path.scores[uid][k];
@@ -1163,14 +1233,16 @@ function summary(){
   const nextK = L.kind === 'step' && passed && L.step + 1 < USTEPS.length ? L.step + 1 : null;
   let nextU = null;
   if (L.kind === 'step' && passed && nextK === null) { const ix = MERGED.findIndex(u => u.id === L.unit); nextU = ix >= 0 ? MERGED[ix + 1] || null : null; }
+  const toEnd = nextU ? unitState(MERGED).find(s => s.u.id === nextU.id).gate : 0;
   $('ex').innerHTML = `<h3>${esc(L.title)}: done</h3><div class="big" style="white-space:normal;font-size:clamp(28px,8vw,44px)">${right} / ${scored.length}</div>
     ${passMsg ? `<div class="res ${passed ? 'ok' : 'info'}">${esc(passMsg)}</div>` : ''}
     ${reached ? `<div class="res ok">${FLAME} Daily goal reached. ${streak()}-day streak!</div>` : `<p class="small muted">Today: ${Math.min(doneToday(), goal())} of ${goal()} lesson${goal() > 1 ? 's' : ''} · streak ${streak()} day${streak() === 1 ? '' : 's'}</p>`}
     ${review.length ? `<div class="lab" style="margin-top:12px">Worth another look</div><div class="tchips">${review.map(t => `<span class="tp" style="border-color:var(--chg)">${esc(tagN(t))}</span>`).join('')}</div>` : ''}
     ${met.length ? `<details class="more" style="margin-top:12px"><summary>Rules you met (${met.length})</summary><div class="tchips">${met.map(t => `<span class="tp">${esc(tagN(t))}</span>`).join('')}</div></details>` : ''}
-    <div class="row">${nextK !== null ? `<button class="btn pri" id="lnext">Next: ${esc(stepN(unitById(L.unit), nextK))}</button>` : nextU ? `<button class="btn pri" id="lunit">Next unit: ${esc(nextU.title)}</button>` : (L.kind === 'step' && passed) ? '' : `<button class="btn pri" id="lagain">${L.kind === 'step' ? 'Try again' : 'Another lesson like this'}</button>`}<button class="btn" id="lhome">Back to the path</button></div>`;
+    <div class="row">${nextK !== null ? `<button class="btn pri" id="lnext">Next: ${esc(stepN(unitById(L.unit), nextK))}</button>` : toEnd ? `<button class="btn pri" id="lend">Finish chapter ${toEnd}: light the lanterns</button>` : nextU ? `<button class="btn pri" id="lunit">Next unit: ${esc(nextU.title)}</button>` : (L.kind === 'step' && passed) ? '' : `<button class="btn pri" id="lagain">${L.kind === 'step' ? 'Try again' : 'Another lesson like this'}</button>`}<button class="btn" id="lhome">Back to the path</button></div>`;
   const was = {...L};
   if ($('lnext')) $('lnext').onclick = () => openStep(was.unit, nextK);
+  if ($('lend')) $('lend').onclick = () => { L = null; ph = {view: 'path', unit: null}; renderPHome(); openEnd(toEnd); };
   if ($('lunit')) $('lunit').onclick = () => { L = null; openStep(nextU.id, 0); };
   if ($('lagain')) $('lagain').onclick = () => { if (was.kind === 'step') { if (passed) { L = null; ph = {view: 'path'}; renderPHome(); } else openStep(was.unit, was.step); } else startLesson({kind: was.kind, title: was.title, target: was.target}); };
   $('lhome').onclick = () => { L = null; ph = {view: 'path'}; renderPHome(); };
@@ -2041,7 +2113,7 @@ $('v-rules').addEventListener('click', e => {
     const btn = e.target;
     if (!btn.dataset.armed) { btn.dataset.armed = '1'; btn.textContent = 'Tap again to clear your progress'; setTimeout(() => { if (btn.isConnected) { delete btn.dataset.armed; btn.textContent = 'Start over'; } }, 5000); return; }
     const keep = {english: profile.english, gloss: profile.gloss, rules: profile.rules, spoken: profile.spoken, classCh: profile.classCh};
-    profile = {vocab:{}, topics:{}, rules:{}, gloss:true, flags:[], tested:0, tier:1, path:{}, daily:{}, days:{}, placed:null, english:'uk', at:0, ...keep, resetAt: Date.now()};
+    profile = {vocab:{}, topics:{}, rules:{}, gloss:true, flags:[], tested:0, tier:1, path:{free:1}, daily:{}, days:{}, placed:null, english:'uk', at:0, ...keep, resetAt: Date.now()};
     saveProfile();
     try { localStorage.removeItem('fww-skip'); } catch (err) {}
     L = null; ph = {view: 'path', unit: null}; seen.clear();
@@ -2107,6 +2179,8 @@ const normProfile = p => {
   if (path.start !== undefined) path.start = clamp(path.start, 0, Math.max(0, UNITS.length - 1), 0);
   if (path.chStart !== undefined) path.chStart = clamp(path.chStart, 1, 99, 1);
   if (path.startUnit !== undefined && typeof path.startUnit !== 'string') delete path.startUnit;
+  path.free = clamp(path.free, 1, 99, 0) || freeUpTo(path); // progress from before the lanterns: whatever was open stays open
+  if (path.ends !== undefined && (!path.ends || typeof path.ends !== 'object')) delete path.ends;
   const daily = (p.daily && typeof p.daily === 'object') ? {...p.daily} : {};
   if (daily.goal !== undefined) daily.goal = clamp(daily.goal, 1, 10, 1);
   return {vocab: (p.vocab && typeof p.vocab === 'object') ? p.vocab : {}, topics: (p.topics && typeof p.topics === 'object') ? p.topics : {}, rules: (p.rules && typeof p.rules === 'object') ? p.rules : {}, gloss: p.gloss !== false, flags: Array.isArray(p.flags) ? p.flags : [], tested: Number(p.tested) || 0, tier: clamp(p.tier, 1, 3, 1), path, daily, days: (p.days && typeof p.days === 'object') ? p.days : {}, placed: p.placed || null, english: p.english === 'us' ? 'us' : 'uk', spoken: p.spoken !== false, classCh: clamp(p.classCh, 0, 99, 0), resetAt: Number(p.resetAt) || 0, at: Number(p.at) || 0};
@@ -2121,7 +2195,9 @@ function mergeProfiles(a, b){
   const pa = old.path || {}, pb = nw.path || {}, steps = {...(pa.steps || {})}, scores = JSON.parse(JSON.stringify(pa.scores || {}));
   Object.entries(pb.steps || {}).forEach(([u, n]) => { steps[u] = Math.max(steps[u] || 0, n); });
   Object.entries(pb.scores || {}).forEach(([u, ks]) => { scores[u] = scores[u] || {}; Object.entries(ks).forEach(([k, v]) => { const o = scores[u][k]; scores[u][k] = !o || (v.best || 0) >= (o.best || 0) ? v : {...o, at: Math.max(o.at || 0, v.at || 0)}; }); });
-  m.path = {...pa, ...pb, steps, scores};
+  const ends = JSON.parse(JSON.stringify(pa.ends || {}));
+  Object.entries(pb.ends || {}).forEach(([c, e]) => { const o = ends[c] || {}, best = [o.course, e.course].filter(Boolean).sort((x, y) => (y.right || 0) - (x.right || 0))[0]; ends[c] = {...o, ...e, ...(best ? {course: best} : {})}; });
+  m.path = {...pa, ...pb, steps, scores, free: Math.max(pa.free || 1, pb.free || 1), ...(Object.keys(ends).length ? {ends} : {})};
   return m;
 }
 function applyProfile(p){
@@ -2145,6 +2221,7 @@ function context(){
   const view = (location.hash.slice(1) || 'practise');
   const c = {view, width: window.innerWidth};
   if (view === 'practise' && here) { const u = unitById(here.u); if (u) c.lesson = `${u.title} (${u.id}) · step ${here.k + 1}: ${stepN(u, here.k)}`; }
+  if (endNow) { c.lesson = `End of chapter ${endNow.no}${endNow.text ? ' · ' + endNow.text : ''}`; return c; }
   if (view === 'practise' && drillNow) c.exercise = drillNow.startsWith('words:') ? drillNow : 'drill: ' + drillNow;
   else if (view === 'practise' && cur) { c.exercise = cur.type; c.sentence = cur.it.fi; if (cur.answer) c['my answer'] = cur.answer; }
   if (view === 'analyse' && anCur) c.sentence = anCur.fi;
