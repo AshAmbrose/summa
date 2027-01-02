@@ -1,0 +1,177 @@
+[
+ {
+  "id": "c7b2-2",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini's correction, applied as it gave it."
+ },
+ {
+  "id": "c7b2-4",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini's correction, applied as it gave it."
+ },
+ {
+  "id": "c7b4-2",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini's correction, applied as it gave it."
+ },
+ {
+  "id": "c7b4-3",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini's correction, applied as it gave it."
+ },
+ {
+  "id": "c7c2-2",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini's correction, applied as it gave it."
+ },
+ {
+  "id": "c7c3-3",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini's correction, applied as it gave it."
+ },
+ {
+  "id": "c7c3-5",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini's correction, applied as it gave it."
+ },
+ {
+  "id": "c7e2-3",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini's correction, applied as it gave it."
+ },
+ {
+  "id": "c7e2-4",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini's correction, applied as it gave it."
+ },
+ {
+  "id": "c7e2-5",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini's correction, applied as it gave it."
+ },
+ {
+  "id": "c7e3-2",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini's correction, applied as it gave it."
+ },
+ {
+  "id": "c7e4-3",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini's correction, applied as it gave it."
+ },
+ {
+  "id": "c7f1-3",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini called plain helppo more idiomatic than helppoa; changed to its wording."
+ },
+ {
+  "id": "c7f2-2",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini's correction, applied as it gave it."
+ },
+ {
+  "id": "c7f2-3",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini called plain vaikea more idiomatic than vaikeaa; changed."
+ },
+ {
+  "id": "c7f2-4",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini's correction, applied as it gave it."
+ },
+ {
+  "id": "c7f2-5",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini called plain helppo more idiomatic; changed."
+ },
+ {
+  "id": "c7f3-3",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini called plain vaikea more idiomatic; changed."
+ },
+ {
+  "id": "c7f3-4",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Changed to Gemini's more natural word order."
+ },
+ {
+  "id": "c7f4-1",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Changed to the sentence Gemini gave as the natural one."
+ },
+ {
+  "id": "c7g1-5",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Breakdown of ihanan split as Gemini noted."
+ },
+ {
+  "id": "c7h1-4",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Changed to the wording Gemini gave as the usual one."
+ },
+ {
+  "id": "c7h1-5",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini's correction, applied as it gave it."
+ },
+ {
+  "id": "c7h1-6",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini's correction, applied as it gave it."
+ },
+ {
+  "id": "c7h2-5",
+  "verdict": "ok",
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01, with its correction applied",
+  "note": "Gemini's correction, applied as it gave it."
+ }
+]

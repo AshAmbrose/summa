@@ -15,7 +15,7 @@
 -! syntymäpäivää | syntymäpäivä | birthday | syntymäpäivä|ä:par::(greeting)
 - äiti | mum
 ! Wishes :: Good wishes are usually in the partitive: hyvää syntymäpäivää, hyvää yötä.
-@ Kiitos kutsusta, tulemme mielellämme. = Thanks for the invitation, we'd be happy to come. || Thanks for the invitation, but we can't come. || Thanks for the present, we'd be happy to come.
+@ Kiitos kutsusta! Tulemme mielellämme. = Thanks for the invitation! We'd be happy to come. || Thanks for the invitation, but we can't come. || Thanks for the present! We'd be happy to come.
 - Kiitos | kiitos | thanks
 - kutsusta | kutsu | for the invitation | kutsu|sta:ela::for
 - tulemme | tulla | we'll come | tul|e:st:la → e|mme:p4

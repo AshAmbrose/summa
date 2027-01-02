@@ -7,7 +7,7 @@ const WORDS = [w('kirkko', 'church', 'a1-1', 'kirkko', 0), w('sairaala', 'hospit
  w('valkoinen', 'white (more than one)', 'c1-1', 'valkoiset'), w('nainen', "the woman's", 'c3-2', 'naisen', 0),
  w('saari', "the island's", 'd2-4', 'saaren', 0), w('vesi', 'water (after ei ole)', 'd4-3', 'vettä', 0), w('talvi', 'winter (with like)', 'd5-2', 'talvesta'),
  w('tänne', 'to here', 'e2-1', 'tänne', 0), w('vasen', 'to the left', 'e3-2', 'vasemmalle'),
- w('hauska', 'fun (to do)', 'f1-1', 'hauskaa', 0), w('löytää', 'to find', 'f4-1', 'löytää'), w('ehkä', 'maybe', 'f3-3', 'ehkä'),
+ w('hauska', 'fun (to do)', 'f1-1', 'hauskaa', 0), w('löytää', 'to find', 'f3-3', 'löytää'), w('ehkä', 'maybe', 'f3-3', 'ehkä'),
  w('olla', 'were (they)', 'g1-2', 'olivat'), w('tulla', 'came (it)', 'g2-1', 'tuli'), w('mennä', 'I went', 'g3-1', 'menin'), w('kiire', 'hurry', 'g4-4', 'kiire'),
  w('varaus', 'booking', 'h1-2', 'varaus', 0), w('aamiainen', 'breakfast', 'h2-5', 'aamiainen'), w('yhteensä', 'altogether', 'h3-4', 'yhteensä')];
 const REPLY = A.replies(7, [['h1-4', 'Se alkaa seitsemältä.', 'Huone on kolmannessa kerroksessa.'], ['h1-6', 'Kyllä, hissi on tuolla.', 'Se on nimellä Anna Virtanen.'], ['h2-4', 'Ei ole, se on kahden hengen huone.', 'Mä maksan kortilla.'], ['h2-6', 'Kyllä, se on auki iltaisin.', 'Se maksaa kaksisataa euroa.'], ['h3-5', 'Se on kolmannessa kerroksessa.', 'Se alkaa seitsemältä.']]);

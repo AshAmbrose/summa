@@ -18,7 +18,7 @@
 ! Asking about the past :: To ask a question, add -ko or -kö after the person ending: olitte, you were, becomes olitteko, were you.
 ? Olitko eilen saunassa? = Were you in the sauna yesterday?
 @ Olin, ja sauna oli ihanan lämmin. = Yes, I was, and the sauna was lovely and warm. || Yes, I was, but the sauna was cold. || Yes, he was, and the sauna was lovely and warm.
-- ihanan | ihana | lovely
+- ihanan | ihana | lovely | ihana|n:gen
 ! Yes in the past :: Finnish often says yes by repeating the verb: Olitko? Olin.
 
 ## c7g2 | came

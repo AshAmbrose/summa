@@ -77,8 +77,8 @@ ph 3-4 neg I don't have time
 - lomasta | loma | about holidays | loma|sta:ela::about
 ! Kahvitauolla :: The k of tauko drops out before -lla: tauko, tauolla.
 ? Mennäänkö kahville? = Shall we go for coffee?
-@ Nyt en voi, minulla on kiire. = I can't right now, I'm busy. || I can't right now, I'm hungry. || She can't right now, she's busy.
-- Mennäänkö | mennä | shall we go | Men|nään:pass:-nään:we (spoken)|kö:ko
+@ Nyt en voi. Minulla on kiire. = I can't right now. I'm busy. || I can't right now. I'm hungry. || She can't right now. She's busy.
+- Mennäänkö | mennä | shall we go | Men|nään:pass:-nään:let's / shall we|kö:ko
 - kahville | kahvi | for coffee | kahvi|lle:all::for
 - Nyt | now
 - voi | voida | can

@@ -79,7 +79,7 @@ ph 0-1 neg no, it isn't
 @ Annan syntymäpäivä on kahdeksas tammikuuta. = Anna's birthday is on the eighth of January. || Anna's birthday is on the second of January. || Anna's birthday is on the eighth of June.
 - kahdeksas | eighth
 - tammikuuta | tammikuu | of January | tammikuu|ta:par::(of the month)
-@ Syntymäpäiväni ei ole kesällä, se on toinen helmikuuta. = My birthday isn't in summer; it's on the second of February. || My birthday isn't in winter; it's on the second of February. || My birthday isn't in summer; it's on the third of February.
+@ Syntymäpäiväni ei ole kesällä. Se on toinen helmikuuta. = My birthday isn't in summer. It's on the second of February. || My birthday isn't in winter. It's on the second of February. || My birthday isn't in summer. It's on the third of February.
 - ei | ei | isn't
 - toinen | second
 - helmikuuta | helmikuu | of February | helmikuu|ta:par::(of the month)

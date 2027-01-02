@@ -1,0 +1,1194 @@
+[
+ {
+  "id": "c7a1-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7a1-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7a1-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7a1-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7a1-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7a2-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7a2-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7a2-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7a2-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7a2-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7a3-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7a3-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7a3-3",
+  "verdict": "ok",
+  "naturalness": 4,
+  "issues": [
+   "Slightly textbooky: for a film showing at the cinema, Finns more naturally say \"menee\" (\"Elokuvateatterissa menee tänään hyvä elokuva\"), though \"on\" is acceptable at beginner level."
+  ],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7a3-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7a3-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7a4-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7a4-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7a4-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7a4-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7a4-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7b1-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7b1-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7b1-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7b1-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7b1-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7b2-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7b2-2",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "Teaching note overstates the rule: \"With saapua (to arrive), the place takes the 'into' ending\" is too broad because places that use external cases take -lle (e.g., saapua asemalle, saapua lentokentälle)."
+  ],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7b2-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7b2-4",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "In \"lennämme\", the change piece text is \"n\" while the label says \"nt → nn\" (leaving the first \"n\" inside the stem \"len\"). It should be split as \"le\" + \"nn\" (nt → nn) + \"ä\" + \"mme\" to match \"uimarannalla\" and \"rannalla\"."
+  ],
+  "corrected_pieces": "lennämme: le (stem) + nn (change, nt → nn, softened) + ä (stem) + mme (gram, -mme, we)",
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7b2-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7b3-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7b3-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7b3-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7b3-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7b3-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7b4-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7b4-2",
+  "verdict": "fix",
+  "naturalness": 4,
+  "issues": [
+   "Comma splice by Kielitoimiston ohjepankki: two independent main clauses without a conjunction should be separated by a period (or joined with \"vaan\")."
+  ],
+  "corrected_finnish": "En mene bussilla. Menen kävellen.",
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7b4-3",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "Teaching note overstates the rule: \"Words ending in -kone (machine) change to -konee- before an ending\" should say \"before most endings\", since the partitive is \"lentokonetta\" (single e)."
+  ],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7b4-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7b4-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7c1-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7c1-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7c1-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7c1-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7c1-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7c1-6",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7c2-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7c2-2",
+  "verdict": "fix",
+  "naturalness": 4,
+  "issues": [
+   "Colloquial/spoken grammar in a standard Finnish sentence: \"Meidän perheessä\" omits the possessive suffix -mme. Standard Finnish requires \"Meidän perheessämme\" (or \"Perheessämme\")."
+  ],
+  "corrected_finnish": "Meidän perheessämme on viisi ihmistä.",
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7c2-3",
+  "verdict": "ok",
+  "naturalness": 4,
+  "issues": [
+   "Without a possessive suffix (\"perheelleen\"), \"perheelle\" literally means \"to the family\", though it is commonly used this way in everyday Finnish."
+  ],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7c2-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7c2-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7c3-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7c3-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7c3-3",
+  "verdict": "fix",
+  "naturalness": 4,
+  "issues": [
+   "Comma splice: two independent clauses (\"En tiedä\" and \"en tunne tuota naista\") with no conjunction should be separated by a period."
+  ],
+  "corrected_finnish": "En tiedä. En tunne tuota naista.",
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7c3-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7c3-5",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "\"dictionary_form\" for the proper name \"Sari\" is lowercase \"sari\" instead of capitalized \"Sari\" (unlike all other names in the file)."
+  ],
+  "corrected_pieces": "Sari: dictionary_form should be \"Sari\"",
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7c3-6",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7c4-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7c4-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7c4-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7c4-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7c4-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7d1-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7d1-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7d1-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7d1-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7d1-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7d2-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7d2-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7d2-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7d2-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7d3-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7d3-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7d3-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7d3-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7d4-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7d4-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7d4-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7d4-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7d4-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7d5-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7d5-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7d5-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7d5-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7e1-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7e1-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7e1-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7e1-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7e1-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7e2-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7e2-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7e2-3",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "Teaching note overstates the rule: \"siellä is only for being there\" ignores \"käydä siellä\" (visiting there), which is taught in this chapter; also \"siellä\" is lowercase at the start of the sentence."
+  ],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7e2-4",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "In \"Mennäänkö\", the piece \"nään\" is glossed as \"we (spoken)\". Without \"me\", the hortative passive \"Mennäänkö?\" (\"Shall we go?\") is standard written Finnish, not merely spoken Finnish."
+  ],
+  "corrected_pieces": "Mennäänkö: Men (stem) + nään (gram, -nään, let's / shall we) + kö (tone, -kö, question)",
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7e2-5",
+  "verdict": "fix",
+  "naturalness": 4,
+  "issues": [
+   "Comma splice: two independent clauses with no conjunction should be separated by a period or joined with \", ja\"."
+  ],
+  "corrected_finnish": "Tuolla on penkki. Voimme istua siihen.",
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7e3-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7e3-2",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "In \"vasemmalle\" (dictionary_form \"vasen\"), the stem is given as \"vasem\" and the change as \"ma\" (n → ma), but \"vasen\" has no \"m\". The stem is \"vase\" and the change is \"mma\" (n → mma)."
+  ],
+  "corrected_pieces": "vasemmalle: vase (stem) + mma (change, n → mma, stem) + lle (role, -lle, to)",
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7e3-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7e3-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7e3-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7e4-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7e4-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7e4-3",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "Punctuation error: a declarative answer clause (\"Käyn\") and a separate question clause (\"tarvitsetko sieltä jotain?\") should not be joined by a comma under one question mark."
+  ],
+  "corrected_finnish": "Käyn. Tarvitsetko sieltä jotain?",
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7e4-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7e4-5",
+  "verdict": "ok",
+  "naturalness": 4,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7f1-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7f1-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7f1-3",
+  "verdict": "ok",
+  "naturalness": 4,
+  "issues": [
+   "Nominative \"helppo\" (\"Junalla on helppo matkustaa\") is more idiomatic than partitive \"helppoa\", though \"helppoa\" is grammatical."
+  ],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7f1-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7f1-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7f2-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7f2-2",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "In \"tuntia\", the role piece \"-a\" is glossed as \"(after a number, not 1)\", but here it follows the quantifier \"monta\" (many), not a number."
+  ],
+  "corrected_pieces": "tuntia: tunti (stem) + a (role, -a, (after monta))",
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7f2-3",
+  "verdict": "ok",
+  "naturalness": 4,
+  "issues": [
+   "Nominative \"vaikea\" (\"on vaikea herätä\") is more idiomatic than \"vaikeaa\", though \"vaikeaa\" is grammatical."
+  ],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7f2-4",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "Teaching note is stated too narrowly: \"The thing you wait for takes -a or -ä\" omits other partitive endings (-ta/-tä/-tta/-ttä, e.g., \"odotan kirjettä\", \"odotan junaa\"). It should say \"takes the partitive\"."
+  ],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7f2-5",
+  "verdict": "ok",
+  "naturalness": 4,
+  "issues": [
+   "Nominative \"helppo\" is more idiomatic than \"helppoa\", though \"helppoa\" is grammatical."
+  ],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7f3-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7f3-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7f3-3",
+  "verdict": "ok",
+  "naturalness": 4,
+  "issues": [
+   "Nominative \"vaikea\" is more idiomatic than \"vaikeaa\", though \"vaikeaa\" is grammatical."
+  ],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7f3-4",
+  "verdict": "ok",
+  "naturalness": 4,
+  "issues": [
+   "Slightly awkward word order; \"Ainakin on hauskaa matkustaa yhdessä\" or \"Yhdessä on ainakin hauskaa matkustaa\" sounds more natural."
+  ],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7f3-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7f4-1",
+  "verdict": "ok",
+  "naturalness": 3,
+  "issues": [
+   "Slight English calque: Finns more naturally say \"Onko täällä helppo saada taksi?\" (using \"helppo\" and \"saada\" rather than \"helppoa\" and \"löytää taksia\")."
+  ],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7f4-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7f4-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7g1-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7g1-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7g1-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7g1-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7g1-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [
+   "Minor piece inconsistency: \"ihanan\" (dictionary_form \"ihana\") is shown whole as \"plain\" rather than \"ihana\" + \"n\"."
+  ],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7g2-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7g2-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7g2-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7g2-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7g2-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7g3-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7g3-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7g3-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7g3-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7g3-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7g3-6",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7g4-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7g4-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7g4-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7g4-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7h1-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7h1-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7h1-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7h1-4",
+  "verdict": "ok",
+  "naturalness": 4,
+  "issues": [
+   "Slightly formal/calqued; in natural dialogue Finns usually say \"Mikko Korhosen nimellä\" or just \"Mikko Korhonen\"."
+  ],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7h1-5",
+  "verdict": "fix",
+  "naturalness": 4,
+  "issues": [
+   "\"hengen\" (dictionary_form \"henki\") is shown whole as \"plain\" instead of being broken into pieces (nk → ng softening, i → e stem change, -n genitive).",
+   "Minor register mix in spoken Finnish: speakers who say \"Onks\" typically also say \"yhen\" rather than \"yhden\", though mild spoken Finnish can mix them."
+  ],
+  "corrected_pieces": "hengen: he (stem) + ng (change, nk → ng, softened) + e (change, i → e, stem) + n (role, -n, 's / of)",
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7h1-6",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "\"hengen\" (dictionary_form \"henki\") is shown whole as \"plain\" instead of being broken into pieces (nk → ng softening, i → e stem change, -n genitive)."
+  ],
+  "corrected_pieces": "hengen: he (stem) + ng (change, nk → ng, softened) + e (change, i → e, stem) + n (role, -n, 's / of)",
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7h2-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7h2-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7h2-3",
+  "verdict": "ok",
+  "naturalness": 4,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7h2-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7h2-5",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "In \"Mihin\" (dictionary_form \"mikä\"), \"Mi\" is labeled type \"stem\" with null label, inconsistent with \"Millä\" in c7h1-3 where \"Mi\" is type \"change\" with label \"mikä → mi\"."
+  ],
+  "corrected_pieces": "Mihin: Mi (change, mikä → mi, stem) + hin (role, -hin, at)",
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7h2-6",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7h3-1",
+  "verdict": "ok",
+  "naturalness": 4,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7h3-2",
+  "verdict": "ok",
+  "naturalness": 4,
+  "issues": [
+   "For a sauna, \"lämmin\" or \"päällä\" is more idiomatic than \"auki\", though \"auki\" is acceptable for hotel sauna opening hours."
+  ],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7h3-3",
+  "verdict": "ok",
+  "naturalness": 4,
+  "issues": [
+   "For a sauna, \"lämmin\" or \"päällä\" is more idiomatic than \"auki\", though \"auki\" is acceptable for hotel sauna opening hours."
+  ],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7h3-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7h3-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c7h3-6",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ }
+]

@@ -40,7 +40,7 @@
 - tähän | tämä | here | tä:st:tämä → tä|hän:ill::to (this spot)
 - juo | juoda | drink
 ? Mihin lamppu tulee? = Where does the lamp go?
-- Mihin | mikä | where | Mi|hin:ill::to
+- Mihin | mikä | where | Mi:st:mikä → mi|hin:ill::to
 -! tulee | tulla | goes | tul|e:st:la → e|e:p3
 @ Laita se makuuhuoneeseen. = Put it in the bedroom. || Put it in the bathroom. || Take it out of the bedroom.
 - Laita | laittaa | put | Lai|t:gr:tt → t|a

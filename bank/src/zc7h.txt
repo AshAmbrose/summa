@@ -19,16 +19,15 @@ ph 1-2 poss I have
 - nimellä | nimi | name | nim|e:st:i → e|llä:ade::under (the name)
 - on | olla | is
 ? Millä nimellä varaus on? = What name is the booking under?
-@ Se on nimellä Mikko Korhonen. = It's under the name Mikko Korhonen. || It's under the name Mikko Virtanen. || My name isn't Mikko Korhonen.
-- Se | se | it
+@ Mikko Korhosen nimellä. = It's under the name Mikko Korhonen. || It's under the name Mikko Virtanen. || My name isn't Mikko Korhonen.
 - nimellä | nimi | under the name | nim|e:st:i → e|llä:ade::under (the name)
-- Korhonen | Korhonen | Korhonen (surname)
-! nimellä :: A booking is nimellä someone, literally with the name. Nimi (name) changes to nime- before most endings.
+- Korhosen | Korhonen | Korhonen (surname) | Korho|se:st:nen → se|n:gen
+! nimellä :: The booking is in someone's name, so the surname takes -n: Mikko Korhosen nimellä. Nimi (name) changes to nime- before most endings.
 @ Onks se yhden hengen huone? = Is it a single room? || Is it a double room? || Is there a room for one more person?
 ~ Onko se yhden hengen huone?
 - Onks | olla | is | On|ks:ko
 - yhden | yksi | one | yh|de:st:ksi → de|n:gen
-- hengen | henki | person's
+- hengen | henki | person's | he|ng:gr:nk → ng:softened|e:st:i → e|n:gen
 - huone | room
 ! yhden hengen huone :: A single room is literally a room of one person. A double room is kahden hengen huone.
 ? Onks se yhden hengen huone? = Is it a single room?
@@ -61,7 +60,7 @@ ph 0-1 neg it isn't
 - on | olla | is
 - tuolla | over there
 @ Mihin aikaan aamiainen alkaa? = What time does breakfast start? || What time does breakfast end? || What time does the sauna start?
--! Mihin | mikä | what | Mi|hin:ill::at
+-! Mihin | mikä | what | Mi:st:mikä → mi|hin:ill::at
 - aamiainen | breakfast
 ! mihin aikaan :: Mihin aikaan asks at what time. Breakfast is aamiainen or aamupala.
 ? Mihin aikaan aamiainen alkaa? = What time does breakfast start?

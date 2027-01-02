@@ -30,9 +30,10 @@ ph 0-1 neg I don't remember
 ## c7c2 | perhe, family
 @ Perheen auto on pihalla. = The family's car is in the yard. || The family's car is in the street. || The family's bike is in the yard.
 - Perheen | perhe | the family's | Perh|ee:st:e → ee|n:gen
-@ Meidän perheessä on viisi ihmistä. = There are five people in our family. || There are four people in our family. || There are five people in their family.
+@ Meidän perheessämme on viisi ihmistä. = There are five people in our family. || There are four people in our family. || There are five people in their family.
 - Meidän | me | our | Mei:st:me → mei|dän:gen
-- perheessä | perhe | in the family | perh|ee:st:e → ee|ssä:ine::in
+- perheessämme | perhe | in our family | perh|ee:st:e → ee|ssä:ine::in|mme:px4
+! Meidän perheessämme :: With meidän (our), the word also takes -mme in written Finnish. In speech people often leave it out: meidän perheessä.
 @ Mikko soittaa illalla perheelle. = Mikko is ringing his family in the evening. || Mikko is ringing his family in the morning. || Mikko is ringing a friend in the evening.
 - soittaa | soittaa | is ringing | soitta|a:p3
 - perheelle | perhe | his family | perh|ee:st:e → ee|lle:all::to
@@ -56,9 +57,8 @@ ph 0-1 neg no, they don't
 - Naisen | nainen | the woman's | Nai|se:st:nen → se|n:gen
 ! -nen words :: Before most endings -nen changes to -se-: nainen, naisen (the woman's).
 ? Kuka tuo on? = Who's that?
-@ En tiedä, en tunne tuota naista. = I don't know, I don't know that woman. || I don't know, but I know that woman. || I don't know, I don't know that man.
+@ En tiedä. En tunne tuota naista. = I don't know. I don't know that woman. || I know. I know that woman. || I don't know. I don't know that man.
 -! En | ei | I don't | E|n:p1
--! en | ei | I don't | e|n:p1
 - tunne | tuntea | know
 -! tiedä | tietää | know | tie|d:gr:t → d|ä
 -! tuota | tuo | that | tuo|ta:par::(object)
@@ -71,7 +71,7 @@ ph 2-3 neg I don't know
 - hevosta | hevonen | the horse | hevo|s:st:nen → s|ta:par::(object)
 ! hevosta :: In the partitive -nen changes to -s-, and then comes -ta or -tä: hevonen, hevosta.
 @ Sari on todella mukava ihminen. = Sari is a really nice person. || Sari is a really quiet person. || Sari isn't a very nice person.
-- Sari | Sari
+- Sari | Sari | Sari
 - ihminen | person
 @ Kaupassa on vain kaksi ihmistä. = There are only two people in the shop. || There are only ten people in the shop. || There are only two people in the café.
 

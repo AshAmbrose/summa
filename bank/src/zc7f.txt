@@ -11,10 +11,11 @@
 -! on | olla | it's
 -! mukavaa | mukava | nice | mukava|a:par::(opinion)
 - kävellä | to walk
-@ Junalla on helppoa matkustaa. = It's easy to travel by train. || It's difficult to travel by train. || It's easy to travel by bus.
+@ Junalla on helppo matkustaa. = It's easy to travel by train. || It's difficult to travel by train. || It's easy to travel by bus.
 - matkustaa | to travel
 -! on | olla | it's
-- helppoa | helppo | easy | helppo|a:par::(opinion)
+- helppo | easy
+! helppo, vaikea :: Most describing words take the partitive here (on hauskaa matkustaa), but helppo and vaikea usually stay as they are: on helppo matkustaa.
 @ Ei ole kivaa odottaa. = It's no fun to wait. || It's fun to wait. || It's no fun to walk.
 -! Ei | ei | it isn't
 -! ole | olla | is | ol|e:st:la → e
@@ -35,12 +36,12 @@ ph 0-1 neg it isn't
 - syödä | syödä | to eat
 - ravintolassa | ravintola | in a restaurant | ravintola|ssa:ine::in
 @ Bussissa on tylsää istua monta tuntia. = It's boring to sit on a bus for many hours. || It's nice to sit on a bus for many hours. || It's boring to sit on a train for many hours.
-- tuntia | tunti | hours | tunti|a:par::(after a number, not 1)
+-! tuntia | tunti | hours | tunti|a:par::(after monta)
 -! on | olla | it's
 - tylsää | tylsä | boring | tylsä|ä:par::(opinion)
 - istua | to sit
-@ Aamulla on vaikeaa herätä, koska ulkona on pimeää. = It's hard to wake up in the morning because it's dark outside. || It's hard to get to sleep in the evening because it's light outside. || It's hard to wake up in the morning because it's cold outside.
-- vaikeaa | vaikea | hard | vaikea|a:par::(opinion)
+@ Aamulla on vaikea herätä, koska ulkona on pimeää. = It's hard to wake up in the morning because it's dark outside. || It's hard to get to sleep in the evening because it's light outside. || It's hard to wake up in the morning because it's cold outside.
+- vaikea | hard
 - herätä | to wake up
 -! on | olla | it's
 @ Pakkasessa ei ole mukavaa odottaa bussia. = It isn't nice to wait for the bus in the freezing cold. || It's nice to wait for the bus in the warm. || It isn't nice to wait for the train in the freezing cold.
@@ -51,8 +52,8 @@ ph 0-1 neg it isn't
 -! odottaa | odottaa | to wait for
 - bussia | bussi | the bus | bussi|a:par::(object)
 ph 1-2 neg it isn't
-! odottaa bussia :: The thing you wait for takes -a or -ä: odotan bussia, I'm waiting for the bus.
-@ Lentokoneessa ei ole helppoa nukkua, mutta junassa on. = It isn't easy to sleep on a plane, but on a train it is. || It isn't easy to sleep on a train, but on a plane it is. || It's easy to sleep on a plane, but not on a train.
+! odottaa bussia :: The thing you wait for is in the partitive: odotan bussia, I'm waiting for the bus.
+@ Lentokoneessa ei ole helppo nukkua, mutta junassa on. = It isn't easy to sleep on a plane, but on a train it is. || It isn't easy to sleep on a train, but on a plane it is. || It's easy to sleep on a plane, but not on a train.
 - Lentokoneessa | lentokone | on a plane | Lentokon|ee:st:e → ee|ssa:ine::on
 -! ei | ei | it isn't
 -! ole | olla | is | ol|e:st:la → e
@@ -72,16 +73,15 @@ ph 1-2 neg it isn't
 - Rannalla | ranta | on the beach | Ra|nn:gr:nt → nn:softened|a|lla:ade::on
 - vaikka | even though
 ! vaikka :: Vaikka means even though or although. Like koska and jos, it takes a comma before it.
-@ Lauantaina on ehkä vaikeaa löytää parkkipaikkaa. = On Saturday it may be hard to find a parking space. || On Sunday it may be hard to find a parking space. || On Saturday it may be easy to find a parking space.
--! vaikeaa | vaikea | hard | vaikea|a:par::(opinion)
+@ Lauantaina on ehkä vaikea löytää parkkipaikkaa. = On Saturday it may be hard to find a parking space. || On Sunday it may be hard to find a parking space. || On Saturday it may be easy to find a parking space.
 -! on | olla | it is
 - ehkä | maybe
 - löytää | to find
 - parkkipaikkaa | parkkipaikka | a parking space | parkkipaikka|a:par::(object)
-@ On ainakin hauskaa matkustaa yhdessä. = At least it's fun to travel together. || At least it's cheap to travel together. || At least it's fun to travel alone.
+@ Ainakin on hauskaa matkustaa yhdessä. = At least it's fun to travel together. || At least it's cheap to travel together. || At least it's fun to travel alone.
 - matkustaa | to travel
 -! On | olla | it's
-- ainakin | at least
+- Ainakin | at least
 - yhdessä | together
 @ On melkein aina kivaa tulla kotiin. = It's almost always nice to come home. || It's never nice to come home. || It's almost always nice to leave home.
 - kotiin | koti | home | koti|in:ill::to
@@ -90,11 +90,12 @@ ph 1-2 neg it isn't
 - tulla | to come
 
 ## c7f4 | is it?
-@ Onko täällä helppoa löytää taksia? = Is it easy to find a taxi here? || Is it expensive to take a taxi here? || Is it easy to find a bus here?
+@ Onko täällä helppo saada taksi? = Is it easy to find a taxi here? || Is it expensive to take a taxi here? || Is it easy to find a bus here?
 -! Onko | olla | is it | On|ko:ko
 - täällä | here
-- taksia | taksi | a taxi | taksi|a:par::(object)
-! Onko…? :: To ask whether something is easy or hard, start with onko: Onko helppoa…? Is it easy to…?
+- saada | to get
+- taksi | a taxi
+! Onko…? :: To ask whether something is easy or hard, start with onko: Onko helppo…? Is it easy to…?
 ? Onko kivaa asua Helsingissä? = Is it nice to live in Helsinki?
 @ On, mutta aika kallista. = Yes, but quite expensive. || No, it's too expensive. || Yes, and quite cheap.
 -! On | olla | yes, it is

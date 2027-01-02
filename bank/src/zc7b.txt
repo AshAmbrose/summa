@@ -32,13 +32,13 @@
 - Laiva | laiva | ship
 - saapuu | saapua | arrives | saapu|u:p3
 - satamaan | satama | in the harbour | satama|an:ill::into
-! saapua :: With saapua (to arrive), the place takes the "into" ending: satamaan, literally into the harbour.
+! saapua :: With saapua (to arrive), you say where to, not where: satamaan (to the harbour), asemalle (to the station).
 @ Lentokone lähtee kello kuusi. = The plane leaves at six. || The plane arrives at six. || The plane leaves at five.
 - Lentokone | lentokone | plane
 -! lähtee | lähteä | leaves | lähte|e:p3
 -! kello | kello | at (o'clock)
 @ Kesällä lennämme Italiaan. = In the summer we're flying to Italy. || In the winter we're flying to Italy. || In the summer we're flying to Spain.
-- lennämme | lentää | we are flying | len|n:gr:nt → nn:softened|ä|mme:p4
+- lennämme | lentää | we are flying | le|nn:gr:nt → nn:softened|ä|mme:p4
 - Italiaan | Italia | to Italy | Italia|an:ill::to
 ! lennämme :: The nt of lentää softens to nn in the me form: lennämme.
 @ Bussi ei lähde vielä. = The bus isn't leaving yet. || The bus is already leaving. || The bus isn't arriving yet.
@@ -84,10 +84,10 @@ ph 0-1 must I have to
 @ Isä ajaa töihin, mutta äiti menee bussilla. = Dad drives to work, but Mum goes by bus. || Mum drives to work, but Dad goes by bus. || Dad drives to work, but Mum goes by train.
 - ajaa | ajaa | drives | aja|a:p3
 - menee | mennä | goes | men|e:st:nä → e|e:p3
-@ En mene bussilla, menen kävellen. = I'm not going by bus, I'm walking. || I'm not walking, I'm going by bus. || We're not going by bus, we're walking.
+@ En mene bussilla. Menen kävellen. = I'm not going by bus. I'm walking. || I'm not walking. I'm going by bus. || We're not going by bus. We're walking.
 -! En | ei | I'm not | E|n:p1
 - mene | mennä | going
-- menen | mennä | I'm going | men|e:st:nä → e|n:p1
+- Menen | mennä | I'm going | Men|e:st:nä → e|n:p1
 - kävellen | kävellä | on foot
 ph 0-1 neg I'm not going
 ! kävellen :: Kävellen means on foot. It comes from the verb kävellä, to walk, and does not take -lla.
@@ -97,7 +97,7 @@ ph 0-1 neg I'm not going
 - lentokoneella | lentokone | by plane | lentokon|ee:st:e → ee|lla:ade::by
 - on | olla | is
 - pitkä | long
-! lentokone :: Words ending in -kone (machine) change to -konee- before an ending: lentokone, lentokoneella.
+! lentokone :: Words ending in -kone (machine) change to -konee- before most endings: lentokone, lentokoneella.
 @ Ville juoksee pysäkille, koska hän on myöhässä. = Ville is running to the stop because he's late. || Ville is walking to the stop because he's late. || Ville is running to the shop because he's late.
 - juoksee | juosta | is running | juo|kse:st:sta → kse|e:p3
 - pysäkille | pysäkki | to the stop | pysä|k:gr:kk → k:softened|i|lle:all::to

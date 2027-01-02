@@ -35,11 +35,11 @@ ph 1-2 neg there isn't
 @ Menen sinne illalla. = I'm going there in the evening. || I'm going there in the morning. || I'm coming from there in the evening.
 - Milloin | when
 - sinne | there
-! sinne :: With a verb of going, use the to-form: menen sinne, I'm going there. siellä is only for being there.
+! sinne :: With a verb of going, use the to-form: menen sinne, I'm going there. Siellä is for being there, and it also goes with käydä: käyn siellä.
 @ Mennäänkö tuonne istumaan? = Shall we go and sit over there? || Shall we go and sit here? || Shall we go and eat over there?
 - tuonne | over there
 - istumaan | istua | to sit | istu|ma:inf|an:ill::to (do)
-@ Tuolla on penkki, voimme istua siihen. = There's a bench over there, we can sit on it. || There's a chair over there, we can sit on it. || There's a bench over there, you can sit on it.
+@ Tuolla on penkki. Voimme istua siihen. = There's a bench over there. We can sit on it. || There's a chair over there. We can sit on it. || There's a bench over there. You can sit on it.
 - penkki | bench
 - siihen | se | on it
 ph 0-1 exist there is
@@ -53,7 +53,7 @@ ph 0-1 exist there is
 @ Käänny siitä vasemmalle. = Turn left there. || Turn right there. || Go straight on there.
 - Käänny | kääntyä | turn
 -! siitä | se | there | sii:st:se → sii|tä:ela::from
-- vasemmalle | vasen | to the left | vasem|ma:st:n → ma|lle:all::to
+- vasemmalle | vasen | to the left | vase|mma:st:n → mma|lle:all::to
 ! siitä :: Directions often use the from-form for the spot where you turn: käänny siitä, turn there.
 @ Älä jätä pyörää tuohon. = Don't leave the bike there. || Leave the bike there. || Don't leave the car there.
 - jätä | jättää | leave
@@ -82,10 +82,10 @@ ph 0-1 neg don't leave
 @ Käymme usein Turussa, koska Anna asuu siellä. = We often go to Turku because Anna lives there. || We often go to Turku because Anna works there. || Anna often comes here because we live here.
 - siellä | there
 ? Käytkö tänään kaupassa? = Are you going to the shop today?
-@ Käyn, tarvitsetko sieltä jotain? = Yes, do you need anything from there? || No, do you need anything from there? || Yes, do you want to come there with me?
+@ Käyn. Tarvitsetko sieltä jotain? = Yes, I am. Do you need anything from there? || No, I'm not. Do you need anything from there? || Yes, I am. Do you want to come there with me?
 - Käytkö | käydä | are you going | Käy|t:p2|kö:ko
 - Käyn | käydä | yes, I am | Käy|n:p1
-- tarvitsetko | tarvita | do you need | tarvi|tse:st:ta → tse|t:p2|ko:ko
+- Tarvitsetko | tarvita | do you need | Tarvi|tse:st:ta → tse|t:p2|ko:ko
 - sieltä | from there
 - jotain | anything
 @ Anteeksi, miten pääsen täältä satamaan? = Excuse me, how do I get to the harbour from here? || Excuse me, how do I get here from the harbour? || Excuse me, how do I get to the station from here?

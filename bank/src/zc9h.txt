@@ -78,7 +78,7 @@ ph 0-1 neg I don't eat
 - erikseen | separately
 ! samasta vai erikseen :: A set question at the till: samasta means from the same one, so one payment for everything.
 ? Tuleeko samasta vai erikseen? = Is that all on one bill or separate?
-@ Erikseen, mä maksan vaan keiton. = Separately, I'm only paying for the soup. || Separately, I'm only paying for the coffee. || Separately, she's only paying for the soup.
+@ Erikseen. Mä maksan vaan keiton. = Separately. I'm only paying for the soup. || Separately. I'm only paying for the coffee. || Separately. She's only paying for the soup.
 ~ Erikseen, minä maksan vain keiton.
 - mä | minä | I | mä:sp:minä → mä
 - maksan | maksaa | I'm paying for | maksa|n:p1
@@ -97,8 +97,8 @@ ph 0-1 neg I don't eat
 - istu | istua | sit down
 -! vaan | vaan | just, go ahead
 ! istu vaan :: Adding vaan, the spoken partner of vain, makes an invitation relaxed and friendly: go ahead.
-@ En ota jälkiruokaa, mulla on kohta kokous. = I won't have dessert, I have a meeting soon. || I won't have coffee, I have a meeting soon. || I won't have dessert, she has a meeting soon.
-~ En ota jälkiruokaa, minulla on kohta kokous.
+@ En ota jälkiruokaa. Mulla on kohta kokous. = I won't have dessert. I have a meeting soon. || I won't have coffee. I have a meeting soon. || I won't have dessert. She has a meeting soon.
+~ En ota jälkiruokaa. Minulla on kohta kokous.
 -! En | ei | I won't | E|n:p1
 - ota | ottaa | have
 - jälkiruokaa | jälkiruoka | dessert | jälkiruoka|a:par::(negative)

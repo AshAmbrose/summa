@@ -35,6 +35,7 @@ ph 1-2 neg not talked
 - kauhalla | kauha | with a ladle | kauha|lla:ade::with
 ! Löyly :: löyly is the wave of steam that rises when water hits the hot stones. English has no word for it.
 @ Saunan jälkeen mennään usein uimaan, vaikka vesi on kylmää. = After the sauna, people often go for a swim, even when the water is cold. || Before the sauna, people often go for a swim, even when the water is cold. || After the sauna, people only go for a swim when the water is warm.
+-! mennään | mennä | people go | menn|ään:pass
 - Saunan | sauna | the sauna's | Sauna|n:gen
 - jälkeen | after
 - kylmää | kylmä | cold | kylmä|ä:par::(state)
@@ -72,6 +73,7 @@ ph 0-1 poss we have (a habit)
 
 ## y3a-d | people
 @ Me mennään huomenna Helsinkiin. = We're going to Helsinki tomorrow. || We went to Helsinki yesterday. || They're going to Helsinki tomorrow.
+-! mennään | mennä | we're going | men|nään:pass:-nään:we (spoken)
 ~ Menemme huomenna Helsinkiin.
 - Helsinkiin | Helsinki | to Helsinki | Helsinki|in:ill
 ! Passive as we :: In everyday speech me + passive is the normal we-form: me mennään.

@@ -22,7 +22,7 @@
 - on | olla | there is
 - pullo | a bottle
 - viiniä | viini | wine | viini|ä:par::of
-@ Tässä on keitto, hyvää ruokahalua! = Here's the soup, enjoy your meal! || Here's the salad, enjoy your meal! || Here's the soup, thanks for the meal!
+@ Tässä on keitto. Hyvää ruokahalua! = Here's the soup. Enjoy your meal! || Here's the salad. Enjoy your meal! || Here's the soup. Thanks for the meal!
 - keitto | the soup
 - hyvää | hyvä | good | hyvä|ä:par::(matching)
 - ruokahalua | ruokahalu | appetite | ruokahalu|a:par::(wish)
@@ -117,7 +117,7 @@ ph 4-5 neg I don't like
 - Onko | olla | is there | On|ko:ko
 - kakussa | kakku | in the cake | ka|k:gr:kk → k:softened|u|ssa:ine::in
 - suklaata | suklaa | chocolate | suklaa|ta:par::some
-@ Kiitos ruoasta, se oli todella hyvää! = Thanks for the meal, it was really good! || Thanks for the meal, it was really hot! || Thanks for your help, it was really good!
+@ Kiitos ruoasta! Se oli todella hyvää! = Thanks for the meal! It was really good! || Thanks for the meal! It was really hot! || Thanks for your help! It was really good!
 - Kiitos | kiitos | thanks
 - ruoasta | ruoka | for the meal | ruoa:gr:ruoka → ruoa:softened|sta:ela::for
 - se | it
