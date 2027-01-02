@@ -1,0 +1,88 @@
+// Chapter 6, unit c6c: into, in and out of (the inside cases). Our own sentences.
+# c6c | Into, in, out of
+
+## c6c1 | mihin: into | flat
+@ Menen suihkuun. = I'm getting into the shower. || I'm getting out of the shower. || I'm getting into the sauna.
+- suihkuun | suihku | into the shower | suihku|un:ill::into
+! Mihin? Into :: To say into or to, you usually lengthen the last vowel and add -n: suihku, suihkuun.
+@ Liisa menee kauppaan. = Liisa is going to the shop. || Liisa is in the shop. || Liisa is going to the library.
+- menee | mennä | is going | men|e:st:nä → e|e:p3
+! kauppaan :: k, p and t don't soften before this ending: kauppaan (to the shop), but kaupassa (in the shop).
+@ Mikko menee olohuoneeseen. = Mikko is going into the living room. || Mikko is going into the kitchen. || Mikko is in the living room.
+- menee | mennä | is going | men|e:st:nä → e|e:p3
+- olohuoneeseen | olohuone | into the living room | olohuon|ee:st:e → ee|seen:ill::into
+! -seen :: Words like huone and olohuone take -seen: olohuoneeseen (into the living room).
+@ Avain putoaa maahan. = The key falls to the ground. || The key is lying on the ground. || The keys fall to the ground.
+- Avain | key
+- putoaa | pudota | falls | pu|t:gr:d → t:strengthened|o|a:st:ta → a|a:p3
+- maahan | maa | to the ground | maa|han:ill::to
+! -hVn :: A word of one syllable takes h, its last vowel again and n: maa, maahan; puu, puuhun; tie, tiehen.
+@ Lintu lentää puuhun. = The bird is flying into the tree. || The bird is flying out of the tree. || The bird is singing in the tree.
+- Lintu | lintu | bird
+- lentää | lentää | is flying | lentä|ä:p3
+- puuhun | puu | into the tree | puu|hun:ill::into
+? Mihin menet? = Where are you going?
+@ Menen kirjastoon. = I'm going to the library. || I'm at the library. || I'm coming from the library.
+- Mihin | mikä | where to | Mi|hin:ill::to
+
+## c6c2 | missä: in
+@ Juusto on jääkaapissa. = The cheese is in the fridge. || The cheese goes into the fridge. || The juice is in the fridge.
+- Juusto | juusto | cheese
+- jääkaapissa | jääkaappi | in the fridge | jääkaa|p:gr:pp → p:softened|i|ssa:ine::in
+! Missä? In :: The ending -ssa or -ssä usually means in. In this word pp softens to p: jääkaappi, jääkaapissa.
+@ Olemme nyt kaupassa. = We're in the shop now. || We're going to the shop now. || They're in the shop now.
+- Olemme | olla | we are | Ol|e:st:la → e|mme:p4
+@ Anna käy usein kirjastossa. = Anna often goes to the library. || Anna works at the library. || Anna often goes to the shop.
+-! käy | käydä | goes / visits
+- kirjastossa | kirjasto | to the library | kirjasto|ssa:ine::in
+! käydä + missä :: käydä means to visit, to go and come back. The place takes -ssa or -lla, not the into form: käyn kirjastossa.
+@ Avaimet eivät ole taskussa. = The keys aren't in the pocket. || The keys are in the pocket. || The key isn't in the pocket.
+- taskussa | tasku | in the pocket | tasku|ssa:ine::in
+-! eivät | ei | they aren't | ei|vät:p6
+ph 1-2 neg aren't
+@ Kylpyhuoneessa on kylmä. = It's cold in the bathroom. || It's hot in the bathroom. || It's cold in the bedroom.
+- Kylpyhuoneessa | kylpyhuone | in the bathroom | Kylpyhuon|ee:st:e → ee|ssa:ine::in
+! on kylmä :: Finnish needs no word for it here: kylpyhuoneessa on kylmä is literally in the bathroom is cold.
+@ Sukat ovat pesukoneessa. = The socks are in the washing machine. || The socks are on the washing machine. || The shirts are in the washing machine.
+- Sukat | sukka | the socks | Su|k:gr:kk → k:softened|a|t:pl
+- pesukoneessa | pesukone | in the washing machine | pesukon|ee:st:e → ee|ssa:ine::in
+
+## c6c3 | mistä: out of, from
+@ Tulen kohta suihkusta. = I'm coming out of the shower soon. || I'm getting into the shower soon. || She's coming out of the shower soon.
+-! Tulen | tulla | I'm coming | Tul|e:st:la → e|n:p1
+- suihkusta | suihku | out of the shower | suihku|sta:ela::out of
+! Mistä? Out of, from :: The ending -sta or -stä usually means out of or from: suihkusta.
+@ Otan maitoa jääkaapista. = I'm taking some milk out of the fridge. || I'm putting some milk in the fridge. || I'm taking some juice out of the fridge.
+-! Otan | ottaa | I'm taking | O|t:gr:tt → t:softened|a|n:p1
+- jääkaapista | jääkaappi | out of the fridge | jääkaa|p:gr:pp → p:softened|i|sta:ela::out of
+@ Lapset tulevat koulusta kello kaksi. = The children come from school at two. || The children go to school at two. || The children come from school at twelve.
+- tulevat | tulla | come | tul|e:st:la → e|vat:p6
+-! kello | kello | at (o'clock)
+? Mistä Anna tulee? = Where is Anna coming from?
+@ Hän tulee kirjastosta. = She's coming from the library. || She's going to the library. || She's coming from the shop.
+- tulee | tulla | is coming | tul|e:st:la → e|e:p3
+- kirjastosta | kirjasto | from the library | kirjasto|sta:ela::from
+@ Kissa ei tule pois laatikosta. = The cat isn't coming out of the box. || The cat isn't getting into the box. || The dog isn't coming out of the box.
+-! ei | ei | isn't
+- tule | tulla | coming
+- pois | out
+- laatikosta | laatikko | of the box | laati|k:gr:kk → k:softened|o|sta:ela::out of
+ph 1-2 neg isn't coming
+
+## c6c4 | all three together
+@ Liisa menee töistä kauppaan. = Liisa is going from work to the shop. || Liisa is going from the shop to work. || Liisa is going from school to the shop.
+- menee | mennä | is going | men|e:st:nä → e|e:p3
+- töistä | työ | from work | t|ö:st:yö → ö|i:pl|stä:ela::from
+! töistä :: Being at work uses a plural form of työ: töihin (to work), töissä (at work), töistä (from work).
+@ Menemme saunasta suoraan järveen. = We go from the sauna straight into the lake. || We go from the lake straight into the sauna. || We go from the sauna straight into the shower.
+- saunasta | sauna | from the sauna | sauna|sta:ela::from
+-! suoraan | suoraan | straight
+- järveen | järvi | into the lake | järv|e:st:i → e|en:ill::into
+@ Mikko on keittiössä, mutta menee kohta olohuoneeseen. = Mikko is in the kitchen but is going into the living room soon. || Mikko is in the living room but is going into the kitchen soon. || Pekka is in the kitchen but is going into the living room soon.
+- menee | mennä | is going | men|e:st:nä → e|e:p3
+- olohuoneeseen | olohuone | into the living room | olohuon|ee:st:e → ee|seen:ill::into
+@ En mene kauppaan, koska jääkaapissa on ruokaa. = I'm not going to the shop, because there's food in the fridge. || I'm going to the shop, because there's no food in the fridge. || I'm not going to the shop, because there's food in the cupboard.
+-! En | ei | I'm not | E|n:p1
+ph 0-1 neg I'm not going
+@ Tuletko töistä suoraan saunaan? = Are you coming straight from work to the sauna? || Are you going straight from the sauna to work? || Are you coming straight from school to the sauna?
+-! suoraan | suoraan | straight

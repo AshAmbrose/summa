@@ -71,7 +71,7 @@ ph 2-3 num twenty degrees
 - Aamulla | aamu | in the morning | Aamu|lla:ade::in (time of day)
 - väsynyt | tired
 @ Illalla olen kotona. = In the evening I'm at home. || In the morning I'm at home. || In the evening I'm at work.
-- Illalla | ilta | in the evening | Il|l:gr:lt → ll|a|lla:ade::in (time of day)
+- Illalla | ilta | in the evening | I|ll:gr:lt → ll|a|lla:ade::in (time of day)
 @ Yöllä on hiljaista. = It's quiet at night. || It's noisy at night. || It's quiet in the morning.
 - Yöllä | yö | at night | Yö|llä:ade::at (time of day)
 - hiljaista | hiljainen | quiet | hiljai|s:st:nen → s|ta:par::(it's)
@@ -110,7 +110,7 @@ ph 2-3 num twenty degrees
 @ Aamulla olen aina väsynyt. = In the morning I'm always tired. || In the evening I'm always tired. || In the morning I'm never tired.
 - aina | always
 @ Aamulla olen väsynyt, mutta illalla olen pirteä. = In the morning I'm tired, but in the evening I'm lively. || In the morning I'm lively, but in the evening I'm tired. || In the evening I'm tired, but in the morning I'm lively.
-- illalla | ilta | in the evening | il|l:gr:lt → ll|a|lla:ade::in (time of day)
+- illalla | ilta | in the evening | i|ll:gr:lt → ll|a|lla:ade::in (time of day)
 - pirteä | lively, full of energy
 @ Aamulla olen aina väsynyt, mutta illalla olen pirteä ja iloinen. = In the morning I'm always tired, but in the evening I'm lively and happy. || In the morning I'm always happy, but in the evening I'm tired. || In the evening I'm always tired, but in the morning I'm lively and happy.
 - iloinen | happy, cheerful

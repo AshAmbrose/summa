@@ -1,0 +1,78 @@
+// Chapter 6, unit c6a: rooms, furniture and where things are. Our own sentences.
+# c6a | At home
+
+## c6a1 | rooms | flat
+@ Sohva on olohuoneessa. = The sofa is in the living room. || The sofa is in the bedroom. || The table is in the living room.
+- Sohva | sohva | sofa
+! -huone :: Many room names end in -huone (room): olohuone, makuuhuone, kylpyhuone. Before -ssa the e doubles: olohuoneessa.
+@ Sänky on makuuhuoneessa. = The bed is in the bedroom. || The bed is in the living room. || The chair is in the bedroom.
+- makuuhuoneessa | makuuhuone | in the bedroom | makuuhuon|ee:st:e → ee|ssa:ine::in
+- Sänky | sänky | bed
+@ Jääkaappi on keittiössä. = The fridge is in the kitchen. || The freezer is in the kitchen. || The fridge is in the hall.
+- Jääkaappi | jääkaappi | fridge
+@ Pesukone on kylpyhuoneessa. = The washing machine is in the bathroom. || The washing machine is in the kitchen. || The dishwasher is in the bathroom.
+- kylpyhuoneessa | kylpyhuone | in the bathroom | kylpyhuon|ee:st:e → ee|ssa:ine::in
+- Pesukone | pesukone | washing machine
+@ Peili on eteisessä. = The mirror is in the hall. || The mirror is in the bathroom. || The lamp is in the hall.
+- Peili | peili | mirror
+- eteisessä | eteinen | in the hall | etei|se:st:nen → se|ssä:ine::in
+
+## c6a2 | on and in
+@ Avain on pöydällä. = The key is on the table. || The key is under the table. || The book is on the table.
+- Avain | avain | key
+- pöydällä | pöytä | on the table | pöy|d:gr:t → d:softened|ä|llä:ade::on
+! -lla and -ssa :: Usually -lla or -llä means on top of a surface, and -ssa or -ssä means inside something: pöydällä is on the table, kaapissa is in the cupboard.
+@ Maito on jääkaapissa. = The milk is in the fridge. || The milk is on the table. || The juice is in the fridge.
+- jääkaapissa | jääkaappi | in the fridge | jääkaa|p:gr:pp → p:softened|i|ssa:ine::in
+! jääkaapissa :: The pp of jääkaappi becomes a single p before -ssa: jääkaapissa.
+@ Kupit ovat kaapissa. = The cups are in the cupboard. || The plates are in the cupboard. || The cup is in the cupboard.
+- ovat | olla | are | o|vat:p6
+- Kupit | kuppi | the cups | Ku|p:gr:pp → p:softened|i|t:pl
+- kaapissa | kaappi | in the cupboard | kaa|p:gr:pp → p:softened|i|ssa:ine::in
+@ Kirjat ovat hyllyssä. = The books are on the shelf. || The books are on the floor. || The magazines are on the shelf.
+- ovat | olla | are | o|vat:p6
+- Kirjat | kirja | the books | Kirja|t:pl
+- hyllyssä | hylly | on the shelf | hylly|ssä:ine::on
+! hyllyssä :: Books in a bookcase are usually hyllyssä, with -ssä, although English says on the shelf.
+@ Kissa nukkuu sohvalla. = The cat is sleeping on the sofa. || The dog is sleeping on the sofa. || The cat is sleeping on the bed.
+- sohvalla | sohva | on the sofa | sohva|lla:ade::on
+- nukkuu | nukkua | sleeps | nukku|u:p3
+
+## c6a3 | at home
+@ Aamulla juon kahvia sängyssä. = In the morning I drink coffee in bed. || In the evening I drink coffee in bed. || In the morning I drink tea in bed.
+- sängyssä | sänky | in bed | sä|ng:gr:nk → ng:softened|y|ssä:ine::in
+@ Vauva nukkuu päivällä parvekkeella. = The baby sleeps on the balcony during the day. || The baby sleeps on the balcony at night. || The baby sleeps in the bedroom during the day.
+- nukkuu | nukkua | sleeps | nukku|u:p3
+- parvekkeella | parveke | on the balcony | parve|kk:gr:k → kk:strengthened|ee:st:e → ee|lla:ade::on
+! parvekkeella :: A balcony takes -lla. The word also gets a second k and a longer e: parveke, parvekkeella.
+@ Tuolit ovat keittiössä, mutta pöytä on olohuoneessa. = The chairs are in the kitchen, but the table is in the living room. || The table is in the kitchen, but the chairs are in the living room. || The chairs are in the bedroom, but the table is in the living room.
+- ovat | olla | are | o|vat:p6
+- Tuolit | tuoli | the chairs | Tuoli|t:pl
+@ Makuuhuoneen ikkuna on auki. = The bedroom window is open. || The bedroom window is closed. || The kitchen window is open.
+- Makuuhuoneen | makuuhuone | the bedroom's | Makuuhuon|ee:st:e → ee|n:gen
+- ikkuna | window
+@ Parvekkeen ovi on kiinni, koska ulkona on kylmä. = The balcony door is closed because it's cold outside. || The balcony door is open because it's warm outside. || The kitchen door is closed because it's cold outside.
+- Parvekkeen | parveke | the balcony's | Parve|kk:gr:k → kk:strengthened|ee:st:e → ee|n:gen
+
+## c6a4 | where is it?
+? Missä puhelin on? = Where is the phone?
+@ Se on keittiön pöydällä. = It's on the kitchen table. || It's in the kitchen cupboard. || It's on the living room table.
+- pöydällä | pöytä | on the table | pöy|d:gr:t → d:softened|ä|llä:ade::on
+- Se | se | it
+! se :: Se means it. In everyday speech people often use it for a person too.
+? Onko kissa makuuhuoneessa? = Is the cat in the bedroom?
+@ Ei ole, se on parvekkeella. = No, it's on the balcony. || Yes, it's on the balcony. || No, it's in the kitchen.
+-! Ei | ei | it isn't
+- se | se | it
+! Ei ole :: Finnish often answers no by repeating the verb: ei ole, it isn't.
+? Missä Mikko on? = Where is Mikko?
+@ Hän on vielä kylpyhuoneessa. = He's still in the bathroom. || He's still in the bedroom. || I'm still in the bathroom.
+- kylpyhuoneessa | kylpyhuone | in the bathroom | kylpyhuon|ee:st:e → ee|ssa:ine::in
+-! vielä | vielä | still
+@ En ole keittiössä, olen olohuoneessa. = I'm not in the kitchen, I'm in the living room. || I'm in the kitchen, not in the living room. || I'm not in the bedroom, I'm in the living room.
+-! En | ei | I'm not | E|n:p1
+-! ole | olla | am | ol|e:st:la → e
+ph 0-1 neg I'm not
+@ Pieni lamppu on hyllyllä. = The small lamp is on the shelf. || The big lamp is on the shelf. || The small lamp is on the table.
+- lamppu | lamp
+- hyllyllä | hylly | on the shelf | hylly|llä:ade::on

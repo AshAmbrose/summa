@@ -633,7 +633,7 @@ ph 0-1 poss do you have
 - farkut | jeans
 - maksavat | maksaa | cost | maksa|vat:p6
 @ Ne maksavat kuusikymmentä euroa. = They cost sixty euros. || They cost sixteen euros. || They cost seventy euros.
-- Ne | ne | they
+- Ne | se | they
 - kuusikymmentä | sixty
 
 ## c4h3 | shopping

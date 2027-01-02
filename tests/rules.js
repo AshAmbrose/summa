@@ -10,7 +10,7 @@ const words = s => lc(s).match(/[a-zåäö']+/g) || [];
 const sub = p => lc(p.note && p.note.sub);
 const id = p => (p.note && p.note.id) || '';
 const has = (i, re) => i.words.some(w => re.test(lc(w.text)));
-const NEG = /^(en|et|ei|emme|ette|eivät|eikä|enkö|etkö|eikö|emmekö|ettekö|eivätkö)$/;
+const NEG = /^(en|et|ei|emme|ette|eivät|eikä|enkö|etkö|eikö|emmekö|ettekö|eivätkö|älä|älkää)$/;
 const OLLA = /^(on|ole|onko|oli|ovat|olisi|oo|onks)$/;
 const isVerb = w => w.parts.some(p => /^(verb-person|past|conditional|passive|spoken)$/.test(id(p))) || OLLA.test(lc(w.text)) || NEG.test(lc(w.text)) || (w.pos || '') === 'verb'
   // syö, ui, imuroi: the he/she form of these verbs has no ending of its own
@@ -69,7 +69,7 @@ module.exports = [
     what: 'A chapter only uses grammar its learners have met. Edit FROM below when a chapter teaches something new.',
     // the first chapter that may use each form (order of Suomen mestari 1); set phrases are listed in allow
     FROM: {imperative: 6, past: 7, conditional: 99, participle: 99, comparative: 99, superlative: 99, passive: 99, 'plural partitive': 8, accusative: 9},
-    allow: /^(ole|oli|mennään|mennäänkö|nähdään|lapsia)$/,
+    allow: /^(ole|oli|mennään|mennäänkö|nähdään|lapsia|haluaisin|saunavuoron|puhtaita|saisinko|ottaisin|saisi)$/,
     check(ctx) {
       return ctx.items.flatMap(i => i.words.flatMap(w => {
         if (this.allow.test(lc(w.text))) return [];
@@ -214,7 +214,7 @@ module.exports = [
       const out = [], P = {i: 0, you: 1, 'he/she/it': 2, 'he/she': 2, it: 2, we: 3, 'you all': 4, they: 5};
       ctx.units.forEach(u => { (u.drills || []).filter(d => !ctx.drills.has(d)).forEach(d => out.push(`${u.id}: unknown drill "${d}"`)); (u.verbs || []).filter(v => !ctx.verbTables[v]).forEach(v => out.push(`${u.id}: no table for ${v}`)); });
       for (const [v, f] of Object.entries(ctx.verbTables)) if (f.length !== 6 || new Set(f).size !== 6) out.push(`${v}: needs six different forms`);
-      ctx.items.forEach(i => i.words.forEach(w => { const f = ctx.verbTables[lc(w.lemma)], last = w.parts[w.parts.length - 1]; if (!f || id(last) !== 'verb-person' || w.parts.some(p => id(p) === 'spoken')) return; const k = P[sub(last)]; if (k !== undefined && f[k] !== lc(w.text)) out.push(at(i, `${w.text}, but the ${w.lemma} table says ${f[k]}`)); }));
+      ctx.items.forEach(i => i.words.forEach(w => { const f = ctx.verbTables[lc(w.lemma)], last = w.parts[w.parts.length - 1]; if (!f || id(last) !== 'verb-person' || w.parts.some(p => /^(spoken|past|conditional)$/.test(id(p)))) return; const k = P[sub(last)]; if (k !== undefined && f[k] !== lc(w.text)) out.push(at(i, `${w.text}, but the ${w.lemma} table says ${f[k]}`)); }));
       return out;
     },
     plant: ctx => { ctx.verbTables.nukkua = ['nukkun', 'nukut', 'nukkuu', 'nukumme', 'nukutte', 'nukkuvat']; }

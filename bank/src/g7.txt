@@ -60,7 +60,7 @@ ph 0-1 poss do you have
 - saanko | saada | may I have | saa|n:p1|ko:ko
 - kiitos | please / thanks
 @ Saanko laskun? Haluaisin maksaa kortilla. = Could I have the bill? I'd like to pay by card. || Could I have the bill? I'd like to pay in cash. || Could I have the bill? You'd like to pay by card.
-- Haluaisin | haluta | I would like | Halua|isi:cond|n:p1
+- Haluaisin | haluta | I would like | Halu|a:st:ta → a|isi:cond|n:p1
 - maksaa | to pay
 - kortilla | kortti | by card | kor|t:gr:tt → t|i|lla:ade::by
 

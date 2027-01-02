@@ -1,0 +1,106 @@
+// Chapter 6, unit c6e: there is and there isn't. Our own sentences.
+# c6e | What's in the room?
+
+## c6e1 | there is | flat
+@ Keittiössä on pieni pöytä. = There is a small table in the kitchen. || There is a big table in the kitchen. || There is a small table in the living room.
+- pöytä | table
+ph 0-1 exist there is
+! There is :: To say there is something somewhere, start with the place, then on, then the thing: keittiössä on pöytä. Finnish needs no word for there or a.
+@ Olohuoneessa on iso ikkuna. = There is a big window in the living room. || There is a small window in the living room. || There is a big window in the bedroom.
+- ikkuna | window
+ph 0-1 exist there is
+@ Pihalla on sauna. = There is a sauna in the yard. || There is a sauna in the house. || There is a dog in the yard.
+- Pihalla | piha | in the yard | Piha|lla:ade::in
+ph 0-1 exist there is
+@ Pöydällä on kirje. = There is a letter on the table. || There is a letter under the table. || There is a key on the table.
+- Pöydällä | pöytä | on the table | Pöy|d:gr:t → d:softened|ä|llä:ade::on
+- kirje | letter
+ph 0-1 exist there is
+@ Eteisessä on peili ja kaksi tuolia. = There is a mirror and two chairs in the hall. || There is a lamp and two chairs in the hall. || There is a mirror and two chairs in the kitchen.
+- Eteisessä | eteinen | in the hall | Etei|se:st:nen → se|ssä:ine
+- peili | mirror
+- tuolia | tuoli | chairs | tuoli|a:par::(after a number, not 1)
+ph 0-1 exist there is
+ph 4-5 num two chairs
+
+## c6e2 | there isn't
+@ Makuuhuoneessa ei ole ikkunaa. = There is no window in the bedroom. || There is a window in the bedroom. || There is no window in the bathroom.
+- Makuuhuoneessa | makuuhuone | in the bedroom | Makuuhuon|ee:st:e → ee|ssa:ine
+-! ei | ei | there isn't
+- ole | olla | be | ol|e:st:la → e
+- ikkunaa | ikkuna | a window | ikkuna|a:par::(negative)
+ph 1-2 neg there isn't
+! There isn't :: There isn't is ei ole, and the missing thing goes into the partitive: ikkuna, but ei ole ikkunaa.
+@ Talossa ei ole hissiä. = There is no lift in the building. || There is a lift in the building. || There is no sauna in the building.
+-! ei | ei | there isn't
+- Talossa | talo | in the building | Talo|ssa:ine
+- hissiä | hissi | a lift | hissi|ä:par::(negative)
+ph 1-2 neg there isn't
+@ Jääkaapissa ei ole enää maitoa. = There's no milk left in the fridge. || There is still milk in the fridge. || There's no juice left in the fridge.
+-! ei | ei | there isn't
+- Jääkaapissa | jääkaappi | in the fridge | Jääkaa|p:gr:pp → p:softened|i|ssa:ine::in
+- enää | any more
+- maitoa | maito | milk | maito|a:par::(negative)
+ph 1-2 neg there isn't
+! ei enää :: Enää means any more, so ei ole enää means there is none left.
+@ Olohuoneessa on sohva, mutta siellä ei ole televisiota. = There's a sofa in the living room, but there's no TV there. || There's a TV in the living room, but there's no sofa there. || There's a sofa in the living room, and there's a TV there too.
+-! ei | ei | there isn't
+- sohva | sofa
+- televisiota | televisio | a TV | televisio|ta:par::(negative)
+ph 0-1 exist there is
+ph 5-6 neg there isn't
+@ Parvekkeella ei ole mitään. = There's nothing on the balcony. || There's something on the balcony. || There's nothing in the yard.
+-! ei | ei | there isn't
+- Parvekkeella | parveke | on the balcony | Parve|kk:gr:k → kk:strengthened|ee:st:e → ee|lla:ade::on
+ph 1-2 neg there isn't
+- mitään | mikään | anything
+! mitään :: After ei, something (jotain) becomes mitään: ei ole mitään, there is nothing.
+
+## c6e3 | questions
+? Onko talossa hissi? = Is there a lift in the building?
+- Onko | olla | is there | On|ko:ko
+- talossa | talo | in the building | talo|ssa:ine
+- hissi | lift
+@ On, mutta se ei toimi. = Yes, but it doesn't work. || Yes, and it works well. || Yes, but it's very small.
+- On | olla | there is
+-! se | se | it
+-! ei | ei | doesn't
+- toimi | toimia | work
+ph 3-4 neg doesn't work
+! Yes and no :: To answer a question with onko, you usually repeat the verb: On means yes, there is, and Ei ole means no, there isn't.
+@ Onko kylpyhuoneessa pesukone? = Is there a washing machine in the bathroom? || Is there a washing machine in the kitchen? || Is there a mirror in the bathroom?
+- kylpyhuoneessa | kylpyhuone | in the bathroom | kylpyhuon|ee:st:e → ee|ssa:ine
+- pesukone | washing machine
+@ Mitä kaapissa on? = What is in the cupboard? || What is in the fridge? || Who is in the cupboard?
+- kaapissa | kaappi | in the cupboard | kaa|p:gr:pp → p:softened|i|ssa:ine::in
+! Mitä … on? :: To ask what is somewhere, put mitä first, then the place, then on: Mitä kaapissa on?
+? Mitä jääkaapissa on? = What's in the fridge?
+- jääkaapissa | jääkaappi | in the fridge | jääkaa|p:gr:pp → p:softened|i|ssa:ine::in
+@ Siellä on vain juustoa. = There's only cheese in there. || There's only milk in there. || There's no cheese in there.
+- juustoa | juusto | cheese | juusto|a:par::some
+@ Onko saunassa ketään? = Is there anyone in the sauna? || Is there anyone in the shower? || Who is in the sauna?
+- saunassa | sauna | in the sauna | sauna|ssa:ine
+- ketään | kukaan | anyone
+
+## c6e4 | where is it, what is there
+@ Pöytä on keittiössä. = The table is in the kitchen. || The table is in the living room. || The chair is in the kitchen.
+- Pöytä | pöytä | the table
+! Word order :: Pöytä on keittiössä tells you where the table is. Keittiössä on pöytä tells you what the kitchen has in it: there is a table.
+@ Meidän pihalla on nyt paljon lunta. = There's a lot of snow in our yard now. || There's a little snow in our yard now. || There's a lot of snow on our balcony now.
+- Meidän | me | our | Mei:st:me → mei|dän:gen
+- lunta | lumi | snow | lun:st:lumi → lun|ta:par::(after paljon)
+ph 1-2 exist there is
+@ Keittiössä on aina jotain hyvää. = There's always something good in the kitchen. || There's never anything good in the kitchen. || There's always something good in the fridge.
+- hyvää | hyvä | good | hyvä|ä:par::(matching)
+ph 0-1 exist there is
+@ Kellarissa on pimeää, koska siellä ei ole lamppua. = It's dark in the cellar because there's no lamp there. || It's cold in the cellar because there's no heater there. || It's light in the cellar because there's a lamp there.
+-! ei | ei | there isn't
+- Kellarissa | kellari | in the cellar | Kellari|ssa:ine
+- pimeää | pimeä | dark | pimeä|ä:par::(it's)
+- lamppua | lamppu | a lamp | lamppu|a:par::(negative)
+ph 5-6 neg there isn't
+@ Sängyssä on taas kissa! = There's a cat in the bed again! || There's a dog in the bed again! || There's a cat under the bed again!
+- Sängyssä | sänky | in the bed | Sä|ng:gr:nk → ng:softened|y|ssä:ine::in
+- taas | again
+- kissa | a cat
+ph 0-1 exist there is
