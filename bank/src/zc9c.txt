@@ -7,7 +7,7 @@
 - auton | auto | a car | auto|n:acc::(whole thing)
 ! The whole thing :: The object takes -n when it is one whole thing and the action gets finished: ostan auton. This -n looks the same as the one in talon ovi, the door of the house.
 @ Avaan oven. = I'll open the door. || I'll shut the door. || I'll open the window.
-- Avaan | avata | I'll open | Avaa|n:p1
+- Avaan | avata | I'll open | Ava|a:st:ta → a|n:p1
 - oven | ovi | the door | ov|e:st:i → e|n:acc::(whole thing)
 @ Luen kirjan. = I'll read the book. || I'll read the newspaper. || You'll read the book.
 - Luen | lukea | I'll read | Lue:gr:luke → lue:softened|n:p1
@@ -29,10 +29,10 @@
 @ Illalla katsomme elokuvan. = This evening we'll watch a film. || Tomorrow morning we'll watch a film. || This evening we'll watch the news.
 - katsomme | katsoa | we'll watch | katso|mme:p4
 - elokuvan | elokuva | a film | elokuva|n:acc::(whole thing)
-@ Anna syö omenan, ja Mikko juo mehua. = Anna is eating an apple, and Mikko is drinking juice. || Anna is eating a banana, and Mikko is drinking juice. || Anna is eating an apple, and Mikko is drinking milk.
--! syö | syödä | is eating
+@ Anna syö omenan, ja Mikko juo mehua. = Anna will eat an apple, and Mikko will drink some juice. || Anna will eat a banana, and Mikko will drink some juice. || Anna will eat an apple, and Mikko will drink some milk.
+-! syö | syödä | will eat
 - omenan | omena | an apple | omena|n:acc::(whole thing)
--! juo | juoda | is drinking
+-! juo | juoda | will drink
 - mehua | mehu | juice | mehu|a:par::some
 ! omenan, mehua :: An apple is one whole thing, so it takes -n. Juice is some of a drink, so it takes the partitive.
 @ Ostan maitoa ja pienen kakun. = I'm buying some milk and a small cake. || I'm buying some milk and a big cake. || I'm buying some juice and a small cake.
@@ -71,7 +71,7 @@ ph 0-1 neg I'm not reading
 
 ## c9c4 | plurals, musts and commands
 @ Avaamme ikkunat, koska sisällä on kuuma. = We'll open the windows, because it's hot inside. || We'll shut the windows, because it's hot inside. || We'll open the windows, because it's cold inside.
-- Avaamme | avata | we'll open | Avaa|mme:p4
+- Avaamme | avata | we'll open | Ava|a:st:ta → a|mme:p4
 - ikkunat | ikkuna | the windows | ikkuna|t:pl
 - sisällä | inside
 -! on | olla | it is
@@ -100,7 +100,7 @@ ph 0-1 must I have to
 @ Näetkö minut? = Can you see me? || Can you hear me? || Can you see us?
 - Näetkö | nähdä | can you see | Nä|e:st:hdä → e|t:p2|kö:ko
 - minut | minä | me
-! minut, sinut, hänet :: The words for I, you, he, she, we and they take -t as objects: minut, sinut, hänet, meidät, teidät, heidät.
+! minut, sinut, hänet :: When the whole person is the object, the words for I, you, he, she, we and they take -t: minut, sinut, hänet, meidät, teidät, heidät. After not, and with verbs like odottaa, they are in the partitive: minua, sinua, häntä.
 @ Tunnetko hänet? = Do you know him? || Do you hear him? || Do you remember him?
 - Tunnetko | tuntea | do you know | Tu|nn:gr:nt → nn:softened|e|t:p2|ko:ko
 - hänet | hän | him / her
@@ -120,7 +120,7 @@ ph 0-1 must I have to
 - Kenet | kuka | who
 - kutsut | kutsua | are you inviting | kutsu|t:p2
 - juhliin | juhlat | to the party | juhl|i:pl|in:ill::to
-! Kenet? :: Kuka is "who" doing something. When "who" is the object, it is kenet.
+! Kenet? :: Kuka is "who" doing something. When "who" is the whole object, it is kenet. With verbs that take the partitive, it is ketä: ketä odotat?
 ? Kenet kutsut juhliin? = Who are you inviting to the party?
 @ Kutsun teidät kaikki. = I'm inviting all of you. || I'm inviting all of them. || You're inviting all of us.
 - Kutsun | kutsua | I'm inviting | Kutsu|n:p1

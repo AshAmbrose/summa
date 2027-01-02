@@ -57,7 +57,7 @@ ph 0-1 neg I don't trust
 -! minusta | minä | about me | min|u:st:ä → u|sta:ela::about
 ! -sta also means about :: Kertoa minusta is to tell about me. The same ending is used after pitää.
 @ Kerron sinulle hänestä illalla. = I'll tell you about him this evening. || I'll ask you about him this evening. || I'll tell you about him tomorrow.
-- Kerron | kertoa | I'll tell | Ker|r:gr:rt → rr:softened|o|n:p1
+- Kerron | kertoa | I'll tell | Ke|rr:gr:rt → rr:softened|o|n:p1
 -! sinulle | sinä | you | sin|u:st:ä → u|lle:all::to
 - hänestä | hän | about him | häne:st:hän → häne|stä:ela::about
 -! illalla | ilta | this evening | i|ll:gr:lt → ll|a|lla:ade::in (time of day)

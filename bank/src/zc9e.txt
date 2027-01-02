@@ -32,11 +32,12 @@
 - illalla | ilta | in the evening | i|ll:gr:lt → ll:softened|a|lla:ade::in (time of day)
 ! soittaa + -lle :: You ring "to" someone in Finnish: soitan hänelle, I'll ring her.
 @ En soita hänelle tänään. = I'm not ringing him today. || I'm not ringing him tomorrow. || I'm not ringing you today.
+-! hänelle | hän | him / her | häne:st:hän → häne|lle:all::to
 -! En | ei | I'm not | E|n:p1
 - soita | soittaa | ring | soi|t:gr:tt → t:softened|a
 ph 0-1 neg I'm not ringing
 @ Kerron teille salaisuuden. = I'll tell you all a secret. || I'll tell them a secret. || I'll tell you all a story.
-- Kerron | kertoa | I'll tell | Ker|r:gr:rt → rr:softened|o|n:p1
+- Kerron | kertoa | I'll tell | Ke|rr:gr:rt → rr:softened|o|n:p1
 - teille | te | you all | tei:st:te → tei|lle:all::to
 - salaisuuden | salaisuus | a secret | salaisuu|de:st:s → de|n:acc::(whole thing)
 @ Lähetän heille joulukortin. = I'll send them a Christmas card. || I'll send them a birthday card. || They'll send me a Christmas card.

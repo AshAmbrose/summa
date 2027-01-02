@@ -87,7 +87,7 @@ ph 5-6 neg doesn't like
 -! on | olla | is
 -! pitää | pitää | runs | pitä|ä:p3
 - kahvilaa | kahvila | a café | kahvila|a:par::(object)
-! pitää :: Pitää with a partitive, like pitää kahvilaa, means to run a business. With -sta it means to like.
+! pitää :: With a kind of business in the partitive, like pitää kahvilaa, pitää means to run it. With -sta it means to like.
 @ Tarjoilija on väsynyt, koska ravintola on täynnä. = The waiter is tired, because the restaurant is full. || The waiter is hungry, because the restaurant is full. || The cook is tired, because the restaurant is full.
 - Tarjoilija | the waiter
 -! on | olla | is

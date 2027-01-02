@@ -51,7 +51,7 @@ ph 4-5 neg I didn't know
 ! Not a single :: -kaan on a partitive in a negative sentence means not even one: sanaakaan, not a single word.
 @ Sanoin hänelle, että hänen kannattaa opiskella suomea, koska se avaa monia ovia. = I told him that he should study Finnish, because it opens many doors. || I told her that she shouldn't study Finnish, because it opens many doors. || I told him that he should study Finnish, because it closes many doors.
 - Sanoin | sanoa | I said | Sano|i:past|n:p1
-- hänelle | hän | to him / her | hän|e:st:n → ne|lle:all
+- hänelle | hän | to him / her | häne:st:hän → häne|lle:all
 - hänen | hän | his / her | hän|en:gen::(for)
 - kannattaa | it's worth
 - opiskella | to study
