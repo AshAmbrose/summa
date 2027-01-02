@@ -4,7 +4,6 @@ What's planned for Summa, roughly in order. Feedback from real learners turns in
 
 ## Next
 - **Penalise extra content words in translation check.** Extra words that aren't in the Finnish (beyond the wrong-person and wrong-option checks now in place) can still slip past word-by-word matching.
-- **Chapter 9 of *Suomen mestari 1*** (vocab with pictures, grammar, and a scenario), folding in clean sentences from the older Year 1 units as each chapter is built.
 
 ## Exercises
 - Write the question (given the answer, write the question that fits)
@@ -26,6 +25,7 @@ What's planned for Summa, roughly in order. Feedback from real learners turns in
 - Nothing goes live until every check passes: GitHub tests each push to main before publishing
 - One-command check (tools/check.sh) with a rule for every recurring content mistake, and a writing guide for new chapters
 - Translation check accepts far more everyday wordings (synonyms, clock times like 4:30, have to / must), and catches wrong numbers and swapped halves. tests/answers.json holds over 400 fair answers that must pass
+- Chapter 9, First day at work: 8 units and 158 sentences, all checked by Gemini: jobs and the office, the whole thing with -n, words like kokous, to whom and from whom, verbs that get stronger, with me and about you, and lunch with colleagues
 - Chapter 8, Housewarming party: 8 units and 158 sentences, all checked by Gemini: food and the table, kahvi on kuumaa, order numbers and dates, behind and under, good wishes, how things look and taste, and asking the way by phone
 - Chapter 7, Visiting another town: 8 units and 160 sentences, all checked by Gemini: places and transport, words like huone, nainen and uusi, here and there, on hauskaa matkustaa, the first past forms, and checking in at a hotel
 - Chapter 6, A new home: 8 units and 160 sentences, all checked by Gemini: rooms and furniture, kinds of homes, the place endings, what's in the room, this and that, commands, and booking a sauna slot by phone
