@@ -88,6 +88,7 @@ ph 0-1 neg I can't find
 -! ovat | olla | are | o|vat:p6
 ! vihannes :: Vihannes ends in -es and changes in the same way: vihannes, vihannekset (vegetables).
 @ En tunne tätä vihannesta. = I don't know this vegetable. || I don't know this fruit. || He doesn't know this vegetable.
+-! tätä | tämä | this | tä:st:tämä → tä|tä:par::(matching)
 -! En | ei | I don't | E|n:p1
 - vihannesta | vihannes | vegetable | vihannes|ta:par::(object)
 ph 0-1 neg I don't know
