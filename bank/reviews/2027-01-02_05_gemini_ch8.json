@@ -1,0 +1,1184 @@
+[
+ {
+  "id": "c8a1-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8a1-2",
+  "verdict": "ok",
+  "naturalness": 4,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8a1-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8a1-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8a1-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8a2-1",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "Proper noun \"Pekka\" has lowercase dictionary_form \"pekka\" instead of \"Pekka\"."
+  ],
+  "corrected_pieces": "Set dictionary_form of \"Pekka\" to \"Pekka\".",
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8a2-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8a2-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8a2-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8a2-5",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "The phrase span \"ei ole\" is labeled \"don't\" instead of \"don't have\" (or span \"Meillä ei ole\" labeled \"we don't have\", matching c8b2-5)."
+  ],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8a3-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8a3-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8a3-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8a3-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8a3-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8a4-1",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "Comma splice between two independent main clauses (\"Ei ole\" and \"minun täytyy käydä kaupassa\") without a conjunction; standard Finnish punctuation uses a full stop."
+  ],
+  "corrected_finnish": "Ei ole. Minun täytyy käydä kaupassa.",
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8a4-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8a4-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8a4-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8a4-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8b1-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8b1-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8b1-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8b1-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8b1-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8b2-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8b2-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8b2-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8b2-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8b2-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8b3-1",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "In \"viiniä\", the partitive ending -ä has means \"of\" instead of \"some\" (compare \"mehua\" in the same sentence)."
+  ],
+  "corrected_pieces": "viini (stem) + ä (role, -ä, means: \"some\")",
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8b3-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8b3-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8b3-4",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "In \"haluat\" (dictionary_form \"haluta\"), the type 4 verb stem change ta → a is omitted (compare \"Haluan\" in c8e4-4)."
+  ],
+  "corrected_pieces": "halu (stem) + a (change, ta → a, stem) + t (gram, -t, you)",
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8b3-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8b4-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8b4-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8b4-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8b4-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8b4-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8c1-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8c1-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8c1-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8c1-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8c1-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8c2-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8c2-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8c2-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8c2-4",
+  "verdict": "ok",
+  "naturalness": 4,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8c2-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8c2-6",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8c3-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8c3-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8c3-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8c3-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8c3-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8c4-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8c4-2",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "By Kielitoimiston ohjepankki, \"mutta\" joining two coordinated adjectives in the same clause (no second verb) normally takes no comma."
+  ],
+  "corrected_finnish": "Se on hyvää mutta vähän suolaista.",
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8c4-3",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "By Kielitoimiston ohjepankki, \"mutta\" joining two coordinated adjectives in the same clause (no second verb) normally takes no comma."
+  ],
+  "corrected_finnish": "Täällä kahvi on hyvää mutta kallista.",
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8c5-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8c5-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8c5-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8d1-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8d1-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8d1-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8d1-4",
+  "verdict": "ok",
+  "naturalness": 4,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8d1-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8d2-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8d2-2",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "Comma splice between two independent main clauses (\"Ei ole\" and \"tämä on vasta viides\") without a conjunction; standard Finnish uses a full stop."
+  ],
+  "corrected_finnish": "Ei ole. Tämä on vasta viides.",
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8d2-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8d2-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8d2-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8d3-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8d3-2",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "\"kuudes\" is given dictionary_form \"kuusi\" and split as an inflection, whereas its dictionary form is \"kuudes\" (as in c8d2-1 and all other ordinals in this chapter)."
+  ],
+  "corrected_pieces": "dictionary_form: \"kuudes\", pieces: [{\"text\": \"kuudes\", \"type\": \"plain\"}]",
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8d3-3",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "Comma splice between two independent main clauses (\"Ei ole\" and \"tänään on neljäs\") without a conjunction; standard Finnish uses a full stop."
+  ],
+  "corrected_finnish": "Ei ole. Tänään on neljäs.",
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8d3-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8d3-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8d4-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8d4-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8d4-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8d4-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8d4-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8e1-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8e1-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8e1-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8e1-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8e1-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8e2-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8e2-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8e2-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8e2-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8e2-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8e2-6",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8e3-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8e3-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8e3-3",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "Misleading phrase span: \"vastapäätä on\" is labeled \"there is\", even though \"vastapäätä\" means \"opposite\" (remove the phrase or label it \"opposite ... there is\")."
+  ],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8e3-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8e3-5",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "Misleading phrase span: \"keskellä on\" is labeled \"there is\", even though \"keskellä\" means \"in the middle of\"."
+  ],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8e4-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8e4-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8e4-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8e4-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8e4-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8e4-6",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8f1-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8f1-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8f1-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8f1-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8f1-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8f2-1",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "In \"minun\" (part of \"minun täytyy\"), meaning_here is \"my\" and the -n piece has means \"my\" instead of \"I\" / \"(must)\" (compare c8a3-1 and c8f3-3)."
+  ],
+  "corrected_pieces": "min (stem) + u (change, ä → u, stem) + n (role, -n, means: \"(must)\"); meaning_here: \"I\"",
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8f2-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8f2-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8f2-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8f2-5",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "Comma splice between two independent main clauses (\"Ei tarvitse tuoda lahjaa\" and \"tule vain!\") without a conjunction; standard Finnish uses a full stop."
+  ],
+  "corrected_finnish": "Ei tarvitse tuoda lahjaa. Tule vain!",
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8f3-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8f3-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8f3-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8f3-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8f4-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8f4-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8f4-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8f4-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8g1-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8g1-2",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "In \"hyvältä\" after \"tuoksuu\" (smells), the -ltä piece is wrongly labeled means \"(tastes)\" instead of \"(how it seems)\" or \"(smells)\"."
+  ],
+  "corrected_pieces": "hyvä (stem) + ltä (role, -ltä, means: \"(how it seems)\")",
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8g1-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8g1-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8g1-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8g2-1",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "\"näyttää\" (type 1 verb, 3rd person singular) is shown whole as plain instead of split into näyttä + ä (compare c8g1-1)."
+  ],
+  "corrected_pieces": "näyttä (stem) + ä (gram, -ä, he/she/it)",
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8g2-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8g2-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8g2-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8g2-5",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "In \"hyvältä\" after \"kuulosta\" (sound), the -ltä piece is wrongly labeled means \"(tastes)\" instead of \"(how it seems)\"."
+  ],
+  "corrected_pieces": "hyvä (stem) + ltä (role, -ltä, means: \"(how it seems)\")",
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8g3-1",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "In \"oudolta\" after \"näyttää\" (looks), the -lta piece is wrongly labeled means \"(felt like)\" instead of \"(how it seems)\".",
+   "\"näyttää\" (type 1 verb, 3rd person singular) is shown whole as plain instead of split into näyttä + ä (compare c8g1-1)."
+  ],
+  "corrected_pieces": "näyttää: näyttä (stem) + ä (gram, -ä, he/she/it); oudolta: ou (stem) + d (change, t → d, softened) + o (stem) + lta (role, -lta, means: \"(how it seems)\")",
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8g3-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8g3-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8g3-4",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "\"näyttää\" (type 1 verb, 3rd person singular) is shown whole as plain instead of split into näyttä + ä (compare c8g1-1)."
+  ],
+  "corrected_pieces": "näyttä (stem) + ä (gram, -ä, he/she/it)",
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8g3-5",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "In \"tätä\" (dictionary_form \"tämä\"), the stem change tämä → tä is omitted (compare \"Tässä\" in c8b1-3).",
+   "In \"tätä\", the -tä piece has means \"some / of\", which does not fit \"this\" in a negative object; should be \"(object)\" or \"(negative)\"."
+  ],
+  "corrected_pieces": "tä (change, tämä → tä, stem) + tä (role, -tä, means: \"(object)\")",
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8g4-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8g4-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8g4-3",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "Comma splice between two independent main clauses (\"Et\" and \"näytät iloiselta\") without a conjunction; standard Finnish uses a full stop."
+  ],
+  "corrected_finnish": "Et. Näytät iloiselta.",
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8h1-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8h1-2",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "Comma splice in written_equivalent: \"En tiedä, olen aivan eksyksissä.\" joins two independent main clauses with a comma; should be \"En tiedä. Olen aivan eksyksissä.\""
+  ],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8h1-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8h1-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8h1-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8h2-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8h2-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8h2-3",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8h2-4",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "Comma splice between two independent imperative clauses (\"Älä käänny vielä\" and \"mene ensin suoraan\") without a conjunction; standard Finnish uses a full stop or \"vaan\"."
+  ],
+  "corrected_finnish": "Älä käänny vielä. Mene ensin suoraan.",
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8h2-5",
+  "verdict": "ok",
+  "naturalness": 3,
+  "issues": [
+   "\"Kulje\" sounds slightly formal/literary in a casual spoken-directions dialogue; \"Mene\" or \"Kävele\" would be more natural."
+  ],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8h3-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8h3-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8h3-3",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "written_equivalent keeps colloquial \"Okei\" (arkikieltä); standard written Finnish would use \"Selvä, nyt olen sillalla.\" or \"Hyvä, nyt olen sillalla.\""
+  ],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8h3-4",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8h3-5",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8h4-1",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8h4-2",
+  "verdict": "ok",
+  "naturalness": 5,
+  "issues": [],
+  "reviewer": "Gemini, 2027-01-01"
+ },
+ {
+  "id": "c8h4-3",
+  "verdict": "fix",
+  "naturalness": 5,
+  "issues": [
+   "In \"sua\", the partitive ending -a has means \"some / of\", which is wrong for the pronoun \"you\" with \"vastaan\"; should be \"(with vastaan)\" or \"(object)\".",
+   "Comma splice between two independent main clauses in both the Finnish and written_equivalent (\"Odota siinä, minä tulen sinua vastaan.\"); standard written Finnish uses a full stop."
+  ],
+  "corrected_finnish": "Odota siinä. Mä tuun sua vastaan.",
+  "corrected_pieces": "su (change, sinu → su, spoken) + a (role, -a, means: \"(with vastaan)\")",
+  "reviewer": "Gemini, 2027-01-01"
+ }
+]

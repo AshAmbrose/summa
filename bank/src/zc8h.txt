@@ -1,0 +1,130 @@
+// Chapter 8, unit c8h: lost on the way to a party, on the phone. Our own sentences.
+# c8h | I can't find the way
+
+## c8h1 | where are you? | flat
+@ Moi, missä sä oot nyt? = Hi, where are you now? || Hi, where are they now? || Hi, who are you with now?
+~ Hei, missä sinä olet nyt?
+- Moi | moi | hi
+- missä | mikä | where | mi:st:mikä → mi|ssä:ine::where
+- sä | sinä | you | sä:sp:sinä → sä
+- oot | olla | are | oo:sp:ole → oo|t:p2
+! Phone Finnish :: Friends say sä oot for sinä olet (you are) and mä oon for minä olen (I am).
+? Moi, missä sä oot nyt? = Hi, where are you now?
+@ En mä tiedä. Mä oon ihan eksyksissä. = I don't know. I'm completely lost. || I don't know. She's completely lost. || I know exactly where I am.
+~ En tiedä. Olen aivan eksyksissä.
+-! En | ei | I don't | E|n:p1
+- mä | minä | I | mä:sp:minä → mä
+- tiedä | tietää | know | tie|d:gr:t → d:softened|ä
+- oon | olla | am | oo:sp:ole → oo|n:p1
+-! ihan | ihan | completely
+- eksyksissä | lost
+ph 0-2 neg I don't know
+@ Mitä sä näet siellä? = What can you see there? || Who can you see there? || What are you doing there?
+~ Mitä sinä näet siellä?
+- näet | nähdä | can see | nä|e:st:hdä → e|t:p2
+- siellä | there
+? Mitä sä näet siellä? = What can you see there?
+@ Tässä on kauppa ja bussipysäkki. = There's a shop and a bus stop here. || There's a school and a bus stop here. || There's a shop and a railway station here.
+- Tässä | tämä | here | Tä:st:tämä → tä|ssä:ine
+- on | olla | is
+- kauppa | a shop
+- bussipysäkki | a bus stop
+ph 0-1 exist there is
+@ Onks siinä lähellä siltaa? = Is there a bridge near there? || Is there a church near there? || Is the bridge long?
+~ Onko siinä lähellä siltaa?
+- Onks | olla | is there | On|ks:ko
+- siinä | se | there
+- lähellä | near
+- siltaa | silta | a bridge | silta|a:par::(any)
+! siltaa :: In a question asking whether there is something, the thing is often in the partitive: Onko siinä siltaa?
+
+## c8h2 | which way?
+? Onks siinä lähellä siltaa? = Is there a bridge near there?
+@ Ei oo, mut tässä on iso kirkko. = No, but there's a big church here. || Yes, and there's a big church here. || No, but there's a small church here.
+~ Ei ole, mutta tässä on iso kirkko.
+-! Ei | ei | there isn't
+- oo | olla | is | oo:sp:ole → oo
+- mut | mutta | but | mut:sp:mutta → mut
+- iso | big
+- kirkko | church
+ph 0-1 neg there isn't
+@ Hyvä, kävele sitten kirkon ohi. = Good, then walk past the church. || Good, then walk into the church. || Good, then walk past the school.
+- Hyvä | good
+- kävele | kävellä | walk
+- sitten | then
+- kirkon | kirkko | the church | kir|k:gr:kk → k:softened|o|n:gen
+- ohi | past
+! kirkon ohi :: Ohi (past) and yli (over) usually come after the word, which takes -n: kirkon ohi, sillan yli.
+@ Käännynks mä tässä vasemmalle? = Do I turn left here? || Do I turn right here? || Do I go straight on here?
+~ Käännynkö minä tässä vasemmalle?
+- Käännynks | kääntyä | do I turn | Kää|nn:gr:nt → nn:softened|y|n:p1|ks:ko
+- tässä | tämä | here | tä:st:tämä → tä|ssä:ine
+- vasemmalle | vasen | to the left | vase|mma:st:n → mma|lle:all::to
+? Käännynks mä tässä vasemmalle? = Do I turn left here?
+@ Älä käänny vielä. Mene ensin suoraan. = Don't turn yet. Go straight on first. || Turn now, and then go straight on. || Don't turn yet. Go back first.
+- Älä | don't
+- käänny | kääntyä | turn
+- vielä | yet
+- Mene | mennä | go
+- ensin | first
+- suoraan | straight on
+ph 0-1 neg don't turn
+@ Kävele sitten sillan yli. = Then cross the bridge. || Then walk past the bridge. || Then cross the street.
+- Kävele | kävellä | walk
+- sillan | silta | the bridge | si|ll:gr:lt → ll:softened|a|n:gen
+-! yli | yli | over
+
+## c8h3 | nearly there
+@ Näkyyks se silta jo? = Can you see the bridge yet? || Can you see the church yet? || Can't you see the bridge any more?
+~ Näkyykö se silta jo?
+- Näkyyks | näkyä | is it visible | Näky|y:p3|ks:ko
+- se | se | the / that
+- silta | bridge
+-! jo | jo | yet
+! näkyä :: Näkyä means to be visible. Finns often ask Näkyykö…? where English says Can you see…?
+? Näkyyks se silta jo? = Can you see the bridge yet?
+@ Joo, se on ihan tossa edessä. = Yes, it's just there ahead. || Yes, it's just there behind me. || No, it's a long way ahead.
+~ Kyllä, se on aivan tuossa edessä.
+- Joo | yeah
+- se | se | it
+-! ihan | ihan | just
+- tossa | tuo | there | to:sp:tuo → to|ssa:ine
+-! edessä | edessä | ahead
+@ Okei, nyt mä oon sillalla. = Okay, now I'm on the bridge. || Okay, now I'm at the church. || Okay, now she's on the bridge.
+~ Selvä, nyt olen sillalla.
+- Okei | okay
+- nyt | now
+- sillalla | silta | on the bridge | si|ll:gr:lt → ll:softened|a|lla:ade::on
+@ Sit se on toinen katu oikealla. = Then it's the second street on the right. || Then it's the second street on the left. || Then it's the first street on the right.
+~ Sitten se on toinen katu oikealla.
+- Sit | sitten | then | Sit:sp:sitten → Sit
+-! toinen | toinen | second
+- katu | street
+- oikealla | oikea | on the right | oikea|lla:ade
+! Left and right :: Oikealla and vasemmalla say where something is. Oikealle and vasemmalle say which way you turn.
+@ Mikä talo on teidän? = Which house is yours? || Which house is ours? || Which room is yours?
+- Mikä | which
+- talo | house
+-! teidän | te | yours | tei:st:te → tei|dän:gen
+
+## c8h4 | come and meet me
+? Mikä talo on teidän? = Which house is yours?
+@ Se on keltainen talo apteekkia vastapäätä. = It's the yellow house opposite the pharmacy. || It's the yellow house next to the pharmacy. || It's the white house opposite the pharmacy.
+- keltainen | yellow
+-! apteekkia | apteekki | the pharmacy | apteekki|a:par::(opposite)
+- vastapäätä | opposite
+! vastapäätä :: The word with vastapäätä (opposite) is in the partitive, and usually comes first: apteekkia vastapäätä.
+? Se on keltainen talo apteekkia vastapäätä. = It's the yellow house opposite the pharmacy.
+@ En mä näe mitään apteekkia! = I can't see any pharmacy! || I can see the pharmacy now! || I can't see any yellow house!
+~ En näe mitään apteekkia!
+- näe | nähdä | see | nä|e:st:hdä → e
+-! mitään | mikään | any
+-! apteekkia | apteekki | pharmacy | apteekki|a:par::(negative)
+ph 0-2 neg I can't see
+@ Odota siinä. Mä tuun sua vastaan. = Wait there. I'll come and meet you. || Wait there. We'll come and meet you. || Don't wait there. I'll come and meet you.
+~ Odota siinä. Minä tulen sinua vastaan.
+- Odota | odottaa | wait
+- tuun | tulla | I'll come | tuu:sp:tule → tuu|n:p1
+- sua | sinä | you | su:sp:sinu → su|a:par::(with vastaan)
+-! vastaan | vastaan | to meet
+! tulla vastaan :: Tulla jotakuta vastaan means to come and meet someone on the way. Sua is spoken for sinua.

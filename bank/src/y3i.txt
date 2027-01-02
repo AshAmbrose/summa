@@ -19,7 +19,7 @@ ph 1-2 neg not allowed
 - mitään | mikään | anything
 - voit | voida | you can | voi|t:p2
 - juotavaa | juoda | something to drink | juo|tava:pva:-tava:to be drunk|a:par::some
-- haluat | haluta | you want | halua|t:p2
+- haluat | haluta | you want | halu|a:st:ta → a|t:p2
 ph 0-2 nec2 you don't need to
 ! Don't need to :: With ei tarvitse the person takes -n: sinun ei tarvitse tulla, you don't need to come.
 

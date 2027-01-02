@@ -1,0 +1,97 @@
+// Chapter 8, unit c8g: how things look, feel, taste, smell and sound. Our own sentences.
+# c8g | It looks good, it smells nice
+
+## c8g1 | looks, tastes and smells | flat
+@ Kakku näyttää hyvältä. = The cake looks good. || The cake looks bad. || The soup looks good.
+- Kakku | kakku | the cake
+- näyttää | näyttää | looks | näyttä|ä:p3
+- hyvältä | hyvä | good | hyvä|ltä:abl::(how it seems)
+! -lta and -ltä :: After looks, feels, tastes, smells and sounds, the describing word takes -lta or -ltä: näyttää hyvältä, looks good.
+@ Pulla tuoksuu hyvältä. = The bun smells good. || The bun tastes good. || The coffee smells good.
+-! hyvältä | hyvä | good | hyvä|ltä:abl::(how it seems)
+- Pulla | pulla | the bun
+- tuoksuu | tuoksua | smells | tuoksu|u:p3
+@ Keitto maistuu hyvältä. = The soup tastes good. || The soup smells good. || The salad tastes good.
+- Keitto | keitto | the soup
+- maistuu | maistua | tastes | maistu|u:p3
+@ Tämä kala haisee pahalta. = This fish smells bad. || This fish tastes bad. || This cheese smells bad.
+- kala | fish
+- haisee | haista | smells | hais|e:st:ta → e|e:p3
+- pahalta | paha | bad | paha|lta:abl::(how it seems)
+! tuoksua and haista :: Tuoksua is for nice smells. Haista is usually for bad ones.
+@ Tämä laulu kuulostaa kivalta. = This song sounds nice. || This song sounds sad. || This story sounds nice.
+- laulu | song
+- kuulostaa | kuulostaa | sounds | kuulosta|a:p3
+- kivalta | kiva | nice | kiva|lta:abl::(how it seems)
+
+## c8g2 | in my opinion
+@ Minusta uusi mekko näyttää kauniilta. = I think the new dress looks beautiful. || I think the new coat looks beautiful. || I think the old dress looks beautiful.
+-! näyttää | näyttää | looks | näyttä|ä:p3
+- Minusta | minä | I think | Min|u:st:ä → u|sta:ela::(in my opinion)
+- kauniilta | kaunis | beautiful | kaun|ii:st:is → ii|lta:abl::(how it seems)
+! minusta :: Minusta at the start of a sentence means I think, or in my opinion. It is literally from me.
+@ Minusta tämä kahvi maistuu oudolta. = I think this coffee tastes strange. || I think this juice tastes strange. || I think this coffee smells strange.
+- Minusta | minä | I think | Min|u:st:ä → u|sta:ela::(in my opinion)
+- oudolta | outo | strange | ou|d:gr:t → d:softened|o|lta:abl::(how it seems)
+@ Minusta tämä juusto on todella hyvää. = I think this cheese is really good. || I think this cheese is really bad. || I think this sausage is really good.
+- Minusta | minä | I think | Min|u:st:ä → u|sta:ela::(in my opinion)
+- on | olla | is
+- hyvää | hyvä | good | hyvä|ä:par::(can't be counted)
+@ Uusi sohva ei tunnu mukavalta. = The new sofa doesn't feel comfortable. || The old sofa doesn't feel comfortable. || The new chair doesn't feel comfortable.
+- ei | ei | doesn't
+- tunnu | tuntua | feel | tu|nn:gr:nt → nn:softened|u
+- mukavalta | mukava | comfortable | mukava|lta:abl::(how it seems)
+ph 2-3 neg doesn't feel
+! tuntua :: In tuntua, nt softens to nn in some forms: se tuntuu, but se ei tunnu.
+@ Tuo ei kuulosta hyvältä idealta. = That doesn't sound like a good idea. || That sounds like a good idea. || That doesn't sound like a good song.
+-! hyvältä | hyvä | good | hyvä|ltä:abl::(how it seems)
+- ei | ei | doesn't
+- kuulosta | kuulostaa | sound
+- idealta | idea | idea | idea|lta:abl::(how it seems)
+ph 1-2 neg doesn't sound
+! Like a good idea :: Finnish has no word for like here. Both the describing word and the noun take -lta or -ltä: hyvältä idealta.
+
+## c8g3 | today and in the evening
+@ Kakku näyttää oudolta, mutta maistuu hyvältä. = The cake looks strange, but it tastes good. || The cake looks good, but it tastes strange. || The bun looks strange, but it tastes good.
+-! näyttää | näyttää | looks | näyttä|ä:p3
+-! oudolta | outo | strange | ou|d:gr:t → d:softened|o|lta:abl::(how it seems)
+- mutta | but
+@ Illalla sauna tuntuu ihanalta. = In the evening the sauna feels lovely. || In the morning the sauna feels lovely. || In the evening the shower feels lovely.
+- sauna | the sauna
+- tuntuu | tuntua | feels | tuntu|u:p3
+- ihanalta | ihana | lovely | ihana|lta:abl::(how it seems)
+@ Leipä ei enää näytä tuoreelta. = The bread doesn't look fresh any more. || The bread still looks fresh. || The bread doesn't taste fresh any more.
+- Leipä | leipä | the bread
+- ei | ei | doesn't
+- näytä | näyttää | look | näy|t:gr:tt → t:softened|ä
+- tuoreelta | tuore | fresh | tuor|ee:st:e → ee|lta:abl::(how it seems)
+ph 1-3 neg doesn't look any more
+@ Mikko näyttää tänään väsyneeltä. = Mikko looks tired today. || Mikko looks happy today. || Anna looks tired today.
+-! näyttää | näyttää | looks | näyttä|ä:p3
+- väsyneeltä | väsynyt | tired | väsyn|ee:st:yt → ee|ltä:abl::(how it seems)
+@ En syö tätä kalaa, koska se haisee pahalta. = I'm not eating this fish, because it smells bad. || I'm eating this fish, although it smells bad. || I'm not eating this cheese, because it smells bad.
+-! tätä | tämä | this | tä:st:tämä → tä|tä:par::(object)
+-! En | ei | I'm not | E|n:p1
+- syö | syödä | eating
+- tätä | tämä | this | tä|tä:par
+- kalaa | kala | fish | kala|a:par::(object)
+- se | it
+ph 0-1 neg I'm not eating
+
+## c8g4 | asking how it is
+? Miltä kakku maistuu? = How does the cake taste?
+@ Se maistuu todella hyvältä. = It tastes really good. || It smells really good. || It tastes really strange.
+- Miltä | mikä | how | Mi:st:mikä → mi|ltä:abl::(how it seems)
+- Se | se | it
+! Miltä? :: Miltä asks how something looks, feels, tastes, smells or sounds. The answer also takes -lta or -ltä.
+? Haluatko tulla meille lauantaina? = Do you want to come to our place on Saturday?
+@ Joo, se kuulostaa kivalta! = Yes, that sounds nice! || Yes, that sounds boring! || Yes, that looks nice!
+- meille | me | to our place | mei:st:me → mei|lle:all::to
+- Joo | yes
+- se | that
+? Näytänkö väsyneeltä? = Do I look tired?
+@ Et. Näytät iloiselta. = No, you don't. You look happy. || Yes, you do. You look tired. || No, you don't. You look angry.
+- Näytänkö | näyttää | do I look | Näy|t:gr:tt → t:softened|ä|n:p1|kö:ko
+- Et | ei | no, you don't | E|t:p2
+- Näytät | näyttää | you look | Näy|t:gr:tt → t:softened|ä|t:p2
+- iloiselta | iloinen | happy | iloi|se:st:nen → se|lta:abl::(how it seems)

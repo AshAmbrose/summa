@@ -1306,6 +1306,7 @@ const SAME_PHRASE = [
   [/\byou all\b|\by'all\b/g, 'you'],
   [/\bthis evening\b|\btonight\b/g, 'in the evening'],
   [/\b(?:goes|go|going|went) off\b(?= at| in|[.?!]|$)/g, 'rings'],
+  [/\bin the cent(?:re|er) of the (?=(?:market )?square\b)/g, 'in the middle of the '],
   [/\b(?:in )?downtown\b|\bin the cent(?:re|er)\b/g, 'in the city centre'],
   [/\b(?:town|city) (?:centre|center)\b/g, 'city centre'],
   [/\b(?:lounge|sitting room)\b/g, 'living room'],

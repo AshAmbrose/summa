@@ -1,0 +1,106 @@
+// Chapter 8, unit c8f: parties, presents and good wishes. Our own sentences.
+# c8f | Congratulations!
+## c8f1 | good wishes | flat
+@ Paljon onnea, Liisa! = Congratulations, Liisa! || Good night, Liisa! || Thank you very much, Liisa!
+- Paljon | paljon | lots of
+- onnea | onni | happiness / luck | onn|e:st:i → e|a:par::(wish)
+! Paljon onnea! :: Literally lots of happiness. Finns say it for congratulations and also for a birthday.
+@ Onnea uuteen kotiin! = Congratulations on your new home! || Welcome to our new home! || Congratulations on your new job!
+- Onnea | onni | congratulations | Onn|e:st:i → e|a:par::(wish)
+- uuteen | uusi | new | uu|te:st:si → te|en:ill::to
+- kotiin | koti | home | koti|in:ill::to
+! Onnea uuteen kotiin! :: Literally happiness into the new home, so both words take the into ending.
+@ Hyvää syntymäpäivää, äiti! = Happy birthday, Mum! || Happy birthday, Dad! || Happy New Year, Mum!
+-! Hyvää | hyvä | happy | Hyvä|ä:par::(greeting)
+-! syntymäpäivää | syntymäpäivä | birthday | syntymäpäivä|ä:par::(greeting)
+- äiti | mum
+! Wishes :: Good wishes are usually in the partitive: hyvää syntymäpäivää, hyvää yötä.
+@ Kiitos kutsusta! Tulemme mielellämme. = Thanks for the invitation! We'd be happy to come. || Thanks for the invitation, but we can't come. || Thanks for the present! We'd be happy to come.
+- Kiitos | kiitos | thanks
+- kutsusta | kutsu | for the invitation | kutsu|sta:ela::for
+- tulemme | tulla | we'll come | tul|e:st:la → e|mme:p4
+- mielellämme | mielellään | gladly (we) | mielellä|mme:px4
+! Kiitos + -sta :: The thing you're thankful for takes -sta or -stä: kiitos kutsusta, thanks for the invitation.
+@ Tervetuloa Annan juhliin! = Welcome to Anna's party! || Welcome to Mikko's party! || Welcome to Anna's home!
+- juhliin | juhlat | to the party | juhl|i:pl|in:ill::to
+! juhlat :: A party is often plural in Finnish: juhlat, and juhliin means to the party.
+
+## c8f2 | guests and presents
+@ Vieraat tulevat pian, ja minun täytyy siivota. = The guests are coming soon, and I have to tidy up. || The guests are leaving soon, and I have to tidy up. || The guests are coming soon, and I have to cook.
+-! minun | minä | I | min|u:st:ä → u|n:gen::(must)
+- Vieraat | vieras | the guests | Viera|a:st:s → a|t:pl
+- tulevat | tulla | are coming | tul|e:st:la → e|vat:p6
+-! täytyy | täytyä | have to
+- siivota | to tidy up
+ph 4-5 must I have to
+@ Minulla on sinulle pieni lahja. = I have a little present for you. || I have a big present for you. || I have a little cake for you.
+- Minulla | minä | I have | Min|u:st:ä → u|lla:ade::(owner)
+- on | olla | have
+- sinulle | sinä | for you | sin|u:st:ä → u|lle:all::for
+- lahja | present
+ph 0-1 poss I have
+@ Kukat ovat sinulle. = The flowers are for you. || The flowers are for me. || The cake is for you.
+- Kukat | kukka | the flowers | Ku|k:gr:kk → k:softened|a|t:pl
+- ovat | olla | are | o|vat:p6
+- sinulle | sinä | for you | sin|u:st:ä → u|lle:all::for
+@ Avaa ensin tämä lahja. = Open this present first. || Don't open this present yet. || Open this card first.
+- Avaa | avata | open
+- tämä | this
+@ Ei tarvitse tuoda lahjaa. Tule vain! = You don't need to bring a present. Just come! || You don't need to bring a cake. Just come! || You need to bring a present when you come!
+-! Ei | ei | you don't
+- tarvitse | tarvita | need
+- tuoda | to bring
+- lahjaa | lahja | a present | lahja|a:par::(negative)
+- Tule | tulla | come
+- vain | just
+ph 0-1 neg you don't need
+
+## c8f3 | birthdays
+@ Illalla juhlimme Pekkaa, koska hän täyttää viisikymmentä. = This evening we're celebrating Pekka, because he's turning fifty. || This evening we're celebrating Pekka, because he's turning fifteen. || Tomorrow morning we're celebrating Pekka, because he's turning fifty.
+- Illalla | ilta | in the evening | I|ll:gr:lt → ll|a|lla:ade::in (time of day)
+- täyttää | täyttää | is turning | täyttä|ä:p3
+! täyttää :: Täyttää means to fill, and it is also how you say someone is turning an age.
+? Kuinka monta vuotta Aino täyttää? = How old is Aino going to be?
+@ Hän täyttää huomenna viisi vuotta. = She's turning five tomorrow. || She's turning four tomorrow. || She's turning nine tomorrow.
+- Hän | hän | he / she
+- vuotta | vuosi | years | vuo|t:st:si → t|ta:par::(after a number, not 1)
+ph 3-4 num five years
+@ Minun täytyy vielä leipoa kakku. = I still have to bake a cake. || I still have to buy a cake. || You still have to bake a cake.
+- Minun | minä | I | Min|u:st:ä → u|n:gen::(must)
+-! täytyy | täytyä | have to
+- vielä | still
+- leipoa | to bake
+- kakku | cake
+ph 0-1 must I have to
+@ Kakussa on kymmenen kynttilää. = There are ten candles on the cake. || There are two candles on the cake. || There are ten strawberries on the cake.
+- Kakussa | kakku | on the cake | Ka|k:gr:kk → k:softened|u|ssa:ine::in
+- on | olla | there are
+- kynttilää | kynttilä | candles | kynttilä|ä:par::(after a number, not 1)
+ph 2-3 num ten candles
+! Kakussa :: Candles are stuck into a cake, so Finnish says kakussa, with the in ending.
+
+## c8f4 | weddings and housewarmings
+@ Menemme kesällä Liisan häihin. = We're going to Liisa's wedding in the summer. || We're going to Liisa's birthday party in the summer. || We went to Liisa's wedding in the summer.
+- Menemme | mennä | we're going | Men|e:st:nä → e|mme:p4
+- kesällä | kesä | in the summer | kesä|llä:ade::in (season)
+- Liisan | Liisa | Liisa's | Liisa|n:gen
+- häihin | häät | to the wedding | hä|i:pl|hin:ill::to
+! häät :: A wedding is always plural: häät, and häihin means to the wedding.
+@ Meillä on lauantaina tupaantuliaiset. = We're having a housewarming party on Saturday. || We're having a housewarming party on Sunday. || They're having a housewarming party on Saturday.
+- Meillä | me | we have | Mei:st:me → mei|llä:ade::(owner)
+- on | olla | have
+- tupaantuliaiset | a housewarming party
+ph 0-1 poss we have
+? Tuletteko meille lauantaina? = Are you coming to our place on Saturday?
+@ Emme voi tulla, koska olemme silloin häissä. = We can't come, because we're at a wedding then. || We can't come, because we're at work then. || We can come, because we aren't at a wedding then.
+- Emme | ei | we can't | E|mme:p4
+- voi | voida | can
+- tulla | to come
+- häissä | häät | at a wedding | hä|i:pl|ssä:ine::at
+ph 0-1 neg we can't
+@ Kiitos, meillä oli tosi kivaa! = Thanks, we had a really nice time! || Thanks, we're having a really nice time! || Thanks, you had a really nice time!
+- meillä | me | we had | mei:st:me → mei|llä:ade::(owner)
+- oli | olla | was | ol|i:past
+- tosi | really
+- kivaa | kiva | a nice time | kiva|a:par::(opinion)
+! Meillä oli kivaa :: Literally at us was nice. It's the usual way to say we had a good time.
