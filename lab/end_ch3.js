@@ -26,7 +26,7 @@ const STORY = [
  {l: [['', 'Nyt he ovat kahvilassa.', "Now they're in a café."], ['Tom', 'Milloin Suomessa on lämmin?', 'When is it warm in Finland?'], ['Liisa', 'Heinäkuussa on lämmin. Tammikuussa on kylmä!', "It's warm in July. In January it's cold!"]], q: 'Milloin on kylmä?', qe: 'When is it cold?', o: ['Tammikuussa.', 'Heinäkuussa.', 'Tammikuu.'], why: 'In a month takes -ssa: tammikuu, tammikuussa.'},
  {l: [['Liisa', 'Talvella on pimeää, mutta kesällä on valoisaa.', "In winter it's dark, but in summer it's light."]], qs: [
    {q: 'In summer it is light at night too.', gap: 'Kesällä on valoisaa myös ____.', o: ['yöllä', 'yössä', 'yönä'], why: 'Seasons and parts of the day take -lla or -llä: kesällä, yöllä.'},
-   {q: "Tom has his course on Mondays. Today isn't Monday. What does he say?", gap: 'Olen kurssilla ____.', o: ['maanantaina', 'maanantaissa', 'maanantailla'], why: 'Days of the week take -na or -nä: maanantaina.'}]},
+   {q: "Tom's course is on Monday. Today isn't Monday. What does he say?", gap: 'Olen kurssilla ____.', o: ['maanantaina', 'maanantaissa', 'maanantailla'], why: 'Days of the week take -na or -nä: maanantaina.'}]},
  {l: [['Tom', 'Anteeksi, kenen puhelin tämä on?', 'Excuse me, whose phone is this?']], qs: [
    {q: "It's Liisa's phone.", gap: 'Se on ____ puhelin.', o: ['Liisan', 'Liisa', 'Liisalla'], why: "-n works like 's: Liisan puhelin.", then: [['Mikko', 'Se on Liisan puhelin.', "It's Liisa's phone."], ['Mikko', 'Tom, mikä Kanadan pääkaupunki on?', 'Tom, what is the capital of Canada?']]},
    {q: 'What does Tom say?', o: ['Kanadan pääkaupunki on Ottawa.', 'Kanada pääkaupunki on Ottawa.', 'Ottawan pääkaupunki on Kanada.'], why: 'The capital of Canada: the owner comes first and takes -n.'}]},

@@ -20,7 +20,7 @@ ph 0-1 exist there is
 @ Kaupungissa on kaksi hotellia. = There are two hotels in the town. || There are two banks in the town. || There are three hotels in the town.
 - Kaupungissa | kaupunki | in the town | Kaupu|ng:gr:nk → ng:softened|i|ssa:ine::in
 - hotellia | hotelli | hotels | hotelli|a:par::(after a number, not 1)
-ph 0-1 exist there is
+ph 0-1 exist there are
 ph 2-3 num two hotels
 
 ## c7d2 | i changes to e

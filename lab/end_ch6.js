@@ -24,11 +24,11 @@ const PIC = [
  V(`${newflat(1)}${A.sofa(20, 168, '#3F7A3A')}<path fill="#B5564A" d="M180 176q100-14 210 0l-10 12q-90-10-190 0z"/>${M(246, 98, {up: 1})}<path fill="#22303A" d="M266 82h9v18h-9z"/>${A.box(322, 172, 1.1)}`),
  V(`${newflat(1)}${A.sofa(14, 168, '#3F7A3A')}${LI(186, 98, {up: 1})}${M(244, 98, {})}${TOM(380, 98, {flip: 1, up: 1})}<g transform="translate(320 148)">${A.cat(0, 0)}</g><path fill="#C99A5E" d="M290 138h60v36h-60z"/><path fill="#AE7F45" d="M290 138h60v7h-60z"/><path fill="#D9AE74" d="M290 138l-14-10 10-4 16 14zM350 138l14-10-10-4-16 14z"/>`)];
 const STORY = [
- {l: [['Mikko', 'Liisa, missä minun puhelin on?', "Liisa, where's my phone?"], ['', 'Mikon asunto on todella pieni.', "Mikko's flat is really small."]], qs: [
+ {l: [['Mikko', 'Liisa, missä minun puhelimeni on?', "Liisa, where's my phone?"], ['', 'Mikon asunto on todella pieni.', "Mikko's flat is really small."]], qs: [
    {q: 'Missä puhelin on?', qe: 'Where is the phone?', o: ['Jääkaapissa.', 'Pöydällä.', 'Sängyssä.'], why: 'jääkaapissa is in the fridge. There it is, in the picture.', then: [['Liisa', 'Se on jääkaapissa!', "It's in the fridge!"]]},
    {q: 'The bike is in the hall, and the bed is in the kitchen.', gap: 'Pyörä on eteisessä, ja sänky on ____.', o: ['keittiössä', 'keittiön', 'keittiö'], why: '-ssä is in: keittiö, keittiössä.'}]},
  {l: [['Mikko', 'Yksiö on liian pieni. Nyt etsin kaksiota.', "A studio is too small. Now I'm looking for a two-room flat."], ['Liisa', 'Tämä on valoisa. Vuokra on yhdeksänsataa euroa kuussa.', "This one's bright. The rent is nine hundred euros a month."]], qs: [
-   {q: 'What is the rent?', o: ['900 €', '700 €', '90 €'], why: 'yhdeksän is nine, and sataa is hundred. yhdeksänkymmentä would be ninety.'},
+   {q: 'What is the rent?', o: ['900 €', '700 €', '90 €'], why: 'yhdeksän is nine, and sata is hundred: after a number from two up it is sataa. yhdeksänkymmentä would be ninety.'},
    {q: 'Mikko is looking for a quiet flat.', gap: 'Mikko etsii rauhallista ____.', o: ['asuntoa', 'asunto', 'asunnon'], why: 'etsiä takes the partitive: rauhallista asuntoa.'}]},
  {l: [['', 'Mikko ja Liisa katsovat asuntoa.', 'Mikko and Liisa are looking at the flat.']], qs: [
    {q: 'Mikko is going into the living room.', gap: 'Mikko menee ____.', o: ['olohuoneeseen', 'olohuoneessa', 'olohuoneesta'], why: 'Into: olohuoneeseen. olohuoneessa is in it, and olohuoneesta is out of it.'},

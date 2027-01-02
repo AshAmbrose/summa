@@ -35,7 +35,7 @@ const STORY = [
    {q: "I'll open the window.", gap: 'Avaan ____.', o: ['ikkunan', 'ikkuna', 'ikkunat'], why: 'One whole thing that gets done takes -n: avaan ikkunan. ikkunat is windows.', then: [['Tom', 'Avaan ikkunan.', "I'll open the window."]]},
    {q: "But I won't open the door.", gap: 'Mutta en avaa ____.', o: ['ovea', 'oven', 'ovi'], why: 'With en it is the partitive again: avaan oven, but en avaa ovea.'}]},
  {l: [['', 'Kokous alkaa kello kymmenen.', 'The meeting starts at ten.']], qs: [
-   {q: 'Now Tom is in the meeting.', gap: 'Nyt Tom on ____.', o: ['kokouksessa', 'kokousessa', 'kokouksen'], why: 'Words like kokous get a ks before the ending: kokous, kokouksessa.', then: [['Pomo', 'Tom, mitä sinä ajattelet?', 'Tom, what do you think?']]},
+   {q: 'Now Tom is in the meeting.', gap: 'Nyt Tom on ____.', o: ['kokouksessa', 'kokousessa', 'kokouksen'], why: 'Words like kokous get a ks before the ending: kokous, kokouksessa.', then: [['Pomo', 'Tom, mitä sinä ajattelet tästä?', 'Tom, what do you think about this?']]},
    {q: "Tom doesn't understand the question. What does he say?", gap: 'Anteeksi, en ymmärrä ____.', o: ['kysymystä', 'kysymyksen', 'kysymys'], why: 'After en it is the partitive: kysymystä. With a yes it would be ymmärrän kysymyksen.'}]},
  {l: [['Aino', 'Hei, Tom! Voinko lainata sinulta kynän?', 'Hi, Tom! Can I borrow a pen from you?']], qs: [
    {q: 'What does Aino want?', o: ['A pen from Tom', 'To give Tom a pen', 'To show Tom a pen'], why: 'lainata is to borrow, and sinulta is from you.'},

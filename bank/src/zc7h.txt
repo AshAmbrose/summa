@@ -22,7 +22,7 @@ ph 1-2 poss I have
 @ Se on nimellä Mikko Korhonen. = It's under the name Mikko Korhonen. || It's under the name Mikko Virtanen. || My name isn't Mikko Korhonen.
 - Se | se | it
 - nimellä | nimi | under the name | nim|e:st:i → e|llä:ade::under (the name)
-- Korhonen | Korhonen (surname)
+- Korhonen | Korhonen | Korhonen (surname)
 ! nimellä :: A booking is nimellä someone, literally with the name. Nimi (name) changes to nime- before most endings.
 @ Onks se yhden hengen huone? = Is it a single room? || Is it a double room? || Is there a room for one more person?
 ~ Onko se yhden hengen huone?
